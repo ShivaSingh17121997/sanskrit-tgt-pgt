@@ -1,0 +1,50 @@
+[
+ {
+  "id": "SKT-BA-0063",
+  "problem": "other",
+  "severity": "low",
+  "detail": "Near-verbatim copy of a real PYQ: tgt-2021 SKT-P21-0016 is ''हरेऽव' इत्यत्र सन्धिकारकं सूत्रमस्ति' with the same key (एङः पदान्तादति) and two of the same distractors (एचोऽयवायावः ...). The guide says to imitate real stems, not reuse real questions; a student who has done the PYQ set gets this one for free.",
+  "fix": "Keep the sutra but change the example, e.g. stem ''विष्णोऽव' (विष्णो + अव) इत्यत्र केन सूत्रेण सन्धिः भवति?' with the same options and key; update the concept to match.",
+  "source": "data/questions/pyq/tgt-2021.json SKT-P21-0016"
+ },
+ {
+  "id": "SKT-BA-0057",
+  "problem": "other",
+  "severity": "low",
+  "detail": "Near-verbatim copy of a real PYQ: tgt-2021 SKT-P21-0084 is ''हरये' इत्यत्र सन्धिप्रयोजकं सूत्रमस्ति' with the same key (एचोऽयवायावः) and the same distractor इको यणचि. The answer is correct, but it duplicates the PYQ bank.",
+  "fix": "Change the example to another अयादि case, e.g. ''नायकः' (नै + अकः) इत्यत्र केन सूत्रेण सन्धिः भवति?' (key एचोऽयवायावः, ऐ → आय्), or 'पवनः' (पो + अनः, ओ → अव्).",
+  "source": "data/questions/pyq/tgt-2021.json SKT-P21-0084"
+ },
+ {
+  "id": "SKT-BA-0035",
+  "problem": "out-of-scope",
+  "severity": "low",
+  "detail": "The pali-prakrit desc covers Pali only as 'पालि (त्रिपिटक)'. Which Pali grammar is oldest (Kaccāyana vs Moggallāna) is not in it, and it is niche even for PGT. The key itself is right: Kaccāyana is generally called the oldest extant Pali grammar, though its date is disputed.",
+  "fix": "Drop, or replace with a Tripiṭaka question, e.g. 'जातककथाः त्रिपिटकस्य कस्मिन् निकाये सङ्गृहीताः?' (खुद्दकनिकाये).",
+  "source": "https://kaccayana.github.io/introduction ; https://bhaddacak.github.io/grammarbooks"
+ },
+ {
+  "id": "SKT-BA-0056",
+  "problem": "other",
+  "severity": "low",
+  "detail": "The subtopic tag is slightly off. 'अदेङ् गुणः' is not in the LSK संज्ञाप्रकरण, which has 14 sutras from हलन्त्यम् to सुप्तिङन्तं पदम्. LSK places it in the अच्सन्धि section, just before आद्गुणः. The question and key (अ, ए, ओ) are correct.",
+  "fix": "Retag the subtopic to 'lsk-sandhi-sutra', or leave it under lsk-sanjna if the desc is read as covering every संज्ञा sutra. The content needs no change.",
+  "source": "https://sa.wikisource.org/wiki/लघुसिद्धान्तकौमुदी/संज्ञाप्रकरणम्"
+ },
+ {
+  "id": "SKT-PA-0029",
+  "problem": "solution-error",
+  "severity": "low",
+  "detail": "The optionNote for अण् says 'अण् मत्वर्थ (वाला) में नहीं होता'. That is too broad: the vārttika 'ज्योत्स्नादिभ्य उपसंख्यानम्' gives अण् in the matvarthīya sense (ज्यौत्स्नः, तामिस्रः). The key (इनि → धनी) is correct.",
+  "fix": "Reword the note: 'धन शब्द से मत्वर्थ में अण् नहीं होता; अदन्त धन से 'अत इनिठनौ' द्वारा इनि/ठन् होते हैं।'",
+  "source": "Siddhāntakaumudī, taddhita matvarthīya section (vārttika ज्योत्स्नादिभ्य उपसंख्यानम् on 5.2.103)"
+ },
+ {
+  "id": "SKT-BA-0014",
+  "problem": "other",
+  "severity": "low",
+  "detail": "Option 1 uses the Hindi nukta letter 'फ़' (U+095E). That is not a Sanskrit Devanagari letter, and the guide requires Sanskrit-only Devanagari in options. The key is correct: Grimm's law turns *p into the fricative f, as in pitṛ → father.",
+  "fix": "Change the option to 'फकारः (ऊष्मध्वनिः)' or 'ऊष्मभूतः फकारः'.",
+  "source": "docs/QUESTION_GUIDE.md section 2"
+ }
+]

@@ -1,0 +1,328 @@
+{
+ "SKT-RB-0001": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0002": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0003": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "nirbhaya vs niraha~gkara; chose niraha~gkara"
+ },
+ "SKT-RB-0004": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0005": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0006": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "dhatu Brahma vs mineral; chose Brahma"
+ },
+ "SKT-RB-0007": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0008": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0009": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0010": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0011": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0012": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "source unsure"
+ },
+ "SKT-RB-0013": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0014": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0015": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "meter counted as pushpitagra"
+ },
+ "SKT-RB-0016": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0017": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "recalled Mallinatha narikela remark"
+ },
+ "SKT-RB-0018": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0019": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0020": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0021": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0022": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0023": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0024": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0025": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "Bharavi earliest of brihattrayi"
+ },
+ "SKT-RB-0026": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0027": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0028": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0029": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0030": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0031": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0032": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0033": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0034": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0035": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0036": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0037": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0038": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0039": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0040": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0041": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "Sudakshina per Raghuvamsa 2.21"
+ },
+ "SKT-RB-0042": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "source recalled as Raghuvamsa"
+ },
+ "SKT-RB-0043": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0044": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0045": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0046": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0047": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0048": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "Nikumbha friend of Kumbhodara"
+ },
+ "SKT-RB-0049": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "devadaru son of Shiva"
+ },
+ "SKT-RB-0050": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0051": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0052": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "arthapati = king per Mallinatha"
+ },
+ "SKT-RB-0053": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0054": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0055": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0056": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0057": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0058": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0059": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0060": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "malini by syllable count (verse may be sarga 3 start)"
+ },
+ "SKT-RB-0061": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0062": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0063": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0064": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0065": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0066": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0067": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0068": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0069": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0070": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RB-0071": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0072": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "Mahakavya: Kumarasambhava; others khandakavya; question wording loose"
+ },
+ "SKT-RB-0073": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RB-0074": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0075": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "Rigveda vs Shatapatha"
+ },
+ "SKT-RB-0076": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RB-0077": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RB-0078": {
+  "answer": 2,
+  "confidence": "high"
+ }
+}

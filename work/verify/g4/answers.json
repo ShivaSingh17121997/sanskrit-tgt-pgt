@@ -1,0 +1,678 @@
+{
+ "SKT-GC-0001": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0002": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0003": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0004": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0005": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0006": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0007": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0008": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0009": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0010": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0011": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0012": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0013": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0014": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0015": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0016": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0017": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0018": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0019": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0020": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0021": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0022": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0023": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0024": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0025": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "vak/vach both give vakshyati; only Bru offered"
+ },
+ "SKT-GC-0026": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0027": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0028": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0029": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0030": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0031": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0032": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0033": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0034": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0035": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0036": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0037": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0038": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0039": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0040": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0041": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "adhi+vas takes accusative; locative also common"
+ },
+ "SKT-GC-0042": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0043": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0044": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0045": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0046": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0047": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0048": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0049": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0050": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0051": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0052": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "tadarthya vs sampradana both plausible"
+ },
+ "SKT-GC-0053": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0054": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0055": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0056": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0057": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0058": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "krudh+sampradana (putraya); locative distractor"
+ },
+ "SKT-GC-0059": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0060": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0061": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0062": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0063": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0064": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "dura/antika yoga: 5th/6th (also 3rd); option wording loose"
+ },
+ "SKT-GC-0065": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0066": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0067": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0068": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0069": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0070": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0071": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0072": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0073": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0074": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0075": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0076": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0077": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0078": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0079": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0080": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0081": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0082": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0083": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0084": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-GC-0085": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-GC-0086": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-GC-0087": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-GC-0088": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0001": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0002": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0003": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0004": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0005": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0006": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0007": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0008": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0009": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0010": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0011": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0012": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0013": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "vidyadhara recalled"
+ },
+ "SKT-KC-0014": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0015": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0016": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0017": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "canto 2 mostly upajati"
+ },
+ "SKT-KC-0018": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0019": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0020": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0021": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0022": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0023": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0024": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0025": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "10th parichheda = alankara (recalled)"
+ },
+ "SKT-KC-0026": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0027": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0028": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0029": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0030": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0031": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "khanda-anvaya vs dandanvaya terminology"
+ },
+ "SKT-KC-0032": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0033": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0034": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0035": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0036": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0037": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0038": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0039": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0040": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0041": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0042": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0043": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0044": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0045": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0046": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0047": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0048": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0049": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "sitasharkara vs katukaushadha"
+ },
+ "SKT-KC-0050": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0051": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0052": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0053": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0054": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "unsure of Visvanatha's exact example"
+ },
+ "SKT-KC-0055": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0056": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0057": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0058": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0059": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0060": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0061": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0062": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0063": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0064": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0065": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0066": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0067": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0068": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0069": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0070": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0071": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0072": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-KC-0073": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-KC-0074": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0075": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "Panchatantra vs Hitopadesha-style source"
+ },
+ "SKT-KC-0076": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-KC-0077": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-KC-0078": {
+  "answer": 2,
+  "confidence": "high"
+ }
+}

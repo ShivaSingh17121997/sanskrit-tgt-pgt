@@ -1,0 +1,609 @@
+{
+ "SKT-LA-0001": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0002": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0003": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0004": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0005": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0006": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0007": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0008": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0009": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0010": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0011": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0012": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0013": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0014": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0015": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0016": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0017": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0018": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0019": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0020": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0021": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0022": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0023": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0024": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0025": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0026": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0027": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0028": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0029": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "verse identity recalled, fairly sure"
+ },
+ "SKT-LA-0031": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0032": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "श्लेष vs other; moderately sure"
+ },
+ "SKT-LA-0033": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0034": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0035": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0036": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0037": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0038": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0039": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "mangala type debatable (vastunirdesha vs ashirvada)"
+ },
+ "SKT-LA-0040": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0041": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0042": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0043": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0044": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0045": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0046": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0047": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0048": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0049": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0050": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0051": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "recalled from text, unsure"
+ },
+ "SKT-LA-0052": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0053": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0054": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0055": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0056": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0057": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0058": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0059": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0060": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0061": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0062": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0063": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0064": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0065": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0066": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0067": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0068": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0069": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0070": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0071": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0072": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0073": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0074": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0075": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0076": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0077": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0078": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0079": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0080": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0081": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0082": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0083": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0084": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0085": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0086": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0087": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LA-0088": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LA-0089": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LA-0090": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0091": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LA-0092": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0001": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0002": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0003": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0004": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0005": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0006": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0007": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0008": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0009": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0010": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0011": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0012": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0013": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0014": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0015": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0016": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0017": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0018": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0019": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0020": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0021": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0024": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0025": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0027": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0028": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "dating range"
+ },
+ "SKT-LC-0029": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0030": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0031": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0032": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "tradition Shrimala vs others"
+ },
+ "SKT-LC-0033": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0034": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0035": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0036": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0037": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0038": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0039": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0040": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0041": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0042": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0043": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0044": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0045": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0046": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0047": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0048": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0049": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0050": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0051": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0052": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0053": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0054": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0055": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-LC-0056": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0057": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0058": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-LC-0059": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "attribution to Rajashekhara recalled"
+ },
+ "SKT-LC-0060": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-LC-0061": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-LC-0062": {
+  "answer": 0,
+  "confidence": "high"
+ }
+}

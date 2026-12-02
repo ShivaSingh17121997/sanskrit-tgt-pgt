@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #eef0f4;
+  --line: #dfe3e9;
+  --ink: #141820;
+  --muted: #5b6472;
+  --primary: #2f53d0;
+  --primary-ink: #ffffff;
+  --primary-soft: #e8edfc;
+  --good: #1b7f45;
+  --good-bg: #e4f4ea;
+  --bad: #c3352d;
+  --bad-bg: #fbe9e8;
+  --warn: #a35f00;
+  --warn-bg: #fdf1dc;
+  --review: #7139bd;
+  --review-bg: #efe6fa;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1014;
+    --surface: #161920;
+    --surface-2: #1d2129;
+    --line: #2a303a;
+    --ink: #e7eaef;
+    --muted: #98a1ae;
+    --primary: #7d95ff;
+    --primary-ink: #0e1014;
+    --primary-soft: #1e2647;
+    --good: #4dc27b;
+    --good-bg: #13301f;
+    --bad: #ff6f66;
+    --bad-bg: #3a1917;
+    --warn: #f0b34a;
+    --warn-bg: #33270f;
+    --review: #b88dff;
+    --review-bg: #2a1f3f;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1014;
+  --surface: #161920;
+  --surface-2: #1d2129;
+  --line: #2a303a;
+  --ink: #e7eaef;
+  --muted: #98a1ae;
+  --primary: #7d95ff;
+  --primary-ink: #0e1014;
+  --primary-soft: #1e2647;
+  --good: #4dc27b;
+  --good-bg: #13301f;
+  --bad: #ff6f66;
+  --bad-bg: #3a1917;
+  --warn: #f0b34a;
+  --warn-bg: #33270f;
+  --review: #b88dff;
+  --review-bg: #2a1f3f;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-primary-soft: var(--primary-soft);
+  --color-good: var(--good);
+  --color-good-bg: var(--good-bg);
+  --color-bad: var(--bad);
+  --color-bad-bg: var(--bad-bg);
+  --color-warn: var(--warn);
+  --color-warn-bg: var(--warn-bg);
+  --color-review: var(--review);
+  --color-review-bg: var(--review-bg);
+  --font-sans: var(--font-geist-sans), var(--font-ui), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: light dark;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Small shared primitives — in the components layer so Tailwind utilities (bg-*, text-*) can override them */
+@layer components {
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 10px;
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover {
+  background: var(--surface-2);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-ink);
+}
+.btn-primary:hover {
+  background: var(--primary);
+  opacity: 0.9;
+}
+.btn-danger {
+  background: var(--bad);
+  border-color: var(--bad);
+  color: #fff;
+}
+.btn-danger:hover {
+  background: var(--bad);
+  opacity: 0.9;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--surface-2);
+  color: var(--muted);
+}
+.qtext {
+  white-space: pre-line;
+  line-height: 1.75;
+}
+/* Sanskrit text (questions, options, verses): larger, serif Devanagari, no hyphenation */
+.skt {
+  font-family: var(--font-skt), "Noto Serif Devanagari", serif;
+  font-size: 1.12em;
+  line-height: 1.85;
+  hyphens: none;
+}
+.verse {
+  font-family: var(--font-skt), "Noto Serif Devanagari", serif;
+  white-space: pre-line;
+  text-align: center;
+  font-size: 1.15em;
+  line-height: 1.9;
+  border-left: 3px solid var(--primary);
+  background: var(--primary-soft);
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+}
+}
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,81 @@
+{
+ "SKT-RF-0001": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0002": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0003": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0004": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0005": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0006": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0007": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0008": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0009": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0010": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0011": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0012": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0013": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0014": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0015": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0016": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0017": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0018": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0019": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0020": {
+  "answer": 0,
+  "confidence": "low",
+  "note": 

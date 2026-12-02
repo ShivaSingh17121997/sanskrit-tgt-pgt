@@ -1,0 +1,669 @@
+{
+ "SKT-DA-0001": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0002": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0003": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0004": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0005": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0006": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0007": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0008": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0009": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0010": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0011": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0012": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0013": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0014": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0015": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0016": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0017": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0018": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0019": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0020": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0021": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0022": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0023": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0024": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "Bharata here = Dhritarashtra (Sanjaya narrating) but Arjuna also called Bharata"
+ },
+ "SKT-DA-0025": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0026": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0027": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0028": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0029": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0030": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0031": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0032": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0033": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "mA sma gamaH = lung (aorist) vs lang; recall"
+ },
+ "SKT-DA-0034": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0035": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0036": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0037": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0038": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0039": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0040": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0041": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0042": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0043": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0044": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0045": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0046": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0047": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "question wording odd: mulaprakriti is 'avikriti'; option 3 vs na prakritir na vikritir (=purusha)"
+ },
+ "SKT-DA-0048": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0049": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0050": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "tanmatras are prakriti-vikriti; 16 = 11 indriyas + 5 bhutas"
+ },
+ "SKT-DA-0051": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0052": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0053": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0054": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0055": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0056": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0057": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0058": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0059": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0060": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0061": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0062": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0063": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0064": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0065": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0066": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0067": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0068": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0069": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0070": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0071": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0072": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0073": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0074": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0075": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0076": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0077": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0078": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0079": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0080": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0081": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0082": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0083": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0084": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0085": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0086": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0087": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0088": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0089": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0090": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0091": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "smrti vs tarka; Tarkasangraha lists samshaya, viparyaya, tarka only"
+ },
+ "SKT-DA-0092": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-DA-0093": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0094": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0095": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0096": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0097": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-DA-0098": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-DA-0099": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-DA-0100": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0001": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "Dhananjaya's definition; Bharata also credited"
+ },
+ "SKT-SB-0002": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0003": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0004": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0005": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0006": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0007": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0008": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0009": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0010": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0011": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0012": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0013": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0014": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0015": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0016": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0017": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0018": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0019": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0020": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0021": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0022": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0023": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "options B and D identical text? check: B has vimarsha before garbha (wrong); D correct"
+ },
+ "SKT-SB-0024": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0025": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0026": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0027": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0028": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0029": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0030": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0031": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0032": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0033": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0034": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "Madhava as dhirashanta per commentary"
+ },
+ "SKT-SB-0035": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0036": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0037": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0038": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0039": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0040": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0041": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0042": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0043": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "vikatthana as non-general quality"
+ },
+ "SKT-SB-0044": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0045": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0046": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0047": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0048": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0049": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0050": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "kathodghata vs prayogatishaya definition recall"
+ },
+ "SKT-SB-0051": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0052": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0053": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0054": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0055": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0056": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0057": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0058": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0059": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "niyatashravya split (janantika/apavarita) recall"
+ },
+ "SKT-SB-0060": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-SB-0061": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-SB-0062": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-SB-0063": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-SB-0064": {
+  "answer": 2,
+  "confidence": "high"
+ }
+}

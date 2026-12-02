@@ -1,0 +1,459 @@
+{
+ "SKT-VA-0001": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0002": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0003": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0004": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0005": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0006": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0007": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0008": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "लेट् vs लट् form; vah subjunctive"
+ },
+ "SKT-VA-0009": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0010": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0011": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0012": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0013": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0014": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0015": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0016": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0017": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0018": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "त्रिभिः pada vs त्रेधा phrasing"
+ },
+ "SKT-VA-0019": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0020": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0021": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0022": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "उरुगाय meaning gloss varies"
+ },
+ "SKT-VA-0023": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0024": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0025": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "ऋषि traditionally हिरण्यगर्भः प्राजापत्यः; परमेष्ठी also sometimes cited"
+ },
+ "SKT-VA-0026": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0027": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0028": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0029": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0030": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0031": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0032": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0033": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "हिमवन्तः: वतुप् and मतुप् both defensible (मतुप् with म->व)"
+ },
+ "SKT-VA-0034": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0035": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0036": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0037": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0038": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0039": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0040": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0041": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0042": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0043": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0044": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "शम्बर in 40th year (RV 2.12.11)"
+ },
+ "SKT-VA-0045": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0046": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0047": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0048": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0049": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0050": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0051": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0052": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0053": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0054": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0055": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "खच्/ड/खश् for दूरङ्गम unsure"
+ },
+ "SKT-VA-0056": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0057": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "option 0 is a different image from option 3"
+ },
+ "SKT-VA-0058": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0059": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0060": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0061": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0062": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0063": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0064": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0065": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0066": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0067": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0068": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0069": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0070": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0071": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0072": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0073": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0074": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0075": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0076": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0077": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0078": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0079": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0080": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0081": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0082": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0083": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0084": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0085": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0086": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0087": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0088": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0089": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0090": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0091": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0092": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0093": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0094": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0095": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0096": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0097": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0098": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0099": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0100": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0101": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0102": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0103": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "Atharvaveda has no Aranyaka; ok but question wording"
+ },
+ "SKT-VA-0104": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0105": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0106": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0107": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0108": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-VA-0109": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-VA-0110": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-VA-0111": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-VA-0112": {
+  "answer": 2,
+  "confidence": "high"
+ }
+}

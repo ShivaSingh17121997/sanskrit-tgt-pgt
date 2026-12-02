@@ -1,0 +1,1664 @@
+[
+ {
+  "id": "GS-PB-0111",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "National Panchayati Raj Day is observed on 24 April because on that date in 1993:",
+  "options": [
+   "the Balwant Rai Mehta Committee submitted its report",
+   "the 73rd Constitutional Amendment Act came into force",
+   "Panchayati Raj was first inaugurated at Nagaur",
+   "the 74th Constitutional Amendment Act came into force"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Local Governments'",
+  "solution": {
+   "concept": "The 73rd Amendment (1992) added Part IX and the Eleventh Schedule; it came into force on 24 April 1993, now marked as National Panchayati Raj Day.",
+   "optionNotes": [
+    "The Balwant Rai Mehta Committee reported in 1957.",
+    "Correct: the 73rd Amendment came into force on 24 April 1993.",
+    "Nagaur (Rajasthan) inauguration was on 2 October 1959.",
+    "The 74th Amendment came into force on 1 June 1993."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "keps2/keps208.txt",
+   "quote": "The 73rd and 74th Amendments came into force in 1993.",
+   "note": "24 April date not stated.",
+   "at": "2026-11-24"
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Footnote to Part IX: 'Ins. by the Constitution (Seventy third Amendment) Act, 1992, s. 2 (w.e.f. 24-4-1993)'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "24 अप्रैल को राष्ट्रीय पंचायती राज दिवस मनाया जाता है, क्योंकि 1993 में इसी तिथि को:",
+   "options": [
+    "बलवंत राय मेहता समिति ने अपनी रिपोर्ट प्रस्तुत की",
+    "73वाँ संविधान संशोधन अधिनियम लागू हुआ",
+    "नागौर में पंचायती राज का पहली बार शुभारंभ हुआ",
+    "74वाँ संविधान संशोधन अधिनियम लागू हुआ"
+   ],
+   "concept": "73वें संशोधन (1992) ने भाग IX और ग्यारहवीं अनुसूची जोड़ी; यह 24 अप्रैल 1993 को लागू हुआ, जिसे अब राष्ट्रीय पंचायती राज दिवस के रूप में मनाया जाता है।",
+   "optionNotes": [
+    "बलवंत राय मेहता समिति ने 1957 में रिपोर्ट दी थी।",
+    "सही: 73वाँ संशोधन 24 अप्रैल 1993 को लागू हुआ।",
+    "नागौर (राजस्थान) में शुभारंभ 2 अक्टूबर 1959 को हुआ था।",
+    "74वाँ संशोधन 1 जून 1993 को लागू हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0112",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Constitution (74th Amendment) Act, 1992, relating to Municipalities, came into force on:",
+  "options": [
+   "2 October 1993",
+   "26 January 1993",
+   "1 June 1993",
+   "24 April 1993"
+  ],
+  "answer": 2,
+  "source": "Constitution (74th Amendment) Act, 1992",
+  "solution": {
+   "concept": "The 73rd (Panchayats) and 74th (Municipalities) Amendments were both passed in 1992 and came into force about five weeks apart in 1993.",
+   "optionNotes": [
+    "2 October is Gandhi Jayanti, linked with the 1959 Nagaur launch, not with the 74th Amendment.",
+    "26 January is Republic Day; the 74th Amendment did not commence then.",
+    "Correct: the 74th Amendment came into force on 1 June 1993.",
+    "24 April 1993 is when the 73rd Amendment (Panchayats) came into force."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Footnote to Part IXA: 'Ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "नगरपालिकाओं से संबंधित संविधान (74वाँ संशोधन) अधिनियम, 1992 कब लागू हुआ?",
+   "options": [
+    "2 अक्टूबर 1993",
+    "26 जनवरी 1993",
+    "1 जून 1993",
+    "24 अप्रैल 1993"
+   ],
+   "concept": "73वाँ (पंचायतें) और 74वाँ (नगरपालिकाएँ) दोनों संशोधन 1992 में पारित हुए और 1993 में लगभग पाँच सप्ताह के अंतर से लागू हुए।",
+   "optionNotes": [
+    "2 अक्टूबर गांधी जयंती है, जो 1959 में नागौर के शुभारंभ से जुड़ी है, 74वें संशोधन से नहीं।",
+    "26 जनवरी गणतंत्र दिवस है; 74वाँ संशोधन उस दिन लागू नहीं हुआ।",
+    "सही: 74वाँ संशोधन 1 जून 1993 को लागू हुआ।",
+    "24 अप्रैल 1993 को 73वाँ संशोधन (पंचायतें) लागू हुआ था।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0113",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Provisions relating to Municipalities are contained in which Part of the Constitution?",
+  "options": [
+   "Part IX",
+   "Part IXB",
+   "Part X",
+   "Part IXA"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Parts IX, IXA, IXB, X",
+  "solution": {
+   "concept": "Part IXA was inserted by the 74th Amendment along with the Twelfth Schedule.",
+   "optionNotes": [
+    "Part IX (Articles 243 to 243-O) is about Panchayats.",
+    "Part IXB (Articles 243ZH to 243ZT) is about co-operative societies (97th Amendment, 2011).",
+    "Part X deals with Scheduled and Tribal Areas.",
+    "Correct: Part IXA (Articles 243P to 243ZG)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "PART IXA THE MUNICIPALITIES covers Arts. 243P-243ZG; Part IXB (243ZH-243ZT) co-operative societies; Part X 'THE SCHEDULED AND TRIBAL AREAS'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संविधान के किस भाग में नगरपालिकाओं से संबंधित प्रावधान हैं?",
+   "options": [
+    "भाग IX",
+    "भाग IXख",
+    "भाग X",
+    "भाग IXक"
+   ],
+   "concept": "भाग IXक 74वें संशोधन द्वारा बारहवीं अनुसूची के साथ जोड़ा गया था।",
+   "optionNotes": [
+    "भाग IX (अनुच्छेद 243 से 243-O) पंचायतों के बारे में है।",
+    "भाग IXख (अनुच्छेद 243ZH से 243ZT) सहकारी समितियों के बारे में है (97वाँ संशोधन, 2011)।",
+    "भाग X अनुसूचित और जनजातीय क्षेत्रों से संबंधित है।",
+    "सही: भाग IXक (अनुच्छेद 243P से 243ZG)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0114",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "How many subjects (matters) are listed in the Eleventh Schedule for Panchayats?",
+  "options": [
+   "29",
+   "18",
+   "22",
+   "12"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 243G, Eleventh Schedule",
+  "solution": {
+   "concept": "The Eleventh Schedule (Article 243G) includes agriculture, minor irrigation, drinking water, rural housing, primary and secondary schools, markets and fairs, and public distribution, among others.",
+   "optionNotes": [
+    "Correct: the Eleventh Schedule lists 29 matters.",
+    "18 is the number of matters in the Twelfth Schedule (Municipalities).",
+    "22 is the number of languages in the Eighth Schedule.",
+    "12 is the number of Schedules in the Constitution."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Eleventh Schedule (added by 73rd Amendment, Art. 243G) runs from '1. Agriculture, including agricultural extension' to '29. Maintenance of community assets.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पंचायतों के लिए ग्यारहवीं अनुसूची में कितने विषय (मामले) सूचीबद्ध हैं?",
+   "options": [
+    "29",
+    "18",
+    "22",
+    "12"
+   ],
+   "concept": "ग्यारहवीं अनुसूची (अनुच्छेद 243G) में कृषि, लघु सिंचाई, पेयजल, ग्रामीण आवास, प्राथमिक और माध्यमिक विद्यालय, बाज़ार और मेले तथा सार्वजनिक वितरण आदि शामिल हैं।",
+   "optionNotes": [
+    "सही: ग्यारहवीं अनुसूची में 29 विषय सूचीबद्ध हैं।",
+    "18 बारहवीं अनुसूची (नगरपालिकाएँ) के विषयों की संख्या है।",
+    "22 आठवीं अनुसूची में भाषाओं की संख्या है।",
+    "12 संविधान में अनुसूचियों की संख्या है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0115",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under Article 243B, Panchayats at the intermediate level need not be constituted in a State whose population does not exceed:",
+  "options": [
+   "50 lakh",
+   "20 lakh",
+   "10 lakh",
+   "25 lakh"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 243B",
+  "solution": {
+   "concept": "The three tiers are village, intermediate (block) and district; small States (population ≤ 20 lakh) may skip the intermediate tier.",
+   "optionNotes": [
+    "50 lakh is not the figure in Article 243B.",
+    "Correct: Article 243B(2).",
+    "10 lakh is the population that defines a Metropolitan area (Article 243P(c)).",
+    "25 lakh is not the figure in Article 243B."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243B(2): 'Panchayats at the intermediate level may not be constituted in a State having a population not exceeding twenty lakhs.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243B के अंतर्गत, किस राज्य में मध्यवर्ती स्तर की पंचायतें गठित करना आवश्यक नहीं है, जिसकी जनसंख्या इससे अधिक न हो:",
+   "options": [
+    "50 लाख",
+    "20 लाख",
+    "10 लाख",
+    "25 लाख"
+   ],
+   "concept": "तीन स्तर हैं: ग्राम, मध्यवर्ती (खंड) और जिला; छोटे राज्य (जनसंख्या ≤ 20 लाख) मध्यवर्ती स्तर छोड़ सकते हैं।",
+   "optionNotes": [
+    "50 लाख अनुच्छेद 243B में दिया गया आँकड़ा नहीं है।",
+    "सही: अनुच्छेद 243B(2)।",
+    "10 लाख वह जनसंख्या है जो महानगर क्षेत्र को परिभाषित करती है (अनुच्छेद 243P(c))।",
+    "25 लाख अनुच्छेद 243B में दिया गया आँकड़ा नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0116",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The minimum age to be chosen as a member of a Panchayat is:",
+  "options": [
+   "25 years",
+   "30 years",
+   "21 years",
+   "18 years"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 243F(1)(a), 243V",
+  "solution": {
+   "concept": "Article 243F applies the disqualifications for State Legislature membership, but with 21 instead of 25 as the minimum age; the same rule applies to Municipalities (Article 243V).",
+   "optionNotes": [
+    "25 years is for the Lok Sabha and State Assemblies; Article 243F relaxes it to 21 for Panchayats.",
+    "30 years is for the Rajya Sabha and Legislative Councils.",
+    "Correct: Article 243F(1)(a) says no one shall be disqualified for being under 25 if he has attained 21 years.",
+    "18 years is the voting age, not the age to contest."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243F(1)(a) proviso: 'no person shall be disqualified on the ground that he is less than twenty-five years of age, if he has attained the age of twenty-one years'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पंचायत का सदस्य चुने जाने की न्यूनतम आयु है:",
+   "options": [
+    "25 वर्ष",
+    "30 वर्ष",
+    "21 वर्ष",
+    "18 वर्ष"
+   ],
+   "concept": "अनुच्छेद 243F राज्य विधानमंडल की सदस्यता की निरर्हताएँ लागू करता है, किंतु न्यूनतम आयु 25 के स्थान पर 21 वर्ष है; यही नियम नगरपालिकाओं पर भी लागू है (अनुच्छेद 243V)।",
+   "optionNotes": [
+    "25 वर्ष लोकसभा और राज्य विधानसभाओं के लिए है; अनुच्छेद 243F पंचायतों के लिए इसे 21 कर देता है।",
+    "30 वर्ष राज्यसभा और विधान परिषदों के लिए है।",
+    "सही: अनुच्छेद 243F(1)(a) के अनुसार 21 वर्ष की आयु पूरी कर चुके व्यक्ति को 25 वर्ष से कम आयु के आधार पर निरर्ह नहीं किया जाएगा।",
+    "18 वर्ष मतदान की आयु है, चुनाव लड़ने की नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0117",
+  "subtopic": "local-government",
+  "type": "application",
+  "difficulty": 2,
+  "question": "A Gram Panchayat is dissolved two years after its first meeting. Under Article 243E:",
+  "options": [
+   "elections must be completed within six months, and the new Panchayat gets a fresh full five-year term",
+   "elections must be completed within one year, and the new Panchayat gets a fresh full term",
+   "the State Government runs the Panchayat until the original term ends, without fresh elections",
+   "elections must be completed within six months of dissolution, and the new Panchayat continues only for the rest of the original five-year term"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 243E",
+  "solution": {
+   "concept": "Duration: five years from the first meeting. On early dissolution, election within six months (unless less than six months of the term remain), and the new Panchayat serves only the remaining period.",
+   "optionNotes": [
+    "Article 243E(4) gives the new body only the remainder of the original period, not a fresh term.",
+    "The limit is six months, not one year, and the term is only the remainder.",
+    "Elections are compulsory here; they may be skipped only if less than six months of the term remain.",
+    "Correct: Article 243E(3) requires election within six months; Article 243E(4) limits the new Panchayat to the remainder of the term."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243E(3)(b): election 'before the expiration of a period of six months from the date of its dissolution'; 243E(4): new Panchayat 'shall continue only for the remainder of the period'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किसी ग्राम पंचायत को उसकी पहली बैठक के दो वर्ष बाद भंग कर दिया जाता है। अनुच्छेद 243E के अंतर्गत:",
+   "options": [
+    "छह माह के भीतर चुनाव पूरे होने चाहिए, और नई पंचायत को नया पूर्ण पाँच वर्ष का कार्यकाल मिलता है",
+    "एक वर्ष के भीतर चुनाव पूरे होने चाहिए, और नई पंचायत को नया पूर्ण कार्यकाल मिलता है",
+    "मूल कार्यकाल समाप्त होने तक राज्य सरकार बिना नए चुनाव के पंचायत चलाती है",
+    "भंग होने के छह माह के भीतर चुनाव होने चाहिए, और नई पंचायत मूल पाँच वर्ष के कार्यकाल की शेष अवधि तक ही रहती है"
+   ],
+   "concept": "कार्यकाल: पहली बैठक से पाँच वर्ष। समय से पहले भंग होने पर छह माह के भीतर चुनाव (जब तक कार्यकाल के छह माह से कम शेष न हों), और नई पंचायत केवल शेष अवधि के लिए कार्य करती है।",
+   "optionNotes": [
+    "अनुच्छेद 243E(4) नई संस्था को केवल मूल अवधि का शेष भाग देता है, नया कार्यकाल नहीं।",
+    "सीमा छह माह है, एक वर्ष नहीं, और कार्यकाल केवल शेष अवधि का है।",
+    "यहाँ चुनाव अनिवार्य हैं; उन्हें केवल तभी टाला जा सकता है जब कार्यकाल के छह माह से कम शेष हों।",
+    "सही: अनुच्छेद 243E(3) छह माह के भीतर चुनाव अनिवार्य करता है; अनुच्छेद 243E(4) नई पंचायत को शेष कार्यकाल तक सीमित करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0118",
+  "subtopic": "local-government",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Which of the following provisions of the 73rd Amendment is left to the discretion of the States, and is NOT compulsory?",
+  "options": [
+   "Reservation of seats in Panchayats in favour of backward classes",
+   "Direct election to all seats in Panchayats at every level",
+   "Reservation of seats for SCs and STs in proportion to their population",
+   "A uniform five-year term for Panchayats at every level"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Local Governments'",
+  "solution": {
+   "concept": "Voluntary provisions include: backward-class reservation, representation of MPs and MLAs in Panchayats, devolution of powers and functions, and financial powers. Compulsory ones include Gram Sabha, three tiers, direct elections, SC/ST and women's reservation, 21-year age, State Election Commission and State Finance Commission.",
+   "optionNotes": [
+    "Correct: Article 243D(6) only enables a State to reserve seats or chairpersons' offices for backward classes.",
+    "Article 243C(2) makes direct election to all seats compulsory.",
+    "Article 243D(1) makes SC/ST reservation compulsory.",
+    "Article 243E makes the five-year term compulsory."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keps2/keps208.txt",
+   "quote": "If the States find it necessary, they can also provide for reservations for the other backward classes (OBCs).",
+   "note": "Women/SC/ST reservation and five-year term are stated as compulsory.",
+   "at": "2026-11-24"
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243D(6): 'Nothing in this Part shall prevent the Legislature of a State from making any provision for reservation ... in favour of backward class of citizens.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "73वें संशोधन का निम्नलिखित में से कौन-सा प्रावधान राज्यों के विवेक पर छोड़ा गया है और अनिवार्य नहीं है?",
+   "options": [
+    "पंचायतों में पिछड़े वर्गों के पक्ष में सीटों का आरक्षण",
+    "प्रत्येक स्तर पर पंचायतों की सभी सीटों के लिए प्रत्यक्ष निर्वाचन",
+    "अनुसूचित जातियों और जनजातियों के लिए उनकी जनसंख्या के अनुपात में सीटों का आरक्षण",
+    "प्रत्येक स्तर की पंचायतों के लिए समान पाँच वर्ष का कार्यकाल"
+   ],
+   "concept": "स्वैच्छिक प्रावधानों में शामिल हैं: पिछड़े वर्गों का आरक्षण, पंचायतों में सांसदों और विधायकों का प्रतिनिधित्व, शक्तियों और कार्यों का हस्तांतरण, और वित्तीय शक्तियाँ। अनिवार्य प्रावधानों में ग्राम सभा, त्रिस्तरीय व्यवस्था, प्रत्यक्ष चुनाव, अनुसूचित जाति/जनजाति और महिलाओं का आरक्षण, 21 वर्ष की आयु, राज्य निर्वाचन आयोग और राज्य वित्त आयोग शामिल हैं।",
+   "optionNotes": [
+    "सही: अनुच्छेद 243D(6) केवल राज्य को पिछड़े वर्गों के लिए सीटें या अध्यक्ष पद आरक्षित करने में समर्थ बनाता है।",
+    "अनुच्छेद 243C(2) सभी सीटों के लिए प्रत्यक्ष निर्वाचन अनिवार्य करता है।",
+    "अनुच्छेद 243D(1) अनुसूचित जाति/जनजाति आरक्षण अनिवार्य करता है।",
+    "अनुच्छेद 243E पाँच वर्ष का कार्यकाल अनिवार्य करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0119",
+  "subtopic": "local-government",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Article) with List-II (subject):\nList-I\nA. Article 243A\nB. Article 243D\nC. Article 243H\nD. Article 243-O\nList-II\n1. Bar to interference by courts in electoral matters\n2. Gram Sabha\n3. Powers to impose taxes by, and funds of, the Panchayats\n4. Reservation of seats",
+  "options": [
+   "A-1, B-4, C-3, D-2",
+   "A-2, B-4, C-3, D-1",
+   "A-2, B-3, C-4, D-1",
+   "A-4, B-2, C-3, D-1"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 243A, 243D, 243H, 243-O",
+  "solution": {
+   "concept": "Under Article 243-O, delimitation and seat-allotment laws cannot be questioned in court, and a Panchayat election can be challenged only by an election petition.",
+   "optionNotes": [
+    "Swaps 243A and 243-O.",
+    "Correct: 243A Gram Sabha; 243D reservation; 243H taxes and funds; 243-O bar to courts.",
+    "Swaps 243D and 243H.",
+    "Swaps 243A and 243D."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243A Gram Sabha; Art. 243D 'Reservation of seats'; Art. 243H 'Powers to impose taxes by, and Funds of, the Panchayats'; Art. 243-O 'Bar to interference by courts in electoral matters'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 243A\nB. अनुच्छेद 243D\nC. अनुच्छेद 243H\nD. अनुच्छेद 243-O\nसूची-II\n1. निर्वाचन मामलों में न्यायालयों के हस्तक्षेप का वर्जन\n2. ग्राम सभा\n3. पंचायतों द्वारा कर अधिरोपित करने की शक्तियाँ और उनकी निधियाँ\n4. सीटों का आरक्षण",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "concept": "अनुच्छेद 243-O के अंतर्गत परिसीमन और सीट-आवंटन संबंधी कानूनों को न्यायालय में चुनौती नहीं दी जा सकती, और पंचायत चुनाव को केवल चुनाव याचिका द्वारा ही चुनौती दी जा सकती है।",
+   "optionNotes": [
+    "243A और 243-O को आपस में बदल देता है।",
+    "सही: 243A ग्राम सभा; 243D आरक्षण; 243H कर और निधियाँ; 243-O न्यायालयों का वर्जन।",
+    "243D और 243H को आपस में बदल देता है।",
+    "243A और 243D को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0120",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "Under Article 243K, the State Election Commissioner, who conducts Panchayat elections, can be removed from office:",
+  "options": [
+   "by a resolution of the State Legislative Assembly passed by a simple majority",
+   "by the Chief Election Commissioner of India",
+   "only in like manner and on like grounds as a Judge of a High Court",
+   "by the Governor at his pleasure"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 243K",
+  "solution": {
+   "concept": "Article 243K: the State Election Commission is appointed by the Governor; its conditions of service cannot be varied to its disadvantage, and removal follows the High Court judge procedure.",
+   "optionNotes": [
+    "A simple-majority Assembly resolution is not the procedure.",
+    "The Election Commission of India and the State Election Commission are separate; the CEC has no power over the latter.",
+    "Correct: Article 243K(2) proviso.",
+    "The Governor appoints the State Election Commissioner but cannot remove him at pleasure."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243K(2) proviso: 'State Election Commissioner shall not be removed from his office except in like manner and on the like grounds as a Judge of a High Court'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243K के अंतर्गत, पंचायत चुनाव कराने वाले राज्य निर्वाचन आयुक्त को पद से कैसे हटाया जा सकता है?",
+   "options": [
+    "राज्य विधानसभा के साधारण बहुमत से पारित प्रस्ताव द्वारा",
+    "भारत के मुख्य निर्वाचन आयुक्त द्वारा",
+    "केवल उसी रीति से और उन्हीं आधारों पर जिन पर उच्च न्यायालय के न्यायाधीश को हटाया जाता है",
+    "राज्यपाल द्वारा उसकी इच्छा पर्यंत"
+   ],
+   "concept": "अनुच्छेद 243K: राज्य निर्वाचन आयोग की नियुक्ति राज्यपाल करता है; उसकी सेवा शर्तों में उसके अहित में परिवर्तन नहीं किया जा सकता, और हटाने की प्रक्रिया उच्च न्यायालय के न्यायाधीश जैसी है।",
+   "optionNotes": [
+    "विधानसभा का साधारण बहुमत वाला प्रस्ताव यह प्रक्रिया नहीं है।",
+    "भारत निर्वाचन आयोग और राज्य निर्वाचन आयोग अलग-अलग हैं; मुख्य निर्वाचन आयुक्त को बाद वाले पर कोई शक्ति नहीं है।",
+    "सही: अनुच्छेद 243K(2) का परंतुक।",
+    "राज्यपाल राज्य निर्वाचन आयुक्त की नियुक्ति करता है, किंतु उसे अपनी इच्छा से नहीं हटा सकता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0121",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Panchayats (Extension to the Scheduled Areas) Act (PESA), which extends Part IX to Fifth Schedule areas with modifications, was enacted in:",
+  "options": [
+   "1993",
+   "2006",
+   "1992",
+   "1996"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 243M; Panchayats (Extension to the Scheduled Areas) Act, 1996",
+  "solution": {
+   "concept": "Article 243M keeps Scheduled Areas out of Part IX unless Parliament extends it by law; PESA did so, giving Gram Sabhas special powers over resources and customs.",
+   "optionNotes": [
+    "1993 is when the 73rd Amendment came into force.",
+    "2006 is the year of the Forest Rights Act.",
+    "1992 is the year the 73rd Amendment was passed.",
+    "Correct: PESA was enacted in 1996 under Article 243M(4)(b)."
+   ]
+  },
+  "hi": {
+   "question": "पंचायत (अनुसूचित क्षेत्रों पर विस्तार) अधिनियम (PESA), जो भाग IX को कुछ संशोधनों के साथ पाँचवीं अनुसूची के क्षेत्रों तक विस्तारित करता है, कब अधिनियमित हुआ?",
+   "options": [
+    "1993",
+    "2006",
+    "1992",
+    "1996"
+   ],
+   "concept": "अनुच्छेद 243M अनुसूचित क्षेत्रों को भाग IX से बाहर रखता है जब तक संसद कानून द्वारा इसका विस्तार न करे; PESA ने ऐसा किया और ग्राम सभाओं को संसाधनों और रीति-रिवाजों पर विशेष शक्तियाँ दीं।",
+   "optionNotes": [
+    "1993 में 73वाँ संशोधन लागू हुआ था।",
+    "2006 वन अधिकार अधिनियम का वर्ष है।",
+    "1992 में 73वाँ संशोधन पारित हुआ था।",
+    "सही: PESA अनुच्छेद 243M(4)(b) के अंतर्गत 1996 में अधिनियमित हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0122",
+  "subtopic": "local-government",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (committee) with List-II (key recommendation):\nList-I\nA. Balwant Rai Mehta Committee (1957)\nB. Ashok Mehta Committee (1977)\nC. G.V.K. Rao Committee (1985)\nD. L.M. Singhvi Committee (1986)\nList-II\n1. Constitutional recognition for Panchayati Raj institutions\n2. Two-tier system, with the Zila Parishad as the first point of decentralisation below the State\n3. Three-tier system based on 'democratic decentralisation'\n4. District as the basic unit of planning, making Panchayati Raj central to rural development administration",
+  "options": [
+   "A-3, B-2, C-4, D-1",
+   "A-2, B-3, C-4, D-1",
+   "A-3, B-2, C-1, D-4",
+   "A-3, B-4, C-2, D-1"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 8 (Local Governments); Reports of the Balwant Rai Mehta (1957), Ashok Mehta (1978), G.V.K. Rao (1985) and L.M. Singhvi (1986) committees",
+  "solution": {
+   "concept": "The Singhvi Committee's call for constitutional status was realised by the 73rd Amendment, 1992.",
+   "optionNotes": [
+    "Correct: Mehta three-tier; Ashok Mehta two-tier; G.V.K. Rao district planning; Singhvi constitutional status.",
+    "Swaps the two Mehta committees.",
+    "Swaps G.V.K. Rao and L.M. Singhvi.",
+    "Swaps Ashok Mehta and G.V.K. Rao."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Balwant Rai Mehta, Ashok Mehta, GVK Rao, Singhvi committees not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (समिति) का सूची-II (प्रमुख सिफ़ारिश) से मिलान कीजिए:\nसूची-I\nA. बलवंत राय मेहता समिति (1957)\nB. अशोक मेहता समिति (1977)\nC. जी.वी.के. राव समिति (1985)\nD. एल.एम. सिंघवी समिति (1986)\nसूची-II\n1. पंचायती राज संस्थाओं को संवैधानिक मान्यता\n2. द्विस्तरीय व्यवस्था, जिसमें जिला परिषद राज्य के नीचे विकेंद्रीकरण का पहला बिंदु हो\n3. ‘लोकतांत्रिक विकेंद्रीकरण’ पर आधारित त्रिस्तरीय व्यवस्था\n4. जिला नियोजन की मूल इकाई, जिससे पंचायती राज ग्रामीण विकास प्रशासन का केंद्र बने",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-3, B-2, C-1, D-4",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "concept": "सिंघवी समिति की संवैधानिक दर्जे की माँग 73वें संशोधन, 1992 द्वारा पूरी हुई।",
+   "optionNotes": [
+    "सही: मेहता त्रिस्तरीय; अशोक मेहता द्विस्तरीय; जी.वी.के. राव जिला नियोजन; सिंघवी संवैधानिक दर्जा।",
+    "दोनों मेहता समितियों को आपस में बदल देता है।",
+    "जी.वी.के. राव और एल.एम. सिंघवी को आपस में बदल देता है।",
+    "अशोक मेहता और जी.वी.के. राव को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0123",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Balwant Rai Mehta Committee (1957) was set up to examine the working of:",
+  "options": [
+   "municipal bodies in the metropolitan cities",
+   "the Community Development Programme (1952) and the National Extension Service (1953)",
+   "the Panchayat system already working in Rajasthan",
+   "agricultural programmes of the Green Revolution"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 8 (Local Governments); Balwant Rai Mehta Committee Report, 1957",
+  "solution": {
+   "concept": "The Committee found the Community Development Programme lacked people's participation and recommended elected local bodies at village, block and district levels.",
+   "optionNotes": [
+    "The Committee was concerned with rural development, not urban bodies.",
+    "Correct: the Committee studied these two programmes and recommended democratic decentralisation.",
+    "Rajasthan's Panchayati Raj began in 1959, after and because of the Committee's report.",
+    "The Green Revolution began in the mid-1960s, after the Committee."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT mentions the Community Development Programme (1952) and a recommended three-tier system, but not the Balwant Rai Mehta Committee or National Extension Service.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बलवंत राय मेहता समिति (1957) का गठन किसके कार्यकरण की जाँच के लिए किया गया था?",
+   "options": [
+    "महानगरों की नगरपालिका संस्थाओं के",
+    "सामुदायिक विकास कार्यक्रम (1952) और राष्ट्रीय विस्तार सेवा (1953) के",
+    "राजस्थान में पहले से कार्यरत पंचायत व्यवस्था के",
+    "हरित क्रांति के कृषि कार्यक्रमों के"
+   ],
+   "concept": "समिति ने पाया कि सामुदायिक विकास कार्यक्रम में जन-भागीदारी का अभाव था और ग्राम, खंड तथा जिला स्तर पर निर्वाचित स्थानीय निकायों की सिफ़ारिश की।",
+   "optionNotes": [
+    "समिति का संबंध ग्रामीण विकास से था, शहरी निकायों से नहीं।",
+    "सही: समिति ने इन दोनों कार्यक्रमों का अध्ययन किया और लोकतांत्रिक विकेंद्रीकरण की सिफ़ारिश की।",
+    "राजस्थान में पंचायती राज 1959 में शुरू हुआ, समिति की रिपोर्ट के बाद और उसी के कारण।",
+    "हरित क्रांति 1960 के दशक के मध्य में शुरू हुई, समिति के बाद।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0124",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Before the 73rd Amendment, the constitutional directive to organise village panchayats and give them powers of self-government was found in:",
+  "options": [
+   "the Eleventh Schedule",
+   "Article 51A, a Fundamental Duty",
+   "Article 40, a Directive Principle",
+   "Article 243, in Part IX"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Local Governments'",
+  "solution": {
+   "concept": "Article 40 was non-justiciable, so panchayats depended on State laws until the 73rd Amendment gave them constitutional status.",
+   "optionNotes": [
+    "The Eleventh Schedule was also added by the 73rd Amendment.",
+    "Article 51A lists duties of citizens; it does not mention panchayats.",
+    "Correct: Article 40 (Part IV) has asked the State to organise village panchayats since 1950.",
+    "Article 243 and Part IX were added only by the 73rd Amendment."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "keps2/keps208.txt",
+   "quote": "mentioned in the Directive Principles as one of the policy directives to all governments in the country",
+   "note": "Article 40 number not given.",
+   "at": "2026-11-24"
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 40: 'The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "73वें संशोधन से पहले, ग्राम पंचायतों को संगठित करने और उन्हें स्वशासन की शक्तियाँ देने का संवैधानिक निदेश कहाँ मिलता था?",
+   "options": [
+    "ग्यारहवीं अनुसूची में",
+    "अनुच्छेद 51क में, एक मौलिक कर्तव्य",
+    "अनुच्छेद 40 में, एक नीति-निदेशक तत्व",
+    "भाग IX के अनुच्छेद 243 में"
+   ],
+   "concept": "अनुच्छेद 40 वाद-अयोग्य (गैर-न्यायोचित) था, इसलिए 73वें संशोधन द्वारा संवैधानिक दर्जा दिए जाने तक पंचायतें राज्य कानूनों पर निर्भर थीं।",
+   "optionNotes": [
+    "ग्यारहवीं अनुसूची भी 73वें संशोधन द्वारा ही जोड़ी गई थी।",
+    "अनुच्छेद 51क नागरिकों के कर्तव्य सूचीबद्ध करता है; उसमें पंचायतों का उल्लेख नहीं है।",
+    "सही: अनुच्छेद 40 (भाग IV) 1950 से राज्य से ग्राम पंचायतों को संगठित करने को कहता रहा है।",
+    "अनुच्छेद 243 और भाग IX केवल 73वें संशोधन द्वारा जोड़े गए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0125",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Under Article 243Q, a Nagar Panchayat is constituted for:",
+  "options": [
+   "a larger urban area",
+   "a smaller urban area",
+   "a cantonment area",
+   "a transitional area, i.e. an area in transition from a rural to an urban area"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 243Q",
+  "solution": {
+   "concept": "The Governor specifies transitional, smaller urban and larger urban areas considering population, density, revenue, non-agricultural employment and economic importance.",
+   "optionNotes": [
+    "A larger urban area gets a Municipal Corporation (Article 243Q(1)(c)).",
+    "A smaller urban area gets a Municipal Council (Article 243Q(1)(b)).",
+    "Cantonments are run by Cantonment Boards under a central law, not by Nagar Panchayats.",
+    "Correct: Article 243Q(1)(a)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243Q(1)(a): 'a Nagar Panchayat (by whatever name called) for a transitional area, that is to say, an area in transition from a rural area to an urban area'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243Q के अंतर्गत, नगर पंचायत का गठन किसके लिए किया जाता है?",
+   "options": [
+    "बड़े नगरीय क्षेत्र",
+    "छोटे नगरीय क्षेत्र",
+    "छावनी क्षेत्र",
+    "संक्रमणशील क्षेत्र, अर्थात् ग्रामीण से नगरीय क्षेत्र में परिवर्तित होता क्षेत्र"
+   ],
+   "concept": "राज्यपाल जनसंख्या, घनत्व, राजस्व, गैर-कृषि रोज़गार और आर्थिक महत्त्व को ध्यान में रखकर संक्रमणशील, छोटे नगरीय और बड़े नगरीय क्षेत्र निर्दिष्ट करता है।",
+   "optionNotes": [
+    "बड़े नगरीय क्षेत्र में नगर निगम होता है (अनुच्छेद 243Q(1)(c))।",
+    "छोटे नगरीय क्षेत्र में नगरपालिका परिषद होती है (अनुच्छेद 243Q(1)(b))।",
+    "छावनियों का प्रशासन केंद्रीय कानून के अंतर्गत छावनी बोर्ड करते हैं, नगर पंचायतें नहीं।",
+    "सही: अनुच्छेद 243Q(1)(a)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0126",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Under Article 243S, Wards Committees must be constituted in every Municipality whose population is:",
+  "options": [
+   "three lakh or more",
+   "one lakh or more",
+   "ten lakh or more",
+   "five lakh or more"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 243S",
+  "solution": {
+   "concept": "A Wards Committee consists of one or more wards; the councillor of a ward in its area is a member, and the State law decides its composition.",
+   "optionNotes": [
+    "Correct: Article 243S(1).",
+    "One lakh is not the threshold in Article 243S.",
+    "Ten lakh defines a Metropolitan area (Article 243P(c)).",
+    "Five lakh is not the threshold in Article 243S."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243S(1): 'Wards Committees ... within the territorial area of a Municipality having a population of three lakhs or more'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243S के अंतर्गत, वार्ड समितियाँ प्रत्येक ऐसी नगरपालिका में गठित करनी होती हैं जिसकी जनसंख्या हो:",
+   "options": [
+    "तीन लाख या अधिक",
+    "एक लाख या अधिक",
+    "दस लाख या अधिक",
+    "पाँच लाख या अधिक"
+   ],
+   "concept": "वार्ड समिति एक या अधिक वार्डों से मिलकर बनती है; उसके क्षेत्र के वार्ड का पार्षद उसका सदस्य होता है, और संरचना राज्य का कानून तय करता है।",
+   "optionNotes": [
+    "सही: अनुच्छेद 243S(1)।",
+    "अनुच्छेद 243S में एक लाख सीमा नहीं है।",
+    "दस लाख महानगर क्षेत्र को परिभाषित करता है (अनुच्छेद 243P(c))।",
+    "अनुच्छेद 243S में पाँच लाख सीमा नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0127",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under Article 243P, a 'Metropolitan area' means an area having a population of:",
+  "options": [
+   "three lakh or more",
+   "ten lakh or more",
+   "five lakh or more",
+   "twenty lakh or more"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 243P(c), 243ZE",
+  "solution": {
+   "concept": "Metropolitan areas get a Metropolitan Planning Committee under Article 243ZE.",
+   "optionNotes": [
+    "Three lakh is the threshold for Wards Committees (Article 243S).",
+    "Correct: Article 243P(c) — ten lakh or more, in one or more districts, with two or more Municipalities or Panchayats.",
+    "Five lakh is not the threshold in Article 243P.",
+    "Twenty lakh is the State-population threshold for skipping intermediate Panchayats (Article 243B)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243P(c): 'Metropolitan area' means an area having a population of ten lakhs or more'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243P के अंतर्गत, ‘महानगर क्षेत्र’ का अर्थ है ऐसा क्षेत्र जिसकी जनसंख्या हो:",
+   "options": [
+    "तीन लाख या अधिक",
+    "दस लाख या अधिक",
+    "पाँच लाख या अधिक",
+    "बीस लाख या अधिक"
+   ],
+   "concept": "महानगर क्षेत्रों के लिए अनुच्छेद 243ZE के अंतर्गत महानगर योजना समिति होती है।",
+   "optionNotes": [
+    "तीन लाख वार्ड समितियों की सीमा है (अनुच्छेद 243S)।",
+    "सही: अनुच्छेद 243P(c) — दस लाख या अधिक, एक या अधिक जिलों में, दो या अधिक नगरपालिकाओं या पंचायतों सहित।",
+    "अनुच्छेद 243P में पाँच लाख सीमा नहीं है।",
+    "बीस लाख राज्य की जनसंख्या की वह सीमा है जिस पर मध्यवर्ती पंचायतें छोड़ी जा सकती हैं (अनुच्छेद 243B)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0128",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "In a District Planning Committee under Article 243ZD, not less than ______ of the members must be elected by and from the elected members of the district-level Panchayat and the Municipalities in the district, in proportion to the rural and urban populations.",
+  "options": [
+   "one-half",
+   "three-fourths",
+   "four-fifths",
+   "two-thirds"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 243ZD, 243ZE",
+  "solution": {
+   "concept": "The District Planning Committee consolidates the plans of Panchayats and Municipalities and prepares a draft development plan for the whole district.",
+   "optionNotes": [
+    "One-half is not the figure in Article 243ZD.",
+    "Three-fourths is not the figure in Article 243ZD.",
+    "Correct: Article 243ZD(2)(b).",
+    "Two-thirds is the elected share in a Metropolitan Planning Committee (Article 243ZE(2)(b))."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243ZD(2)(b) proviso: 'not less than four-fifths of the total number of members of such Committee shall be elected by, and from amongst, the elected members of the Panchayat at the district level and of the Municipalities'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243ZD के अंतर्गत जिला योजना समिति में कम से कम ______ सदस्य, जिले में जिला-स्तरीय पंचायत और नगरपालिकाओं के निर्वाचित सदस्यों द्वारा और उन्हीं में से, ग्रामीण और शहरी जनसंख्या के अनुपात में निर्वाचित होने चाहिए।",
+   "options": [
+    "एक-आधा",
+    "तीन-चौथाई",
+    "चार-पाँचवाँ",
+    "दो-तिहाई"
+   ],
+   "concept": "जिला योजना समिति पंचायतों और नगरपालिकाओं की योजनाओं को समेकित करती है और पूरे जिले के लिए विकास योजना का प्रारूप तैयार करती है।",
+   "optionNotes": [
+    "अनुच्छेद 243ZD में एक-आधा आँकड़ा नहीं है।",
+    "अनुच्छेद 243ZD में तीन-चौथाई आँकड़ा नहीं है।",
+    "सही: अनुच्छेद 243ZD(2)(b)।",
+    "दो-तिहाई महानगर योजना समिति में निर्वाचित सदस्यों का अंश है (अनुच्छेद 243ZE(2)(b))।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0129",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who is regarded as the 'father of local self-government' in India for his resolution of 1882?",
+  "options": [
+   "Lord Mayo",
+   "Lord Curzon",
+   "Lord Dalhousie",
+   "Lord Ripon"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 8 (Local Governments)",
+  "solution": {
+   "concept": "Ripon's resolution of 18 May 1882 called for local boards with a majority of non-official members and an elected element.",
+   "optionNotes": [
+    "Lord Mayo's 1870 resolution on financial decentralisation preceded Ripon's but is not given this title.",
+    "Lord Curzon is known for centralising measures and the partition of Bengal.",
+    "Lord Dalhousie is known for the Doctrine of Lapse and railways.",
+    "Correct: Lord Ripon's 1882 resolution promoted elected local boards."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Lord Ripon's 1882 resolution not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1882 के अपने प्रस्ताव के लिए किसे भारत में ‘स्थानीय स्वशासन का जनक’ माना जाता है?",
+   "options": [
+    "लॉर्ड मेयो",
+    "लॉर्ड कर्ज़न",
+    "लॉर्ड डलहौज़ी",
+    "लॉर्ड रिपन"
+   ],
+   "concept": "रिपन के 18 मई 1882 के प्रस्ताव में ऐसे स्थानीय बोर्डों की बात थी जिनमें गैर-सरकारी सदस्यों का बहुमत और निर्वाचित तत्त्व हो।",
+   "optionNotes": [
+    "लॉर्ड मेयो का 1870 का वित्तीय विकेंद्रीकरण का प्रस्ताव रिपन से पहले का है, पर उन्हें यह उपाधि नहीं दी जाती।",
+    "लॉर्ड कर्ज़न केंद्रीकरण के उपायों और बंगाल विभाजन के लिए जाने जाते हैं।",
+    "लॉर्ड डलहौज़ी व्यपगत सिद्धांत और रेलवे के लिए जाने जाते हैं।",
+    "सही: लॉर्ड रिपन के 1882 के प्रस्ताव ने निर्वाचित स्थानीय बोर्डों को बढ़ावा दिया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0130",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Cantonment Boards in India are set up under the Cantonments Act, 2006 and are administered by:",
+  "options": [
+   "the Union Ministry of Defence",
+   "the Union Ministry of Housing and Urban Affairs",
+   "the State Urban Development Department",
+   "the Municipal Corporation of the district"
+  ],
+  "answer": 0,
+  "source": "Cantonments Act, 2006; Constitution of India, Seventh Schedule, Union List Entry 3",
+  "solution": {
+   "concept": "A Cantonment Board has elected and ex officio or nominated members; the Station Commander is its ex officio president.",
+   "optionNotes": [
+    "Correct: Cantonment Boards are under the Ministry of Defence.",
+    "The Ministry of Housing and Urban Affairs deals with municipal policy, not cantonments.",
+    "Cantonments are under Union control, not the State government.",
+    "Cantonments are outside municipal limits and are not run by Municipal Corporations."
+   ]
+  },
+  "hi": {
+   "question": "भारत में छावनी बोर्ड छावनी अधिनियम, 2006 के अंतर्गत गठित होते हैं और इनका प्रशासन कौन करता है?",
+   "options": [
+    "केंद्रीय रक्षा मंत्रालय",
+    "केंद्रीय आवास और शहरी कार्य मंत्रालय",
+    "राज्य नगर विकास विभाग",
+    "जिले का नगर निगम"
+   ],
+   "concept": "छावनी बोर्ड में निर्वाचित तथा पदेन या मनोनीत सदस्य होते हैं; स्टेशन कमांडर उसका पदेन अध्यक्ष होता है।",
+   "optionNotes": [
+    "सही: छावनी बोर्ड रक्षा मंत्रालय के अधीन हैं।",
+    "आवास और शहरी कार्य मंत्रालय नगरपालिका नीति देखता है, छावनियाँ नहीं।",
+    "छावनियाँ केंद्र के नियंत्रण में हैं, राज्य सरकार के नहीं।",
+    "छावनियाँ नगरपालिका सीमाओं के बाहर हैं और नगर निगमों द्वारा संचालित नहीं होतीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0131",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Under Article 243C(5), the Chairperson of a Panchayat at the district level is elected:",
+  "options": [
+   "by nomination by the Governor",
+   "by and from amongst the elected members of that Panchayat",
+   "directly by all registered voters of the district",
+   "by the members of the State Legislative Assembly from that district"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 243C",
+  "solution": {
+   "concept": "For the village level, the State law decides how the Chairperson (Sarpanch/Pradhan) is elected (Article 243C(5)(a)).",
+   "optionNotes": [
+    "There is no nomination of Chairpersons by the Governor.",
+    "Correct: intermediate and district Chairpersons are elected indirectly (Article 243C(5)(b)).",
+    "Direct election applies to members, not to the district Chairperson.",
+    "MLAs may be given representation by State law, but they do not elect the Chairperson."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243C(5)(b): 'the Chairperson of a Panchayat at the intermediate level or district level shall be elected by, and from amongst, the elected members thereof'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243C(5) के अंतर्गत, जिला स्तर की पंचायत के अध्यक्ष का निर्वाचन कैसे होता है?",
+   "options": [
+    "राज्यपाल द्वारा नामनिर्देशन से",
+    "उस पंचायत के निर्वाचित सदस्यों द्वारा और उन्हीं में से",
+    "जिले के सभी पंजीकृत मतदाताओं द्वारा प्रत्यक्ष रूप से",
+    "उस जिले से राज्य विधानसभा के सदस्यों द्वारा"
+   ],
+   "concept": "ग्राम स्तर पर अध्यक्ष (सरपंच/प्रधान) का निर्वाचन कैसे हो, यह राज्य का कानून तय करता है (अनुच्छेद 243C(5)(a))।",
+   "optionNotes": [
+    "राज्यपाल द्वारा अध्यक्षों का नामनिर्देशन नहीं होता।",
+    "सही: मध्यवर्ती और जिला अध्यक्षों का निर्वाचन अप्रत्यक्ष रूप से होता है (अनुच्छेद 243C(5)(b))।",
+    "प्रत्यक्ष निर्वाचन सदस्यों पर लागू होता है, जिला अध्यक्ष पर नहीं।",
+    "राज्य कानून विधायकों को प्रतिनिधित्व दे सकता है, पर वे अध्यक्ष का निर्वाचन नहीं करते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0132",
+  "subtopic": "local-government",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): The Union Finance Commission recommends the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Panchayats in that State.\nReason (R): The 73rd Amendment inserted sub-clause (bb) in Article 280(3), adding this to the Finance Commission's duties.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 280(3)(bb), (c)",
+  "solution": {
+   "concept": "Article 280(3)(bb) covers Panchayats and 280(3)(c) covers Municipalities; these work on the basis of the State Finance Commissions' recommendations.",
+   "optionNotes": [
+    "Correct: the Finance Commission performs this duty because the 73rd Amendment added it to Article 280(3); R explains A.",
+    "R is the source of the duty described in A, so it does explain A.",
+    "R is true: Article 280(3)(bb) was inserted by the 73rd Amendment (and (c) for Municipalities by the 74th).",
+    "A is true: Finance Commissions since the Tenth have recommended grants to local bodies."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 280(3)(bb): 'the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Panchayats'; footnote: ins. by 73rd Amendment, s. 3; (c) by 74th Amendment, s. 3",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): संघ वित्त आयोग राज्य की संचित निधि में वृद्धि के लिए आवश्यक उपायों की सिफ़ारिश करता है ताकि उस राज्य की पंचायतों के संसाधन पूरक हो सकें।\nकारण (R): 73वें संशोधन ने अनुच्छेद 280(3) में उपखंड (bb) जोड़कर यह वित्त आयोग के कर्तव्यों में शामिल किया।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "अनुच्छेद 280(3)(bb) पंचायतों से और 280(3)(c) नगरपालिकाओं से संबंधित है; ये राज्य वित्त आयोगों की सिफ़ारिशों के आधार पर कार्य करते हैं।",
+   "optionNotes": [
+    "सही: वित्त आयोग यह कर्तव्य इसलिए निभाता है क्योंकि 73वें संशोधन ने इसे अनुच्छेद 280(3) में जोड़ा; R, A की व्याख्या करता है।",
+    "R उस कर्तव्य का स्रोत है जो A में वर्णित है, इसलिए वह A की व्याख्या करता है।",
+    "R सत्य है: अनुच्छेद 280(3)(bb) 73वें संशोधन द्वारा जोड़ा गया था (और (c) नगरपालिकाओं के लिए 74वें द्वारा)।",
+    "A सत्य है: दसवें आयोग के बाद से वित्त आयोगों ने स्थानीय निकायों के लिए अनुदानों की सिफ़ारिश की है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0133",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Under the proviso to Article 243Q(1), a Municipality need not be constituted in an urban area that is:",
+  "options": [
+   "any area with a population below one lakh",
+   "a district headquarters town",
+   "an industrial township where municipal services are provided by an industrial establishment, as the Governor may specify",
+   "an area in transition from a rural to an urban area"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 243Q(1) proviso",
+  "solution": {
+   "concept": "Industrial townships (e.g. steel-plant towns) may be run by the industrial establishment itself instead of a Municipality.",
+   "optionNotes": [
+    "No population exemption is given in Article 243Q.",
+    "District headquarters towns are not exempted.",
+    "Correct: the proviso exempts such industrial townships.",
+    "A transitional area gets a Nagar Panchayat; it is not exempted."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243Q(1) proviso: Municipality may not be constituted in an area the Governor specifies 'to be an industrial township'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243Q(1) के परंतुक के अंतर्गत, नगरपालिका का गठन किस नगरीय क्षेत्र में आवश्यक नहीं है?",
+   "options": [
+    "एक लाख से कम जनसंख्या वाला कोई भी क्षेत्र",
+    "जिला मुख्यालय वाला नगर",
+    "कोई औद्योगिक नगरी जहाँ नगरपालिका सेवाएँ किसी औद्योगिक प्रतिष्ठान द्वारा दी जाती हैं, जैसा राज्यपाल निर्दिष्ट करे",
+    "ग्रामीण से नगरीय क्षेत्र में परिवर्तित होता क्षेत्र"
+   ],
+   "concept": "औद्योगिक नगरियाँ (जैसे इस्पात संयंत्र वाले नगर) नगरपालिका के स्थान पर स्वयं औद्योगिक प्रतिष्ठान द्वारा चलाई जा सकती हैं।",
+   "optionNotes": [
+    "अनुच्छेद 243Q में जनसंख्या के आधार पर कोई छूट नहीं है।",
+    "जिला मुख्यालय वाले नगरों को छूट नहीं है।",
+    "सही: परंतुक ऐसी औद्योगिक नगरियों को छूट देता है।",
+    "संक्रमणशील क्षेत्र में नगर पंचायत होती है; उसे छूट नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0134",
+  "subtopic": "local-government",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about Municipalities under Part IXA:\nI. Every Municipality has a term of five years from its first meeting, unless dissolved earlier.\nII. The State Finance Commission constituted under Article 243-I also reviews the financial position of Municipalities.\nIII. Elections to Municipalities are conducted by the Election Commission of India.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 243U, 243Y, 243ZA",
+  "solution": {
+   "concept": "The same State Finance Commission and State Election Commission serve both Panchayats and Municipalities (Articles 243Y and 243ZA).",
+   "optionNotes": [
+    "III is false: the State Election Commission (Article 243ZA) conducts municipal elections.",
+    "III is false, so this combination fails.",
+    "III is false, so 'all three' cannot be right.",
+    "Correct: I is Article 243U and II is Article 243Y; III is false."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243U(1): 'continue for five years from the date appointed for its first meeting'; Art. 243Y(1): 'Finance Commission constituted under article 243-I shall also review'; Art. 243ZA(1): 'State Election Commission'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भाग IXक के अंतर्गत नगरपालिकाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. प्रत्येक नगरपालिका का कार्यकाल उसकी पहली बैठक से पाँच वर्ष होता है, जब तक कि उसे पहले भंग न कर दिया जाए।\nII. अनुच्छेद 243-I के अंतर्गत गठित राज्य वित्त आयोग नगरपालिकाओं की वित्तीय स्थिति की भी समीक्षा करता है।\nIII. नगरपालिकाओं के चुनाव भारत निर्वाचन आयोग द्वारा कराए जाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III",
+    "केवल I और II"
+   ],
+   "concept": "वही राज्य वित्त आयोग और राज्य निर्वाचन आयोग पंचायतों और नगरपालिकाओं दोनों के लिए कार्य करते हैं (अनुच्छेद 243Y और 243ZA)।",
+   "optionNotes": [
+    "III असत्य है: नगरपालिका चुनाव राज्य निर्वाचन आयोग (अनुच्छेद 243ZA) कराता है।",
+    "III असत्य है, इसलिए यह संयोजन गलत है।",
+    "III असत्य है, इसलिए ‘तीनों’ सही नहीं हो सकते।",
+    "सही: I अनुच्छेद 243U है और II अनुच्छेद 243Y; III असत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0135",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Article 243(d) defines a 'Panchayat' as:",
+  "options": [
+   "an institution (by whatever name called) of self-government constituted under Article 243B for the rural areas",
+   "a body of all persons registered in the electoral rolls of a village",
+   "an institution of self-government for an area in transition from rural to urban",
+   "a committee to consolidate the plans of a district"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 243(b), (d)",
+  "solution": {
+   "concept": "Part IX uses 'Panchayat' for all three tiers of rural self-government, whatever their local names (Gram Panchayat, Panchayat Samiti, Zila Parishad).",
+   "optionNotes": [
+    "Correct: Article 243(d).",
+    "This is the definition of the Gram Sabha (Article 243(b)).",
+    "This describes a Nagar Panchayat under Article 243Q, an urban body.",
+    "This describes a District Planning Committee (Article 243ZD)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243(d): '\"Panchayat\" means an institution (by whatever name called) of self-government constituted under article 243B, for the rural areas'; 243(b) defines Gram Sabha",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243(d) ‘पंचायत’ को परिभाषित करता है:",
+   "options": [
+    "अनुच्छेद 243B के अंतर्गत ग्रामीण क्षेत्रों के लिए गठित स्वशासन की संस्था (चाहे किसी भी नाम से जानी जाए)",
+    "किसी गाँव की निर्वाचक नामावली में पंजीकृत सभी व्यक्तियों का निकाय",
+    "ग्रामीण से नगरीय क्षेत्र में परिवर्तित होते क्षेत्र के लिए स्वशासन की संस्था",
+    "किसी जिले की योजनाओं को समेकित करने वाली समिति"
+   ],
+   "concept": "भाग IX ‘पंचायत’ शब्द का प्रयोग ग्रामीण स्वशासन के तीनों स्तरों के लिए करता है, चाहे उनके स्थानीय नाम कुछ भी हों (ग्राम पंचायत, पंचायत समिति, जिला परिषद)।",
+   "optionNotes": [
+    "सही: अनुच्छेद 243(d)।",
+    "यह ग्राम सभा की परिभाषा है (अनुच्छेद 243(b))।",
+    "यह अनुच्छेद 243Q के अंतर्गत नगर पंचायत का वर्णन है, जो एक नगरीय निकाय है।",
+    "यह जिला योजना समिति का वर्णन है (अनुच्छेद 243ZD)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0136",
+  "subtopic": "local-government",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following events in the history of local government in India in chronological order:\nA. Lord Ripon's resolution on local self-government\nB. Setting up of the Madras Municipal Corporation\nC. Report of the Balwant Rai Mehta Committee\nD. The 74th Constitutional Amendment coming into force",
+  "options": [
+   "A, C, B, D",
+   "B, A, C, D",
+   "A, B, C, D",
+   "B, C, A, D"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 8 (Local Governments)",
+  "solution": {
+   "concept": "The Madras Municipal Corporation, set up in 1688, is India's oldest municipal body; Bombay and Calcutta corporations followed in 1726.",
+   "optionNotes": [
+    "Madras Corporation (1688) is the earliest of all four.",
+    "Correct: Madras Corporation 1688 → Ripon's resolution 1882 → Balwant Rai Mehta report 1957 → 74th Amendment in force 1993.",
+    "The Madras Corporation (1688) is almost two centuries older than Ripon's resolution (1882).",
+    "Ripon's resolution (1882) came long before the 1957 report."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Ripon (1882) and 74th Amendment (1992) are in keps2/keps208.txt, but Madras Municipal Corporation (1687) and the Balwant Rai Mehta Committee are absent, so the order cannot be confirmed.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत में स्थानीय शासन के इतिहास की निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:\nA. लॉर्ड रिपन का स्थानीय स्वशासन पर प्रस्ताव\nB. मद्रास नगर निगम की स्थापना\nC. बलवंत राय मेहता समिति की रिपोर्ट\nD. 74वें संविधान संशोधन का लागू होना",
+   "options": [
+    "A, C, B, D",
+    "B, A, C, D",
+    "A, B, C, D",
+    "B, C, A, D"
+   ],
+   "concept": "1688 में स्थापित मद्रास नगर निगम भारत की सबसे पुरानी नगरपालिका संस्था है; बंबई और कलकत्ता के निगम 1726 में बने।",
+   "optionNotes": [
+    "मद्रास निगम (1688) चारों में सबसे पहले का है।",
+    "सही: मद्रास निगम 1688 → रिपन का प्रस्ताव 1882 → बलवंत राय मेहता रिपोर्ट 1957 → 74वाँ संशोधन लागू 1993।",
+    "मद्रास निगम (1688) रिपन के प्रस्ताव (1882) से लगभग दो शताब्दी पुराना है।",
+    "रिपन का प्रस्ताव (1882) 1957 की रिपोर्ट से बहुत पहले आया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0137",
+  "subtopic": "local-government",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about reservation in Panchayats under Article 243D:\nI. Seats are reserved for SCs and STs in proportion to their population in the Panchayat area.\nII. Not less than one-third of the seats reserved for SCs and STs are reserved for women of those groups.\nIII. Reservation of seats for SCs and STs in Panchayats is permanent and is not linked to the time limit in Article 334.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I, II and III",
+   "I and II only",
+   "I and III only"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 243D; Art. 334",
+  "solution": {
+   "concept": "Article 243D(5): SC/ST reservation (other than women's reservation) ceases when the period in Article 334 expires; women's one-third reservation is not tied to it.",
+   "optionNotes": [
+    "III is false, and the true statement I is left out.",
+    "III is false, so 'all three' cannot be right.",
+    "Correct: I is Article 243D(1) and II is Article 243D(2); III is false.",
+    "III is false: Article 243D(5) ends the SC/ST reservation when the Article 334 period expires."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243D(1): seats reserved for SCs and STs 'in proportion'; 243D(2): 'Not less than one-third of the total number of seats reserved under clause (1) shall be reserved for women'; 243D(5): ceases 'on the expiration of the period specified in article 334'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243D के अंतर्गत पंचायतों में आरक्षण के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. पंचायत क्षेत्र में अनुसूचित जातियों और जनजातियों के लिए उनकी जनसंख्या के अनुपात में सीटें आरक्षित हैं।\nII. अनुसूचित जातियों और जनजातियों के लिए आरक्षित सीटों में से कम से कम एक-तिहाई उन समूहों की महिलाओं के लिए आरक्षित हैं।\nIII. पंचायतों में अनुसूचित जातियों और जनजातियों के लिए सीटों का आरक्षण स्थायी है और अनुच्छेद 334 की समय-सीमा से जुड़ा नहीं है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और II",
+    "केवल I और III"
+   ],
+   "concept": "अनुच्छेद 243D(5): अनुसूचित जाति/जनजाति आरक्षण (महिला आरक्षण के अतिरिक्त) अनुच्छेद 334 की अवधि समाप्त होने पर समाप्त हो जाता है; महिलाओं का एक-तिहाई आरक्षण उससे जुड़ा नहीं है।",
+   "optionNotes": [
+    "III असत्य है, और सत्य कथन I छूट गया है।",
+    "III असत्य है, इसलिए ‘तीनों’ सही नहीं हो सकते।",
+    "सही: I अनुच्छेद 243D(1) है और II अनुच्छेद 243D(2); III असत्य है।",
+    "III असत्य है: अनुच्छेद 243D(5) अनुच्छेद 334 की अवधि समाप्त होने पर अनुसूचित जाति/जनजाति आरक्षण समाप्त कर देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0138",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Under Article 243A, a Gram Sabha exercises such powers and performs such functions at the village level as:",
+  "options": [
+   "are listed in the Eleventh Schedule",
+   "Parliament may, by law, provide",
+   "the Gram Panchayat may delegate to it from time to time",
+   "the Legislature of the State may, by law, provide"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 243(b), 243A, 243G",
+  "solution": {
+   "concept": "The Gram Sabha is the only body in Part IX made up directly of all voters; its role depends on each State's Panchayati Raj Act (for example, approving village plans and selecting beneficiaries).",
+   "optionNotes": [
+    "The Eleventh Schedule lists matters that may be devolved to Panchayats (Article 243G), not to the Gram Sabha.",
+    "Local government is a State subject; Parliament does not set the Gram Sabha's powers.",
+    "The Gram Sabha is not subordinate to the Gram Panchayat; its powers come from State law.",
+    "Correct: Article 243A leaves the Gram Sabha's powers to State law."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243A: 'A Gram Sabha may exercise such powers and perform such functions at the village level as the Legislature of a State may, by law, provide.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 243A के अंतर्गत, ग्राम सभा ग्राम स्तर पर ऐसी शक्तियों का प्रयोग और ऐसे कार्यों का पालन करती है जो:",
+   "options": [
+    "ग्यारहवीं अनुसूची में सूचीबद्ध हैं",
+    "संसद विधि द्वारा उपबंधित करे",
+    "ग्राम पंचायत समय-समय पर उसे सौंपे",
+    "राज्य का विधानमंडल विधि द्वारा उपबंधित करे"
+   ],
+   "concept": "ग्राम सभा भाग IX में एकमात्र निकाय है जो सीधे सभी मतदाताओं से बनता है; उसकी भूमिका प्रत्येक राज्य के पंचायती राज अधिनियम पर निर्भर है (उदाहरणार्थ, ग्राम योजनाओं को अनुमोदित करना और लाभार्थियों का चयन)।",
+   "optionNotes": [
+    "ग्यारहवीं अनुसूची उन विषयों को सूचीबद्ध करती है जो पंचायतों को हस्तांतरित किए जा सकते हैं (अनुच्छेद 243G), ग्राम सभा को नहीं।",
+    "स्थानीय शासन राज्य का विषय है; संसद ग्राम सभा की शक्तियाँ तय नहीं करती।",
+    "ग्राम सभा ग्राम पंचायत के अधीन नहीं है; उसकी शक्तियाँ राज्य कानून से आती हैं।",
+    "सही: अनुच्छेद 243A ग्राम सभा की शक्तियाँ राज्य कानून पर छोड़ता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0139",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Mayor is the head of a:",
+  "options": [
+   "Municipal Corporation",
+   "Zila Parishad",
+   "Gram Panchayat",
+   "Cantonment Board"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch Local Governments",
+  "solution": {
+   "concept": "Large cities have Municipal Corporations headed by a Mayor; smaller towns have Municipal Councils or Nagar Panchayats headed by a Chairperson or President.",
+   "optionNotes": [
+    "Correct: a Municipal Corporation, serving a large city, is headed by a Mayor.",
+    "A Zila Parishad is headed by a Chairperson (Adhyaksh/Pramukh), not a Mayor.",
+    "A Gram Panchayat is headed by a Sarpanch or Pradhan.",
+    "A Cantonment Board's president is the Station Commander."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keps2/keps208.txt",
+   "quote": "We also have more than 30 women Mayors in Corporations",
+   "note": "Mayors are linked to Corporations; head-of-body is implied, not defined.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "महापौर (मेयर) किसका प्रमुख होता है?",
+   "options": [
+    "नगर निगम",
+    "जिला परिषद",
+    "ग्राम पंचायत",
+    "छावनी बोर्ड"
+   ],
+   "concept": "बड़े शहरों में नगर निगम होते हैं जिनका प्रमुख महापौर होता है; छोटे कस्बों में नगरपालिका परिषदें या नगर पंचायतें होती हैं जिनका प्रमुख अध्यक्ष या सभापति होता है।",
+   "optionNotes": [
+    "सही: बड़े शहर का नगर निगम महापौर के नेतृत्व में होता है।",
+    "जिला परिषद का प्रमुख अध्यक्ष (अध्यक्ष/प्रमुख) होता है, महापौर नहीं।",
+    "ग्राम पंचायत का प्रमुख सरपंच या प्रधान होता है।",
+    "छावनी बोर्ड का अध्यक्ष स्टेशन कमांडर होता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0140",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The 73rd Amendment provides for a system of Panchayats at how many levels in most States?",
+  "options": [
+   "One: village only",
+   "Three: village, intermediate and district",
+   "Two: village and district",
+   "Four: village, block, district and division"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 243B",
+  "solution": {
+   "concept": "Only States with a population up to 20 lakh may skip the intermediate level.",
+   "optionNotes": [
+    "Village-only bodies would leave out the intermediate and district tiers that Article 243B requires.",
+    "Correct: Article 243B provides for Panchayats at the village, intermediate and district levels.",
+    "A two-tier system was recommended by the Ashok Mehta Committee, not adopted as the general rule.",
+    "There is no division-level Panchayat."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243B(1): 'Panchayats at the village, intermediate and district levels'; 243B(2) allows small States to skip the intermediate level",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "73वाँ संशोधन अधिकांश राज्यों में पंचायतों की व्यवस्था कितने स्तरों पर करता है?",
+   "options": [
+    "एक: केवल ग्राम",
+    "तीन: ग्राम, मध्यवर्ती और जिला",
+    "दो: ग्राम और जिला",
+    "चार: ग्राम, खंड, जिला और मंडल"
+   ],
+   "concept": "केवल 20 लाख तक की जनसंख्या वाले राज्य मध्यवर्ती स्तर छोड़ सकते हैं।",
+   "optionNotes": [
+    "केवल ग्राम स्तर की व्यवस्था में अनुच्छेद 243B द्वारा आवश्यक मध्यवर्ती और जिला स्तर छूट जाएँगे।",
+    "सही: अनुच्छेद 243B ग्राम, मध्यवर्ती और जिला स्तर पर पंचायतों का प्रावधान करता है।",
+    "द्विस्तरीय व्यवस्था की सिफ़ारिश अशोक मेहता समिति ने की थी, उसे सामान्य नियम के रूप में अपनाया नहीं गया।",
+    "मंडल स्तर की कोई पंचायत नहीं होती।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0141",
+  "subtopic": "constitutional-bodies",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Article) with List-II (body or office):\nList-I\nA. Article 338\nB. Article 338A\nC. Article 338B\nD. Article 350B\nList-II\n1. Special Officer for Linguistic Minorities\n2. National Commission for Backward Classes\n3. National Commission for Scheduled Castes\n4. National Commission for Scheduled Tribes",
+  "options": [
+   "A-3, B-2, C-4, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-4, C-2, D-1",
+   "A-4, B-3, C-2, D-1"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 338, 338A, 338B, 350B",
+  "solution": {
+   "concept": "The 89th Amendment split the combined SC/ST Commission into two; the 102nd Amendment gave the NCBC constitutional status; Article 350B was added by the 7th Amendment, 1956.",
+   "optionNotes": [
+    "Swaps the ST and Backward Classes Commissions.",
+    "Swaps the Backward Classes Commission and the Linguistic Minorities officer.",
+    "Correct: 338 SC Commission; 338A ST Commission (89th Amendment, 2003); 338B Backward Classes Commission (102nd Amendment, 2018); 350B Linguistic Minorities officer.",
+    "Swaps the SC and ST Commissions."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 338 'National Commission for Scheduled Castes'; Art. 338A 'National Commission for Scheduled Tribes'; Art. 338B 'National Commission for Backward Classes'; Art. 350B 'Special Officer for linguistic minorities'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (निकाय या पद) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 338\nB. अनुच्छेद 338क\nC. अनुच्छेद 338ख\nD. अनुच्छेद 350ख\nसूची-II\n1. भाषाई अल्पसंख्यकों के लिए विशेष अधिकारी\n2. राष्ट्रीय पिछड़ा वर्ग आयोग\n3. राष्ट्रीय अनुसूचित जाति आयोग\n4. राष्ट्रीय अनुसूचित जनजाति आयोग",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "concept": "89वें संशोधन ने संयुक्त अनुसूचित जाति/जनजाति आयोग को दो भागों में बाँटा; 102वें संशोधन ने राष्ट्रीय पिछड़ा वर्ग आयोग को संवैधानिक दर्जा दिया; अनुच्छेद 350ख 7वें संशोधन, 1956 द्वारा जोड़ा गया।",
+   "optionNotes": [
+    "अनुसूचित जनजाति और पिछड़ा वर्ग आयोगों को आपस में बदल देता है।",
+    "पिछड़ा वर्ग आयोग और भाषाई अल्पसंख्यक अधिकारी को आपस में बदल देता है।",
+    "सही: 338 अनुसूचित जाति आयोग; 338क अनुसूचित जनजाति आयोग (89वाँ संशोधन, 2003); 338ख पिछड़ा वर्ग आयोग (102वाँ संशोधन, 2018); 350ख भाषाई अल्पसंख्यक अधिकारी।",
+    "अनुसूचित जाति और अनुसूचित जनजाति आयोगों को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0142",
+  "subtopic": "constitutional-bodies",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Goods and Services Tax Council is a constitutional body under:",
+  "options": [
+   "Article 280",
+   "Article 263",
+   "Article 270",
+   "Article 279A"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 279A; Constitution (101st Amendment) Act, 2016",
+  "solution": {
+   "concept": "The GST Council is chaired by the Union Finance Minister, with the Union Minister of State for Finance and State Finance Ministers as members.",
+   "optionNotes": [
+    "Article 280 deals with the Finance Commission.",
+    "Article 263 deals with the Inter-State Council.",
+    "Article 270 deals with taxes levied and distributed between the Union and the States.",
+    "Correct: Article 279A, inserted by the 101st Amendment, 2016."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 279A: 'Goods and Services Tax Council'; footnote: ins. by the Constitution (One Hundred and First Amendment) Act, 2016",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वस्तु एवं सेवा कर परिषद (GST परिषद) किस अनुच्छेद के अंतर्गत एक संवैधानिक निकाय है?",
+   "options": [
+    "अनुच्छेद 280",
+    "अनुच्छेद 263",
+    "अनुच्छेद 270",
+    "अनुच्छेद 279क"
+   ],
+   "concept": "GST परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं; केंद्रीय वित्त राज्य मंत्री और राज्यों के वित्त मंत्री सदस्य होते हैं।",
+   "optionNotes": [
+    "अनुच्छेद 280 वित्त आयोग से संबंधित है।",
+    "अनुच्छेद 263 अंतर-राज्य परिषद से संबंधित है।",
+    "अनुच्छेद 270 संघ और राज्यों के बीच उद्गृहीत और वितरित करों से संबंधित है।",
+    "सही: अनुच्छेद 279क, जो 101वें संशोधन, 2016 द्वारा जोड़ा गया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0143",
+  "subtopic": "constitutional-bodies",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which Article empowers the President to establish an Inter-State Council?",
+  "options": [
+   "Article 263",
+   "Article 262",
+   "Article 280",
+   "Article 312"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 263",
+  "solution": {
+   "concept": "The Inter-State Council was set up in 1990 on the Sarkaria Commission's recommendation, by Presidential order under Article 263.",
+   "optionNotes": [
+    "Correct: Article 263.",
+    "Article 262 deals with adjudication of inter-State river water disputes.",
+    "Article 280 deals with the Finance Commission.",
+    "Article 312 deals with All-India Services."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 263: 'if at any time it appears to the President that the public interests would be served by the establishment of a Council' (inter-State Council)",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा अनुच्छेद राष्ट्रपति को अंतर-राज्य परिषद की स्थापना की शक्ति देता है?",
+   "options": [
+    "अनुच्छेद 263",
+    "अनुच्छेद 262",
+    "अनुच्छेद 280",
+    "अनुच्छेद 312"
+   ],
+   "concept": "अंतर-राज्य परिषद 1990 में सरकारिया आयोग की सिफ़ारिश पर अनुच्छेद 263 के अंतर्गत राष्ट्रपति के आदेश से गठित की गई।",
+   "optionNotes": [
+    "सही: अनुच्छेद 263।",
+    "अनुच्छेद 262 अंतर-राज्यीय नदी जल विवादों के न्यायनिर्णयन से संबंधित है।",
+    "अनुच्छेद 280 वित्त आयोग से संबंधित है।",
+    "अनुच्छेद 312 अखिल भारतीय सेवाओं से संबंधित है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0144",
+  "subtopic": "constitutional-bodies",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "The Election Commission of India does NOT conduct elections to:",
+  "options": [
+   "State Legislative Councils",
+   "Panchayats and Municipalities",
+   "the office of the President",
+   "the office of the Vice-President"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 243K, 243ZA, 324(1)",
+  "solution": {
+   "concept": "Article 324(1) vests superintendence, direction and control of elections to Parliament, State Legislatures, and the offices of President and Vice-President in the Election Commission.",
+   "optionNotes": [
+    "Article 324(1) covers elections to Parliament and to the Legislature of every State, including Councils.",
+    "Correct: local body elections are conducted by State Election Commissions (Articles 243K and 243ZA).",
+    "Article 324(1) covers elections to the office of President.",
+    "Article 324(1) covers elections to the office of Vice-President."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 324(1) covers 'elections to Parliament and to the Legislature of every State and ... the offices of President and Vice-President'; Art. 243K and 243ZA vest local-body elections in the State Election Commission",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत निर्वाचन आयोग किसके चुनाव नहीं कराता?",
+   "options": [
+    "राज्य विधान परिषदें",
+    "पंचायतें और नगरपालिकाएँ",
+    "राष्ट्रपति का पद",
+    "उपराष्ट्रपति का पद"
+   ],
+   "concept": "अनुच्छेद 324(1) संसद, राज्य विधानमंडलों तथा राष्ट्रपति और उपराष्ट्रपति के पदों के निर्वाचनों का अधीक्षण, निदेशन और नियंत्रण निर्वाचन आयोग में निहित करता है।",
+   "optionNotes": [
+    "अनुच्छेद 324(1) संसद और प्रत्येक राज्य के विधानमंडल, परिषदों सहित, के चुनावों को समाविष्ट करता है।",
+    "सही: स्थानीय निकायों के चुनाव राज्य निर्वाचन आयोग कराते हैं (अनुच्छेद 243K और 243ZA)।",
+    "अनुच्छेद 324(1) राष्ट्रपति पद के चुनाव को समाविष्ट करता है।",
+    "अनुच्छेद 324(1) उपराष्ट्रपति पद के चुनाव को समाविष्ट करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0145",
+  "subtopic": "constitutional-bodies",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following is NOT a constitutional body?",
+  "options": [
+   "Union Public Service Commission",
+   "Election Commission of India",
+   "NITI Aayog",
+   "Finance Commission"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 280, 315, 324; Government of India Resolution on NITI Aayog, 1 January 2015",
+  "solution": {
+   "concept": "Constitutional bodies are created by the Constitution itself; NITI Aayog (like the Planning Commission it replaced) is an executive body.",
+   "optionNotes": [
+    "The UPSC is provided for in Article 315.",
+    "The Election Commission is provided for in Article 324.",
+    "Correct: NITI Aayog was set up on 1 January 2015 by a Union Cabinet resolution; it is not mentioned in the Constitution.",
+    "The Finance Commission is provided for in Article 280."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "UPSC: Art. 315; Election Commission: Art. 324; Finance Commission: Art. 280. NITI Aayog does not appear anywhere in the text.",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा संवैधानिक निकाय नहीं है?",
+   "options": [
+    "संघ लोक सेवा आयोग",
+    "भारत निर्वाचन आयोग",
+    "नीति आयोग",
+    "वित्त आयोग"
+   ],
+   "concept": "संवैधानिक निकाय स्वयं संविधान द्वारा बनाए जाते हैं; नीति आयोग (अपने से पूर्व के योजना आयोग की तरह) एक कार्यकारी निकाय है।",
+   "optionNotes": [
+    "संघ लोक सेवा आयोग का प्रावधान अनुच्छेद 315 में है।",
+    "निर्वाचन आयोग का प्रावधान अनुच्छेद 324 में है।",
+    "सही: नीति आयोग की स्थापना 1 जनवरी 2015 को केंद्रीय मंत्रिमंडल के प्रस्ताव द्वारा हुई; संविधान में इसका उल्लेख नहीं है।",
+    "वित्त आयोग का प्रावधान अनुच्छेद 280 में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0146",
+  "subtopic": "constitutional-bodies",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Who determines the qualifications required of the members of the Finance Commission and the manner of their selection?",
+  "options": [
+   "the President, by order",
+   "the Union Cabinet",
+   "the Comptroller and Auditor-General",
+   "Parliament, by law"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 280(2); Finance Commission (Miscellaneous Provisions) Act, 1951",
+  "solution": {
+   "concept": "Under the 1951 Act the Chairman must have experience in public affairs; the four members are drawn from judges or those qualified to be High Court judges, and experts in finance, accounts, administration or economics.",
+   "optionNotes": [
+    "The President constitutes the Commission and appoints members, but qualifications are set by Parliament's law.",
+    "The Cabinet has no power to fix the qualifications under Article 280.",
+    "The CAG has no role in constituting the Finance Commission.",
+    "Correct: Article 280(2); Parliament did so through the Finance Commission (Miscellaneous Provisions) Act, 1951."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 280(2): 'Parliament may by law determine the qualifications which shall be requisite for appointment as members of the Commission and the manner in which they shall be selected.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वित्त आयोग के सदस्यों के लिए अपेक्षित अर्हताएँ और उनके चयन की रीति कौन निर्धारित करता है?",
+   "options": [
+    "राष्ट्रपति, आदेश द्वारा",
+    "केंद्रीय मंत्रिमंडल",
+    "नियंत्रक और महालेखा परीक्षक",
+    "संसद, विधि द्वारा"
+   ],
+   "concept": "1951 के अधिनियम के अनुसार अध्यक्ष को सार्वजनिक कार्यों का अनुभव होना चाहिए; चार सदस्य न्यायाधीशों या उच्च न्यायालय का न्यायाधीश बनने की योग्यता रखने वालों तथा वित्त, लेखा, प्रशासन या अर्थशास्त्र के विशेषज्ञों में से लिए जाते हैं।",
+   "optionNotes": [
+    "राष्ट्रपति आयोग का गठन करता है और सदस्यों की नियुक्ति करता है, किंतु अर्हताएँ संसद की विधि तय करती है।",
+    "अनुच्छेद 280 के अंतर्गत मंत्रिमंडल को अर्हताएँ तय करने की कोई शक्ति नहीं है।",
+    "वित्त आयोग के गठन में नियंत्रक और महालेखा परीक्षक की कोई भूमिका नहीं है।",
+    "सही: अनुच्छेद 280(2); संसद ने वित्त आयोग (प्रकीर्ण उपबंध) अधिनियम, 1951 द्वारा ऐसा किया।"
+   ]
+  }
+ }
+]

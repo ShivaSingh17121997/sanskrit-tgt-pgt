@@ -1,0 +1,1074 @@
+[
+ {
+  "id": "GS-SC-0070",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "India's first satellite, Aryabhata, was placed in orbit in April 1975:",
+  "options": [
+   "by ISRO's SLV-3 rocket from Sriharikota",
+   "by a Soviet rocket launched from the Soviet Union",
+   "by a US rocket launched from Cape Canaveral",
+   "by a European Ariane rocket from French Guiana"
+  ],
+  "answer": 1,
+  "source": "ISRO: Aryabhata satellite page (launched 19 April 1975)",
+  "solution": {
+   "concept": "Aryabhata was built by ISRO but launched on 19 April 1975 by a Soviet Kosmos-3M rocket from Kapustin Yar in the USSR. India's own launcher SLV-3 first succeeded only in 1980.",
+   "optionNotes": [
+    "SLV-3 first placed a satellite (Rohini RS-1) in orbit in 1980, five years later.",
+    "Correct: it was launched by the Soviet Union.",
+    "The US did not launch Aryabhata.",
+    "Ariane launched later Indian satellites (e.g. APPLE in 1981), not Aryabhata."
+   ]
+  },
+  "hi": {
+   "question": "भारत का पहला उपग्रह आर्यभट्ट अप्रैल 1975 में कक्षा में स्थापित किया गया:",
+   "options": [
+    "श्रीहरिकोटा से ISRO के SLV-3 रॉकेट द्वारा",
+    "सोवियत संघ से प्रक्षेपित एक सोवियत रॉकेट द्वारा",
+    "केप कैनावेरल से प्रक्षेपित एक अमेरिकी रॉकेट द्वारा",
+    "फ्रेंच गुयाना से एक यूरोपीय एरियन रॉकेट द्वारा"
+   ],
+   "concept": "आर्यभट्ट का निर्माण ISRO ने किया था, किंतु उसे 19 अप्रैल 1975 को सोवियत संघ में कपुस्तिन यार से सोवियत कॉसमॉस-3M रॉकेट द्वारा प्रक्षेपित किया गया। भारत का अपना प्रक्षेपण यान SLV-3 पहली बार 1980 में ही सफल हुआ।",
+   "optionNotes": [
+    "SLV-3 ने पहली बार 1980 में, पाँच वर्ष बाद, एक उपग्रह (रोहिणी RS-1) को कक्षा में स्थापित किया।",
+    "सही: इसे सोवियत संघ ने प्रक्षेपित किया था।",
+    "आर्यभट्ट को अमेरिका ने प्रक्षेपित नहीं किया।",
+    "एरियन ने बाद के भारतीय उपग्रहों (जैसे 1981 में APPLE) को प्रक्षेपित किया, आर्यभट्ट को नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0071",
+  "subtopic": "space-tech",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about India's Mars Orbiter Mission (Mangalyaan):\nI. It was launched by PSLV-C25 in November 2013.\nII. It entered Mars orbit in September 2014, making India the first Asian country to reach Mars orbit.\nIII. Its lander soft-landed on the surface of Mars.\nWhich of the statements given above are correct?",
+  "options": [
+   "I only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 1,
+  "source": "ISRO: Mars Orbiter Mission page",
+  "solution": {
+   "concept": "MOM was launched on 5 November 2013 by PSLV-C25 and entered Mars orbit on 24 September 2014, on its first attempt. It was an orbiter only; it carried no lander.",
+   "optionNotes": [
+    "Leaves out statement II, which is also true.",
+    "Correct: I and II are true; III is false.",
+    "III is false: MOM had no lander.",
+    "III is false, so not all three are correct."
+   ]
+  },
+  "hi": {
+   "question": "भारत के मंगल कक्षित्र मिशन (मंगलयान) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसे नवंबर 2013 में PSLV-C25 द्वारा प्रक्षेपित किया गया था।\nII. यह सितंबर 2014 में मंगल की कक्षा में पहुँचा, जिससे भारत मंगल की कक्षा तक पहुँचने वाला पहला एशियाई देश बना।\nIII. इसके लैंडर ने मंगल की सतह पर सॉफ्ट लैंडिंग की।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I",
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "MOM को 5 नवंबर 2013 को PSLV-C25 द्वारा प्रक्षेपित किया गया और वह 24 सितंबर 2014 को, पहले ही प्रयास में, मंगल की कक्षा में पहुँचा। यह केवल कक्षित्र था; इसमें कोई लैंडर नहीं था।",
+   "optionNotes": [
+    "कथन II छोड़ देता है, जो भी सत्य है।",
+    "सही: I और II सत्य हैं; III असत्य है।",
+    "III असत्य है: MOM में कोई लैंडर नहीं था।",
+    "III असत्य है, इसलिए तीनों सही नहीं हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0072",
+  "subtopic": "space-tech",
+  "type": "application",
+  "difficulty": 2,
+  "question": "Aditya-L1, India's solar observatory, is placed in a halo orbit around the Sun–Earth Lagrange point L1, about 1.5 million km from Earth. The main advantage of this position for studying the Sun is that:",
+  "options": [
+   "the Sun can be watched continuously, without ever being hidden by Earth or the Moon",
+   "it is the closest point to the Sun at which a spacecraft can survive",
+   "it lies inside Earth's atmosphere, which keeps the instruments cool",
+   "the spacecraft can land there and save fuel"
+  ],
+  "answer": 0,
+  "source": "ISRO: Aditya-L1 mission page",
+  "solution": {
+   "concept": "At L1 the gravitational pulls of the Sun and Earth, together with the orbital motion, let a spacecraft keep pace with Earth on the Sun-facing side. From a halo orbit around L1 the Sun is visible without any occultation or eclipse.",
+   "optionNotes": [
+    "Correct: L1 gives an uninterrupted view of the Sun.",
+    "L1 is only about 1% of the way to the Sun; spacecraft such as Parker Solar Probe go far closer.",
+    "1.5 million km is far beyond Earth's atmosphere.",
+    "L1 is a point in space, not a body to land on."
+   ]
+  },
+  "hi": {
+   "question": "आदित्य-L1, भारत की सौर वेधशाला, सूर्य–पृथ्वी लैग्रांज बिंदु L1 के चारों ओर, पृथ्वी से लगभग 15 लाख km दूर, हेलो कक्षा में स्थापित है। सूर्य के अध्ययन के लिए इस स्थिति का मुख्य लाभ यह है कि:",
+   "options": [
+    "सूर्य को निरंतर देखा जा सकता है, उसे पृथ्वी या चंद्रमा कभी नहीं छिपाते",
+    "यह सूर्य के सबसे निकट का वह बिंदु है जहाँ अंतरिक्ष यान टिक सकता है",
+    "यह पृथ्वी के वायुमंडल के भीतर है, जो उपकरणों को ठंडा रखता है",
+    "अंतरिक्ष यान वहाँ उतर सकता है और ईंधन बचा सकता है"
+   ],
+   "concept": "L1 पर सूर्य और पृथ्वी का गुरुत्वाकर्षण, कक्षीय गति के साथ मिलकर, अंतरिक्ष यान को पृथ्वी के सूर्य-सम्मुख पक्ष की ओर उसी के साथ बने रहने देता है। L1 के चारों ओर हेलो कक्षा से सूर्य बिना किसी पिधान या ग्रहण के दिखाई देता है।",
+   "optionNotes": [
+    "सही: L1 सूर्य का निर्बाध दृश्य देता है।",
+    "L1 सूर्य की ओर केवल लगभग 1% दूरी पर है; पार्कर सोलर प्रोब जैसे यान कहीं अधिक निकट जाते हैं।",
+    "15 लाख km पृथ्वी के वायुमंडल से कहीं बाहर है।",
+    "L1 अंतरिक्ष का एक बिंदु है, उतरने के लिए कोई पिंड नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0073",
+  "subtopic": "space-tech",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (mission) with List-II (launch vehicle):\nList-I\nA. Rohini RS-1 (1980)\nB. Mars Orbiter Mission (2013)\nC. Chandrayaan-3 (2023)\nD. Aditya-L1 (2023)\nList-II\n1. PSLV-C25\n2. SLV-3\n3. PSLV-C57\n4. LVM3-M4",
+  "options": [
+   "A-2, B-3, C-4, D-1",
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-1, C-3, D-4"
+  ],
+  "answer": 2,
+  "source": "ISRO mission pages: SLV-3 E2/Rohini RS-1, PSLV-C25/MOM, LVM3-M4/Chandrayaan-3, PSLV-C57/Aditya-L1",
+  "solution": {
+   "concept": "SLV-3 put Rohini RS-1 in orbit on 18 July 1980, India's first successful satellite launch with its own rocket. PSLV-C25 launched MOM (2013). The heavy LVM3-M4 launched Chandrayaan-3 (14 July 2023). PSLV-C57 launched Aditya-L1 (2 September 2023).",
+   "optionNotes": [
+    "Swaps the launchers of MOM and Aditya-L1.",
+    "Swaps SLV-3 and PSLV-C25: in 1980 the PSLV did not yet exist.",
+    "Correct: A-2, B-1, C-4, D-3.",
+    "Swaps Chandrayaan-3 and Aditya-L1: the moon mission used the heavier LVM3."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (मिशन) का सूची-II (प्रक्षेपण यान) से मिलान कीजिए:\nसूची-I\nA. रोहिणी RS-1 (1980)\nB. मंगल कक्षित्र मिशन (2013)\nC. चंद्रयान-3 (2023)\nD. आदित्य-L1 (2023)\nसूची-II\n1. PSLV-C25\n2. SLV-3\n3. PSLV-C57\n4. LVM3-M4",
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "concept": "SLV-3 ने 18 जुलाई 1980 को रोहिणी RS-1 को कक्षा में स्थापित किया, जो अपने रॉकेट से भारत का पहला सफल उपग्रह प्रक्षेपण था। PSLV-C25 ने MOM (2013) को प्रक्षेपित किया। भारी LVM3-M4 ने चंद्रयान-3 (14 जुलाई 2023) को प्रक्षेपित किया। PSLV-C57 ने आदित्य-L1 (2 सितंबर 2023) को प्रक्षेपित किया।",
+   "optionNotes": [
+    "MOM और आदित्य-L1 के प्रक्षेपण यानों को आपस में बदल देता है।",
+    "SLV-3 और PSLV-C25 को आपस में बदल देता है: 1980 में PSLV अस्तित्व में ही नहीं था।",
+    "सही: A-2, B-1, C-4, D-3।",
+    "चंद्रयान-3 और आदित्य-L1 को आपस में बदल देता है: चंद्र मिशन में भारी LVM3 प्रयुक्त हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0074",
+  "subtopic": "space-tech",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (satellite navigation system) with List-II (country or group that operates it):\nList-I\nA. GPS\nB. GLONASS\nC. Galileo\nD. BeiDou\nList-II\n1. Russia\n2. China\n3. United States\n4. European Union",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-2, D-4",
+   "A-4, B-1, C-3, D-2",
+   "A-3, B-1, C-4, D-2"
+  ],
+  "answer": 3,
+  "source": "UN Office for Outer Space Affairs, International Committee on GNSS: providers' systems",
+  "solution": {
+   "concept": "Global systems: GPS (USA), GLONASS (Russia), Galileo (EU) and BeiDou (China). India's NavIC and Japan's QZSS are regional systems.",
+   "optionNotes": [
+    "Swaps GPS and GLONASS.",
+    "Swaps Galileo and BeiDou.",
+    "Swaps GPS and Galileo.",
+    "Correct: A-3, B-1, C-4, D-2."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उपग्रह नौवहन प्रणाली) का सूची-II (उसे संचालित करने वाला देश या समूह) से मिलान कीजिए:\nसूची-I\nA. GPS\nB. GLONASS\nC. गैलीलियो\nD. बेईदू (BeiDou)\nसूची-II\n1. रूस\n2. चीन\n3. संयुक्त राज्य अमेरिका\n4. यूरोपीय संघ",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-3, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "concept": "वैश्विक प्रणालियाँ: GPS (अमेरिका), GLONASS (रूस), गैलीलियो (यूरोपीय संघ) और बेईदू (चीन)। भारत की NavIC और जापान की QZSS क्षेत्रीय प्रणालियाँ हैं।",
+   "optionNotes": [
+    "GPS और GLONASS को आपस में बदल देता है।",
+    "गैलीलियो और बेईदू को आपस में बदल देता है।",
+    "GPS और गैलीलियो को आपस में बदल देता है।",
+    "सही: A-3, B-1, C-4, D-2।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0075",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "India's regional navigation satellite system NavIC (IRNSS) is designed to give accurate position service over India and a region extending beyond its boundary by about:",
+  "options": [
+   "500 km",
+   "1500 km",
+   "5000 km",
+   "15000 km"
+  ],
+  "answer": 1,
+  "calc": "1500",
+  "source": "ISRO: Satellite Navigation Programme, NavIC/IRNSS",
+  "solution": {
+   "concept": "NavIC is a regional system. Its service area is India and the region up to about 1500 km around it, served by satellites in geostationary and geosynchronous orbits.",
+   "optionNotes": [
+    "500 km is too small; it would not cover the surrounding seas and neighbours as intended.",
+    "Correct: about 1500 km beyond India's boundary.",
+    "5000 km is far more than NavIC's regional coverage.",
+    "15000 km would be close to global coverage, which NavIC does not aim at."
+   ]
+  },
+  "hi": {
+   "question": "भारत की क्षेत्रीय नौवहन उपग्रह प्रणाली NavIC (IRNSS) भारत और उसकी सीमा से लगभग कितनी दूर तक फैले क्षेत्र में सटीक स्थिति सेवा देने के लिए बनाई गई है?",
+   "options": [
+    "500 km",
+    "1500 km",
+    "5000 km",
+    "15000 km"
+   ],
+   "concept": "NavIC एक क्षेत्रीय प्रणाली है। इसका सेवा क्षेत्र भारत और उसके चारों ओर लगभग 1500 km तक का क्षेत्र है, जिसे भू-स्थिर और भू-तुल्यकाली कक्षाओं के उपग्रह सेवा देते हैं।",
+   "optionNotes": [
+    "500 km बहुत कम है; इससे आसपास के समुद्र और पड़ोसी क्षेत्र अभिप्रेत रूप से कवर नहीं होंगे।",
+    "सही: भारत की सीमा से लगभग 1500 km आगे तक।",
+    "5000 km NavIC के क्षेत्रीय कवरेज से कहीं अधिक है।",
+    "15000 km वैश्विक कवरेज के निकट होता, जो NavIC का लक्ष्य नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0076",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "INS Vikrant, commissioned into the Indian Navy in September 2022, is notable as:",
+  "options": [
+   "India's first nuclear-powered ballistic missile submarine",
+   "India's first stealth frigate",
+   "India's first indigenously designed and built aircraft carrier",
+   "an aircraft carrier bought from Britain"
+  ],
+  "answer": 2,
+  "source": "PIB: Commissioning of INS Vikrant (IAC-1), 2 September 2022",
+  "solution": {
+   "concept": "The present INS Vikrant (Indigenous Aircraft Carrier-1) was designed by the Navy's Warship Design Bureau, built by Cochin Shipyard, and commissioned on 2 September 2022.",
+   "optionNotes": [
+    "India's first nuclear-powered ballistic missile submarine is INS Arihant.",
+    "INS Vikrant is an aircraft carrier, not a frigate.",
+    "Correct: the first aircraft carrier designed and built in India.",
+    "This describes the earlier INS Vikrant (commissioned 1961, ex-HMS Hercules), not the 2022 ship."
+   ],
+   "trap": "Two ships have borne the name Vikrant; the 2022 one is the indigenous carrier."
+  },
+  "hi": {
+   "question": "सितंबर 2022 में भारतीय नौसेना में कमीशन किया गया INS विक्रांत किस रूप में उल्लेखनीय है?",
+   "options": [
+    "भारत की पहली परमाणु-संचालित बैलिस्टिक मिसाइल पनडुब्बी",
+    "भारत का पहला स्टील्थ फ्रिगेट",
+    "भारत में स्वदेशी रूप से डिज़ाइन और निर्मित पहला विमानवाहक पोत",
+    "ब्रिटेन से खरीदा गया विमानवाहक पोत"
+   ],
+   "concept": "वर्तमान INS विक्रांत (स्वदेशी विमानवाहक पोत-1) को नौसेना के वारशिप डिज़ाइन ब्यूरो ने डिज़ाइन किया, कोचीन शिपयार्ड ने बनाया, और उसे 2 सितंबर 2022 को कमीशन किया गया।",
+   "optionNotes": [
+    "भारत की पहली परमाणु-संचालित बैलिस्टिक मिसाइल पनडुब्बी INS अरिहंत है।",
+    "INS विक्रांत विमानवाहक पोत है, फ्रिगेट नहीं।",
+    "सही: भारत में डिज़ाइन और निर्मित पहला विमानवाहक पोत।",
+    "यह पहले वाले INS विक्रांत (1961 में कमीशन, पूर्व HMS हरक्यूलिस) का वर्णन है, 2022 के पोत का नहीं।"
+   ],
+   "trap": "विक्रांत नाम दो पोतों ने धारण किया है; 2022 वाला स्वदेशी पोत है।"
+  }
+ },
+ {
+  "id": "GS-SC-0077",
+  "subtopic": "space-tech",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): A rocket stage that burns liquid hydrogen with liquid oxygen, such as the upper stage of LVM3, is called a cryogenic stage.\nReason (R): Hydrogen and oxygen stay liquid only at extremely low temperatures, about −253 °C and −183 °C respectively at atmospheric pressure.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "ISRO: cryogenic upper stage (C25 stage with CE-20 engine) of LVM3",
+  "solution": {
+   "concept": "'Cryogenic' refers to very low temperatures (below about −150 °C). Liquid hydrogen boils at about −253 °C and liquid oxygen at about −183 °C, so a stage using them must store them at cryogenic temperatures.",
+   "optionNotes": [
+    "Correct: the extreme cold needed to keep the propellants liquid is exactly why the stage is called cryogenic.",
+    "R gives the very reason for the name in A.",
+    "R is true: these are the standard boiling points of H₂ and O₂.",
+    "A is true: LVM3's C25 upper stage is a LOX–LH₂ cryogenic stage."
+   ]
+  },
+  "hi": {
+   "question": "अभिकथन (A): जो रॉकेट चरण द्रव हाइड्रोजन को द्रव ऑक्सीजन के साथ जलाता है, जैसे LVM3 का ऊपरी चरण, क्रायोजेनिक चरण कहलाता है।\nकारण (R): हाइड्रोजन और ऑक्सीजन वायुमंडलीय दाब पर क्रमशः लगभग −253 °C और −183 °C जैसे अत्यंत निम्न तापमान पर ही द्रव रहते हैं।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "‘क्रायोजेनिक’ बहुत निम्न तापमानों (लगभग −150 °C से नीचे) को कहते हैं। द्रव हाइड्रोजन लगभग −253 °C पर और द्रव ऑक्सीजन लगभग −183 °C पर उबलती है, इसलिए इनका उपयोग करने वाले चरण को इन्हें क्रायोजेनिक तापमान पर संचित करना पड़ता है।",
+   "optionNotes": [
+    "सही: प्रणोदकों को द्रव रखने के लिए आवश्यक अत्यधिक ठंड ही कारण है कि चरण क्रायोजेनिक कहलाता है।",
+    "R, A में दिए नाम का सीधा कारण देता है।",
+    "R सत्य है: ये H₂ और O₂ के मानक क्वथनांक हैं।",
+    "A सत्य है: LVM3 का C25 ऊपरी चरण LOX–LH₂ क्रायोजेनिक चरण है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0078",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which Indian mission carried NASA's Moon Mineralogy Mapper (M³), whose data helped show the presence of water and hydroxyl molecules on the lunar surface?",
+  "options": [
+   "Chandrayaan-2",
+   "Chandrayaan-3",
+   "Mars Orbiter Mission",
+   "Chandrayaan-1"
+  ],
+  "answer": 3,
+  "source": "ISRO: Chandrayaan-1 mission page; NASA: Moon Mineralogy Mapper results (2009)",
+  "solution": {
+   "concept": "Chandrayaan-1, India's first lunar mission (launched October 2008 by PSLV-C11), carried NASA's M³ spectrometer. Its data, published in 2009, showed water and hydroxyl molecules on the Moon's surface.",
+   "optionNotes": [
+    "Chandrayaan-2 (2019) carried ISRO's own orbiter payloads; M³ flew on the earlier mission.",
+    "Chandrayaan-3 (2023) was a lander–rover mission without M³.",
+    "MOM went to Mars, not the Moon.",
+    "Correct: Chandrayaan-1 carried M³."
+   ]
+  },
+  "hi": {
+   "question": "किस भारतीय मिशन ने NASA का मून मिनरलॉजी मैपर (M³) वहन किया, जिसके आँकड़ों ने चंद्र सतह पर जल और हाइड्रॉक्सिल अणुओं की उपस्थिति दर्शाने में सहायता की?",
+   "options": [
+    "चंद्रयान-2",
+    "चंद्रयान-3",
+    "मंगल कक्षित्र मिशन",
+    "चंद्रयान-1"
+   ],
+   "concept": "चंद्रयान-1, भारत का पहला चंद्र मिशन (अक्टूबर 2008 में PSLV-C11 द्वारा प्रक्षेपित), ने NASA का M³ स्पेक्ट्रोमीटर वहन किया। 2009 में प्रकाशित उसके आँकड़ों ने चंद्रमा की सतह पर जल और हाइड्रॉक्सिल अणु दर्शाए।",
+   "optionNotes": [
+    "चंद्रयान-2 (2019) में ISRO के अपने कक्षित्र पेलोड थे; M³ पहले वाले मिशन पर गया था।",
+    "चंद्रयान-3 (2023) लैंडर–रोवर मिशन था, जिसमें M³ नहीं था।",
+    "MOM मंगल पर गया था, चंद्रमा पर नहीं।",
+    "सही: चंद्रयान-1 ने M³ वहन किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0079",
+  "subtopic": "space-tech",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Gaganyaan programme:\nI. It is India's human spaceflight programme.\nII. It plans to carry a crew to a low Earth orbit of about 400 km.\nIII. Its launch vehicle is a human-rated version of LVM3 (HLVM3).\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answer": 3,
+  "source": "ISRO: Gaganyaan programme page",
+  "solution": {
+   "concept": "Gaganyaan aims to demonstrate human spaceflight by sending a crew to a 400 km low Earth orbit and returning them safely, using the human-rated HLVM3, after uncrewed test flights.",
+   "optionNotes": [
+    "Leaves out III, which is also true.",
+    "Leaves out I, which is also true.",
+    "Leaves out II, which is also true.",
+    "Correct: all three statements are true."
+   ]
+  },
+  "hi": {
+   "question": "गगनयान कार्यक्रम के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह भारत का मानव अंतरिक्ष उड़ान कार्यक्रम है।\nII. इसकी योजना लगभग 400 km की निचली पृथ्वी कक्षा में चालक दल को ले जाने की है।\nIII. इसका प्रक्षेपण यान LVM3 का मानव-योग्य संस्करण (HLVM3) है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III"
+   ],
+   "concept": "गगनयान का लक्ष्य मानव अंतरिक्ष उड़ान का प्रदर्शन करना है, जिसमें अचालक परीक्षण उड़ानों के बाद मानव-योग्य HLVM3 द्वारा चालक दल को 400 km की निचली पृथ्वी कक्षा में भेजकर सुरक्षित वापस लाया जाएगा।",
+   "optionNotes": [
+    "III छोड़ देता है, जो भी सत्य है।",
+    "I छोड़ देता है, जो भी सत्य है।",
+    "II छोड़ देता है, जो भी सत्य है।",
+    "सही: तीनों कथन सत्य हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0080",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "An IPv4 internet address is 32 bits long. How long is an IPv6 address?",
+  "options": [
+   "64 bits",
+   "96 bits",
+   "128 bits",
+   "256 bits"
+  ],
+  "answer": 2,
+  "calc": "128",
+  "source": "IETF RFC 8200 (IPv6 specification) and RFC 4291 (IPv6 addressing architecture)",
+  "solution": {
+   "concept": "IPv6 uses 128-bit addresses (about 3.4 × 10³⁸ addresses), written as eight groups of four hexadecimal digits, to overcome the shortage of 32-bit IPv4 addresses.",
+   "optionNotes": [
+    "64 bits is only the usual size of the interface-identifier half of an IPv6 address.",
+    "96 bits is not the IPv6 address length.",
+    "Correct: IPv6 addresses are 128 bits.",
+    "256 bits is twice the actual length."
+   ]
+  },
+  "hi": {
+   "question": "IPv4 इंटरनेट पता 32 बिट लंबा होता है। IPv6 पता कितना लंबा होता है?",
+   "options": [
+    "64 बिट",
+    "96 बिट",
+    "128 बिट",
+    "256 बिट"
+   ],
+   "concept": "IPv6 128-बिट पतों (लगभग 3.4 × 10³⁸ पते) का उपयोग करता है, जिन्हें चार हेक्साडेसिमल अंकों के आठ समूहों के रूप में लिखा जाता है, ताकि 32-बिट IPv4 पतों की कमी दूर हो सके।",
+   "optionNotes": [
+    "64 बिट IPv6 पते के इंटरफ़ेस-पहचानकर्ता आधे भाग का सामान्य आकार मात्र है।",
+    "96 बिट IPv6 पते की लंबाई नहीं है।",
+    "सही: IPv6 पते 128 बिट के होते हैं।",
+    "256 बिट वास्तविक लंबाई से दोगुना है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0081",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The transistor, which made modern electronics possible, was invented in 1947 at Bell Laboratories by:",
+  "options": [
+   "Jack Kilby and Robert Noyce",
+   "John Bardeen, Walter Brattain and William Shockley",
+   "Thomas Edison",
+   "Lee de Forest"
+  ],
+  "answer": 1,
+  "source": "Nobel Prize in Physics 1956 (Shockley, Bardeen and Brattain), nobelprize.org",
+  "solution": {
+   "concept": "Bardeen and Brattain built the point-contact transistor in December 1947 and Shockley developed the junction transistor. The three shared the 1956 Nobel Prize in Physics.",
+   "optionNotes": [
+    "Kilby and Noyce independently invented the integrated circuit (1958–59).",
+    "Correct: Bardeen, Brattain and Shockley.",
+    "Edison is known for the practical electric bulb and the phonograph.",
+    "De Forest invented the triode vacuum tube (1906), the transistor's forerunner."
+   ]
+  },
+  "hi": {
+   "question": "ट्रांज़िस्टर, जिसने आधुनिक इलेक्ट्रॉनिकी को संभव बनाया, का आविष्कार 1947 में बेल प्रयोगशालाओं में किसने किया?",
+   "options": [
+    "जैक किल्बी और रॉबर्ट नॉयस",
+    "जॉन बार्डीन, वॉल्टर ब्रैटन और विलियम शॉक्ली",
+    "थॉमस एडीसन",
+    "ली डी फ़ॉरेस्ट"
+   ],
+   "concept": "बार्डीन और ब्रैटन ने दिसंबर 1947 में बिंदु-संपर्क ट्रांज़िस्टर बनाया और शॉक्ली ने संधि ट्रांज़िस्टर विकसित किया। तीनों को 1956 का भौतिकी का नोबेल पुरस्कार मिला।",
+   "optionNotes": [
+    "किल्बी और नॉयस ने स्वतंत्र रूप से समाकलित परिपथ (1958–59) का आविष्कार किया।",
+    "सही: बार्डीन, ब्रैटन और शॉक्ली।",
+    "एडीसन व्यावहारिक विद्युत बल्ब और फोनोग्राफ के लिए जाने जाते हैं।",
+    "डी फ़ॉरेस्ट ने त्रिधारी निर्वात नलिका (1906) का आविष्कार किया, जो ट्रांज़िस्टर की पूर्ववर्ती थी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0082",
+  "subtopic": "space-tech",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "In March 2024, DRDO's 'Mission Divyastra' flight-tested an Agni-5 missile with MIRV technology. MIRV means that one missile can:",
+  "options": [
+   "be launched from a submarine as well as from land",
+   "intercept incoming missiles outside the atmosphere",
+   "carry several warheads, each of which can be aimed at a different target",
+   "fly at hypersonic speed using an air-breathing scramjet engine"
+  ],
+  "answer": 2,
+  "source": "PIB: Mission Divyastra, first flight test of Agni-5 with MIRV technology (11 March 2024)",
+  "solution": {
+   "concept": "MIRV = Multiple Independently targetable Re-entry Vehicle. A single missile carries several warheads that separate and can be guided to different targets.",
+   "optionNotes": [
+    "Submarine launch is a separate capability (SLBMs such as K-4); it is not what MIRV means.",
+    "Exo-atmospheric interception is ballistic missile defence, not MIRV.",
+    "Correct: several independently targeted warheads on one missile.",
+    "Scramjet hypersonic flight is a different technology."
+   ]
+  },
+  "hi": {
+   "question": "मार्च 2024 में DRDO के ‘मिशन दिव्यास्त्र’ में MIRV तकनीक वाली अग्नि-5 मिसाइल का उड़ान परीक्षण किया गया। MIRV का अर्थ है कि एक मिसाइल:",
+   "options": [
+    "भूमि से और पनडुब्बी से भी प्रक्षेपित की जा सकती है",
+    "वायुमंडल के बाहर आती मिसाइलों को रोक सकती है",
+    "कई वारहेड ले जा सकती है, जिनमें से प्रत्येक को अलग लक्ष्य पर साधा जा सकता है",
+    "वायु-श्वसन स्क्रैमजेट इंजन से अति-ध्वनिक गति पर उड़ सकती है"
+   ],
+   "concept": "MIRV = मल्टिपल इंडिपेंडेंटली टारगेटेबल री-एंट्री व्हीकल (बहु स्वतंत्र लक्ष्य-साध्य पुनःप्रवेश यान)। एक ही मिसाइल कई वारहेड ले जाती है जो अलग होकर अलग-अलग लक्ष्यों की ओर निर्देशित हो सकते हैं।",
+   "optionNotes": [
+    "पनडुब्बी से प्रक्षेपण एक अलग क्षमता है (SLBM जैसे K-4); MIRV का अर्थ यह नहीं है।",
+    "वायुमंडल से बाहर अवरोधन बैलिस्टिक मिसाइल रक्षा है, MIRV नहीं।",
+    "सही: एक मिसाइल पर अनेक स्वतंत्र रूप से लक्षित वारहेड।",
+    "स्क्रैमजेट अति-ध्वनिक उड़ान एक भिन्न तकनीक है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0083",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "At the Paris 2024 Olympics, Manu Bhaker became the first Indian since Independence to win two medals at a single Olympic Games. Both were bronze medals, in:",
+  "options": [
+   "the 25 m pistol and the 10 m air pistol individual events",
+   "the women's 10 m air pistol individual and the 10 m air pistol mixed team (with Sarabjot Singh)",
+   "the 10 m air rifle individual and mixed team events",
+   "the 25 m pistol individual and mixed team events"
+  ],
+  "answer": 1,
+  "asOf": "2024-08",
+  "source": "Olympics.com: Paris 2024 shooting results; PIB release on India's Paris 2024 medals",
+  "solution": {
+   "concept": "Manu Bhaker won bronze in the women's 10 m air pistol and bronze in the 10 m air pistol mixed team with Sarabjot Singh. She finished fourth in the 25 m pistol.",
+   "optionNotes": [
+    "She narrowly missed a medal in the 25 m pistol, finishing fourth.",
+    "Correct: both bronzes came in 10 m air pistol events.",
+    "She is a pistol shooter; rifle events were not hers.",
+    "There is no 25 m pistol mixed team event at the Olympics, and she did not medal in the 25 m pistol."
+   ]
+  },
+  "hi": {
+   "question": "पेरिस 2024 ओलंपिक में मनु भाकर स्वतंत्रता के बाद एक ही ओलंपिक खेलों में दो पदक जीतने वाली पहली भारतीय बनीं। दोनों कांस्य पदक किनमें थे?",
+   "options": [
+    "25 m पिस्टल और 10 m एयर पिस्टल व्यक्तिगत स्पर्धाओं में",
+    "महिला 10 m एयर पिस्टल व्यक्तिगत और 10 m एयर पिस्टल मिश्रित टीम (सरबजोत सिंह के साथ) में",
+    "10 m एयर राइफल व्यक्तिगत और मिश्रित टीम स्पर्धाओं में",
+    "25 m पिस्टल व्यक्तिगत और मिश्रित टीम स्पर्धाओं में"
+   ],
+   "concept": "मनु भाकर ने महिला 10 m एयर पिस्टल में कांस्य और सरबजोत सिंह के साथ 10 m एयर पिस्टल मिश्रित टीम में कांस्य जीता। वे 25 m पिस्टल में चौथे स्थान पर रहीं।",
+   "optionNotes": [
+    "वे 25 m पिस्टल में पदक से बाल-बाल चूकीं और चौथे स्थान पर रहीं।",
+    "सही: दोनों कांस्य पदक 10 m एयर पिस्टल स्पर्धाओं में मिले।",
+    "वे पिस्टल निशानेबाज़ हैं; राइफल स्पर्धाएँ उनकी नहीं थीं।",
+    "ओलंपिक में 25 m पिस्टल मिश्रित टीम स्पर्धा नहीं होती, और उन्होंने 25 m पिस्टल में पदक नहीं जीता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0084",
+  "subtopic": "current-affairs",
+  "type": "match",
+  "difficulty": 2,
+  "question": "India won each of the following events. Match List-I (event) with List-II (place of the final or venue):\nList-I\nA. ICC Men's T20 World Cup 2024\nB. ICC Champions Trophy 2025\nC. ICC Women's ODI World Cup 2025\nD. 45th Chess Olympiad 2024 (both open and women's titles)\nList-II\n1. Budapest\n2. Navi Mumbai\n3. Bridgetown, Barbados\n4. Dubai",
+  "options": [
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-4, C-2, D-1",
+   "A-3, B-2, C-4, D-1"
+  ],
+  "answer": 2,
+  "asOf": "2025-11",
+  "source": "ICC: T20 World Cup 2024 final (29 June 2024), Champions Trophy 2025 final (9 March 2025), Women's World Cup 2025 final (2 November 2025); FIDE: 45th Chess Olympiad, Budapest (September 2024)",
+  "solution": {
+   "concept": "India beat South Africa in the T20 World Cup final at Bridgetown, Barbados (June 2024); beat New Zealand in the Champions Trophy final in Dubai (March 2025); India's women beat South Africa in the ODI World Cup final at Navi Mumbai (November 2025); India won both golds at the Budapest Chess Olympiad (September 2024).",
+   "optionNotes": [
+    "Swaps the T20 World Cup and Champions Trophy venues.",
+    "Swaps Navi Mumbai and Budapest.",
+    "Correct: A-3, B-4, C-2, D-1.",
+    "Swaps the Champions Trophy and Women's World Cup venues; India played the Champions Trophy in Dubai."
+   ]
+  },
+  "hi": {
+   "question": "भारत ने निम्नलिखित प्रत्येक स्पर्धा जीती। सूची-I (स्पर्धा) का सूची-II (फाइनल या आयोजन स्थल) से मिलान कीजिए:\nसूची-I\nA. ICC पुरुष T20 विश्व कप 2024\nB. ICC चैंपियंस ट्रॉफी 2025\nC. ICC महिला एकदिवसीय विश्व कप 2025\nD. 45वाँ शतरंज ओलंपियाड 2024 (खुले और महिला दोनों खिताब)\nसूची-II\n1. बुडापेस्ट\n2. नवी मुंबई\n3. ब्रिजटाउन, बारबेडोस\n4. दुबई",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "concept": "भारत ने T20 विश्व कप फाइनल में दक्षिण अफ्रीका को ब्रिजटाउन, बारबेडोस में हराया (जून 2024); चैंपियंस ट्रॉफी फाइनल में न्यूज़ीलैंड को दुबई में हराया (मार्च 2025); भारत की महिलाओं ने एकदिवसीय विश्व कप फाइनल में दक्षिण अफ्रीका को नवी मुंबई में हराया (नवंबर 2025); भारत ने बुडापेस्ट शतरंज ओलंपियाड (सितंबर 2024) में दोनों स्वर्ण जीते।",
+   "optionNotes": [
+    "T20 विश्व कप और चैंपियंस ट्रॉफी के स्थलों को आपस में बदल देता है।",
+    "नवी मुंबई और बुडापेस्ट को आपस में बदल देता है।",
+    "सही: A-3, B-4, C-2, D-1।",
+    "चैंपियंस ट्रॉफी और महिला विश्व कप के स्थलों को आपस में बदल देता है; भारत ने चैंपियंस ट्रॉफी दुबई में खेली।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0085",
+  "subtopic": "current-affairs",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following was NOT among the five persons whose award of the Bharat Ratna was announced in 2024?",
+  "options": [
+   "Karpoori Thakur",
+   "P. V. Narasimha Rao",
+   "M. S. Swaminathan",
+   "Pranab Mukherjee"
+  ],
+  "answer": 3,
+  "asOf": "2024-03",
+  "source": "Ministry of Home Affairs / PIB: Bharat Ratna announcements (January–February 2024) and investiture (30–31 March 2024)",
+  "solution": {
+   "concept": "In 2024 the Bharat Ratna was announced for Karpoori Thakur (posthumous), L. K. Advani, P. V. Narasimha Rao (posthumous), Chaudhary Charan Singh (posthumous) and M. S. Swaminathan (posthumous).",
+   "optionNotes": [
+    "Karpoori Thakur, former Bihar Chief Minister, was the first of the 2024 names announced.",
+    "P. V. Narasimha Rao, former Prime Minister, was among the 2024 awardees.",
+    "M. S. Swaminathan, the agricultural scientist, was among the 2024 awardees.",
+    "Correct: Pranab Mukherjee received the Bharat Ratna in 2019, not 2024."
+   ]
+  },
+  "hi": {
+   "question": "2024 में जिन पाँच व्यक्तियों को भारत रत्न देने की घोषणा हुई, उनमें निम्नलिखित में से कौन शामिल नहीं था?",
+   "options": [
+    "कर्पूरी ठाकुर",
+    "पी. वी. नरसिम्हा राव",
+    "एम. एस. स्वामीनाथन",
+    "प्रणब मुखर्जी"
+   ],
+   "concept": "2024 में भारत रत्न की घोषणा कर्पूरी ठाकुर (मरणोपरांत), एल. के. आडवाणी, पी. वी. नरसिम्हा राव (मरणोपरांत), चौधरी चरण सिंह (मरणोपरांत) और एम. एस. स्वामीनाथन (मरणोपरांत) के लिए हुई।",
+   "optionNotes": [
+    "बिहार के पूर्व मुख्यमंत्री कर्पूरी ठाकुर 2024 में घोषित पहला नाम थे।",
+    "पूर्व प्रधानमंत्री पी. वी. नरसिम्हा राव 2024 के सम्मानितों में थे।",
+    "कृषि वैज्ञानिक एम. एस. स्वामीनाथन 2024 के सम्मानितों में थे।",
+    "सही: प्रणब मुखर्जी को भारत रत्न 2019 में मिला था, 2024 में नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0086",
+  "subtopic": "current-affairs",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Nobel Prize 2024) with List-II (what it was awarded for / to):\nList-I\nA. Physics\nB. Chemistry\nC. Physiology or Medicine\nD. Literature\nList-II\n1. Discovery of microRNA and its role in gene regulation\n2. Foundational discoveries enabling machine learning with artificial neural networks\n3. Han Kang, South Korean writer\n4. Computational protein design and protein structure prediction",
+  "options": [
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-4, C-1, D-3"
+  ],
+  "answer": 3,
+  "asOf": "2024-10",
+  "source": "nobelprize.org: Nobel Prizes 2024",
+  "solution": {
+   "concept": "2024: Physics — John Hopfield and Geoffrey Hinton (artificial neural networks). Chemistry — David Baker (protein design), Demis Hassabis and John Jumper (AlphaFold structure prediction). Medicine — Victor Ambros and Gary Ruvkun (microRNA). Literature — Han Kang.",
+   "optionNotes": [
+    "Swaps Physics and Chemistry: protein work won Chemistry, neural networks won Physics.",
+    "Swaps Medicine and Literature.",
+    "Swaps Chemistry and Medicine: microRNA won the Medicine prize.",
+    "Correct: A-2, B-4, C-1, D-3."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (नोबेल पुरस्कार 2024) का सूची-II (किसके लिए / किसे दिया गया) से मिलान कीजिए:\nसूची-I\nA. भौतिकी\nB. रसायन विज्ञान\nC. शरीर क्रिया विज्ञान या चिकित्सा\nD. साहित्य\nसूची-II\n1. माइक्रोRNA की खोज और जीन नियमन में उसकी भूमिका\n2. कृत्रिम तंत्रिका जालों द्वारा मशीन लर्निंग को संभव बनाने वाली आधारभूत खोजें\n3. हान कांग, दक्षिण कोरियाई लेखिका\n4. कम्प्यूटेशनल प्रोटीन डिज़ाइन और प्रोटीन संरचना पूर्वानुमान",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "concept": "2024: भौतिकी — जॉन हॉपफ़ील्ड और जेफ़्री हिंटन (कृत्रिम तंत्रिका जाल)। रसायन विज्ञान — डेविड बेकर (प्रोटीन डिज़ाइन), डेमिस हसाबिस और जॉन जम्पर (अल्फ़ाफ़ोल्ड संरचना पूर्वानुमान)। चिकित्सा — विक्टर एम्ब्रोस और गैरी रुवकुन (माइक्रोRNA)। साहित्य — हान कांग।",
+   "optionNotes": [
+    "भौतिकी और रसायन विज्ञान को आपस में बदल देता है: प्रोटीन कार्य को रसायन का और तंत्रिका जालों को भौतिकी का पुरस्कार मिला।",
+    "चिकित्सा और साहित्य को आपस में बदल देता है।",
+    "रसायन विज्ञान और चिकित्सा को आपस में बदल देता है: माइक्रोRNA को चिकित्सा का पुरस्कार मिला।",
+    "सही: A-2, B-4, C-1, D-3।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0087",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The 2025 Nobel Prize in Chemistry, awarded to Susumu Kitagawa, Richard Robson and Omar M. Yaghi, was for the development of:",
+  "options": [
+   "lithium-ion batteries",
+   "click chemistry",
+   "metal–organic frameworks (MOFs)",
+   "quantum dots"
+  ],
+  "answer": 2,
+  "asOf": "2025-10",
+  "source": "nobelprize.org: Nobel Prize in Chemistry 2025",
+  "solution": {
+   "concept": "Metal–organic frameworks are porous crystals of metal ions linked by organic molecules. Their huge internal surface can trap gases, for example capturing CO₂ or harvesting water from desert air.",
+   "optionNotes": [
+    "Lithium-ion batteries won the 2019 Chemistry prize (Goodenough, Whittingham, Yoshino).",
+    "Click chemistry won in 2022 (Bertozzi, Meldal, Sharpless).",
+    "Correct: metal–organic frameworks.",
+    "Quantum dots won in 2023 (Bawendi, Brus, Ekimov)."
+   ]
+  },
+  "hi": {
+   "question": "सुसुमु कितागावा, रिचर्ड रॉबसन और उमर एम. याघी को दिया गया 2025 का रसायन विज्ञान का नोबेल पुरस्कार किसके विकास के लिए था?",
+   "options": [
+    "लिथियम-आयन बैटरियाँ",
+    "क्लिक रसायन",
+    "धातु–कार्बनिक ढाँचे (MOF)",
+    "क्वांटम बिंदु"
+   ],
+   "concept": "धातु–कार्बनिक ढाँचे कार्बनिक अणुओं से जुड़े धातु आयनों के सरंध्र क्रिस्टल हैं। इनकी विशाल आंतरिक सतह गैसों को फँसा सकती है, जैसे CO₂ को पकड़ना या मरुस्थल की वायु से जल एकत्र करना।",
+   "optionNotes": [
+    "लिथियम-आयन बैटरियों को 2019 का रसायन पुरस्कार मिला (गुडइनफ़, व्हिटिंघम, योशिनो)।",
+    "क्लिक रसायन को 2022 में मिला (बर्टोज़ी, मेल्डल, शार्पलेस)।",
+    "सही: धातु–कार्बनिक ढाँचे।",
+    "क्वांटम बिंदुओं को 2023 में मिला (बावेंडी, ब्रूस, एकिमोव)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0088",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In June–July 2025, Group Captain Shubhanshu Shukla became the first Indian to visit the International Space Station. He flew as pilot on:",
+  "options": [
+   "Axiom Mission 4 (Ax-4)",
+   "Gaganyaan-1",
+   "Soyuz MS-27",
+   "Artemis II"
+  ],
+  "answer": 0,
+  "asOf": "2025-07",
+  "source": "ISRO and PIB releases on Axiom-4 (launch 25 June 2025, splashdown 15 July 2025)",
+  "solution": {
+   "concept": "Ax-4, a commercial mission by Axiom Space on a SpaceX Crew Dragon, launched on 25 June 2025. Shukla, a Gaganyaan astronaut-designate, became the second Indian in space after Rakesh Sharma (1984) and the first on the ISS.",
+   "optionNotes": [
+    "Correct: Axiom Mission 4.",
+    "Gaganyaan is India's own crewed programme; it had not flown a crew at that time.",
+    "Soyuz MS-27 was a Russian crew flight with no Indian astronaut.",
+    "Artemis II is a NASA crewed lunar flyby mission, not an ISS visit."
+   ],
+   "trap": "Rakesh Sharma (1984) flew to the Salyut-7 station; Shukla is the first Indian on the ISS."
+  },
+  "hi": {
+   "question": "जून–जुलाई 2025 में ग्रुप कैप्टन शुभांशु शुक्ला अंतर्राष्ट्रीय अंतरिक्ष स्टेशन जाने वाले पहले भारतीय बने। वे किस पर पायलट के रूप में गए?",
+   "options": [
+    "एक्सिओम मिशन 4 (Ax-4)",
+    "गगनयान-1",
+    "सोयूज़ MS-27",
+    "आर्टेमिस II"
+   ],
+   "concept": "Ax-4, एक्सिओम स्पेस का SpaceX क्रू ड्रैगन पर एक व्यावसायिक मिशन था, जो 25 जून 2025 को प्रक्षेपित हुआ। शुक्ला, गगनयान के नामित अंतरिक्ष यात्री, राकेश शर्मा (1984) के बाद अंतरिक्ष में जाने वाले दूसरे भारतीय और ISS पर जाने वाले पहले भारतीय बने।",
+   "optionNotes": [
+    "सही: एक्सिओम मिशन 4।",
+    "गगनयान भारत का अपना मानव कार्यक्रम है; उस समय तक उसने कोई चालक दल नहीं भेजा था।",
+    "सोयूज़ MS-27 एक रूसी चालक दल उड़ान थी जिसमें कोई भारतीय अंतरिक्ष यात्री नहीं था।",
+    "आर्टेमिस II NASA का चंद्रमा के पास से गुज़रने वाला मानव मिशन है, ISS यात्रा नहीं।"
+   ],
+   "trap": "राकेश शर्मा (1984) सैल्यूट-7 स्टेशन गए थे; शुक्ला ISS पर जाने वाले पहले भारतीय हैं।"
+  }
+ },
+ {
+  "id": "GS-SC-0089",
+  "subtopic": "current-affairs",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "In January 2025 the two satellites of ISRO's SpaDeX mission docked in orbit. With this, India became the ___ country to achieve space docking.",
+  "options": [
+   "fourth",
+   "third",
+   "fifth",
+   "sixth"
+  ],
+  "answer": 0,
+  "asOf": "2025-01",
+  "source": "ISRO: SpaDeX mission updates (launch on PSLV-C60, 30 December 2024; docking 16 January 2025)",
+  "solution": {
+   "concept": "SpaDeX (Space Docking Experiment) used two small satellites, SDX01 (Chaser) and SDX02 (Target). Their docking on 16 January 2025 made India the fourth country to dock in space, after the USA, Russia and China. Docking is needed for future missions such as the Bharatiya Antariksh Station.",
+   "optionNotes": [
+    "Correct: fourth, after the USA, Russia and China.",
+    "Third would leave out China, which had docked earlier.",
+    "Fifth overcounts; only three countries had docked before India.",
+    "Sixth overcounts."
+   ]
+  },
+  "hi": {
+   "question": "जनवरी 2025 में ISRO के SpaDeX मिशन के दो उपग्रह कक्षा में जुड़ (डॉक हो) गए। इससे भारत अंतरिक्ष में डॉकिंग हासिल करने वाला ___ देश बना।",
+   "options": [
+    "चौथा",
+    "तीसरा",
+    "पाँचवाँ",
+    "छठा"
+   ],
+   "concept": "SpaDeX (स्पेस डॉकिंग एक्सपेरिमेंट) में दो छोटे उपग्रह, SDX01 (चेज़र) और SDX02 (टारगेट), प्रयुक्त हुए। 16 जनवरी 2025 को उनकी डॉकिंग से भारत अमेरिका, रूस और चीन के बाद अंतरिक्ष में डॉक करने वाला चौथा देश बना। भारतीय अंतरिक्ष स्टेशन जैसे भावी मिशनों के लिए डॉकिंग आवश्यक है।",
+   "optionNotes": [
+    "सही: चौथा, अमेरिका, रूस और चीन के बाद।",
+    "तीसरा कहने से चीन छूट जाता है, जो पहले डॉक कर चुका था।",
+    "पाँचवाँ अधिक गिनती है; भारत से पहले केवल तीन देश डॉक कर चुके थे।",
+    "छठा अधिक गिनती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0090",
+  "subtopic": "current-affairs",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about India's new criminal laws:\nI. They came into force on 1 July 2024.\nII. The Bharatiya Nyaya Sanhita (BNS) replaced the Indian Penal Code.\nIII. The Bharatiya Sakshya Adhiniyam replaced the Code of Criminal Procedure.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answer": 0,
+  "asOf": "2024-07",
+  "source": "Ministry of Home Affairs / Gazette of India: commencement of BNS, BNSS and BSA, 2023 (from 1 July 2024)",
+  "solution": {
+   "concept": "From 1 July 2024: Bharatiya Nyaya Sanhita replaced the IPC (1860); Bharatiya Nagarik Suraksha Sanhita replaced the CrPC (1973); Bharatiya Sakshya Adhiniyam replaced the Indian Evidence Act (1872).",
+   "optionNotes": [
+    "Correct: I and II are true; III is false.",
+    "III is false, and I (true) is left out.",
+    "III is false, and II (true) is left out.",
+    "III is false: the BSA replaced the Indian Evidence Act; the BNSS replaced the CrPC."
+   ],
+   "trap": "Sanhita (code) → IPC and CrPC; Sakshya (evidence) → Evidence Act."
+  },
+  "hi": {
+   "question": "भारत के नए आपराधिक कानूनों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. वे 1 जुलाई 2024 को लागू हुए।\nII. भारतीय न्याय संहिता (BNS) ने भारतीय दंड संहिता का स्थान लिया।\nIII. भारतीय साक्ष्य अधिनियम ने दंड प्रक्रिया संहिता का स्थान लिया।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III"
+   ],
+   "concept": "1 जुलाई 2024 से: भारतीय न्याय संहिता ने IPC (1860) का स्थान लिया; भारतीय नागरिक सुरक्षा संहिता ने CrPC (1973) का स्थान लिया; भारतीय साक्ष्य अधिनियम ने भारतीय साक्ष्य अधिनियम (1872) का स्थान लिया।",
+   "optionNotes": [
+    "सही: I और II सत्य हैं; III असत्य है।",
+    "III असत्य है, और I (सत्य) छूट गया है।",
+    "III असत्य है, और II (सत्य) छूट गया है।",
+    "III असत्य है: BSA ने भारतीय साक्ष्य अधिनियम का स्थान लिया; BNSS ने CrPC का।"
+   ],
+   "trap": "संहिता → IPC और CrPC; साक्ष्य (सक्ष्य) → साक्ष्य अधिनियम।"
+  }
+ },
+ {
+  "id": "GS-SC-0091",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Cardinal Robert Francis Prevost, elected Pope in May 2025 after the death of Pope Francis, took the name Leo XIV. He is the first pope from:",
+  "options": [
+   "Latin America",
+   "Africa",
+   "Asia",
+   "the United States"
+  ],
+  "answer": 3,
+  "asOf": "2025-05",
+  "source": "Vatican News / Holy See Press Office: election of Pope Leo XIV (8 May 2025)",
+  "solution": {
+   "concept": "Pope Francis died on 21 April 2025. The conclave elected Cardinal Robert Francis Prevost, born in Chicago, on 8 May 2025. He took the name Leo XIV and is the first pope from the United States.",
+   "optionNotes": [
+    "The first pope from Latin America was Pope Francis (Argentina, 2013).",
+    "Pope Leo XIV is not from Africa.",
+    "Pope Leo XIV is not from Asia.",
+    "Correct: he was born in Chicago, USA."
+   ],
+   "trap": "Leo XIV worked for many years in Peru, but he is the first US-born pope; Francis was the first from Latin America."
+  },
+  "hi": {
+   "question": "पोप फ्रांसिस की मृत्यु के बाद मई 2025 में पोप चुने गए कार्डिनल रॉबर्ट फ्रांसिस प्रीवोस्ट ने लियो XIV नाम धारण किया। वे किस क्षेत्र से पहले पोप हैं?",
+   "options": [
+    "लैटिन अमेरिका",
+    "अफ्रीका",
+    "एशिया",
+    "संयुक्त राज्य अमेरिका"
+   ],
+   "concept": "पोप फ्रांसिस का निधन 21 अप्रैल 2025 को हुआ। कॉन्क्लेव ने 8 मई 2025 को शिकागो में जन्मे कार्डिनल रॉबर्ट फ्रांसिस प्रीवोस्ट को चुना। उन्होंने लियो XIV नाम लिया और वे संयुक्त राज्य अमेरिका से पहले पोप हैं।",
+   "optionNotes": [
+    "लैटिन अमेरिका से पहले पोप फ्रांसिस थे (अर्जेंटीना, 2013)।",
+    "पोप लियो XIV अफ्रीका से नहीं हैं।",
+    "पोप लियो XIV एशिया से नहीं हैं।",
+    "सही: उनका जन्म शिकागो, अमेरिका में हुआ था।"
+   ],
+   "trap": "लियो XIV ने कई वर्ष पेरू में कार्य किया, पर वे अमेरिका में जन्मे पहले पोप हैं; फ्रांसिस लैटिन अमेरिका से पहले थे।"
+  }
+ },
+ {
+  "id": "GS-SC-0092",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "In July 2024, the 'Moidams', the mound-burial system of the Ahom dynasty, became India's 43rd UNESCO World Heritage Site. They are located in:",
+  "options": [
+   "Manipur",
+   "Arunachal Pradesh",
+   "Assam",
+   "Meghalaya"
+  ],
+  "answer": 2,
+  "asOf": "2024-07",
+  "source": "UNESCO World Heritage Committee, 46th session (New Delhi, July 2024): 'Moidams – the Mound-Burial System of the Ahom Dynasty'",
+  "solution": {
+   "concept": "The Moidams of Charaideo, Assam, are burial mounds of Ahom kings and nobles. They were inscribed at the 46th World Heritage Committee session, which India hosted in New Delhi in July 2024.",
+   "optionNotes": [
+    "The Ahom kingdom and its capital Charaideo were not in Manipur.",
+    "Arunachal Pradesh is not where the Ahom capital Charaideo was.",
+    "Correct: Charaideo district, Assam.",
+    "The Moidams are not in Meghalaya; Charaideo lies in eastern Assam."
+   ]
+  },
+  "hi": {
+   "question": "जुलाई 2024 में अहोम राजवंश की टीला-दफ़न प्रणाली ‘मोइदाम’ भारत का 43वाँ यूनेस्को विश्व धरोहर स्थल बनी। ये कहाँ स्थित हैं?",
+   "options": [
+    "मणिपुर",
+    "अरुणाचल प्रदेश",
+    "असम",
+    "मेघालय"
+   ],
+   "concept": "असम के चराईदेव के मोइदाम अहोम राजाओं और कुलीनों के दफ़न टीले हैं। इन्हें 46वें विश्व धरोहर समिति सत्र में अंकित किया गया, जिसकी मेज़बानी भारत ने जुलाई 2024 में नई दिल्ली में की।",
+   "optionNotes": [
+    "अहोम साम्राज्य और उसकी राजधानी चराईदेव मणिपुर में नहीं थे।",
+    "अहोम राजधानी चराईदेव अरुणाचल प्रदेश में नहीं थी।",
+    "सही: चराईदेव जिला, असम।",
+    "मोइदाम मेघालय में नहीं हैं; चराईदेव पूर्वी असम में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0093",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "At COP29 in Baku, Azerbaijan (November 2024), countries agreed a New Collective Quantified Goal (NCQG) on climate finance. Under it, developed countries are to take the lead in mobilising for developing countries at least how much per year by 2035?",
+  "options": [
+   "100 billion US dollars",
+   "300 billion US dollars",
+   "1.3 trillion US dollars",
+   "500 billion US dollars"
+  ],
+  "answer": 1,
+  "calc": "300",
+  "asOf": "2024-11",
+  "source": "UNFCCC: COP29 decision on the New Collective Quantified Goal on Climate Finance (Baku, November 2024)",
+  "solution": {
+   "concept": "The NCQG sets a goal of at least USD 300 billion a year by 2035, with developed countries taking the lead. It also calls on all actors to scale up total finance from all public and private sources to at least USD 1.3 trillion a year by 2035.",
+   "optionNotes": [
+    "USD 100 billion a year was the OLD goal set at Copenhagen (2009) for 2020.",
+    "Correct: at least USD 300 billion a year by 2035.",
+    "USD 1.3 trillion is the wider call on all public and private sources, not the developed-country goal.",
+    "USD 500 billion is not a figure in the decision."
+   ],
+   "trap": "300 billion (developed countries lead) versus 1.3 trillion (all sources): two figures in the same decision."
+  },
+  "hi": {
+   "question": "अज़रबैजान के बाकू में COP29 (नवंबर 2024) में देशों ने जलवायु वित्त पर नए सामूहिक परिमाणित लक्ष्य (NCQG) पर सहमति जताई। इसके अंतर्गत विकसित देशों को विकासशील देशों के लिए 2035 तक प्रति वर्ष कम से कम कितनी राशि जुटाने में नेतृत्व करना है?",
+   "options": [
+    "100 अरब अमेरिकी डॉलर",
+    "300 अरब अमेरिकी डॉलर",
+    "1.3 ट्रिलियन अमेरिकी डॉलर",
+    "500 अरब अमेरिकी डॉलर"
+   ],
+   "concept": "NCQG 2035 तक प्रति वर्ष कम से कम 300 अरब अमेरिकी डॉलर का लक्ष्य निर्धारित करता है, जिसमें विकसित देश नेतृत्व करेंगे। यह सभी पक्षों से सार्वजनिक और निजी सभी स्रोतों से कुल वित्त को 2035 तक प्रति वर्ष कम से कम 1.3 ट्रिलियन अमेरिकी डॉलर तक बढ़ाने का भी आह्वान करता है।",
+   "optionNotes": [
+    "प्रति वर्ष 100 अरब अमेरिकी डॉलर पुराना लक्ष्य था जो कोपेनहेगन (2009) में 2020 के लिए तय हुआ था।",
+    "सही: 2035 तक प्रति वर्ष कम से कम 300 अरब अमेरिकी डॉलर।",
+    "1.3 ट्रिलियन अमेरिकी डॉलर सभी सार्वजनिक और निजी स्रोतों से व्यापक आह्वान है, विकसित देशों का लक्ष्य नहीं।",
+    "500 अरब अमेरिकी डॉलर निर्णय में कोई आँकड़ा नहीं है।"
+   ],
+   "trap": "300 अरब (विकसित देश नेतृत्व करें) बनाम 1.3 ट्रिलियन (सभी स्रोत): एक ही निर्णय में दो आँकड़े।"
+  }
+ },
+ {
+  "id": "GS-SC-0094",
+  "subtopic": "current-affairs",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following events in chronological order:\n1. Donald Trump sworn in for his second term as President of the United States\n2. Inauguration of the Chenab rail bridge in Jammu and Kashmir\n3. Sheikh Hasina's resignation as Prime Minister of Bangladesh\n4. G20 Leaders' Summit in Johannesburg, the first held in Africa",
+  "options": [
+   "1, 3, 2, 4",
+   "3, 1, 2, 4",
+   "3, 2, 1, 4",
+   "3, 1, 4, 2"
+  ],
+  "answer": 1,
+  "asOf": "2025-11",
+  "source": "Sheikh Hasina resigned 5 August 2024; US presidential inauguration 20 January 2025; PIB: Chenab bridge inaugurated 6 June 2025; G20 Johannesburg Summit 22–23 November 2025",
+  "solution": {
+   "concept": "August 2024 (Hasina resigns) → January 2025 (Trump inauguration) → June 2025 (Chenab bridge, world's highest railway arch bridge) → November 2025 (G20 Johannesburg).",
+   "steps": [
+    "3: 5 August 2024",
+    "1: 20 January 2025",
+    "2: 6 June 2025",
+    "4: 22–23 November 2025"
+   ],
+   "optionNotes": [
+    "The US inauguration (Jan 2025) came after Hasina's resignation (Aug 2024).",
+    "Correct: 3, 1, 2, 4.",
+    "The Chenab bridge (June 2025) came after the US inauguration (January 2025).",
+    "The G20 summit (November 2025) was the last of the four."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:\n1. डोनाल्ड ट्रंप का संयुक्त राज्य अमेरिका के राष्ट्रपति के रूप में दूसरे कार्यकाल के लिए शपथ ग्रहण\n2. जम्मू और कश्मीर में चिनाब रेल पुल का उद्घाटन\n3. शेख हसीना का बांग्लादेश की प्रधानमंत्री पद से त्यागपत्र\n4. जोहान्सबर्ग में G20 नेताओं का शिखर सम्मेलन, जो अफ्रीका में पहली बार हुआ",
+   "options": [
+    "1, 3, 2, 4",
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "concept": "अगस्त 2024 (हसीना का त्यागपत्र) → जनवरी 2025 (ट्रंप का शपथ ग्रहण) → जून 2025 (चिनाब पुल, विश्व का सबसे ऊँचा रेलवे आर्क पुल) → नवंबर 2025 (G20 जोहान्सबर्ग)।",
+   "optionNotes": [
+    "अमेरिकी शपथ ग्रहण (जनवरी 2025) हसीना के त्यागपत्र (अगस्त 2024) के बाद हुआ।",
+    "सही: 3, 1, 2, 4।",
+    "चिनाब पुल (जून 2025) अमेरिकी शपथ ग्रहण (जनवरी 2025) के बाद आया।",
+    "G20 शिखर सम्मेलन (नवंबर 2025) चारों में अंतिम था।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0095",
+  "subtopic": "current-affairs",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the GST rate rationalisation of September 2025:\nI. The new rates took effect from 22 September 2025.\nII. Most goods and services now fall into two main slabs, 5% and 18%.\nIII. The 12% and 28% slabs were kept as the main slabs.\nWhich of the statements given above are correct?",
+  "options": [
+   "I only",
+   "II and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answer": 2,
+  "asOf": "2025-09",
+  "source": "PIB: recommendations of the 56th GST Council meeting (3 September 2025), effective 22 September 2025",
+  "solution": {
+   "concept": "The GST Council moved to two main slabs, 5% (merit rate) and 18% (standard rate), with a special 40% rate for a few luxury and sin goods. Most items earlier at 12% and 28% were moved into the 5% and 18% slabs.",
+   "optionNotes": [
+    "Leaves out statement II, which is also true.",
+    "III is false, and I (true) is left out.",
+    "Correct: I and II are true; III is false.",
+    "III is false: the 12% and 28% slabs were folded into 5% and 18%."
+   ]
+  },
+  "hi": {
+   "question": "सितंबर 2025 के GST दर युक्तिकरण के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. नई दरें 22 सितंबर 2025 से प्रभावी हुईं।\nII. अधिकांश वस्तुएँ और सेवाएँ अब दो मुख्य स्लैबों, 5% और 18%, में आती हैं।\nIII. 12% और 28% के स्लैब मुख्य स्लैब के रूप में बनाए रखे गए।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I",
+    "केवल II और III",
+    "केवल I और II",
+    "I, II और III"
+   ],
+   "concept": "GST परिषद दो मुख्य स्लैबों, 5% (गुणवत्ता दर) और 18% (मानक दर), की ओर बढ़ी, कुछ विलासिता और हानिकारक वस्तुओं के लिए विशेष 40% दर के साथ। पहले 12% और 28% पर रहीं अधिकांश वस्तुएँ 5% और 18% स्लैबों में ले जाई गईं।",
+   "optionNotes": [
+    "कथन II छोड़ देता है, जो भी सत्य है।",
+    "III असत्य है, और I (सत्य) छूट गया है।",
+    "सही: I और II सत्य हैं; III असत्य है।",
+    "III असत्य है: 12% और 28% के स्लैब 5% और 18% में मिला दिए गए।"
+   ]
+  }
+ }
+]

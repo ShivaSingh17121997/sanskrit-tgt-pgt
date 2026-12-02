@@ -1,0 +1,66 @@
+[
+  {
+    "id": "SKT-DA-0028",
+    "problem": "solution-error",
+    "severity": "low",
+    "detail": "optionNotes[0] says 'योगः कर्मसु कौशलम्' comes in the NEXT verse ('अगले बुद्धियुक्तो जहातीह श्लोक'). 'योगस्थः कुरु कर्माणि' is 2.48; the next verse 2.49 is 'दूरेण ह्यवरं कर्म बुद्धियोगाद्धनञ्जय'; 'बुद्धियुक्तो जहातीह … योगः कर्मसु कौशलम्' is 2.50. The key is correct.",
+    "fix": "Change optionNotes[0] to: \"'कर्मसु कौशलम्' भी गीता का योग-लक्षण है, पर वह आगे 2/50 'बुद्धियुक्तो जहातीह' श्लोक में है, इस (2/48) में नहीं।\"",
+    "source": "Bhagavad Gita 2.48-2.50 (standard text, e.g. sanskritdocuments.org bhagavadgita)"
+  },
+  {
+    "id": "SKT-DA-0031",
+    "problem": "solution-error",
+    "severity": "low",
+    "detail": "The key (त्रिष्टुप्) is correct, but concept and optionNotes[2] call 'न जायते म्रियते वा कदाचिन्' an इन्द्रवज्रा-उपेन्द्रवज्रा उपजाति. Scansion of pada 1: न जा य ते म्रि य ते वा क दा चिन् = L G L G L L G G L G G. Upendravajra is L G L G G L L G L G G. Pada 2 (ना यं भू त्वा भ वि ता वा न भू यः = G G G G L L G G L G G) is not Indravajra either. 2.20 is an irregular (ārṣa) triṣṭubh with 11 syllables per pada. 'वासांसि जीर्णानि' (2.22) does scan as Indravajra, so lumping the two together is the error.",
+    "fix": "Change optionNotes[2] to: \"सही: प्रत्येक पाद में 11 अक्षर हैं, अतः त्रिष्टुप् छन्द है (गुरु-लघु क्रम नियमित इन्द्रवज्रा/उपेन्द्रवज्रा का नहीं; यह आर्ष त्रिष्टुप् है)।\" In the concept, drop 'इन्द्रवज्रा-उपेन्द्रवज्रा उपजाति' for 2.20, or say 'कुछ उपजाति, कुछ अनियमित त्रिष्टुप्'.",
+    "source": "Own scansion of Gita 2.20 and 2.22 against the Indravajra/Upendravajra gaṇa patterns (त त ज ग ग / ज त ज ग ग)"
+  },
+  {
+    "id": "SKT-DA-0059",
+    "problem": "out-of-scope",
+    "severity": "low",
+    "detail": "Asks who wrote the commentary सांख्यतत्त्वकौमुदी. The official PGT syllabus lists सांख्यकारिका topics as सत्कार्यवाद, प्रमाण, त्रिगुण, पुरुष, सृष्टि, and the subtopic desc covers ईश्वरकृष्ण and doctrine only, not the commentaries. The fact itself (वाचस्पति मिश्र) is correct.",
+    "fix": "Either add 'प्रमुख टीकाएँ (सांख्यतत्त्वकौमुदी — वाचस्पति मिश्र)' to the sankhyakarika desc, or replace this question with one on a listed topic (e.g. 'त्रैगुण्यविपर्ययात्' in the पुरुष-बहुत्व हेतु).",
+    "source": "docs/IMPLEMENTATION_PLAN.md §1.3 (PGT syllabus), data/syllabus/pgt.json sankhyakarika desc"
+  },
+  {
+    "id": "SKT-DA-0080",
+    "problem": "out-of-scope",
+    "severity": "low",
+    "detail": "Asks who wrote the commentary विद्वन्मनोरञ्जनी on वेदान्तसार. Neither the official list (अनुबन्ध-चतुष्टय, साधन-चतुष्टय, पञ्चीकरण, अज्ञान, शरीर, ब्रह्म) nor the subtopic desc covers commentaries. The answer (रामतीर्थ) is correct, but this is a very obscure fact even for PGT.",
+    "fix": "Replace with an in-scope question (e.g. the समष्टि-व्यष्टि अज्ञान names, or अपवाद defined as 'रज्जुविवर्तस्य सर्पस्य रज्जुमात्रत्ववत्'), or add commentaries to the desc.",
+    "source": "docs/IMPLEMENTATION_PLAN.md §1.3, data/syllabus/pgt.json vedantasara desc"
+  },
+  {
+    "id": "SKT-SB-0030",
+    "problem": "out-of-scope",
+    "severity": "low",
+    "detail": "Number of मुखसन्धि angas (12). The arthaprakriti-avastha-sandhi desc covers the five arthaprakṛtis, five avasthās, five sandhis and their order and pairing, not the sandhyaṅgas. The answer is correct: DR mukha has 12 angas, garbha 12 (DR omits प्रार्थना), and the total is 64.",
+    "fix": "Either widen the desc to 'सन्ध्यङ्ग-संख्या (64; मुख 12, प्रतिमुख 13, गर्भ 12, विमर्श 13, निर्वहण 14)', or drop SB-0030 and SB-0031 and keep only SB-0029 (total 64), which is a common exam fact.",
+    "source": "Sahrdayaloka Pt 3 (jainqq.org/explore/006910/596): DR omits प्रार्थना, garbha 12 angas; DR 1 kārikās on sandhyaṅgas"
+  },
+  {
+    "id": "SKT-SB-0031",
+    "problem": "out-of-scope",
+    "severity": "low",
+    "detail": "Asks which sandhi उपक्षेप belongs to. Identifying individual sandhyaṅgas goes beyond the subtopic desc (sandhis and their order/pairing only). The answer (मुखसन्धि) is correct.",
+    "fix": "Widen the desc to include the sandhyaṅgas, or replace with an in-scope sandhi/avasthā question.",
+    "source": "data/syllabus/pgt.json arthaprakriti-avastha-sandhi desc"
+  },
+  {
+    "id": "SKT-SB-0064",
+    "problem": "out-of-scope",
+    "severity": "low",
+    "detail": "Asks which निर्वहण-sandhi anga भरतवाक्य falls under (प्रशस्ति). The natya-paribhasha desc covers the definition and identification of भरतवाक्य, not the 14 nirvahana angas. Minor point: the stem says 'दशरूपकानुसारं', but distractor 'काव्यसंहार' is the NS/SD name; DR calls that anga 'उपसंहार'. The answer is correct ('प्रशस्तिः शुभशंसनम्').",
+    "fix": "Keep it only if the desc is widened to 'भरतवाक्य = निर्वहण का प्रशस्ति-अङ्ग'. If kept, rename option 0 to 'उपसंहारे' to match DR, or change the stem to 'नाट्यशास्त्रानुसारं'.",
+    "source": "DR 1 nirvahana-aṅga list: सन्धिर्विबोधो ग्रथनं निर्णयः परिभाषणम्। प्रसादानन्दसमयाः कृतिभाषोपगूहनाः। पूर्वभावोपसंहारौ प्रशस्तिरिति संहृतेः॥"
+  },
+  {
+    "id": "SKT-SB-0063",
+    "problem": "other",
+    "severity": "low",
+    "detail": "textRef is {abhijnanashakuntalam, part 7}, but the PGT syllabus prescribes शाकुन्तल अङ्क 1–4 only. The question is a legitimate natya-paribhasha item (identifying a भरतवाक्य), but the textRef could make the app tag or serve it as Shakuntalam content outside the prescribed acts. The key is correct: 7.35 'प्रवर्ततां प्रकृतिहिताय पार्थिवः', spoken by the राजा.",
+    "fix": "Remove the textRef or set it to a natya-paribhasha source (e.g. sahityadarpana part 6). Keep subtopic natya-paribhasha.",
+    "source": "docs/IMPLEMENTATION_PLAN.md §1.3 (शाकुन्तल अङ्क 1–4)"
+  }
+]

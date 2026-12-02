@@ -1,0 +1,752 @@
+[
+ {
+  "qno": 1,
+  "answer": "D",
+  "confidence": "high",
+  "why": "कविभ्यः चतुर्थी/पञ्चमी है"
+ },
+ {
+  "qno": 2,
+  "answer": "B",
+  "confidence": "high",
+  "why": "वाग्भूषण ही स्थायी"
+ },
+ {
+  "qno": 3,
+  "answer": "C",
+  "confidence": "high",
+  "why": "वीर रस प्रधान"
+ },
+ {
+  "qno": 4,
+  "answer": "A",
+  "confidence": "medium",
+  "why": "नीतिशतक: मौन अज्ञता का आवरण"
+ },
+ {
+  "qno": 5,
+  "answer": "B",
+  "confidence": "low",
+  "why": "अविषय-उक्ति, वक्ता स्मरण अस्पष्ट"
+ },
+ {
+  "qno": 6,
+  "answer": "D",
+  "confidence": "medium",
+  "why": "चारचक्षुः राजा=युधिष्ठिर"
+ },
+ {
+  "qno": 7,
+  "answer": "D",
+  "confidence": "high",
+  "why": "पितॄणाम्"
+ },
+ {
+  "qno": 8,
+  "answer": "A",
+  "confidence": "high",
+  "why": "मेघदूत"
+ },
+ {
+  "qno": 9,
+  "answer": "B",
+  "confidence": "high",
+  "why": "नीतिशतक"
+ },
+ {
+  "qno": 10,
+  "answer": "A",
+  "confidence": "high",
+  "why": "संयति सप्तमी एकवचन"
+ },
+ {
+  "qno": 11,
+  "answer": "A",
+  "confidence": "high",
+  "why": "ददति"
+ },
+ {
+  "qno": 12,
+  "answer": "D",
+  "confidence": "low",
+  "why": "सर्ग-1 अन्तिम छन्द अनिश्चित"
+ },
+ {
+  "qno": 13,
+  "answer": "C",
+  "confidence": "medium",
+  "why": "अतिनिद्रम् असम्प्रति"
+ },
+ {
+  "qno": 14,
+  "answer": "D",
+  "confidence": "high",
+  "why": "मेघदूत"
+ },
+ {
+  "qno": 15,
+  "answer": "C",
+  "confidence": "high",
+  "why": "गच्छथः"
+ },
+ {
+  "qno": 16,
+  "answer": "A",
+  "confidence": "high",
+  "why": "एङः पदान्तादति"
+ },
+ {
+  "qno": 17,
+  "answer": "B",
+  "confidence": "medium",
+  "why": "तमसा"
+ },
+ {
+  "qno": 18,
+  "answer": "C",
+  "confidence": "high",
+  "why": "मया पात्रेण जलं पीयते"
+ },
+ {
+  "qno": 19,
+  "answer": "D",
+  "confidence": "high",
+  "why": "लक्ष्मी"
+ },
+ {
+  "qno": 20,
+  "answer": "A",
+  "confidence": "medium",
+  "why": "शिवराजविजय में पत्र"
+ },
+ {
+  "qno": 21,
+  "answer": "C",
+  "confidence": "high",
+  "why": "मेघ से यक्ष का कथन"
+ },
+ {
+  "qno": 22,
+  "answer": "B",
+  "confidence": "medium",
+  "why": "उपजाति"
+ },
+ {
+  "qno": 23,
+  "answer": "C",
+  "confidence": "medium",
+  "why": "हंससन्देश"
+ },
+ {
+  "qno": 24,
+  "answer": "B",
+  "confidence": "high",
+  "why": "कृष्णश्रितः"
+ },
+ {
+  "qno": 25,
+  "answer": "C",
+  "confidence": "high",
+  "why": "शुकनासोपदेश"
+ },
+ {
+  "qno": 26,
+  "answer": "C",
+  "confidence": "high",
+  "why": "प्रारब्ध कार्य न त्यागें"
+ },
+ {
+  "qno": 27,
+  "answer": "C",
+  "confidence": "high",
+  "why": "नौ द्वितीया-चतुर्थी-षष्ठी द्विवचन"
+ },
+ {
+  "qno": 28,
+  "answer": "B",
+  "confidence": "high",
+  "why": "पठतात् (पठतु विकल्प)"
+ },
+ {
+  "qno": 29,
+  "answer": "B",
+  "confidence": "low",
+  "why": "अलुक् समास; उपपद तत्पुरुष भी संभव"
+ },
+ {
+  "qno": 30,
+  "answer": "B",
+  "confidence": "medium",
+  "why": "धीरोदात्त (कुछ धीरललित)"
+ },
+ {
+  "qno": 31,
+  "answer": "B",
+  "confidence": "high",
+  "why": "नीतिशतक"
+ },
+ {
+  "qno": 32,
+  "answer": "B",
+  "confidence": "low",
+  "why": "वक्ता अनिश्चित"
+ },
+ {
+  "qno": 33,
+  "answer": "C",
+  "confidence": "medium",
+  "why": "कर्ता शुद्धा बुद्धिः"
+ },
+ {
+  "qno": 34,
+  "answer": "C",
+  "confidence": "medium",
+  "why": "नदीद्वय (तमसा-मुरला)"
+ },
+ {
+  "qno": 35,
+  "answer": "D",
+  "confidence": "high",
+  "why": "आत्थ मध्यम पुरुष"
+ },
+ {
+  "qno": 36,
+  "answer": "A",
+  "confidence": "high",
+  "why": "नवसप्तति=79"
+ },
+ {
+  "qno": 37,
+  "answer": "A",
+  "confidence": "low",
+  "why": "राजप्रकृति अनुमान"
+ },
+ {
+  "qno": 38,
+  "answer": "C",
+  "confidence": "high",
+  "why": "वसतिं चक्रे"
+ },
+ {
+  "qno": 39,
+  "answer": "A",
+  "confidence": "medium",
+  "why": "मध्यमपदलोपी"
+ },
+ {
+  "qno": 40,
+  "answer": "D",
+  "confidence": "high",
+  "why": "भवथः"
+ },
+ {
+  "qno": 41,
+  "answer": "D",
+  "confidence": "high",
+  "why": "शाकुन्तल 4."
+ },
+ {
+  "qno": 42,
+  "answer": "C",
+  "confidence": "high",
+  "why": "कैलास"
+ },
+ {
+  "qno": 43,
+  "answer": "A",
+  "confidence": "high",
+  "why": "द्वितीया बहुवचन"
+ },
+ {
+  "qno": 44,
+  "answer": "A",
+  "confidence": "high",
+  "why": "सप्तमी तत्पुरुष"
+ },
+ {
+  "qno": 45,
+  "answer": "D",
+  "confidence": "high",
+  "why": "वः=युष्माकम् षष्ठी"
+ },
+ {
+  "qno": 46,
+  "answer": "D",
+  "confidence": "low",
+  "why": "निर्गतोऽत्ययो यस्मात् बहुव्रीहि/अव्ययीभाव संशय"
+ },
+ {
+  "qno": 47,
+  "answer": "A",
+  "confidence": "high",
+  "why": "बहुव्रीहि"
+ },
+ {
+  "qno": 48,
+  "answer": "C",
+  "confidence": "high",
+  "why": "18 सर्ग"
+ },
+ {
+  "qno": 49,
+  "answer": "A",
+  "confidence": "high",
+  "why": "घन इव श्यामः"
+ },
+ {
+  "qno": 50,
+  "answer": "B",
+  "confidence": "high",
+  "why": "छायाङ्क"
+ },
+ {
+  "qno": 51,
+  "answer": "D",
+  "confidence": "medium",
+  "why": "दुरोदर=द्यूत"
+ },
+ {
+  "qno": 52,
+  "answer": "B",
+  "confidence": "medium",
+  "why": "4/18"
+ },
+ {
+  "qno": 53,
+  "answer": "B",
+  "confidence": "high",
+  "why": "कुबेर"
+ },
+ {
+  "qno": 54,
+  "answer": "A",
+  "confidence": "low",
+  "why": "लक्ष्मी अनुमान"
+ },
+ {
+  "qno": 55,
+  "answer": "B",
+  "confidence": "high",
+  "why": "आलस्य"
+ },
+ {
+  "qno": 56,
+  "answer": "B",
+  "confidence": "high",
+  "why": "अभवत"
+ },
+ {
+  "qno": 57,
+  "answer": "A",
+  "confidence": "low",
+  "why": "त्रिवर्ग-गण अनुमान"
+ },
+ {
+  "qno": 58,
+  "answer": "A",
+  "confidence": "high",
+  "why": "अम्बिकादत्त व्यास"
+ },
+ {
+  "qno": 59,
+  "answer": "A",
+  "confidence": "high",
+  "why": "द्विगु"
+ },
+ {
+  "qno": 60,
+  "answer": "B",
+  "confidence": "low",
+  "why": "स्रोत अनिश्चित"
+ },
+ {
+  "qno": 61,
+  "answer": "B",
+  "confidence": "high",
+  "why": "शिवराजविजय"
+ },
+ {
+  "qno": 62,
+  "answer": "C",
+  "confidence": "low",
+  "why": "अनिश्चित"
+ },
+ {
+  "qno": 63,
+  "answer": "A",
+  "confidence": "high",
+  "why": "कान् पुल्लिंग है"
+ },
+ {
+  "qno": 64,
+  "answer": "D",
+  "confidence": "high",
+  "why": "पिबेः"
+ },
+ {
+  "qno": 65,
+  "answer": "B",
+  "confidence": "high",
+  "why": "भारवि किरात"
+ },
+ {
+  "qno": 66,
+  "answer": "D",
+  "confidence": "high",
+  "why": "पती"
+ },
+ {
+  "qno": 67,
+  "answer": "D",
+  "confidence": "high",
+  "why": "किरात 1.4"
+ },
+ {
+  "qno": 68,
+  "answer": "B",
+  "confidence": "high",
+  "why": "अपिबत्"
+ },
+ {
+  "qno": 69,
+  "answer": "C",
+  "confidence": "high",
+  "why": "नयेन"
+ },
+ {
+  "qno": 70,
+  "answer": "A",
+  "confidence": "high",
+  "why": "अव्ययीभाव"
+ },
+ {
+  "qno": 71,
+  "answer": "C",
+  "confidence": "high",
+  "why": "कस्मै"
+ },
+ {
+  "qno": 72,
+  "answer": "A",
+  "confidence": "high",
+  "why": "महाभारत"
+ },
+ {
+  "qno": 73,
+  "answer": "D",
+  "confidence": "high",
+  "why": "सहयुक्तेऽप्रधाने तृतीया-विधायक"
+ },
+ {
+  "qno": 74,
+  "answer": "A",
+  "confidence": "high",
+  "why": "मन्दाक्रान्ता"
+ },
+ {
+  "qno": 75,
+  "answer": "B",
+  "confidence": "high",
+  "why": "स्वैरिणी"
+ },
+ {
+  "qno": 76,
+  "answer": "B",
+  "confidence": "medium",
+  "why": "लक्ष्मी"
+ },
+ {
+  "qno": 77,
+  "answer": "C",
+  "confidence": "high",
+  "why": "सर्वस्यै"
+ },
+ {
+  "qno": 78,
+  "answer": "A",
+  "confidence": "high",
+  "why": "सर्वे गुणाः काञ्चनमाश्रयन्ति"
+ },
+ {
+  "qno": 79,
+  "answer": "B",
+  "confidence": "low",
+  "why": "वक्ता अनिश्चित"
+ },
+ {
+  "qno": 80,
+  "answer": "D",
+  "confidence": "high",
+  "why": "षष्ठी व्यधिकरण तत्पुरुष"
+ },
+ {
+  "qno": 81,
+  "answer": "C",
+  "confidence": "low",
+  "why": "अनसूया/प्रियंवदा संशय"
+ },
+ {
+  "qno": 82,
+  "answer": "A",
+  "confidence": "low",
+  "why": "प्रश्न अस्पष्ट"
+ },
+ {
+  "qno": 83,
+  "answer": "B",
+  "confidence": "high",
+  "why": "235"
+ },
+ {
+  "qno": 84,
+  "answer": "B",
+  "confidence": "high",
+  "why": "एचोऽयवायावः"
+ },
+ {
+  "qno": 85,
+  "answer": "C",
+  "confidence": "high",
+  "why": "शकन्ध्वादि पररूप"
+ },
+ {
+  "qno": 86,
+  "answer": "B",
+  "confidence": "low",
+  "why": "बिभीयात् का छपा रूप; बिभेत् भी संभव"
+ },
+ {
+  "qno": 87,
+  "answer": "D",
+  "confidence": "high",
+  "why": "दुर्वासा"
+ },
+ {
+  "qno": 88,
+  "answer": "C",
+  "confidence": "low",
+  "why": "अनिश्चित"
+ },
+ {
+  "qno": 89,
+  "answer": "B",
+  "confidence": "low",
+  "why": "अनिश्चित"
+ },
+ {
+  "qno": 90,
+  "answer": "A",
+  "confidence": "high",
+  "why": "च् व्यंजन अच् में नहीं"
+ },
+ {
+  "qno": 91,
+  "answer": "C",
+  "confidence": "high",
+  "why": "मौन"
+ },
+ {
+  "qno": 92,
+  "answer": "B",
+  "confidence": "high",
+  "why": "वीर"
+ },
+ {
+  "qno": 93,
+  "answer": "B",
+  "confidence": "high",
+  "why": "मृग=पशु"
+ },
+ {
+  "qno": 94,
+  "answer": "C",
+  "confidence": "medium",
+  "why": "उत्प्रेक्षा"
+ },
+ {
+  "qno": 95,
+  "answer": "B",
+  "confidence": "low",
+  "why": "विकल्पों में महाभारत नहीं; प्रश्न दोषपूर्ण"
+ },
+ {
+  "qno": 96,
+  "answer": "B",
+  "confidence": "high",
+  "why": "पतिना"
+ },
+ {
+  "qno": 97,
+  "answer": "D",
+  "confidence": "high",
+  "why": "यक्षप्रिया"
+ },
+ {
+  "qno": 98,
+  "answer": "A",
+  "confidence": "high",
+  "why": "हेतौ तृतीया"
+ },
+ {
+  "qno": 99,
+  "answer": "B",
+  "confidence": "high",
+  "why": "यस्य च भावेन भावलक्षणम्"
+ },
+ {
+  "qno": 100,
+  "answer": "A",
+  "confidence": "high",
+  "why": "परस्मैपदम्"
+ },
+ {
+  "qno": 101,
+  "answer": "C",
+  "confidence": "high",
+  "why": "मेघदूत"
+ },
+ {
+  "qno": 102,
+  "answer": "A",
+  "confidence": "high",
+  "why": "सख्युः पञ्चमी/षष्ठी एक"
+ },
+ {
+  "qno": 103,
+  "answer": "B",
+  "confidence": "high",
+  "why": "अददुः"
+ },
+ {
+  "qno": 104,
+  "answer": "A",
+  "confidence": "high",
+  "why": "पितृणा अशुद्ध"
+ },
+ {
+  "qno": 105,
+  "answer": "B",
+  "confidence": "low",
+  "why": "अनिश्चित"
+ },
+ {
+  "qno": 106,
+  "answer": "A",
+  "confidence": "high",
+  "why": "प्रथमा बहुवचन"
+ },
+ {
+  "qno": 107,
+  "answer": "D",
+  "confidence": "high",
+  "why": "परभृत=कोकिल"
+ },
+ {
+  "qno": 108,
+  "answer": "D",
+  "confidence": "high",
+  "why": "भूतेभ्यो बलिः"
+ },
+ {
+  "qno": 109,
+  "answer": "D",
+  "confidence": "high",
+  "why": "वारिसु अशुद्ध"
+ },
+ {
+  "qno": 110,
+  "answer": "B",
+  "confidence": "medium",
+  "why": "अधिको गुणो यस्य"
+ },
+ {
+  "qno": 111,
+  "answer": "D",
+  "confidence": "low",
+  "why": "संख्या छपी नहीं; ऊननवति/नवाशीति दोनों 89"
+ },
+ {
+  "qno": 112,
+  "answer": "A",
+  "confidence": "medium",
+  "why": "किरात प्रथम श्लोक वस्तुनिर्देश"
+ },
+ {
+  "qno": 113,
+  "answer": "B",
+  "confidence": "high",
+  "why": "शुकनासोपदेश"
+ },
+ {
+  "qno": 114,
+  "answer": "C",
+  "confidence": "high",
+  "why": "बहुव्रीहि"
+ },
+ {
+  "qno": 115,
+  "answer": "D",
+  "confidence": "high",
+  "why": "उपेन्द्र"
+ },
+ {
+  "qno": 116,
+  "answer": "B",
+  "confidence": "high",
+  "why": "साधकतमं करणम्"
+ },
+ {
+  "qno": 117,
+  "answer": "B",
+  "confidence": "high",
+  "why": "लघुः"
+ },
+ {
+  "qno": 118,
+  "answer": "B",
+  "confidence": "high",
+  "why": "स्पृहेरीप्सितः सम्प्रदान"
+ },
+ {
+  "qno": 119,
+  "answer": "C",
+  "confidence": "high",
+  "why": "द्वौ+एव"
+ },
+ {
+  "qno": 120,
+  "answer": "B",
+  "confidence": "medium",
+  "why": "वरं विरोधोऽपि समं महात्मभिः"
+ },
+ {
+  "qno": 121,
+  "answer": "C",
+  "confidence": "low",
+  "why": "प्रत्याहार 42 आदि; विकल्पों में नहीं"
+ },
+ {
+  "qno": 122,
+  "answer": "B",
+  "confidence": "high",
+  "why": "बहुवचन"
+ },
+ {
+  "qno": 123,
+  "answer": "B",
+  "confidence": "high",
+  "why": "चन्द्रापीड"
+ },
+ {
+  "qno": 124,
+  "answer": "A",
+  "confidence": "medium",
+  "why": "शुकनासोपदेश"
+ },
+ {
+  "qno": 125,
+  "answer": "A",
+  "confidence": "high",
+  "why": "वाल्मीकि"
+ }
+]

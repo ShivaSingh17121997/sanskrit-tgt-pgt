@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "GS-UP-0081",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "With an area of about 2,40,928 km², Uttar Pradesh ranks which among the states of India by area?",
+  "options": [
+   "Second",
+   "Third",
+   "Fourth",
+   "Fifth"
+  ],
+  "answer": 2,
+  "source": "Census of India 2011, area of states; Government of Uttar Pradesh portal (up.gov.in)",
+  "solution": {
+   "concept": "The largest states by area are Rajasthan, Madhya Pradesh, Maharashtra and then Uttar Pradesh.",
+   "optionNotes": [
+    "Second is Madhya Pradesh.",
+    "Third is Maharashtra.",
+    "Correct: UP is fourth by area (but first by population).",
+    "Fifth is Gujarat, after UP."
+   ],
+   "trap": "UP is first by population but fourth by area."
+  },
+  "hi": {
+   "question": "लगभग 2,40,928 km² क्षेत्रफल के साथ उत्तर प्रदेश भारत के राज्यों में क्षेत्रफल की दृष्टि से किस स्थान पर है?",
+   "options": [
+    "दूसरे",
+    "तीसरे",
+    "चौथे",
+    "पाँचवें"
+   ],
+   "concept": "क्षेत्रफल में सबसे बड़े राज्य राजस्थान, मध्य प्रदेश, महाराष्ट्र और फिर उत्तर प्रदेश हैं।",
+   "optionNotes": [
+    "दूसरे स्थान पर मध्य प्रदेश है।",
+    "तीसरे स्थान पर महाराष्ट्र है।",
+    "सही: उत्तर प्रदेश क्षेत्रफल में चौथे स्थान पर है (पर जनसंख्या में प्रथम)।",
+    "पाँचवें स्थान पर गुजरात है, उत्तर प्रदेश के बाद।"
+   ],
+   "trap": "उत्तर प्रदेश जनसंख्या में प्रथम है पर क्षेत्रफल में चौथा।"
+  }
+ },
+ {
+  "id": "GS-UP-0082",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Uttar Pradesh shares its boundary with how many Indian states and Union Territories?",
+  "options": [
+   "9 states",
+   "8 states and 1 Union Territory",
+   "7 states and 1 Union Territory",
+   "8 states and 2 Union Territories"
+  ],
+  "answer": 1,
+  "source": "Survey of India political map; Government of Uttar Pradesh portal (up.gov.in), state profile",
+  "solution": {
+   "concept": "UP borders Uttarakhand, Himachal Pradesh, Haryana, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand and Bihar (8 states) and the NCT of Delhi (1 UT); internationally it borders Nepal.",
+   "optionNotes": [
+    "Counts Delhi as a state; Delhi is a Union Territory.",
+    "Correct: 8 states and 1 UT (Delhi).",
+    "Misses one state, usually Himachal Pradesh, which touches Saharanpur district.",
+    "Only one UT (Delhi) borders UP."
+   ],
+   "trap": "Himachal Pradesh touches UP at a short stretch near Saharanpur and is often forgotten."
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश की सीमा भारत के कितने राज्यों और केंद्र शासित प्रदेशों से लगती है?",
+   "options": [
+    "9 राज्य",
+    "8 राज्य और 1 केंद्र शासित प्रदेश",
+    "7 राज्य और 1 केंद्र शासित प्रदेश",
+    "8 राज्य और 2 केंद्र शासित प्रदेश"
+   ],
+   "concept": "उत्तर प्रदेश की सीमा उत्तराखण्ड, हिमाचल प्रदेश, हरियाणा, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखण्ड और बिहार (8 राज्य) तथा दिल्ली NCT (1 केंद्र शासित प्रदेश) से लगती है; अंतर्राष्ट्रीय रूप से नेपाल से लगती है।",
+   "optionNotes": [
+    "दिल्ली को राज्य गिन लेता है; दिल्ली केंद्र शासित प्रदेश है।",
+    "सही: 8 राज्य और 1 केंद्र शासित प्रदेश (दिल्ली)।",
+    "एक राज्य छोड़ देता है, प्रायः हिमाचल प्रदेश, जो सहारनपुर जनपद को छूता है।",
+    "उत्तर प्रदेश से केवल एक केंद्र शासित प्रदेश (दिल्ली) लगता है।"
+   ],
+   "trap": "हिमाचल प्रदेश सहारनपुर के निकट एक छोटी पट्टी पर उत्तर प्रदेश को छूता है और प्रायः भुला दिया जाता है।"
+  }
+ },
+ {
+  "id": "GS-UP-0083",
+  "subtopic": "up-geography",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following districts of Uttar Pradesh does NOT share a border with Nepal?",
+  "options": [
+   "Maharajganj",
+   "Shravasti",
+   "Pilibhit",
+   "Gorakhpur"
+  ],
+  "answer": 3,
+  "source": "Survey of India political map; Sashastra Seema Bal, Indo-Nepal border (UP sector districts)",
+  "solution": {
+   "concept": "Seven UP districts touch Nepal: Pilibhit, Lakhimpur Kheri, Bahraich, Shravasti, Balrampur, Siddharthnagar and Maharajganj. Gorakhpur lies south of Maharajganj.",
+   "optionNotes": [
+    "Maharajganj borders Nepal (Sonauli crossing).",
+    "Shravasti borders Nepal.",
+    "Pilibhit borders Nepal in the west of the belt.",
+    "Correct: Gorakhpur is separated from Nepal by Maharajganj."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश के निम्नलिखित जनपदों में से किसकी सीमा नेपाल से नहीं लगती?",
+   "options": [
+    "महराजगंज",
+    "श्रावस्ती",
+    "पीलीभीत",
+    "गोरखपुर"
+   ],
+   "concept": "उत्तर प्रदेश के सात जनपद नेपाल से लगते हैं: पीलीभीत, लखीमपुर खीरी, बहराइच, श्रावस्ती, बलरामपुर, सिद्धार्थनगर और महराजगंज। गोरखपुर महराजगंज के दक्षिण में है।",
+   "optionNotes": [
+    "महराजगंज की सीमा नेपाल से लगती है (सोनौली मार्ग)।",
+    "श्रावस्ती की सीमा नेपाल से लगती है।",
+    "पीलीभीत की सीमा इस पट्टी के पश्चिम में नेपाल से लगती है।",
+    "सही: गोरखपुर और नेपाल के बीच महराजगंज है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0084",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Gomti, on which Lucknow and Jaunpur stand, originates from Gomat Tal (Fulhar Jheel) in which district?",
+  "options": [
+   "Pilibhit",
+   "Shahjahanpur",
+   "Lakhimpur Kheri",
+   "Bahraich"
+  ],
+  "answer": 0,
+  "source": "Uttar Pradesh Irrigation and Water Resources Department, river profile of the Gomti; Pilibhit district website",
+  "solution": {
+   "concept": "The Gomti is a groundwater-fed plains river rising at Gomat Tal near Madho Tanda in Pilibhit district and joining the Ganga below Varanasi.",
+   "optionNotes": [
+    "Correct: the Gomti rises in Pilibhit district.",
+    "Shahjahanpur lies downstream along its course.",
+    "Lakhimpur Kheri lies along its course but is not its source.",
+    "Bahraich is on the Ghaghara side, not the Gomti source."
+   ]
+  },
+  "hi": {
+   "question": "गोमती, जिस पर लखनऊ और जौनपुर बसे हैं, गोमत ताल (फुलहर झील) से किस जनपद में निकलती है?",
+   "options": [
+    "पीलीभीत",
+    "शाहजहाँपुर",
+    "लखीमपुर खीरी",
+    "बहराइच"
+   ],
+   "concept": "गोमती भूजल से पोषित मैदानी नदी है जो पीलीभीत जनपद में माधो टांडा के निकट गोमत ताल से निकलती है और वाराणसी के नीचे गंगा में मिलती है।",
+   "optionNotes": [
+    "सही: गोमती पीलीभीत जनपद में निकलती है।",
+    "शाहजहाँपुर उसके प्रवाह-मार्ग में आगे (निचली ओर) है।",
+    "लखीमपुर खीरी उसके मार्ग में है, पर उद्गम नहीं।",
+    "बहराइच घाघरा की ओर है, गोमती के उद्गम की ओर नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0085",
+  "subtopic": "up-geography",
+  "type": "match",
+  "difficulty": 1,
+  "question": "Match List-I (city) with List-II (river on which it stands):\nList-I\nA. Gorakhpur\nB. Ayodhya\nC. Moradabad\nD. Jaunpur\nList-II\n1. Gomti\n2. Ramganga\n3. Rapti\n4. Sarayu (Ghaghara)",
+  "options": [
+   "A-3, B-4, C-1, D-2",
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-2, C-4, D-1",
+   "A-3, B-4, C-2, D-1"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 'India: Physical Environment', Ch 3 (Drainage System); UP district websites",
+  "solution": {
+   "concept": "Gorakhpur is on the Rapti, Ayodhya on the Sarayu (the Ghaghara's lower course), Moradabad on the Ramganga and Jaunpur on the Gomti.",
+   "optionNotes": [
+    "Swaps the Ramganga and Gomti cities.",
+    "Swaps Gorakhpur and Ayodhya.",
+    "Puts Ayodhya on the Ramganga and Moradabad on the Sarayu.",
+    "Correct: A-3, B-4, C-2, D-1."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "City-river pairs (Rapti, Gomti, Sarayu etc.) not found; only Ramganga/Gomati/Ghaghara listed as Ganga tributaries (kegy1/kegy103.txt).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (नगर) का सूची-II (वह नदी जिस पर वह स्थित है) से मिलान कीजिए:\nसूची-I\nA. गोरखपुर\nB. अयोध्या\nC. मुरादाबाद\nD. जौनपुर\nसूची-II\n1. गोमती\n2. रामगंगा\n3. राप्ती\n4. सरयू (घाघरा)",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "concept": "गोरखपुर राप्ती पर, अयोध्या सरयू (घाघरा का निचला प्रवाह) पर, मुरादाबाद रामगंगा पर और जौनपुर गोमती पर स्थित है।",
+   "optionNotes": [
+    "रामगंगा और गोमती के नगरों को आपस में बदल देता है।",
+    "गोरखपुर और अयोध्या को आपस में बदल देता है।",
+    "अयोध्या को रामगंगा पर और मुरादाबाद को सरयू पर रख देता है।",
+    "सही: A-3, B-4, C-2, D-1।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0086",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Ramganga, which enters the plains near Najibabad, joins the Ganga near:",
+  "options": [
+   "Kanpur",
+   "Kannauj",
+   "Prayagraj",
+   "Garhmukteshwar"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Geography, India: Physical Environment, Drainage System",
+  "solution": {
+   "concept": "The Ramganga rises in the Garhwal hills near Gairsain, enters UP near Najibabad and joins the Ganga near Kannauj.",
+   "optionNotes": [
+    "Kanpur lies downstream of the confluence.",
+    "Correct: the Ramganga meets the Ganga near Kannauj.",
+    "Prayagraj is the Ganga–Yamuna confluence.",
+    "Garhmukteshwar is upstream on the Ganga; the Ramganga has not yet joined there."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy103.txt",
+   "quote": "it enters the plains of Uttar Pradesh near Najibabad. Finally, it joins the Ganga near Kannauj.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "रामगंगा, जो नजीबाबाद के निकट मैदान में प्रवेश करती है, गंगा से किसके निकट मिलती है?",
+   "options": [
+    "कानपुर",
+    "कन्नौज",
+    "प्रयागराज",
+    "गढ़मुक्तेश्वर"
+   ],
+   "concept": "रामगंगा गढ़वाल की पहाड़ियों में गैरसैंण के निकट से निकलती है, नजीबाबाद के निकट उत्तर प्रदेश में प्रवेश करती है और कन्नौज के निकट गंगा में मिलती है।",
+   "optionNotes": [
+    "कानपुर संगम के निचली ओर है।",
+    "सही: रामगंगा कन्नौज के निकट गंगा से मिलती है।",
+    "प्रयागराज गंगा–यमुना का संगम है।",
+    "गढ़मुक्तेश्वर गंगा पर ऊपरी ओर है; रामगंगा वहाँ अभी नहीं मिली होती।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0087",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Pachnada, near the Etawah–Jalaun border, is famous as the meeting point of five rivers: the Yamuna, Chambal, Sindh, Kwari and:",
+  "options": [
+   "Betwa",
+   "Ken",
+   "Pahuj",
+   "Hindon"
+  ],
+  "answer": 2,
+  "source": "Uttar Pradesh Tourism / Jalaun district website: Pachnada (confluence of five rivers)",
+  "solution": {
+   "concept": "Pachnada ('five rivers') is the confluence of the Yamuna, Chambal, Sindh, Pahuj and Kwari.",
+   "optionNotes": [
+    "The Betwa joins the Yamuna further downstream near Hamirpur.",
+    "The Ken joins the Yamuna near Chilla in Banda district.",
+    "Correct: the Pahuj is the fifth river at Pachnada.",
+    "The Hindon joins the Yamuna in western UP near Gautam Buddh Nagar."
+   ]
+  },
+  "hi": {
+   "question": "पचनदा, इटावा–जालौन सीमा के निकट, पाँच नदियों के संगम के रूप में प्रसिद्ध है: यमुना, चंबल, सिंध, क्वारी और:",
+   "options": [
+    "बेतवा",
+    "केन",
+    "पहूज",
+    "हिंडन"
+   ],
+   "concept": "पचनदा (‘पाँच नदियाँ’) यमुना, चंबल, सिंध, पहूज और क्वारी का संगम है।",
+   "optionNotes": [
+    "बेतवा यमुना में और आगे, हमीरपुर के निकट मिलती है।",
+    "केन यमुना में बाँदा जनपद के चिल्ला के निकट मिलती है।",
+    "सही: पहूज पचनदा पर पाँचवीं नदी है।",
+    "हिंडन यमुना में पश्चिमी उत्तर प्रदेश में गौतम बुद्ध नगर के निकट मिलती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0088",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Govind Ballabh Pant Sagar in Sonbhadra district is the reservoir of a dam built on which river?",
+  "options": [
+   "Son",
+   "Rihand",
+   "Betwa",
+   "Ken"
+  ],
+  "answer": 1,
+  "source": "UP Jal Vidyut Nigam, Rihand hydro project; Central Water Commission, National Register of Large Dams",
+  "solution": {
+   "concept": "The Rihand dam at Pipri (Sonbhadra), on the Rihand river, a tributary of the Son, impounds the G.B. Pant Sagar.",
+   "optionNotes": [
+    "The Son is the river the Rihand later joins; the dam is on the Rihand itself.",
+    "Correct: the reservoir is on the Rihand.",
+    "The Betwa has the Matatila and Rajghat dams.",
+    "The Ken is a Bundelkhand river, not the site of this reservoir."
+   ],
+   "trap": "The Rihand is a tributary of the Son, so 'Son' is a tempting near-miss."
+  },
+  "hi": {
+   "question": "सोनभद्र जनपद का गोविंद बल्लभ पंत सागर किस नदी पर बने बाँध का जलाशय है?",
+   "options": [
+    "सोन",
+    "रिहंद",
+    "बेतवा",
+    "केन"
+   ],
+   "concept": "रिहंद बाँध, पिपरी (सोनभद्र) में रिहंद नदी पर, जो सोन की सहायक नदी है, गोविंद बल्लभ पंत सागर को रोकता है।",
+   "optionNotes": [
+    "सोन वह नदी है जिसमें रिहंद आगे मिलती है; बाँध स्वयं रिहंद पर है।",
+    "सही: जलाशय रिहंद नदी पर है।",
+    "बेतवा पर माताटीला और राजघाट बाँध हैं।",
+    "केन बुंदेलखंड की नदी है, इस जलाशय का स्थल नहीं।"
+   ],
+   "trap": "रिहंद सोन की सहायक नदी है, इसलिए ‘सोन’ एक भ्रामक निकट-उत्तर है।"
+  }
+ },
+ {
+  "id": "GS-UP-0089",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Matatila dam, near Lalitpur in Bundelkhand, is built on the:",
+  "options": [
+   "Ken",
+   "Dhasan",
+   "Chambal",
+   "Betwa"
+  ],
+  "answer": 3,
+  "source": "Uttar Pradesh Irrigation and Water Resources Department, Matatila dam; Central Water Commission, National Register of Large Dams",
+  "solution": {
+   "concept": "Matatila (and Rajghat, upstream) are dams on the Betwa on the UP–MP border.",
+   "optionNotes": [
+    "The Ken flows further east through Banda.",
+    "The Dhasan is a tributary of the Betwa, not the dam's river.",
+    "The Chambal has dams in MP and Rajasthan (Gandhi Sagar, Rana Pratap Sagar, Jawahar Sagar, Kota barrage).",
+    "Correct: Matatila is on the Betwa."
+   ]
+  },
+  "hi": {
+   "question": "बुंदेलखंड में ललितपुर के निकट माताटीला बाँध किस नदी पर बना है?",
+   "options": [
+    "केन",
+    "धसान",
+    "चंबल",
+    "बेतवा"
+   ],
+   "concept": "माताटीला (और ऊपरी ओर राजघाट) उत्तर प्रदेश–मध्य प्रदेश सीमा पर बेतवा पर बाँध हैं।",
+   "optionNotes": [
+    "केन आगे पूर्व की ओर बाँदा से होकर बहती है।",
+    "धसान बेतवा की सहायक नदी है, बाँध की नदी नहीं।",
+    "चंबल पर मध्य प्रदेश और राजस्थान में बाँध हैं (गांधी सागर, राणा प्रताप सागर, जवाहर सागर, कोटा बैराज)।",
+    "सही: माताटीला बेतवा पर है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0090",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The name 'Varanasi' is traditionally explained as the land between which two streams that join the Ganga there?",
+  "options": [
+   "Varuna and Assi",
+   "Ganga and Gomti",
+   "Varuna and Gomti",
+   "Assi and Ganga"
+  ],
+  "answer": 0,
+  "source": "Varanasi district website (history); UP Tourism, Varanasi",
+  "solution": {
+   "concept": "Varanasi lies between the Varuna (north) and the Assi (south), both joining the Ganga; hence Varuna + Asi = Varanasi.",
+   "optionNotes": [
+    "Correct: Varuna and Assi.",
+    "The Gomti joins the Ganga well downstream of the city.",
+    "Mixes in the Gomti instead of the Assi.",
+    "The Ganga is the main river; the name comes from its two small tributaries."
+   ]
+  },
+  "hi": {
+   "question": "‘वाराणसी’ नाम की परंपरागत व्याख्या उस भूमि के रूप में की जाती है जो गंगा में वहाँ मिलने वाली किन दो धाराओं के बीच है?",
+   "options": [
+    "वरुणा और असी",
+    "गंगा और गोमती",
+    "वरुणा और गोमती",
+    "असी और गंगा"
+   ],
+   "concept": "वाराणसी वरुणा (उत्तर) और असी (दक्षिण) के बीच स्थित है, दोनों गंगा में मिलती हैं; इसलिए वरुणा + असि = वाराणसी।",
+   "optionNotes": [
+    "सही: वरुणा और असी।",
+    "गोमती नगर से बहुत नीचे गंगा में मिलती है।",
+    "असी के स्थान पर गोमती को मिला देता है।",
+    "गंगा मुख्य नदी है; नाम उसकी दो छोटी सहायक नदियों से बना है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0091",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Hindon, which flows past Ghaziabad, is a tributary of the:",
+  "options": [
+   "Ganga",
+   "Ramganga",
+   "Yamuna",
+   "Kali (East)"
+  ],
+  "answer": 2,
+  "source": "Central Pollution Control Board / UP Irrigation Department, Hindon river profile",
+  "solution": {
+   "concept": "The Hindon rises in the Saharanpur Shivaliks and joins the Yamuna in Gautam Buddh Nagar district.",
+   "optionNotes": [
+    "It does not join the Ganga directly.",
+    "The Ramganga is a Ganga tributary further east.",
+    "Correct: the Hindon is a Yamuna tributary.",
+    "The Kali (East) is a separate Ganga tributary flowing through Meerut–Aligarh–Kannauj."
+   ]
+  },
+  "hi": {
+   "question": "हिंडन, जो ग़ाज़ियाबाद के पास से बहती है, किसकी सहायक नदी है?",
+   "options": [
+    "गंगा",
+    "रामगंगा",
+    "यमुना",
+    "काली (पूर्वी)"
+   ],
+   "concept": "हिंडन सहारनपुर की शिवालिक पहाड़ियों से निकलती है और गौतम बुद्ध नगर जनपद में यमुना में मिलती है।",
+   "optionNotes": [
+    "यह सीधे गंगा में नहीं मिलती।",
+    "रामगंगा और पूर्व में गंगा की एक सहायक नदी है।",
+    "सही: हिंडन यमुना की सहायक नदी है।",
+    "काली (पूर्वी) गंगा की अलग सहायक नदी है जो मेरठ–अलीगढ़–कन्नौज से होकर बहती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0092",
+  "subtopic": "up-geography",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the rivers of eastern and northern Uttar Pradesh:\nI. The Ghaghara is known as the Karnali in Nepal.\nII. The Sharda (Kali) forms part of the India–Nepal boundary.\nIII. The Rapti is a tributary of the Ghaghara.\nIV. The Ghaghara originates in the Shivalik range.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 'India: Physical Environment', Ch 3 (Drainage System: the Ghaghara and Sharda)",
+  "solution": {
+   "concept": "The Ghaghara (Karnali) rises in the glaciers of Mapchachungo, far north of the Shivaliks. The Sharda/Kali marks the India–Nepal border. The Rapti joins the Ghaghara near Barhaj (Deoria).",
+   "optionNotes": [
+    "Leaves out III, which is true.",
+    "Correct: I, II and III are true; IV is false.",
+    "Includes IV and leaves out I.",
+    "Includes IV; the Ghaghara is a glacier-fed Himalayan river, not a Shivalik stream."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Sarda/Kali along the Indo-Nepal border and Ghaghara from Mapchachungo glaciers (not Shivalik) are in kegy1/kegy103.txt; Karnali name and Rapti tributary not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पूर्वी और उत्तरी उत्तर प्रदेश की नदियों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. घाघरा को नेपाल में करनाली कहा जाता है।\nII. शारदा (काली) भारत–नेपाल सीमा का एक भाग बनाती है।\nIII. राप्ती घाघरा की सहायक नदी है।\nIV. घाघरा शिवालिक पर्वतमाला से निकलती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, II और III",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "घाघरा (करनाली) शिवालिक से बहुत उत्तर मापचाचुंगो के हिमनदों से निकलती है। शारदा/काली भारत–नेपाल सीमा बनाती है। राप्ती बरहज (देवरिया) के निकट घाघरा में मिलती है।",
+   "optionNotes": [
+    "III छोड़ देता है, जो सत्य है।",
+    "सही: I, II और III सत्य हैं; IV असत्य है।",
+    "IV शामिल करता है और I छोड़ देता है।",
+    "IV शामिल करता है; घाघरा हिमनद-पोषित हिमालयी नदी है, शिवालिक की धारा नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0093",
+  "subtopic": "up-geography",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (soil type found in Uttar Pradesh) with List-II (description):\nList-I\nA. Khadar\nB. Bhur\nC. Usar (Reh)\nD. Mar\nList-II\n1. Sandy soil found along rivers in western UP\n2. Saline-alkaline, largely barren soil\n3. Black, clayey, moisture-retentive soil of Bundelkhand\n4. New alluvium of the flood plains, renewed almost every year",
+  "options": [
+   "A-4, B-1, C-2, D-3",
+   "A-1, B-4, C-2, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-3, B-1, C-2, D-4"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 'India: Physical Environment', Ch 6 (Soils: alluvial, saline and black soils); Uttar Pradesh Council of Agricultural Research, soils of UP",
+  "solution": {
+   "concept": "Khadar is new flood-plain alluvium; Bhur is sandy, partly wind-blown soil of western UP; Usar/Reh are sodic and saline soils; Mar is the black (regur-like) soil of Bundelkhand.",
+   "optionNotes": [
+    "Correct: A-4, B-1, C-2, D-3.",
+    "Swaps Khadar and Bhur.",
+    "Swaps Bhur and Usar.",
+    "Swaps Khadar and Mar."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Khadar (renewed almost every year) is in iess1/iess102.txt; Bhur, Usar, Mar not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश में पाई जाने वाली मृदा का प्रकार) का सूची-II (विवरण) से मिलान कीजिए:\nसूची-I\nA. खादर\nB. भूड़\nC. ऊसर (रेह)\nD. मार\nसूची-II\n1. पश्चिमी उत्तर प्रदेश में नदियों के किनारे पाई जाने वाली बलुई मृदा\n2. लवणीय-क्षारीय, काफ़ी हद तक बंजर मृदा\n3. बुंदेलखंड की काली, चिकनी, नमी धारण करने वाली मृदा\n4. बाढ़ मैदानों की नवीन जलोढ़ मृदा, जो लगभग प्रतिवर्ष नवीनीकृत होती है",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "concept": "खादर बाढ़ मैदान की नवीन जलोढ़ मृदा है; भूड़ पश्चिमी उत्तर प्रदेश की बलुई, आंशिक रूप से पवन-उड़ाई मृदा है; ऊसर/रेह सोडीय और लवणीय मृदाएँ हैं; मार बुंदेलखंड की काली (रेगुर जैसी) मृदा है।",
+   "optionNotes": [
+    "सही: A-4, B-1, C-2, D-3।",
+    "खादर और भूड़ को आपस में बदल देता है।",
+    "भूड़ और ऊसर को आपस में बदल देता है।",
+    "खादर और मार को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0094",
+  "subtopic": "up-geography",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Large tracts of Usar land in central Uttar Pradesh have been poor for farming.\nReason (R): In badly drained areas, sodium salts rise to the surface by capillary action and make the soil alkaline.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 'India: Physical Environment', Ch 6 (Saline and alkaline soils); Central Soil Salinity Research Institute, Regional Station Lucknow",
+  "solution": {
+   "concept": "Usar soils are sodic: capillary rise under poor drainage leaves a crust of sodium salts (reh), which harms soil structure and crops. Gypsum is used to reclaim them.",
+   "optionNotes": [
+    "Correct: salt build-up through capillary action is exactly why Usar land is unproductive.",
+    "R directly explains A, so this is wrong.",
+    "R is a true description of how alkaline soils form.",
+    "A is true: Usar tracts in districts such as Rae Bareli, Unnao and Lucknow have long been infertile."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Usar land and sodium salt rise by capillarity not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): मध्य उत्तर प्रदेश में ऊसर भूमि के बड़े भाग कृषि के लिए निर्धन रहे हैं।\nकारण (R): खराब जल-निकास वाले क्षेत्रों में सोडियम लवण केशिका क्रिया द्वारा सतह पर आ जाते हैं और मृदा को क्षारीय बना देते हैं।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "ऊसर मृदाएँ सोडीय हैं: खराब जल-निकास में केशिका आरोहण सोडियम लवणों (रेह) की पपड़ी छोड़ देता है, जो मृदा की संरचना और फसलों को हानि पहुँचाती है। इनके सुधार के लिए जिप्सम प्रयुक्त होता है।",
+   "optionNotes": [
+    "सही: केशिका क्रिया से लवणों का जमाव ही कारण है कि ऊसर भूमि अनुत्पादक है।",
+    "R सीधे A की व्याख्या करता है, इसलिए यह गलत है।",
+    "R क्षारीय मृदाओं के बनने का सही वर्णन है।",
+    "A सत्य है: रायबरेली, उन्नाव और लखनऊ जैसे जनपदों में ऊसर क्षेत्र लंबे समय से अनुपजाऊ रहे हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0095",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Shankargarh in Prayagraj district is known for deposits of which mineral, used widely by the glass industry of Firozabad?",
+  "options": [
+   "Bauxite",
+   "Mica",
+   "Silica (glass) sand",
+   "Copper ore"
+  ],
+  "answer": 2,
+  "source": "Indian Bureau of Mines, Indian Minerals Yearbook (Quartz and Silica Minerals: Uttar Pradesh)",
+  "solution": {
+   "concept": "The Shankargarh–Bargarh belt (Prayagraj and Banda/Chitrakoot) supplies high-quality silica sand for glass making.",
+   "optionNotes": [
+    "Bauxite in UP is minor and not from Shankargarh.",
+    "Mica is mined mainly in Jharkhand, Andhra Pradesh and Rajasthan.",
+    "Correct: Shankargarh is famous for silica sand.",
+    "Copper ore is not mined in Prayagraj district."
+   ]
+  },
+  "hi": {
+   "question": "प्रयागराज जनपद का शंकरगढ़ किस खनिज के निक्षेपों के लिए जाना जाता है, जो फ़िरोज़ाबाद के काँच उद्योग में व्यापक रूप से प्रयुक्त होता है?",
+   "options": [
+    "बॉक्साइट",
+    "अभ्रक",
+    "सिलिका (काँच) बालू",
+    "ताँबे का अयस्क"
+   ],
+   "concept": "शंकरगढ़–बारगढ़ पट्टी (प्रयागराज और बाँदा/चित्रकूट) काँच निर्माण के लिए उच्च गुणवत्ता की सिलिका बालू की आपूर्ति करती है।",
+   "optionNotes": [
+    "उत्तर प्रदेश में बॉक्साइट नगण्य है और शंकरगढ़ का नहीं है।",
+    "अभ्रक का खनन मुख्यतः झारखण्ड, आंध्र प्रदेश और राजस्थान में होता है।",
+    "सही: शंकरगढ़ सिलिका बालू के लिए प्रसिद्ध है।",
+    "प्रयागराज जनपद में ताँबे के अयस्क का खनन नहीं होता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0096",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Pyrophyllite and diaspore, used in refractories and ceramics, are mined in Uttar Pradesh mainly in:",
+  "options": [
+   "Sonbhadra",
+   "Lalitpur–Jhansi (Bundelkhand)",
+   "Saharanpur",
+   "The Terai districts"
+  ],
+  "answer": 1,
+  "source": "Indian Bureau of Mines, Indian Minerals Yearbook (Pyrophyllite; Diaspore); Directorate of Geology and Mining, UP",
+  "solution": {
+   "concept": "The Bundelkhand craton (Jhansi, Lalitpur, Hamirpur, Mahoba) holds UP's pyrophyllite and diaspore deposits.",
+   "optionNotes": [
+    "Sonbhadra is known for coal, limestone and dolomite, not these minerals.",
+    "Correct: Lalitpur–Jhansi in Bundelkhand.",
+    "Saharanpur has river sand and boulders, not pyrophyllite.",
+    "The Terai is alluvial and has no such hard-rock minerals."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश में पायरोफ़िलाइट और डायस्पोर, जो अपवर्तक पदार्थों और चीनी मिट्टी के उत्पादों में प्रयुक्त होते हैं, मुख्यतः कहाँ खोदे जाते हैं?",
+   "options": [
+    "सोनभद्र",
+    "ललितपुर–झाँसी (बुंदेलखंड)",
+    "सहारनपुर",
+    "तराई के जनपद"
+   ],
+   "concept": "बुंदेलखंड क्रेटन (झाँसी, ललितपुर, हमीरपुर, महोबा) में उत्तर प्रदेश के पायरोफ़िलाइट और डायस्पोर निक्षेप हैं।",
+   "optionNotes": [
+    "सोनभद्र कोयला, चूना पत्थर और डोलोमाइट के लिए जाना जाता है, इन खनिजों के लिए नहीं।",
+    "सही: बुंदेलखंड में ललितपुर–झाँसी।",
+    "सहारनपुर में नदी की रेत और पत्थर हैं, पायरोफ़िलाइट नहीं।",
+    "तराई जलोढ़ है और उसमें ऐसे कठोर चट्टानी खनिज नहीं हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0097",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Salkhan Fossil Park, known for stromatolite fossils of algae about 1.4 billion years old, is in which district?",
+  "options": [
+   "Mirzapur",
+   "Chitrakoot",
+   "Lalitpur",
+   "Sonbhadra"
+  ],
+  "answer": 3,
+  "source": "Geological Survey of India / UP Forest Department, Salkhan Fossil Park (Kaimoor Wildlife Sanctuary, Sonbhadra)",
+  "solution": {
+   "concept": "Salkhan Fossil Park lies in the Kaimoor Wildlife Sanctuary in Sonbhadra and preserves Proterozoic stromatolites.",
+   "optionNotes": [
+    "Mirzapur is next door, but the park is in Sonbhadra.",
+    "Chitrakoot is in Bundelkhand, not the site.",
+    "Lalitpur is in Bundelkhand, not the site.",
+    "Correct: the fossil park is in Sonbhadra."
+   ]
+  },
+  "hi": {
+   "question": "सलखन जीवाश्म उद्यान, जो लगभग 1.4 अरब वर्ष पुराने शैवाल के स्ट्रोमैटोलाइट जीवाश्मों के लिए जाना जाता है, किस जनपद में है?",
+   "options": [
+    "मिर्ज़ापुर",
+    "चित्रकूट",
+    "ललितपुर",
+    "सोनभद्र"
+   ],
+   "concept": "सलखन जीवाश्म उद्यान सोनभद्र में कैमूर वन्यजीव अभयारण्य के भीतर है और प्रोटेरोज़ोइक स्ट्रोमैटोलाइटों को संरक्षित करता है।",
+   "optionNotes": [
+    "मिर्ज़ापुर बगल में है, पर उद्यान सोनभद्र में है।",
+    "चित्रकूट बुंदेलखंड में है, स्थल नहीं।",
+    "ललितपुर बुंदेलखंड में है, स्थल नहीं।",
+    "सही: जीवाश्म उद्यान सोनभद्र में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0098",
+  "subtopic": "up-geography",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Which of the following correctly lists the three broad physiographic divisions of present-day Uttar Pradesh?",
+  "options": [
+   "Bhabar–Terai foothill belt, the Ganga plain, the southern plateau and hills",
+   "Himalayan snow peaks, the Thar desert, the Ganga plain",
+   "Coastal plain, the Ganga plain, the Deccan plateau",
+   "Shivalik ranges, the Malwa plateau, the Chhota Nagpur plateau"
+  ],
+  "answer": 0,
+  "source": "Government of Uttar Pradesh portal (up.gov.in), physical features; NCERT Class 9 'Contemporary India I', Ch 2",
+  "solution": {
+   "concept": "After 2000, UP has the Bhabar–Terai belt in the north, the vast Ganga–Yamuna plain in the middle, and the Vindhyan–Bundelkhand plateau and hills in the south.",
+   "optionNotes": [
+    "Correct: foothill belt, Ganga plain, southern plateau.",
+    "The snow-covered Himalaya went to Uttarakhand in 2000, and UP has no desert.",
+    "UP is landlocked; it has no coastal plain.",
+    "Malwa and Chhota Nagpur lie in MP and Jharkhand."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Bhabar, Tarai and alluvial plains are described for India (kegy1/kegy102.txt) but no UP-specific physiographic division.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा वर्तमान उत्तर प्रदेश के तीन व्यापक भौतिक विभागों को सही रूप से सूचीबद्ध करता है?",
+   "options": [
+    "भाबर–तराई तलहटी पट्टी, गंगा का मैदान, दक्षिणी पठार और पहाड़ियाँ",
+    "हिमालय की हिमाच्छादित चोटियाँ, थार मरुस्थल, गंगा का मैदान",
+    "तटीय मैदान, गंगा का मैदान, दक्कन का पठार",
+    "शिवालिक पर्वतमाला, मालवा का पठार, छोटा नागपुर का पठार"
+   ],
+   "concept": "2000 के बाद उत्तर प्रदेश में उत्तर में भाबर–तराई पट्टी, मध्य में विशाल गंगा–यमुना मैदान और दक्षिण में विंध्य–बुंदेलखंड पठार और पहाड़ियाँ हैं।",
+   "optionNotes": [
+    "सही: तलहटी पट्टी, गंगा का मैदान, दक्षिणी पठार।",
+    "हिमाच्छादित हिमालय 2000 में उत्तराखण्ड में चला गया, और उत्तर प्रदेश में कोई मरुस्थल नहीं है।",
+    "उत्तर प्रदेश स्थल-रुद्ध है; उसमें कोई तटीय मैदान नहीं है।",
+    "मालवा और छोटा नागपुर मध्य प्रदेश और झारखण्ड में हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0099",
+  "subtopic": "up-geography",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Eastern Uttar Pradesh generally receives more annual rainfall than western Uttar Pradesh.\nReason (R): The Bay of Bengal branch of the south-west monsoon reaches western Uttar Pradesh first.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Geography, Contemporary India I, Climate",
+  "solution": {
+   "concept": "The Bay of Bengal branch enters UP from the east and loses moisture as it moves west, so rainfall decreases from east to west across the state.",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false.",
+    "Correct: A is true; R is false because the monsoon reaches eastern UP first.",
+    "A is true: rainfall decreases westward."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess104.txt",
+   "quote": "rainfall in the Ganga valley decreases from the east to the west",
+   "note": "Western UP listed as low-rainfall (kegy1/kegy104.txt); Bay of Bengal branch strikes east first, so R false.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): पूर्वी उत्तर प्रदेश में सामान्यतः पश्चिमी उत्तर प्रदेश से अधिक वार्षिक वर्षा होती है।\nकारण (R): दक्षिण-पश्चिम मानसून की बंगाल की खाड़ी की शाखा सबसे पहले पश्चिमी उत्तर प्रदेश पहुँचती है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "बंगाल की खाड़ी की शाखा पूर्व से उत्तर प्रदेश में प्रवेश करती है और पश्चिम की ओर बढ़ते हुए नमी खोती जाती है, इसलिए पूरे राज्य में वर्षा पूर्व से पश्चिम की ओर घटती है।",
+   "optionNotes": [
+    "R असत्य है, इसलिए वह A की व्याख्या नहीं कर सकता।",
+    "R असत्य है।",
+    "सही: A सत्य है; R असत्य है क्योंकि मानसून सबसे पहले पूर्वी उत्तर प्रदेश पहुँचता है।",
+    "A सत्य है: वर्षा पश्चिम की ओर घटती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0100",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Which tiger reserve of Uttar Pradesh won the international TX2 Award in 2020 for doubling its tiger population within a few years of being notified?",
+  "options": [
+   "Dudhwa",
+   "Pilibhit",
+   "Amangarh",
+   "Ranipur"
+  ],
+  "answer": 1,
+  "source": "Ministry of Environment, Forest and Climate Change / NTCA press release (November 2020): Pilibhit Tiger Reserve wins TX2 Award",
+  "solution": {
+   "concept": "Pilibhit Tiger Reserve (notified 2014) won the TX2 Award in 2020 for doubling its tigers ahead of the 2022 target.",
+   "optionNotes": [
+    "Dudhwa is UP's oldest tiger reserve but did not win this award.",
+    "Correct: Pilibhit won the TX2 Award in 2020.",
+    "Amangarh is a smaller reserve in Bijnor, linked with Corbett.",
+    "Ranipur was notified only in 2022."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश के किस बाघ अभयारण्य ने अधिसूचित होने के कुछ ही वर्षों में अपने बाघों की संख्या दोगुनी करने के लिए 2020 में अंतर्राष्ट्रीय TX2 पुरस्कार जीता?",
+   "options": [
+    "दुधवा",
+    "पीलीभीत",
+    "अमानगढ़",
+    "रानीपुर"
+   ],
+   "concept": "पीलीभीत बाघ अभयारण्य (2014 में अधिसूचित) ने 2022 के लक्ष्य से पहले बाघों की संख्या दोगुनी करने के लिए 2020 में TX2 पुरस्कार जीता।",
+   "optionNotes": [
+    "दुधवा उत्तर प्रदेश का सबसे पुराना बाघ अभयारण्य है पर उसने यह पुरस्कार नहीं जीता।",
+    "सही: पीलीभीत ने 2020 में TX2 पुरस्कार जीता।",
+    "अमानगढ़ बिजनौर में कॉर्बेट से जुड़ा छोटा अभयारण्य है।",
+    "रानीपुर केवल 2022 में अधिसूचित हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0101",
+  "subtopic": "up-geography",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (protected area) with List-II (district of Uttar Pradesh):\nList-I\nA. Ranipur Tiger Reserve\nB. Amangarh Tiger Reserve\nC. Sohagibarwa Wildlife Sanctuary\nD. Samaspur Bird Sanctuary\nList-II\n1. Rae Bareli\n2. Chitrakoot\n3. Maharajganj\n4. Bijnor",
+  "options": [
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-3, C-4, D-1",
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-4, C-3, D-1"
+  ],
+  "answer": 3,
+  "source": "UP Forest and Wildlife Department, protected areas of Uttar Pradesh; NTCA list of tiger reserves",
+  "solution": {
+   "concept": "Ranipur (notified 2022) is in Chitrakoot; Amangarh in Bijnor adjoins Corbett; Sohagibarwa is on the Nepal border in Maharajganj; Samaspur is a wetland bird sanctuary in Rae Bareli.",
+   "optionNotes": [
+    "Swaps Ranipur and Amangarh.",
+    "Swaps Amangarh and Sohagibarwa.",
+    "Swaps Sohagibarwa and Samaspur.",
+    "Correct: A-2, B-4, C-3, D-1."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (संरक्षित क्षेत्र) का सूची-II (उत्तर प्रदेश का जनपद) से मिलान कीजिए:\nसूची-I\nA. रानीपुर बाघ अभयारण्य\nB. अमानगढ़ बाघ अभयारण्य\nC. सोहागीबरवा वन्यजीव अभयारण्य\nD. समसपुर पक्षी विहार\nसूची-II\n1. रायबरेली\n2. चित्रकूट\n3. महराजगंज\n4. बिजनौर",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "concept": "रानीपुर (2022 में अधिसूचित) चित्रकूट में है; अमानगढ़ बिजनौर में कॉर्बेट से सटा है; सोहागीबरवा महराजगंज में नेपाल सीमा पर है; समसपुर रायबरेली में आर्द्रभूमि पक्षी विहार है।",
+   "optionNotes": [
+    "रानीपुर और अमानगढ़ को आपस में बदल देता है।",
+    "अमानगढ़ और सोहागीबरवा को आपस में बदल देता है।",
+    "सोहागीबरवा और समसपुर को आपस में बदल देता है।",
+    "सही: A-2, B-4, C-3, D-1।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0102",
+  "subtopic": "up-geography",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Ramsar site in Uttar Pradesh) with List-II (district):\nList-I\nA. Sur Sarovar (Keetham Lake)\nB. Sarsai Nawar Jheel\nC. Bakhira Bird Sanctuary\nD. Parvati Arga Bird Sanctuary\nList-II\n1. Etawah\n2. Gonda\n3. Agra\n4. Sant Kabir Nagar",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-4, D-2",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-1, C-2, D-4"
+  ],
+  "answer": 1,
+  "source": "Ramsar Convention, Ramsar Sites Information Service (India); MoEFCC list of Ramsar sites",
+  "solution": {
+   "concept": "Sur Sarovar is near Agra; Sarsai Nawar (a sarus crane wetland) is in Etawah; Bakhira is in Sant Kabir Nagar; Parvati Arga is in Gonda.",
+   "optionNotes": [
+    "Swaps Agra and Etawah.",
+    "Correct: A-3, B-1, C-4, D-2.",
+    "Swaps Etawah and Sant Kabir Nagar.",
+    "Swaps Sant Kabir Nagar and Gonda."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश का रामसर स्थल) का सूची-II (जनपद) से मिलान कीजिए:\nसूची-I\nA. सूर सरोवर (कीठम झील)\nB. सरसई नावर झील\nC. बखिरा पक्षी विहार\nD. पार्वती अरगा पक्षी विहार\nसूची-II\n1. इटावा\n2. गोंडा\n3. आगरा\n4. संत कबीर नगर",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "concept": "सूर सरोवर आगरा के निकट है; सरसई नावर (सारस क्रेन की आर्द्रभूमि) इटावा में है; बखिरा संत कबीर नगर में है; पार्वती अरगा गोंडा में है।",
+   "optionNotes": [
+    "आगरा और इटावा को आपस में बदल देता है।",
+    "सही: A-3, B-1, C-4, D-2।",
+    "इटावा और संत कबीर नगर को आपस में बदल देता है।",
+    "संत कबीर नगर और गोंडा को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0103",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The 'Upper Ganga River' Ramsar site (designated 2005), a habitat of the Gangetic dolphin, covers the stretch of the Ganga between:",
+  "options": [
+   "Haridwar and Bijnor",
+   "Kanpur and Prayagraj",
+   "Brijghat and Narora",
+   "Varanasi and Ghazipur"
+  ],
+  "answer": 2,
+  "source": "Ramsar Sites Information Service: Upper Ganga River (Brijghat to Narora Stretch), designated 2005",
+  "solution": {
+   "concept": "The site is an approximately 85 km shallow stretch from Brijghat (Garhmukteshwar) to Narora (Bulandshahr).",
+   "optionNotes": [
+    "Haridwar is in Uttarakhand; this is not the Ramsar stretch.",
+    "Kanpur–Prayagraj is not a Ramsar site.",
+    "Correct: Brijghat to Narora.",
+    "Varanasi–Ghazipur is not the Ramsar stretch; the site lies far upstream in western UP."
+   ]
+  },
+  "hi": {
+   "question": "‘ऊपरी गंगा नदी’ रामसर स्थल (2005 में घोषित), जो गंगा डॉल्फ़िन का आवास है, गंगा के किन स्थानों के बीच के विस्तार को आच्छादित करता है?",
+   "options": [
+    "हरिद्वार और बिजनौर",
+    "कानपुर और प्रयागराज",
+    "बृजघाट और नरौरा",
+    "वाराणसी और ग़ाज़ीपुर"
+   ],
+   "concept": "यह स्थल बृजघाट (गढ़मुक्तेश्वर) से नरौरा (बुलंदशहर) तक लगभग 85 km का उथला विस्तार है।",
+   "optionNotes": [
+    "हरिद्वार उत्तराखण्ड में है; यह रामसर विस्तार नहीं है।",
+    "कानपुर–प्रयागराज रामसर स्थल नहीं है।",
+    "सही: बृजघाट से नरौरा।",
+    "वाराणसी–ग़ाज़ीपुर रामसर विस्तार नहीं है; स्थल पश्चिमी उत्तर प्रदेश में बहुत ऊपरी ओर है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0104",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Haiderpur Wetland, declared a Ramsar site in 2021, lies within which protected area?",
+  "options": [
+   "Hastinapur Wildlife Sanctuary",
+   "Dudhwa National Park",
+   "Okhla Bird Sanctuary",
+   "National Chambal Sanctuary"
+  ],
+  "answer": 0,
+  "source": "Ramsar Sites Information Service: Haiderpur Wetland (2021); MoEFCC press release",
+  "solution": {
+   "concept": "Haiderpur Wetland, formed after the Madhya Ganga Barrage (1984), lies on the Muzaffarnagar–Bijnor border inside the Hastinapur Wildlife Sanctuary.",
+   "optionNotes": [
+    "Correct: it is part of the Hastinapur Wildlife Sanctuary.",
+    "Dudhwa is a Terai national park in Lakhimpur Kheri.",
+    "Okhla is on the Yamuna at the Delhi–Noida border.",
+    "The Chambal sanctuary is a river sanctuary in the south-west."
+   ]
+  },
+  "hi": {
+   "question": "हैदरपुर आर्द्रभूमि, जिसे 2021 में रामसर स्थल घोषित किया गया, किस संरक्षित क्षेत्र के भीतर है?",
+   "options": [
+    "हस्तिनापुर वन्यजीव अभयारण्य",
+    "दुधवा राष्ट्रीय उद्यान",
+    "ओखला पक्षी विहार",
+    "राष्ट्रीय चंबल अभयारण्य"
+   ],
+   "concept": "हैदरपुर आर्द्रभूमि, जो मध्य गंगा बैराज (1984) के बाद बनी, मुज़फ़्फ़रनगर–बिजनौर सीमा पर हस्तिनापुर वन्यजीव अभयारण्य के भीतर है।",
+   "optionNotes": [
+    "सही: यह हस्तिनापुर वन्यजीव अभयारण्य का भाग है।",
+    "दुधवा लखीमपुर खीरी में तराई का राष्ट्रीय उद्यान है।",
+    "ओखला दिल्ली–नोएडा सीमा पर यमुना पर है।",
+    "चंबल अभयारण्य दक्षिण-पश्चिम में नदी अभयारण्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0105",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The National Chambal Sanctuary, shared by Uttar Pradesh, Madhya Pradesh and Rajasthan, is chiefly known for protecting the:",
+  "options": [
+   "Swamp deer",
+   "Great Indian bustard",
+   "Gharial",
+   "One-horned rhinoceros"
+  ],
+  "answer": 2,
+  "source": "UP Forest Department / MoEFCC: National Chambal Sanctuary (tri-state gharial sanctuary)",
+  "solution": {
+   "concept": "The clean, fast Chambal holds the world's largest wild population of the critically endangered gharial, along with the Ganges river dolphin.",
+   "optionNotes": [
+    "Swamp deer are the flagship species of Dudhwa's grasslands.",
+    "The Great Indian bustard is a grassland bird of Rajasthan.",
+    "Correct: the sanctuary is famous for gharials.",
+    "Rhinos in UP live in Dudhwa."
+   ]
+  },
+  "hi": {
+   "question": "राष्ट्रीय चंबल अभयारण्य, जो उत्तर प्रदेश, मध्य प्रदेश और राजस्थान में साझा है, मुख्यतः किसके संरक्षण के लिए जाना जाता है?",
+   "options": [
+    "बारहसिंगा",
+    "गोडावण (ग्रेट इंडियन बस्टर्ड)",
+    "घड़ियाल",
+    "एक सींग वाला गैंडा"
+   ],
+   "concept": "स्वच्छ, तीव्र चंबल में गंगा नदी डॉल्फ़िन के साथ संकटग्रस्त घड़ियाल की विश्व की सबसे बड़ी जंगली आबादी है।",
+   "optionNotes": [
+    "बारहसिंगा दुधवा के घास के मैदानों की प्रमुख प्रजाति है।",
+    "गोडावण राजस्थान का घास के मैदानों का पक्षी है।",
+    "सही: अभयारण्य घड़ियालों के लिए प्रसिद्ध है।",
+    "उत्तर प्रदेश में गैंडे दुधवा में रहते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0106",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The state bird of Uttar Pradesh is the:",
+  "options": [
+   "Peacock",
+   "Indian roller",
+   "Great hornbill",
+   "Sarus crane"
+  ],
+  "answer": 3,
+  "source": "UP Forest and Wildlife Department, state symbols of Uttar Pradesh",
+  "solution": {
+   "concept": "The sarus crane, the world's tallest flying bird, is UP's state bird; the swamp deer (barasingha) is its state animal.",
+   "optionNotes": [
+    "The peacock is India's national bird.",
+    "The Indian roller is the state bird of states such as Karnataka and Odisha.",
+    "The great hornbill is the state bird of Kerala and Arunachal Pradesh.",
+    "Correct: the sarus crane."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश का राज्य पक्षी है:",
+   "options": [
+    "मोर",
+    "नीलकंठ",
+    "धनेश (ग्रेट हॉर्नबिल)",
+    "सारस क्रेन"
+   ],
+   "concept": "सारस क्रेन, विश्व का सबसे ऊँचा उड़ने वाला पक्षी, उत्तर प्रदेश का राज्य पक्षी है; बारहसिंगा उसका राज्य पशु है।",
+   "optionNotes": [
+    "मोर भारत का राष्ट्रीय पक्षी है।",
+    "नीलकंठ कर्नाटक और ओडिशा जैसे राज्यों का राज्य पक्षी है।",
+    "धनेश केरल और अरुणाचल प्रदेश का राज्य पक्षी है।",
+    "सही: सारस क्रेन।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0107",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "In 1984, which animal was reintroduced into Dudhwa National Park with individuals brought from Assam and Nepal?",
+  "options": [
+   "Asiatic lion",
+   "One-horned rhinoceros",
+   "Wild water buffalo",
+   "Cheetah"
+  ],
+  "answer": 1,
+  "source": "UP Forest Department, Dudhwa Tiger Reserve: rhino reintroduction programme (1984)",
+  "solution": {
+   "concept": "The great one-horned rhino, extinct in the UP Terai for over a century, was reintroduced into Dudhwa in 1984 from Pobitora (Assam) and Nepal.",
+   "optionNotes": [
+    "Asiatic lions survive only in Gujarat's Gir landscape.",
+    "Correct: the one-horned rhino was reintroduced.",
+    "Wild water buffalo were not part of this programme.",
+    "Cheetahs were brought to Kuno (MP) in 2022."
+   ]
+  },
+  "hi": {
+   "question": "1984 में असम और नेपाल से लाए गए किस पशु को दुधवा राष्ट्रीय उद्यान में पुनः बसाया गया?",
+   "options": [
+    "एशियाई सिंह",
+    "एक सींग वाला गैंडा",
+    "जंगली जल भैंसा",
+    "चीता"
+   ],
+   "concept": "महान एक सींग वाला गैंडा, जो उत्तर प्रदेश की तराई में एक शताब्दी से अधिक समय से विलुप्त था, 1984 में पोबितोरा (असम) और नेपाल से लाकर दुधवा में पुनः बसाया गया।",
+   "optionNotes": [
+    "एशियाई सिंह केवल गुजरात के गिर क्षेत्र में बचे हैं।",
+    "सही: एक सींग वाले गैंडे को पुनः बसाया गया।",
+    "जंगली जल भैंसा इस कार्यक्रम का भाग नहीं था।",
+    "चीते 2022 में कूनो (म.प्र.) लाए गए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0108",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The region of north-western Uttar Pradesh around Bareilly and Moradabad, named after Afghan settlers of the 18th century, is called:",
+  "options": [
+   "Bundelkhand",
+   "Awadh",
+   "Rohilkhand",
+   "Braj"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 7 History 'Our Pasts II', Ch 10 (Afghan Rohillas); Bareilly district website",
+  "solution": {
+   "concept": "Rohilkhand takes its name from the Rohilla Afghans who ruled the Bareilly–Moradabad–Rampur area in the 18th century.",
+   "optionNotes": [
+    "Bundelkhand is the southern plateau region named after the Bundela Rajputs.",
+    "Awadh is the central region around Lucknow and Ayodhya.",
+    "Correct: Rohilkhand.",
+    "Braj is the Mathura–Vrindavan region."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Rohilkhand not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बरेली और मुरादाबाद के आसपास का उत्तर-पश्चिमी उत्तर प्रदेश का क्षेत्र, जिसका नाम 18वीं शताब्दी के अफ़गान बसने वालों पर पड़ा, क्या कहलाता है?",
+   "options": [
+    "बुंदेलखंड",
+    "अवध",
+    "रुहेलखंड",
+    "ब्रज"
+   ],
+   "concept": "रुहेलखंड का नाम रुहेला अफ़गानों पर पड़ा, जिन्होंने 18वीं शताब्दी में बरेली–मुरादाबाद–रामपुर क्षेत्र पर शासन किया।",
+   "optionNotes": [
+    "बुंदेलखंड दक्षिणी पठारी क्षेत्र है, जिसका नाम बुंदेला राजपूतों पर पड़ा।",
+    "अवध लखनऊ और अयोध्या के आसपास का मध्य क्षेत्र है।",
+    "सही: रुहेलखंड।",
+    "ब्रज मथुरा–वृंदावन क्षेत्र है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0109",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Ganga leaves Uttar Pradesh and flows entirely into Bihar after passing which district?",
+  "options": [
+   "Ghazipur",
+   "Varanasi",
+   "Chandauli",
+   "Ballia"
+  ],
+  "answer": 3,
+  "source": "Survey of India political map; Ballia district website (geography)",
+  "solution": {
+   "concept": "Ballia is the easternmost UP district on the Ganga; the river runs along the UP–Bihar boundary there and then flows wholly into Bihar.",
+   "optionNotes": [
+    "Ghazipur lies upstream of Ballia.",
+    "Varanasi lies further upstream.",
+    "Chandauli lies upstream, opposite Varanasi.",
+    "Correct: Ballia is the last UP district along the Ganga."
+   ]
+  },
+  "hi": {
+   "question": "गंगा किस जनपद को पार करके उत्तर प्रदेश छोड़ती है और पूर्णतः बिहार में बहती है?",
+   "options": [
+    "ग़ाज़ीपुर",
+    "वाराणसी",
+    "चंदौली",
+    "बलिया"
+   ],
+   "concept": "बलिया गंगा पर सबसे पूर्वी उत्तर प्रदेश का जनपद है; वहाँ नदी उत्तर प्रदेश–बिहार सीमा के साथ बहती है और फिर पूर्णतः बिहार में चली जाती है।",
+   "optionNotes": [
+    "ग़ाज़ीपुर बलिया से ऊपरी ओर है।",
+    "वाराणसी और ऊपरी ओर है।",
+    "चंदौली ऊपरी ओर है, वाराणसी के सामने।",
+    "सही: बलिया गंगा के किनारे उत्तर प्रदेश का अंतिम जनपद है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0110",
+  "subtopic": "up-geography",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Which district of Uttar Pradesh shares borders with four states: Madhya Pradesh, Chhattisgarh, Jharkhand and Bihar?",
+  "options": [
+   "Sonbhadra",
+   "Mirzapur",
+   "Lalitpur",
+   "Chandauli"
+  ],
+  "answer": 0,
+  "source": "Sonbhadra district website (geography and boundaries); Survey of India political map",
+  "solution": {
+   "concept": "Sonbhadra, in the extreme south-east, touches MP (Singrauli), Chhattisgarh, Jharkhand (Garhwa) and Bihar (Kaimur/Rohtas).",
+   "optionNotes": [
+    "Correct: Sonbhadra borders four states.",
+    "Mirzapur lies north of Sonbhadra and does not touch Chhattisgarh or Jharkhand.",
+    "Lalitpur borders only Madhya Pradesh.",
+    "Chandauli borders Bihar but not MP, Chhattisgarh or Jharkhand."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश का कौन-सा जनपद चार राज्यों, मध्य प्रदेश, छत्तीसगढ़, झारखण्ड और बिहार, से सीमा साझा करता है?",
+   "options": [
+    "सोनभद्र",
+    "मिर्ज़ापुर",
+    "ललितपुर",
+    "चंदौली"
+   ],
+   "concept": "सोनभद्र, सुदूर दक्षिण-पूर्व में, मध्य प्रदेश (सिंगरौली), छत्तीसगढ़, झारखण्ड (गढ़वा) और बिहार (कैमूर/रोहतास) को छूता है।",
+   "optionNotes": [
+    "सही: सोनभद्र की सीमा चार राज्यों से लगती है।",
+    "मिर्ज़ापुर सोनभद्र के उत्तर में है और छत्तीसगढ़ या झारखण्ड को नहीं छूता।",
+    "ललितपुर की सीमा केवल मध्य प्रदेश से लगती है।",
+    "चंदौली बिहार से लगता है, पर मध्य प्रदेश, छत्तीसगढ़ या झारखण्ड से नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0111",
+  "subtopic": "up-economy-schemes",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (industrial unit in Uttar Pradesh) with List-II (location):\nList-I\nA. Banaras Locomotive Works\nB. Modern Coach Factory\nC. Hindalco aluminium smelter\nD. Atomic power station\nList-II\n1. Rae Bareli\n2. Narora\n3. Renukoot\n4. Varanasi",
+  "options": [
+   "A-4, B-1, C-2, D-3",
+   "A-1, B-4, C-3, D-2",
+   "A-4, B-1, C-3, D-2",
+   "A-4, B-3, C-1, D-2"
+  ],
+  "answer": 2,
+  "source": "Ministry of Railways (BLW Varanasi; MCF Rae Bareli); Hindalco Industries (Renukoot); NPCIL (Narora Atomic Power Station)",
+  "solution": {
+   "concept": "BLW (formerly Diesel Locomotive Works) is at Varanasi; the Modern Coach Factory is at Lalganj, Rae Bareli; Hindalco's smelter is at Renukoot (Sonbhadra); the Narora Atomic Power Station is in Bulandshahr.",
+   "optionNotes": [
+    "Swaps Renukoot and Narora.",
+    "Swaps Varanasi and Rae Bareli.",
+    "Correct: A-4, B-1, C-3, D-2.",
+    "Swaps Rae Bareli and Renukoot."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश की औद्योगिक इकाई) का सूची-II (स्थान) से मिलान कीजिए:\nसूची-I\nA. बनारस लोकोमोटिव वर्क्स\nB. मॉडर्न कोच फ़ैक्टरी\nC. हिंडाल्को एल्युमिनियम संयंत्र\nD. परमाणु विद्युत केंद्र\nसूची-II\n1. रायबरेली\n2. नरौरा\n3. रेणुकूट\n4. वाराणसी",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "concept": "BLW (पूर्व में डीज़ल लोकोमोटिव वर्क्स) वाराणसी में है; मॉडर्न कोच फ़ैक्टरी लालगंज, रायबरेली में है; हिंडाल्को का संयंत्र रेणुकूट (सोनभद्र) में है; नरौरा परमाणु विद्युत केंद्र बुलंदशहर में है।",
+   "optionNotes": [
+    "रेणुकूट और नरौरा को आपस में बदल देता है।",
+    "वाराणसी और रायबरेली को आपस में बदल देता है।",
+    "सही: A-4, B-1, C-3, D-2।",
+    "रायबरेली और रेणुकूट को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0112",
+  "subtopic": "up-economy-schemes",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about Uttar Pradesh (as per recent Union government production statistics, 2022–23):\nI. It is the largest producer of wheat in India.\nII. It is the largest producer of potato in India.\nIII. It is the largest producer of milk in India.\nIV. It is the largest producer of cotton in India.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answer": 3,
+  "source": "Ministry of Agriculture & Farmers Welfare, Agricultural Statistics at a Glance / Horticulture Statistics at a Glance (2022–23); Department of Animal Husbandry and Dairying, Basic Animal Husbandry Statistics 2023",
+  "solution": {
+   "concept": "UP leads India in wheat, potato and milk production (and sugarcane). Cotton is grown mainly in Gujarat, Maharashtra and Telangana; UP is not a significant producer.",
+   "optionNotes": [
+    "Leaves out III; UP is the largest milk producer.",
+    "Includes IV, which is false, and leaves out I.",
+    "Includes IV; UP is not a major cotton state.",
+    "Correct: I, II and III are true."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश के बारे में निम्नलिखित कथनों पर विचार कीजिए (हाल के केंद्र सरकार के उत्पादन आँकड़ों, 2022–23 के अनुसार):\nI. यह भारत में गेहूँ का सबसे बड़ा उत्पादक है।\nII. यह भारत में आलू का सबसे बड़ा उत्पादक है।\nIII. यह भारत में दूध का सबसे बड़ा उत्पादक है।\nIV. यह भारत में कपास का सबसे बड़ा उत्पादक है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II, III और IV",
+    "I, II, III और IV",
+    "केवल I, II और III"
+   ],
+   "concept": "उत्तर प्रदेश गेहूँ, आलू और दूध उत्पादन (और गन्ना) में भारत में अग्रणी है। कपास मुख्यतः गुजरात, महाराष्ट्र और तेलंगाना में उगाई जाती है; उत्तर प्रदेश उल्लेखनीय उत्पादक नहीं है।",
+   "optionNotes": [
+    "III छोड़ देता है; उत्तर प्रदेश दूध का सबसे बड़ा उत्पादक है।",
+    "IV शामिल करता है, जो असत्य है, और I छोड़ देता है।",
+    "IV शामिल करता है; उत्तर प्रदेश प्रमुख कपास राज्य नहीं है।",
+    "सही: I, II और III सत्य हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0113",
+  "subtopic": "up-economy-schemes",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The international airport at Ayodhya, opened in December 2023, is named:",
+  "options": [
+   "Maharishi Valmiki International Airport",
+   "Chaudhary Charan Singh International Airport",
+   "Lal Bahadur Shastri International Airport",
+   "Mahayogi Gorakhnath Airport"
+  ],
+  "answer": 0,
+  "source": "Airports Authority of India / Ministry of Civil Aviation press release (30 December 2023): Maharishi Valmiki International Airport, Ayodhya Dham",
+  "solution": {
+   "concept": "Ayodhya's airport is Maharishi Valmiki International Airport, Ayodhya Dham.",
+   "optionNotes": [
+    "Correct: it is named after Maharishi Valmiki.",
+    "Chaudhary Charan Singh International Airport is at Lucknow.",
+    "Lal Bahadur Shastri International Airport is at Varanasi.",
+    "Mahayogi Gorakhnath Airport is at Gorakhpur."
+   ]
+  },
+  "hi": {
+   "question": "दिसंबर 2023 में खुले अयोध्या के अंतर्राष्ट्रीय हवाई अड्डे का नाम क्या है?",
+   "options": [
+    "महर्षि वाल्मीकि अंतर्राष्ट्रीय हवाई अड्डा",
+    "चौधरी चरण सिंह अंतर्राष्ट्रीय हवाई अड्डा",
+    "लाल बहादुर शास्त्री अंतर्राष्ट्रीय हवाई अड्डा",
+    "महायोगी गोरखनाथ हवाई अड्डा"
+   ],
+   "concept": "अयोध्या का हवाई अड्डा महर्षि वाल्मीकि अंतर्राष्ट्रीय हवाई अड्डा, अयोध्या धाम है।",
+   "optionNotes": [
+    "सही: इसका नाम महर्षि वाल्मीकि के नाम पर है।",
+    "चौधरी चरण सिंह अंतर्राष्ट्रीय हवाई अड्डा लखनऊ में है।",
+    "लाल बहादुर शास्त्री अंतर्राष्ट्रीय हवाई अड्डा वाराणसी में है।",
+    "महायोगी गोरखनाथ हवाई अड्डा गोरखपुर में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0114",
+  "subtopic": "up-economy-schemes",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (canal irrigating Uttar Pradesh) with List-II (headworks):\nList-I\nA. Lower Ganga Canal\nB. Sharda Canal\nC. Upper Ganga Canal\nD. Eastern Yamuna Canal\nList-II\n1. Banbasa\n2. Narora\n3. Tajewala / Hathnikund\n4. Haridwar",
+  "options": [
+   "A-2, B-1, C-4, D-3",
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-3, D-4",
+   "A-4, B-1, C-2, D-3"
+  ],
+  "answer": 0,
+  "source": "Uttar Pradesh Irrigation and Water Resources Department, major canal systems; NCERT Class 12 'India: People and Economy' (irrigation)",
+  "solution": {
+   "concept": "The Upper Ganga Canal takes off at Haridwar and the Lower Ganga Canal at Narora; the Sharda Canal starts at Banbasa on the Sharda; the Eastern Yamuna Canal starts at Tajewala (now the Hathnikund barrage).",
+   "optionNotes": [
+    "Correct: A-2, B-1, C-4, D-3.",
+    "Swaps the Lower Ganga and Sharda headworks.",
+    "Swaps the Upper Ganga and Eastern Yamuna headworks.",
+    "Swaps the Lower and Upper Ganga headworks."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "UP canals and headworks not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश की सिंचाई करने वाली नहर) का सूची-II (शीर्ष-कार्य/हेडवर्क्स) से मिलान कीजिए:\nसूची-I\nA. निम्न गंगा नहर\nB. शारदा नहर\nC. ऊपरी गंगा नहर\nD. पूर्वी यमुना नहर\nसूची-II\n1. बनबसा\n2. नरौरा\n3. ताजेवाला / हथिनीकुंड\n4. हरिद्वार",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "concept": "ऊपरी गंगा नहर हरिद्वार से और निम्न गंगा नहर नरौरा से निकलती है; शारदा नहर शारदा नदी पर बनबसा से आरंभ होती है; पूर्वी यमुना नहर ताजेवाला (अब हथिनीकुंड बैराज) से आरंभ होती है।",
+   "optionNotes": [
+    "सही: A-2, B-1, C-4, D-3।",
+    "निम्न गंगा और शारदा के शीर्ष-कार्यों को आपस में बदल देता है।",
+    "ऊपरी गंगा और पूर्वी यमुना के शीर्ष-कार्यों को आपस में बदल देता है।",
+    "निम्न और ऊपरी गंगा के शीर्ष-कार्यों को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0115",
+  "subtopic": "up-economy-schemes",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Anpara, Obra and Rihand thermal power stations, which make the area a major power hub of north India, are in which district?",
+  "options": [
+   "Lalitpur",
+   "Mirzapur",
+   "Chandauli",
+   "Sonbhadra"
+  ],
+  "answer": 3,
+  "source": "UP Rajya Vidyut Utpadan Nigam (Anpara, Obra); NTPC (Rihand Super Thermal Power Station)",
+  "solution": {
+   "concept": "Sonbhadra sits on the Singrauli coalfield and the Rihand reservoir, which supply coal and cooling water to Anpara, Obra and Rihand.",
+   "optionNotes": [
+    "Lalitpur has the Lalitpur thermal power station, not these three.",
+    "Mirzapur is next door but these plants are in Sonbhadra.",
+    "Chandauli is not the site of these stations.",
+    "Correct: all three are in Sonbhadra."
+   ]
+  },
+  "hi": {
+   "question": "अनपरा, ओबरा और रिहंद ताप विद्युत केंद्र, जो इस क्षेत्र को उत्तर भारत का प्रमुख विद्युत केंद्र बनाते हैं, किस जनपद में हैं?",
+   "options": [
+    "ललितपुर",
+    "मिर्ज़ापुर",
+    "चंदौली",
+    "सोनभद्र"
+   ],
+   "concept": "सोनभद्र सिंगरौली कोयला क्षेत्र और रिहंद जलाशय पर स्थित है, जो अनपरा, ओबरा और रिहंद को कोयला और शीतलन जल देते हैं।",
+   "optionNotes": [
+    "ललितपुर में ललितपुर ताप विद्युत केंद्र है, ये तीनों नहीं।",
+    "मिर्ज़ापुर बगल में है, पर ये संयंत्र सोनभद्र में हैं।",
+    "चंदौली इन केंद्रों का स्थल नहीं है।",
+    "सही: तीनों सोनभद्र में हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0116",
+  "subtopic": "up-economy-schemes",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Noida International Airport at Jewar lies in which district of Uttar Pradesh?",
+  "options": [
+   "Ghaziabad",
+   "Gautam Buddh Nagar",
+   "Bulandshahr",
+   "Aligarh"
+  ],
+  "answer": 1,
+  "source": "YEIDA / Noida International Airport Ltd (NIAL), project information",
+  "solution": {
+   "concept": "Jewar is in Gautam Buddh Nagar district, along the Yamuna Expressway.",
+   "optionNotes": [
+    "Ghaziabad has the Hindon civil terminal, not Jewar.",
+    "Correct: Jewar is in Gautam Buddh Nagar.",
+    "Bulandshahr is a neighbouring district.",
+    "Aligarh is a neighbouring district."
+   ]
+  },
+  "hi": {
+   "question": "जेवर में नोएडा अंतर्राष्ट्रीय हवाई अड्डा उत्तर प्रदेश के किस जनपद में है?",
+   "options": [
+    "ग़ाज़ियाबाद",
+    "गौतम बुद्ध नगर",
+    "बुलंदशहर",
+    "अलीगढ़"
+   ],
+   "concept": "जेवर गौतम बुद्ध नगर जनपद में, यमुना एक्सप्रेसवे के किनारे है।",
+   "optionNotes": [
+    "ग़ाज़ियाबाद में हिंडन सिविल टर्मिनल है, जेवर नहीं।",
+    "सही: जेवर गौतम बुद्ध नगर में है।",
+    "बुलंदशहर पड़ोसी जनपद है।",
+    "अलीगढ़ पड़ोसी जनपद है।"
+   ]
+  }
+ }
+]

@@ -1,0 +1,1632 @@
+[
+ {
+  "id": "GS-PB-0038",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which Article defines the term 'the State' for the purposes of the Fundamental Rights in Part III?",
+  "options": [
+   "Article 12",
+   "Article 13",
+   "Article 36",
+   "Article 1"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 12, 13, 36",
+  "solution": {
+   "concept": "Article 12 defines 'the State' broadly; 'other authorities' has been read to cover bodies that are instruments or agencies of the State.",
+   "optionNotes": [
+    "Correct: Article 12 includes the Government and Parliament of India, the Government and Legislature of each State, and all local or other authorities.",
+    "Article 13 makes laws inconsistent with Fundamental Rights void.",
+    "Article 36 only says that 'the State' in Part IV has the same meaning as in Part III.",
+    "Article 1 describes India as a Union of States and its territory."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 12: \"\\\"the State\\\" includes the Government and Parliament of India and the Government and the Legislature of each of the States and all local or other authorities\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा अनुच्छेद भाग III के मौलिक अधिकारों के प्रयोजनों के लिए 'राज्य' पद को परिभाषित करता है?",
+   "options": [
+    "अनुच्छेद 12",
+    "अनुच्छेद 13",
+    "अनुच्छेद 36",
+    "अनुच्छेद 1"
+   ],
+   "concept": "अनुच्छेद 12 'राज्य' को व्यापक रूप से परिभाषित करता है; 'अन्य प्राधिकारी' का अर्थ उन निकायों तक माना गया है जो राज्य के साधन या अभिकरण हैं।",
+   "optionNotes": [
+    "सही: अनुच्छेद 12 में भारत की सरकार और संसद, प्रत्येक राज्य की सरकार और विधान-मण्डल तथा सभी स्थानीय या अन्य प्राधिकारी सम्मिलित हैं।",
+    "अनुच्छेद 13 मौलिक अधिकारों से असंगत विधियों को शून्य घोषित करता है।",
+    "अनुच्छेद 36 केवल यह कहता है कि भाग IV में 'राज्य' का वही अर्थ है जो भाग III में है।",
+    "अनुच्छेद 1 भारत को राज्यों का संघ और उसके राज्यक्षेत्र का वर्णन करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0039",
+  "subtopic": "rights-dpsp-duties",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Which Article declares that laws inconsistent with, or taking away, the Fundamental Rights are void to that extent, giving the textual basis for judicial review of such laws?",
+  "options": [
+   "Article 368",
+   "Article 141",
+   "Article 13",
+   "Article 32"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 13",
+  "solution": {
+   "concept": "Article 13 is the anchor of judicial review of ordinary laws against Fundamental Rights; 'law' includes ordinances, orders, bye-laws, rules, regulations, notifications, customs and usages.",
+   "optionNotes": [
+    "Article 368 deals with amending the Constitution; Article 13(4) says Article 13 does not apply to amendments under it.",
+    "Article 141 makes the Supreme Court's law binding on all courts.",
+    "Correct: Article 13(1) and (2) make pre-Constitution and post-Constitution laws void to the extent they violate Part III.",
+    "Article 32 provides the remedy (moving the Supreme Court); it is not the provision that voids laws."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 13(4): \"Nothing in this article shall apply to any amendment of this Constitution made under article 368.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा अनुच्छेद घोषित करता है कि मौलिक अधिकारों से असंगत या उन्हें छीनने वाली विधियाँ उस सीमा तक शून्य हैं, और इस प्रकार ऐसी विधियों के न्यायिक पुनर्विलोकन का पाठगत आधार देता है?",
+   "options": [
+    "अनुच्छेद 368",
+    "अनुच्छेद 141",
+    "अनुच्छेद 13",
+    "अनुच्छेद 32"
+   ],
+   "concept": "अनुच्छेद 13 मौलिक अधिकारों के विरुद्ध साधारण विधियों के न्यायिक पुनर्विलोकन का आधार है; 'विधि' में अध्यादेश, आदेश, उपविधि, नियम, विनियम, अधिसूचना, रूढ़ि और प्रथा सम्मिलित हैं।",
+   "optionNotes": [
+    "अनुच्छेद 368 संविधान संशोधन से सम्बन्धित है; अनुच्छेद 13(4) कहता है कि अनुच्छेद 13 उसके अन्तर्गत संशोधनों पर लागू नहीं होता।",
+    "अनुच्छेद 141 उच्चतम न्यायालय की विधि को सभी न्यायालयों पर बाध्यकारी बनाता है।",
+    "सही: अनुच्छेद 13(1) और (2) संविधान-पूर्व और संविधान-पश्चात् विधियों को भाग III के उल्लंघन की सीमा तक शून्य बनाते हैं।",
+    "अनुच्छेद 32 उपचार (उच्चतम न्यायालय में जाना) देता है; यह वह उपबन्ध नहीं जो विधियों को शून्य करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0040",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Reservation of up to 10% for economically weaker sections (EWS) in admissions and government jobs was made possible by inserting:",
+  "options": [
+   "Article 15(4), through the 1st Amendment, 1951",
+   "Article 15(5), through the 93rd Amendment, 2005",
+   "Article 16(4A), through the 77th Amendment, 1995",
+   "Articles 15(6) and 16(6), through the 103rd Amendment, 2019"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 15(6), 16(6); Constitution (103rd Amendment) Act, 2019",
+  "solution": {
+   "concept": "EWS reservation is in addition to existing reservations and is capped at 10%.",
+   "optionNotes": [
+    "Article 15(4) permits special provisions for socially and educationally backward classes, SCs and STs.",
+    "Article 15(5) permits reservation in admissions, including private unaided institutions (other than minority ones), for backward classes, SCs and STs.",
+    "Article 16(4A) permits reservation in promotions for SCs and STs.",
+    "Correct: the 103rd Amendment added Articles 15(6) and 16(6); the Supreme Court upheld it in Janhit Abhiyan (2022)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 16(6): \"...economically weaker sections ... subject to a maximum of ten per cent. of the posts in each category.\"; Art. 15(6) fn: \"Ins. by the Constitution (One Hundred and Third Amendment) Act, 2019\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "प्रवेश और सरकारी नौकरियों में आर्थिक रूप से कमज़ोर वर्गों (EWS) के लिए 10% तक आरक्षण किसे जोड़कर सम्भव हुआ?",
+   "options": [
+    "अनुच्छेद 15(4), प्रथम संशोधन, 1951 द्वारा",
+    "अनुच्छेद 15(5), 93वें संशोधन, 2005 द्वारा",
+    "अनुच्छेद 16(4A), 77वें संशोधन, 1995 द्वारा",
+    "अनुच्छेद 15(6) और 16(6), 103वें संशोधन, 2019 द्वारा"
+   ],
+   "concept": "EWS आरक्षण विद्यमान आरक्षणों के अतिरिक्त है और 10% पर सीमित है।",
+   "optionNotes": [
+    "अनुच्छेद 15(4) सामाजिक और शैक्षिक रूप से पिछड़े वर्गों, अनुसूचित जातियों और जनजातियों के लिए विशेष उपबन्ध की अनुमति देता है।",
+    "अनुच्छेद 15(5) पिछड़े वर्गों, अनुसूचित जातियों और जनजातियों के लिए निजी गैर-सहायता-प्राप्त संस्थानों (अल्पसंख्यक संस्थानों को छोड़कर) सहित प्रवेश में आरक्षण की अनुमति देता है।",
+    "अनुच्छेद 16(4A) अनुसूचित जातियों और जनजातियों के लिए पदोन्नति में आरक्षण की अनुमति देता है।",
+    "सही: 103वें संशोधन ने अनुच्छेद 15(6) और 16(6) जोड़े; उच्चतम न्यायालय ने जनहित अभियान (2022) में इसे वैध ठहराया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0041",
+  "subtopic": "rights-dpsp-duties",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Article 18 abolishes titles. Which of the following does it NOT prohibit?",
+  "options": [
+   "The State conferring a military or academic distinction",
+   "A citizen of India accepting a title from a foreign State",
+   "The State conferring a title such as 'Rai Bahadur' on a citizen",
+   "A person holding an office of profit under the State accepting a present from a foreign State without the President's consent"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 18; Balaji Raghavan v. Union of India (1996)",
+  "solution": {
+   "concept": "National awards like the Bharat Ratna and Padma awards are not 'titles' under Article 18 (Balaji Raghavan, 1996), but cannot be used as prefixes or suffixes to names.",
+   "optionNotes": [
+    "Correct: Article 18(1) expressly allows military and academic distinctions.",
+    "Article 18(2) absolutely bars citizens from accepting any title from a foreign State.",
+    "Article 18(1) bars the State from conferring any title other than military or academic distinctions.",
+    "Article 18(4) requires the President's consent for such a person to accept any present, emolument or office from a foreign State."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 18(1): \"No title, not being a military or academic distinction, shall be conferred by the State.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 18 उपाधियों का अन्त करता है। निम्नलिखित में से किसका यह निषेध नहीं करता?",
+   "options": [
+    "राज्य द्वारा सैनिक या विद्या सम्बन्धी सम्मान प्रदान करना",
+    "भारत के नागरिक द्वारा किसी विदेशी राज्य से उपाधि स्वीकार करना",
+    "राज्य द्वारा नागरिक को 'राय बहादुर' जैसी उपाधि प्रदान करना",
+    "राज्य के अधीन लाभ का पद धारण करने वाले व्यक्ति द्वारा राष्ट्रपति की सहमति के बिना किसी विदेशी राज्य से भेंट स्वीकार करना"
+   ],
+   "concept": "भारत रत्न और पद्म पुरस्कार जैसे राष्ट्रीय पुरस्कार अनुच्छेद 18 के अन्तर्गत 'उपाधि' नहीं हैं (बालाजी राघवन, 1996), परन्तु उन्हें नामों के उपसर्ग या प्रत्यय के रूप में प्रयुक्त नहीं किया जा सकता।",
+   "optionNotes": [
+    "सही: अनुच्छेद 18(1) सैनिक और विद्या सम्बन्धी सम्मानों की स्पष्ट अनुमति देता है।",
+    "अनुच्छेद 18(2) नागरिकों को किसी विदेशी राज्य से कोई उपाधि स्वीकार करने से पूर्णतः रोकता है।",
+    "अनुच्छेद 18(1) राज्य को सैनिक या विद्या सम्बन्धी सम्मान के सिवाय कोई उपाधि प्रदान करने से रोकता है।",
+    "अनुच्छेद 18(4) के अनुसार ऐसे व्यक्ति को विदेशी राज्य से कोई भेंट, उपलब्धि या पद स्वीकार करने के लिए राष्ट्रपति की सहमति आवश्यक है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0042",
+  "subtopic": "rights-dpsp-duties",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Freedom of the press in India is:",
+  "options": [
+   "a right under Article 21 only",
+   "a statutory right under the Press Council Act and not a Fundamental Right",
+   "not mentioned separately, but included in the freedom of speech and expression under Article 19(1)(a)",
+   "guaranteed separately under Article 19(1)(g)"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 19(1)(a), 19(2)",
+  "solution": {
+   "concept": "Unlike the US First Amendment, the Indian Constitution does not name the press; courts read it into Article 19(1)(a), subject to reasonable restrictions under Article 19(2).",
+   "optionNotes": [
+    "Press freedom is located in Article 19(1)(a), not in Article 21.",
+    "It is a Fundamental Right, not just a statutory one.",
+    "Correct: the courts have held that freedom of the press is part of freedom of speech and expression.",
+    "Article 19(1)(g) is the freedom of profession, occupation, trade or business."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 19(1)(a): \"to freedom of speech and expression\" (the word press does not appear)",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत में प्रेस की स्वतन्त्रता है:",
+   "options": [
+    "केवल अनुच्छेद 21 के अन्तर्गत अधिकार",
+    "प्रेस परिषद अधिनियम के अन्तर्गत वैधानिक अधिकार, मौलिक अधिकार नहीं",
+    "पृथक रूप से उल्लिखित नहीं, परन्तु अनुच्छेद 19(1)(a) के अन्तर्गत वाक्-स्वातन्त्र्य और अभिव्यक्ति-स्वातन्त्र्य में सम्मिलित",
+    "अनुच्छेद 19(1)(छ) के अन्तर्गत पृथक रूप से प्रत्याभूत"
+   ],
+   "concept": "अमेरिकी प्रथम संशोधन के विपरीत भारतीय संविधान प्रेस का नाम नहीं लेता; न्यायालयों ने इसे अनुच्छेद 19(1)(a) में पढ़ा है, जो अनुच्छेद 19(2) के अन्तर्गत युक्तियुक्त निर्बन्धनों के अधीन है।",
+   "optionNotes": [
+    "प्रेस की स्वतन्त्रता अनुच्छेद 19(1)(a) में है, अनुच्छेद 21 में नहीं।",
+    "यह मौलिक अधिकार है, केवल वैधानिक नहीं।",
+    "सही: न्यायालयों ने माना है कि प्रेस की स्वतन्त्रता वाक्-स्वातन्त्र्य और अभिव्यक्ति-स्वातन्त्र्य का भाग है।",
+    "अनुच्छेद 19(1)(छ) वृत्ति, उपजीविका, व्यापार या कारबार की स्वतन्त्रता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0043",
+  "subtopic": "rights-dpsp-duties",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (constitutional provision) with List-II (protection):\nList-I\nA. Article 20(1)\nB. Article 20(2)\nC. Article 20(3)\nD. Article 22(1)\nList-II\n1. No conviction or greater penalty under an ex post facto criminal law\n2. No person accused of an offence shall be compelled to be a witness against himself\n3. Right of an arrested person to consult and be defended by a legal practitioner of his choice\n4. No person shall be prosecuted and punished for the same offence more than once",
+  "options": [
+   "A-4, B-1, C-2, D-3",
+   "A-1, B-2, C-4, D-3",
+   "A-1, B-4, C-3, D-2",
+   "A-1, B-4, C-2, D-3"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 20, 22",
+  "solution": {
+   "concept": "Article 20 protects in respect of conviction (three clauses); Article 22 protects against arbitrary arrest and detention. Article 20 cannot be suspended even during an Emergency (Article 359, after the 44th Amendment).",
+   "optionNotes": [
+    "Swaps 20(1) and 20(2).",
+    "Swaps 20(2) and 20(3).",
+    "Swaps 20(3) and 22(1).",
+    "Correct: 20(1) ex post facto; 20(2) double jeopardy; 20(3) self-incrimination; 22(1) right to a lawyer."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 22(2): \"Every person who is arrested and detained in custody shall be produced before the nearest magistrate\"; Art. 359(1): \"(except articles 20 and 21)\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (संवैधानिक उपबन्ध) का सूची-II (संरक्षण) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 20(1)\nB. अनुच्छेद 20(2)\nC. अनुच्छेद 20(3)\nD. अनुच्छेद 22(1)\nसूची-II\n1. कार्योत्तर आपराधिक विधि के अन्तर्गत कोई दोषसिद्धि या अधिक दण्ड नहीं\n2. अपराध के अभियुक्त किसी व्यक्ति को स्वयं अपने विरुद्ध साक्षी होने के लिए बाध्य नहीं किया जाएगा\n3. गिरफ़्तार व्यक्ति का अपनी पसन्द के विधि-व्यवसायी से परामर्श करने और प्रतिरक्षा कराने का अधिकार\n4. किसी व्यक्ति को एक ही अपराध के लिए एक से अधिक बार अभियोजित और दण्डित नहीं किया जाएगा",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "concept": "अनुच्छेद 20 दोषसिद्धि के सम्बन्ध में संरक्षण देता है (तीन खण्ड); अनुच्छेद 22 मनमानी गिरफ़्तारी और निरोध से संरक्षण देता है। अनुच्छेद 20 आपात में भी निलम्बित नहीं हो सकता (अनुच्छेद 359, 44वें संशोधन के बाद)।",
+   "optionNotes": [
+    "20(1) और 20(2) को आपस में बदल देता है।",
+    "20(2) और 20(3) को आपस में बदल देता है।",
+    "20(3) और 22(1) को आपस में बदल देता है।",
+    "सही: 20(1) कार्योत्तर विधि; 20(2) दोहरा दण्ड; 20(3) आत्म-अभिशंसन; 22(1) वकील का अधिकार।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0044",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Under Article 22(2), a person who is arrested and detained must be produced before the nearest magistrate within:",
+  "options": [
+   "24 hours, excluding the time needed for the journey",
+   "48 hours, excluding the time needed for the journey",
+   "24 hours, including the time needed for the journey",
+   "72 hours of the arrest"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 22(2), 22(3)",
+  "solution": {
+   "concept": "Article 22(1)–(2) apply to punitive arrest; they do not apply to enemy aliens or to persons held under preventive detention laws (Article 22(3)).",
+   "optionNotes": [
+    "Correct: 24 hours, excluding the time necessary for the journey from the place of arrest to the court.",
+    "48 hours is not the constitutional limit.",
+    "The journey time is excluded, not included.",
+    "72 hours is not the constitutional limit."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 22(2): \"produced before the nearest magistrate within a period of twenty-four hours of such arrest excluding the time necessary for the journey\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 22(2) के अन्तर्गत गिरफ़्तार और निरुद्ध व्यक्ति को निकटतम मजिस्ट्रेट के समक्ष कितने समय के भीतर प्रस्तुत किया जाना चाहिए?",
+   "options": [
+    "24 घण्टे, यात्रा के लिए आवश्यक समय को छोड़कर",
+    "48 घण्टे, यात्रा के लिए आवश्यक समय को छोड़कर",
+    "24 घण्टे, यात्रा के लिए आवश्यक समय सहित",
+    "गिरफ़्तारी से 72 घण्टे"
+   ],
+   "concept": "अनुच्छेद 22(1)–(2) दण्डात्मक गिरफ़्तारी पर लागू होते हैं; वे शत्रु-देशीय विदेशियों या निवारक निरोध विधियों के अधीन निरुद्ध व्यक्तियों पर लागू नहीं होते (अनुच्छेद 22(3))।",
+   "optionNotes": [
+    "सही: 24 घण्टे, गिरफ़्तारी के स्थान से न्यायालय तक की यात्रा के आवश्यक समय को छोड़कर।",
+    "48 घण्टे संवैधानिक सीमा नहीं है।",
+    "यात्रा का समय छोड़ा जाता है, सम्मिलित नहीं किया जाता।",
+    "72 घण्टे संवैधानिक सीमा नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0045",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Under Article 22(4), as it is currently in force, a law for preventive detention cannot authorise detention for longer than ______ unless an Advisory Board reports sufficient cause for it.",
+  "options": [
+   "six months",
+   "one month",
+   "three months",
+   "two months"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 22(4), 22(7); Constitution (44th Amendment) Act, 1978, s. 3 (not in force)",
+  "solution": {
+   "concept": "Advisory Boards consist of persons qualified to be High Court judges; Parliament may prescribe the maximum period and cases where detention beyond three months is allowed without a Board's opinion (Article 22(7)).",
+   "optionNotes": [
+    "Six months is not the limit in Article 22(4).",
+    "One month is not the limit in Article 22(4).",
+    "Correct: the operative text still says three months.",
+    "The 44th Amendment (1978) would reduce it to two months, but that section has never been brought into force."
+   ],
+   "trap": "Many students answer 'two months' from the 44th Amendment, forgetting that provision was never notified."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 22(4): \"No law providing for preventive detention shall authorise the detention of a person for a longer period than three months unless--\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 22(4) के अनुसार, जैसा वह वर्तमान में प्रवृत्त है, निवारक निरोध की विधि ______ से अधिक की अवधि के निरोध को प्राधिकृत नहीं कर सकती, जब तक कि सलाहकार बोर्ड उसके लिए पर्याप्त कारण की रिपोर्ट न दे।",
+   "options": [
+    "छह माह",
+    "एक माह",
+    "तीन माह",
+    "दो माह"
+   ],
+   "concept": "सलाहकार बोर्ड उच्च न्यायालय के न्यायाधीश होने की अर्हता वाले व्यक्तियों से बनते हैं; संसद अधिकतम अवधि और उन मामलों को निर्धारित कर सकती है जिनमें बोर्ड की राय के बिना तीन माह से अधिक निरोध की अनुमति है (अनुच्छेद 22(7))।",
+   "optionNotes": [
+    "छह माह अनुच्छेद 22(4) की सीमा नहीं है।",
+    "एक माह अनुच्छेद 22(4) की सीमा नहीं है।",
+    "सही: प्रवृत्त पाठ अब भी तीन माह कहता है।",
+    "44वाँ संशोधन (1978) इसे दो माह कर देता, परन्तु वह खण्ड कभी प्रवृत्त नहीं किया गया।"
+   ],
+   "trap": "कई विद्यार्थी 44वें संशोधन के आधार पर 'दो माह' उत्तर देते हैं, यह भूलकर कि वह उपबन्ध कभी अधिसूचित नहीं हुआ।"
+  }
+ },
+ {
+  "id": "GS-PB-0046",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which provision says that no religious instruction shall be provided in any educational institution wholly maintained out of State funds?",
+  "options": [
+   "Article 25(1)",
+   "Article 26",
+   "Article 30(1)",
+   "Article 28(1)"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 25, 26, 28, 30",
+  "solution": {
+   "concept": "Article 28: no religious instruction in wholly State-funded institutions; in State-recognised or State-aided institutions it is allowed but nobody can be compelled to attend.",
+   "optionNotes": [
+    "Article 25(1) guarantees freedom of conscience and the right to profess, practise and propagate religion.",
+    "Article 26 gives religious denominations the freedom to manage their religious affairs.",
+    "Article 30(1) gives minorities the right to establish and administer educational institutions.",
+    "Correct: Article 28(1)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 28(1): \"No religious instruction shall be provided in any educational institution wholly maintained out of State funds.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा उपबन्ध कहता है कि पूर्णतः राज्य-निधि से पोषित किसी शिक्षा संस्था में कोई धार्मिक शिक्षा नहीं दी जाएगी?",
+   "options": [
+    "अनुच्छेद 25(1)",
+    "अनुच्छेद 26",
+    "अनुच्छेद 30(1)",
+    "अनुच्छेद 28(1)"
+   ],
+   "concept": "अनुच्छेद 28: पूर्णतः राज्य-पोषित संस्थाओं में धार्मिक शिक्षा नहीं; राज्य-मान्यता प्राप्त या राज्य-सहायता प्राप्त संस्थाओं में अनुमत है, परन्तु किसी को उपस्थित होने के लिए बाध्य नहीं किया जा सकता।",
+   "optionNotes": [
+    "अनुच्छेद 25(1) अन्तःकरण की स्वतन्त्रता और धर्म को मानने, आचरण करने और प्रचार करने का अधिकार देता है।",
+    "अनुच्छेद 26 धार्मिक सम्प्रदायों को अपने धार्मिक कार्यों का प्रबन्ध करने की स्वतन्त्रता देता है।",
+    "अनुच्छेद 30(1) अल्पसंख्यकों को शिक्षा संस्थाओं की स्थापना और प्रशासन का अधिकार देता है।",
+    "सही: अनुच्छेद 28(1)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0047",
+  "subtopic": "rights-dpsp-duties",
+  "type": "application",
+  "difficulty": 2,
+  "question": "A Sikh traveller is stopped for carrying a kirpan. Under which provision is the wearing and carrying of kirpans expressly treated as part of the profession of the Sikh religion?",
+  "options": [
+   "Explanation I to Article 25",
+   "Article 26(b)",
+   "Article 29(1)",
+   "Article 19(1)(d)"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 25, Explanation I",
+  "solution": {
+   "concept": "Article 25 guarantees freedom of religion subject to public order, morality and health; Explanation I specifically protects kirpans.",
+   "optionNotes": [
+    "Correct: Explanation I to Article 25 says wearing and carrying of kirpans shall be deemed to be included in the profession of the Sikh religion.",
+    "Article 26(b) lets a denomination manage its own affairs in matters of religion; it says nothing about kirpans.",
+    "Article 29(1) protects a distinct language, script or culture.",
+    "Article 19(1)(d) is the freedom to move freely throughout India."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 25 Explanation I: \"The wearing and carrying of kirpans shall be deemed to be included in the profession of the Sikh religion.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "एक सिख यात्री को कृपाण रखने पर रोका जाता है। किस उपबन्ध के अन्तर्गत कृपाण धारण करना और रखना स्पष्ट रूप से सिख धर्म के मानने का भाग माना गया है?",
+   "options": [
+    "अनुच्छेद 25 का स्पष्टीकरण I",
+    "अनुच्छेद 26(ख)",
+    "अनुच्छेद 29(1)",
+    "अनुच्छेद 19(1)(घ)"
+   ],
+   "concept": "अनुच्छेद 25 लोक-व्यवस्था, सदाचार और स्वास्थ्य के अधीन धर्म की स्वतन्त्रता की प्रत्याभूति देता है; स्पष्टीकरण I विशेष रूप से कृपाण को संरक्षित करता है।",
+   "optionNotes": [
+    "सही: अनुच्छेद 25 का स्पष्टीकरण I कहता है कि कृपाण धारण करना और लेकर चलना सिख धर्म के मानने में सम्मिलित समझा जाएगा।",
+    "अनुच्छेद 26(ख) सम्प्रदाय को धर्म के विषयों में अपने कार्यों का प्रबन्ध करने देता है; यह कृपाण के बारे में कुछ नहीं कहता।",
+    "अनुच्छेद 29(1) विशिष्ट भाषा, लिपि या संस्कृति का संरक्षण करता है।",
+    "अनुच्छेद 19(1)(घ) भारत के राज्यक्षेत्र में सर्वत्र अबाध संचरण की स्वतन्त्रता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0048",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The right of all minorities, whether based on religion or language, to establish and administer educational institutions of their choice is guaranteed by:",
+  "options": [
+   "Article 350A",
+   "Article 30",
+   "Article 29",
+   "Article 26"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 29, 30",
+  "solution": {
+   "concept": "Article 30 applies only to religious and linguistic minorities; Article 30(2) bars the State from discriminating against minority institutions in giving aid.",
+   "optionNotes": [
+    "Article 350A is about instruction in the mother tongue at the primary stage.",
+    "Correct: Article 30(1).",
+    "Article 29 protects a distinct language, script or culture of any section of citizens and bars denial of admission on certain grounds.",
+    "Article 26 concerns religious denominations managing religious affairs, not education specifically."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 30(1): \"All minorities, whether based on religion or language, shall have the right to establish and administer educational institutions of their choice.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सभी अल्पसंख्यकों के, चाहे वे धर्म पर आधारित हों या भाषा पर, अपनी पसन्द की शिक्षा संस्थाओं की स्थापना और प्रशासन के अधिकार की प्रत्याभूति किसके द्वारा दी गई है?",
+   "options": [
+    "अनुच्छेद 350A",
+    "अनुच्छेद 30",
+    "अनुच्छेद 29",
+    "अनुच्छेद 26"
+   ],
+   "concept": "अनुच्छेद 30 केवल धार्मिक और भाषायी अल्पसंख्यकों पर लागू होता है; अनुच्छेद 30(2) राज्य को सहायता देने में अल्पसंख्यक संस्थाओं से भेदभाव करने से रोकता है।",
+   "optionNotes": [
+    "अनुच्छेद 350A प्राथमिक स्तर पर मातृभाषा में शिक्षा से सम्बन्धित है।",
+    "सही: अनुच्छेद 30(1)।",
+    "अनुच्छेद 29 नागरिकों के किसी भी वर्ग की विशिष्ट भाषा, लिपि या संस्कृति का संरक्षण करता है और कुछ आधारों पर प्रवेश से इनकार रोकता है।",
+    "अनुच्छेद 26 धार्मिक सम्प्रदायों द्वारा धार्मिक कार्यों के प्रबन्ध से सम्बन्धित है, विशेष रूप से शिक्षा से नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0049",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Dr B.R. Ambedkar called which Article 'the very soul of the Constitution and the very heart of it'?",
+  "options": [
+   "Article 14",
+   "Article 19",
+   "Article 32",
+   "Article 21"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 32; Constituent Assembly Debates, Vol. VII",
+  "solution": {
+   "concept": "A right without a remedy is meaningless; Article 32 makes the Supreme Court the protector of Fundamental Rights, and is itself part of the basic structure.",
+   "optionNotes": [
+    "Article 14 is equality before law.",
+    "Article 19 is the freedoms of speech, assembly and so on.",
+    "Correct: Article 32, the right to constitutional remedies.",
+    "Article 21 is the right to life and liberty; Ambedkar's remark was about the remedy."
+   ]
+  },
+  "hi": {
+   "question": "डॉ. बी.आर. अम्बेडकर ने किस अनुच्छेद को 'संविधान की आत्मा और उसका हृदय' कहा?",
+   "options": [
+    "अनुच्छेद 14",
+    "अनुच्छेद 19",
+    "अनुच्छेद 32",
+    "अनुच्छेद 21"
+   ],
+   "concept": "उपचारहीन अधिकार निरर्थक है; अनुच्छेद 32 उच्चतम न्यायालय को मौलिक अधिकारों का संरक्षक बनाता है, और यह स्वयं आधारभूत ढाँचे का भाग है।",
+   "optionNotes": [
+    "अनुच्छेद 14 विधि के समक्ष समता है।",
+    "अनुच्छेद 19 वाक्-स्वातन्त्र्य, सम्मेलन आदि की स्वतन्त्रताएँ हैं।",
+    "सही: अनुच्छेद 32, संवैधानिक उपचारों का अधिकार।",
+    "अनुच्छेद 21 प्राण और दैहिक स्वतन्त्रता का अधिकार है; अम्बेडकर की टिप्पणी उपचार के बारे में थी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0050",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Which Article empowers Parliament to restrict or abrogate the Fundamental Rights of members of the armed forces, police and similar forces so that they discharge their duties properly and discipline is maintained?",
+  "options": [
+   "Article 34",
+   "Article 35",
+   "Article 359",
+   "Article 33"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 33, 34, 35, 359",
+  "solution": {
+   "concept": "Only Parliament, not State Legislatures, can make laws under Article 33; it covers armed forces, para-military forces, police, intelligence agencies and similar forces.",
+   "optionNotes": [
+    "Article 34 restricts rights while martial law is in force in an area.",
+    "Article 35 gives Parliament (not State Legislatures) power to make laws for certain Fundamental Rights.",
+    "Article 359 lets the President suspend enforcement of rights during a National Emergency.",
+    "Correct: Article 33."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Contents: \"33. Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc.\"; \"34. Restriction on rights ... while martial law is in force\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा अनुच्छेद संसद को सशस्त्र बलों, पुलिस और इसी प्रकार के बलों के सदस्यों के मौलिक अधिकारों को निर्बन्धित या निराकृत करने का अधिकार देता है ताकि वे अपने कर्तव्यों का उचित निर्वहन करें और अनुशासन बना रहे?",
+   "options": [
+    "अनुच्छेद 34",
+    "अनुच्छेद 35",
+    "अनुच्छेद 359",
+    "अनुच्छेद 33"
+   ],
+   "concept": "अनुच्छेद 33 के अन्तर्गत केवल संसद, राज्य विधान-मण्डल नहीं, विधि बना सकती है; इसमें सशस्त्र बल, अर्धसैनिक बल, पुलिस, गुप्तचर अभिकरण और इसी प्रकार के बल आते हैं।",
+   "optionNotes": [
+    "अनुच्छेद 34 किसी क्षेत्र में सैनिक विधि प्रवृत्त होने के दौरान अधिकारों को निर्बन्धित करता है।",
+    "अनुच्छेद 35 संसद (राज्य विधान-मण्डलों को नहीं) को कुछ मौलिक अधिकारों के लिए विधि बनाने की शक्ति देता है।",
+    "अनुच्छेद 359 राष्ट्रपति को राष्ट्रीय आपात के दौरान अधिकारों के प्रवर्तन को निलम्बित करने देता है।",
+    "सही: अनुच्छेद 33।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0051",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Article 31C, inserted by the 25th Amendment (1971), protects laws giving effect to which Directive Principles from being challenged under Articles 14 and 19?",
+  "options": [
+   "Article 39(b) and 39(c)",
+   "Articles 40 and 41",
+   "Articles 44 and 45",
+   "Articles 48 and 48A"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 31C, 39(b), 39(c); Minerva Mills v. Union of India (1980)",
+  "solution": {
+   "concept": "The 42nd Amendment extended Article 31C to all Directive Principles, but Minerva Mills (1980) struck down that extension; the original 39(b)–(c) protection remains.",
+   "optionNotes": [
+    "Correct: 39(b) (distribution of material resources for the common good) and 39(c) (preventing concentration of wealth).",
+    "Article 40 is village panchayats and Article 41 is right to work and public assistance; they are not named in Article 31C.",
+    "Article 44 (Uniform Civil Code) and Article 45 (early childhood care) are not named in Article 31C.",
+    "Articles 48 and 48A (agriculture, environment) are not named in Article 31C."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 31C fn 4: \"Ins. by the Constitution (Twenty-fifth Amendment) Act, 1971\"; fn 5: \"Section 4 has been declared invalid by the Supreme Court in Minerva Mills\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "25वें संशोधन (1971) द्वारा जोड़ा गया अनुच्छेद 31C किन नीति निदेशक तत्त्वों को प्रभावी करने वाली विधियों को अनुच्छेद 14 और 19 के अन्तर्गत चुनौती से संरक्षित करता है?",
+   "options": [
+    "अनुच्छेद 39(ख) और 39(ग)",
+    "अनुच्छेद 40 और 41",
+    "अनुच्छेद 44 और 45",
+    "अनुच्छेद 48 और 48A"
+   ],
+   "concept": "42वें संशोधन ने अनुच्छेद 31C को सभी नीति निदेशक तत्त्वों तक बढ़ाया, परन्तु मिनर्वा मिल्स (1980) ने उस विस्तार को निरस्त कर दिया; मूल 39(ख)–(ग) संरक्षण बना रहा।",
+   "optionNotes": [
+    "सही: 39(ख) (सामूहिक हित के लिए भौतिक संसाधनों का वितरण) और 39(ग) (धन के संकेन्द्रण को रोकना)।",
+    "अनुच्छेद 40 ग्राम पंचायतें और अनुच्छेद 41 काम, शिक्षा और लोक सहायता का अधिकार है; अनुच्छेद 31C में उनका नाम नहीं है।",
+    "अनुच्छेद 44 (समान नागरिक संहिता) और अनुच्छेद 45 (प्रारम्भिक बाल्यावस्था की देखरेख) का अनुच्छेद 31C में नाम नहीं है।",
+    "अनुच्छेद 48 और 48A (कृषि, पर्यावरण) का अनुच्छेद 31C में नाम नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0052",
+  "subtopic": "rights-dpsp-duties",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the 86th Constitutional Amendment Act, 2002:\nI. It inserted Article 21A, making free and compulsory education for children of 6 to 14 years a Fundamental Right.\nII. It added a Fundamental Duty for parents or guardians to provide opportunities for education to their child or ward aged 6 to 14.\nIII. It substituted Article 45 to direct the State to provide early childhood care and education for all children until they complete six years of age.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I, II and III",
+   "I and II only",
+   "I and III only"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 21A, 45, 51A(k); Constitution (86th Amendment) Act, 2002",
+  "solution": {
+   "concept": "One Amendment touched Parts III, IV and IVA: a right (21A), a directive (45) and a duty (51A(k)). The RTE Act, 2009 implements Article 21A.",
+   "optionNotes": [
+    "Leaves out I, but Article 21A is the main change made by this Amendment.",
+    "Correct: the 86th Amendment changed all three — Article 21A, Article 51A(k) and Article 45.",
+    "Leaves out III, but Article 45 was rewritten by the same Amendment.",
+    "Leaves out II, but Article 51A(k), the 11th Fundamental Duty, came from this Amendment."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 21A: \"free and compulsory education to all children of the age of six to fourteen years\"; Art. 51A(k) fn: \"Ins. by the Constitution (Eighty-sixth Amendment) Act, 2002, s. 4\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "86वें संविधान संशोधन अधिनियम, 2002 के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसने अनुच्छेद 21A जोड़ा, जिसने 6 से 14 वर्ष के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा को मौलिक अधिकार बनाया।\nII. इसने माता-पिता या संरक्षक का यह मौलिक कर्तव्य जोड़ा कि वे 6 से 14 वर्ष के अपने बच्चे या प्रतिपाल्य को शिक्षा के अवसर प्रदान करें।\nIII. इसने अनुच्छेद 45 को प्रतिस्थापित किया ताकि राज्य सभी बच्चों को छह वर्ष की आयु पूर्ण होने तक प्रारम्भिक बाल्यावस्था की देखरेख और शिक्षा प्रदान करे।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और II",
+    "केवल I और III"
+   ],
+   "concept": "एक संशोधन ने भाग III, IV और IVA को छुआ: एक अधिकार (21A), एक निदेशक तत्त्व (45) और एक कर्तव्य (51A(ट))। RTE अधिनियम, 2009 अनुच्छेद 21A को लागू करता है।",
+   "optionNotes": [
+    "I को छोड़ देता है, परन्तु अनुच्छेद 21A इस संशोधन का मुख्य परिवर्तन है।",
+    "सही: 86वें संशोधन ने तीनों को बदला — अनुच्छेद 21A, अनुच्छेद 51A(ट) और अनुच्छेद 45।",
+    "III को छोड़ देता है, परन्तु अनुच्छेद 45 को इसी संशोधन ने पुनर्लिखित किया।",
+    "II को छोड़ देता है, परन्तु अनुच्छेद 51A(ट), 11वाँ मौलिक कर्तव्य, इसी संशोधन से आया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0053",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Fundamental Duties are contained in:",
+  "options": [
+   "Part III, Article 35",
+   "Part IVA, Article 48A",
+   "Part IVA, Article 51A",
+   "Part IV, Article 51"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Part IVA, Art. 51A",
+  "solution": {
+   "concept": "Part IVA (Article 51A) was added by the 42nd Amendment, 1976 with ten duties; the 86th Amendment, 2002 added the eleventh.",
+   "optionNotes": [
+    "Article 35 in Part III concerns legislation to give effect to certain Fundamental Rights.",
+    "Article 48A (environment) is a Directive Principle in Part IV.",
+    "Correct: Part IVA has a single Article, 51A.",
+    "Article 51 in Part IV is the Directive Principle on international peace and security."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Part IVA \"FUNDAMENTAL DUTIES\": \"51A. Fundamental duties.--It shall be the duty of every citizen of India--\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मौलिक कर्तव्य कहाँ समाविष्ट हैं?",
+   "options": [
+    "भाग III, अनुच्छेद 35",
+    "भाग IVA, अनुच्छेद 48A",
+    "भाग IVA, अनुच्छेद 51A",
+    "भाग IV, अनुच्छेद 51"
+   ],
+   "concept": "भाग IVA (अनुच्छेद 51A) 42वें संशोधन, 1976 द्वारा दस कर्तव्यों के साथ जोड़ा गया; 86वें संशोधन, 2002 ने ग्यारहवाँ जोड़ा।",
+   "optionNotes": [
+    "भाग III का अनुच्छेद 35 कुछ मौलिक अधिकारों को प्रभावी करने के लिए विधायन से सम्बन्धित है।",
+    "अनुच्छेद 48A (पर्यावरण) भाग IV का नीति निदेशक तत्त्व है।",
+    "सही: भाग IVA में एकमात्र अनुच्छेद 51A है।",
+    "भाग IV का अनुच्छेद 51 अन्तर्राष्ट्रीय शान्ति और सुरक्षा पर नीति निदेशक तत्त्व है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0054",
+  "subtopic": "rights-dpsp-duties",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT a Fundamental Duty under Article 51A?",
+  "options": [
+   "To safeguard public property and to abjure violence",
+   "To develop the scientific temper, humanism and the spirit of inquiry and reform",
+   "To value and preserve the rich heritage of our composite culture",
+   "To cast one's vote in every election"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 51A; Art. 326",
+  "solution": {
+   "concept": "The eleven duties include respecting the Constitution, flag and anthem, protecting sovereignty, promoting harmony, protecting the environment, scientific temper, safeguarding public property, striving for excellence and educating children 6–14.",
+   "optionNotes": [
+    "This is Article 51A(i).",
+    "This is Article 51A(h).",
+    "This is Article 51A(f).",
+    "Correct: voting is not listed among the Fundamental Duties; adult suffrage is a right under Article 326."
+   ],
+   "trap": "Voting and paying taxes are often assumed to be Fundamental Duties; neither is in Article 51A."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 51A: (f) \"to value and preserve the rich heritage of our composite culture\"; (h) \"to develop the scientific temper, humanism...\"; (i) \"to safeguard public property and to abjure violence\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा अनुच्छेद 51A के अन्तर्गत मौलिक कर्तव्य नहीं है?",
+   "options": [
+    "सार्वजनिक सम्पत्ति की रक्षा करना और हिंसा से दूर रहना",
+    "वैज्ञानिक दृष्टिकोण, मानववाद और ज्ञानार्जन तथा सुधार की भावना का विकास करना",
+    "हमारी सामासिक संस्कृति की समृद्ध विरासत का महत्त्व समझना और उसका परिरक्षण करना",
+    "प्रत्येक निर्वाचन में अपना मत देना"
+   ],
+   "concept": "ग्यारह कर्तव्यों में संविधान, ध्वज और राष्ट्रगान का सम्मान, सम्प्रभुता की रक्षा, सौहार्द को बढ़ावा, पर्यावरण की रक्षा, वैज्ञानिक दृष्टिकोण, सार्वजनिक सम्पत्ति की रक्षा, उत्कर्ष की ओर बढ़ना और 6–14 वर्ष के बच्चों को शिक्षा दिलाना सम्मिलित हैं।",
+   "optionNotes": [
+    "यह अनुच्छेद 51A(झ) है।",
+    "यह अनुच्छेद 51A(ज) है।",
+    "यह अनुच्छेद 51A(च) है।",
+    "सही: मतदान मौलिक कर्तव्यों में सूचीबद्ध नहीं है; वयस्क मताधिकार अनुच्छेद 326 के अन्तर्गत अधिकार है।"
+   ],
+   "trap": "मतदान और कर चुकाना प्रायः मौलिक कर्तव्य मान लिए जाते हैं; दोनों अनुच्छेद 51A में नहीं हैं।"
+  }
+ },
+ {
+  "id": "GS-PB-0055",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Directive Principles of State Policy are contained in:",
+  "options": [
+   "Part IV, Articles 36 to 51",
+   "Part III, Articles 12 to 35",
+   "Part IVA, Article 51A",
+   "Part IV, Articles 52 to 78"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Part IV, Arts. 36–51",
+  "solution": {
+   "concept": "Article 37 declares the DPSP non-justiciable but 'fundamental in the governance of the country', and makes it the duty of the State to apply them in making laws.",
+   "optionNotes": [
+    "Correct: Part IV, Articles 36–51.",
+    "Part III (Articles 12–35) contains the Fundamental Rights.",
+    "Part IVA (Article 51A) contains the Fundamental Duties.",
+    "Articles 52–78 are in Part V (the Union Executive)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Part IV, Arts. 36-51: 'DIRECTIVE PRINCIPLES OF STATE POLICY'; Art. 51A sits in Part IVA 'FUNDAMENTAL DUTIES'; Art. 37: 'shall not be enforceable by any court, but ... fundamental in the governance of the country'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राज्य की नीति के निदेशक तत्त्व कहाँ समाविष्ट हैं?",
+   "options": [
+    "भाग IV, अनुच्छेद 36 से 51",
+    "भाग III, अनुच्छेद 12 से 35",
+    "भाग IVA, अनुच्छेद 51A",
+    "भाग IV, अनुच्छेद 52 से 78"
+   ],
+   "concept": "अनुच्छेद 37 नीति निदेशक तत्त्वों को वाद-अयोग्य परन्तु 'देश के शासन में मूलभूत' घोषित करता है और विधि बनाने में उन्हें लागू करना राज्य का कर्तव्य बनाता है।",
+   "optionNotes": [
+    "सही: भाग IV, अनुच्छेद 36–51।",
+    "भाग III (अनुच्छेद 12–35) में मौलिक अधिकार हैं।",
+    "भाग IVA (अनुच्छेद 51A) में मौलिक कर्तव्य हैं।",
+    "अनुच्छेद 52–78 भाग V (संघ की कार्यपालिका) में हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0056",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "'Equal pay for equal work for both men and women' is a Directive Principle found in:",
+  "options": [
+   "Article 38",
+   "Article 39(d)",
+   "Article 41",
+   "Article 43"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 38, 39(d), 41, 43",
+  "solution": {
+   "concept": "Article 39 lists several principles: adequate means of livelihood (a), distribution of resources (b), preventing concentration of wealth (c), equal pay (d), health of workers and children (e), development of children (f).",
+   "optionNotes": [
+    "Article 38 directs the State to secure a social order for the welfare of the people and to minimise inequalities.",
+    "Correct: Article 39(d).",
+    "Article 41 covers the right to work, to education and to public assistance in certain cases.",
+    "Article 43 covers a living wage and promotion of cottage industries."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 39(d): 'that there is equal pay for equal work for both men and women'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'पुरुषों और स्त्रियों दोनों के लिए समान कार्य के लिए समान वेतन' किस अनुच्छेद में पाया जाने वाला नीति निदेशक तत्त्व है?",
+   "options": [
+    "अनुच्छेद 38",
+    "अनुच्छेद 39(घ)",
+    "अनुच्छेद 41",
+    "अनुच्छेद 43"
+   ],
+   "concept": "अनुच्छेद 39 कई सिद्धान्त सूचीबद्ध करता है: जीविका के पर्याप्त साधन (क), संसाधनों का वितरण (ख), धन के संकेन्द्रण को रोकना (ग), समान वेतन (घ), श्रमिकों और बच्चों का स्वास्थ्य (ङ), बच्चों का विकास (च)।",
+   "optionNotes": [
+    "अनुच्छेद 38 राज्य को लोक-कल्याण के लिए सामाजिक व्यवस्था सुनिश्चित करने और असमानताएँ कम करने का निदेश देता है।",
+    "सही: अनुच्छेद 39(घ)।",
+    "अनुच्छेद 41 काम, शिक्षा और कुछ दशाओं में लोक सहायता के अधिकार को समेटता है।",
+    "अनुच्छेद 43 निर्वाह मजदूरी और कुटीर उद्योगों को बढ़ावा देने को समेटता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0057",
+  "subtopic": "rights-dpsp-duties",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Directive Principle) with List-II (subject):\nList-I\nA. Article 39A\nB. Article 43A\nC. Article 48\nD. Article 50\nList-II\n1. Separation of the judiciary from the executive\n2. Equal justice and free legal aid\n3. Organisation of agriculture and animal husbandry\n4. Participation of workers in the management of industries",
+  "options": [
+   "A-2, B-4, C-1, D-3",
+   "A-3, B-4, C-2, D-1",
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-3, D-1"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 39A, 43A, 48, 50",
+  "solution": {
+   "concept": "The 42nd Amendment (1976) added Articles 39A, 43A and 48A and clause (f) of Article 39; Article 48 also asks the State to prohibit slaughter of cows and calves.",
+   "optionNotes": [
+    "Swaps 48 and 50.",
+    "Swaps 39A and 48.",
+    "Correct: 39A free legal aid; 43A workers' participation; 48 agriculture and animal husbandry; 50 separation of judiciary.",
+    "Swaps 39A and 43A (both were added by the 42nd Amendment)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 39A: free legal aid; Art. 43A: 'participation of workers in the management of undertakings'; Art. 48: agriculture and animal husbandry; Art. 50: 'separate the judiciary from the executive'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (नीति निदेशक तत्त्व) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 39A\nB. अनुच्छेद 43A\nC. अनुच्छेद 48\nD. अनुच्छेद 50\nसूची-II\n1. कार्यपालिका से न्यायपालिका का पृथक्करण\n2. समान न्याय और निःशुल्क विधिक सहायता\n3. कृषि और पशुपालन का संगठन\n4. उद्योगों के प्रबन्ध में कर्मकारों की भागीदारी",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "concept": "42वें संशोधन (1976) ने अनुच्छेद 39A, 43A और 48A तथा अनुच्छेद 39 का खण्ड (च) जोड़े; अनुच्छेद 48 राज्य से गाय और बछड़ों के वध पर रोक लगाने को भी कहता है।",
+   "optionNotes": [
+    "48 और 50 को आपस में बदल देता है।",
+    "39A और 48 को आपस में बदल देता है।",
+    "सही: 39A निःशुल्क विधिक सहायता; 43A कर्मकारों की भागीदारी; 48 कृषि और पशुपालन; 50 न्यायपालिका का पृथक्करण।",
+    "39A और 43A को आपस में बदल देता है (दोनों 42वें संशोधन ने जोड़े)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0058",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which Directive Principle asks the State to bring about prohibition of the consumption, except for medicinal purposes, of intoxicating drinks and drugs injurious to health?",
+  "options": [
+   "Article 48",
+   "Article 46",
+   "Article 42",
+   "Article 47"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 42, 46, 47, 48",
+  "solution": {
+   "concept": "Article 47 makes raising the level of nutrition, the standard of living and public health a primary duty of the State, and includes prohibition.",
+   "optionNotes": [
+    "Article 48 deals with agriculture, animal husbandry and cow slaughter.",
+    "Article 46 deals with educational and economic interests of SCs, STs and weaker sections.",
+    "Article 42 deals with just and humane conditions of work and maternity relief.",
+    "Correct: Article 47 — nutrition, standard of living, public health and prohibition."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 47: 'bring about prohibition of the consumption except for medicinal purposes of intoxicating drinks and of drugs which are injurious to health'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा नीति निदेशक तत्त्व राज्य से औषधीय प्रयोजनों के सिवाय स्वास्थ्य के लिए हानिकर मादक पेयों और ओषधियों के उपभोग पर प्रतिषेध लागू करने को कहता है?",
+   "options": [
+    "अनुच्छेद 48",
+    "अनुच्छेद 46",
+    "अनुच्छेद 42",
+    "अनुच्छेद 47"
+   ],
+   "concept": "अनुच्छेद 47 पोषाहार-स्तर, जीवन-स्तर और लोक स्वास्थ्य के सुधार को राज्य का प्राथमिक कर्तव्य बनाता है, और इसमें प्रतिषेध सम्मिलित है।",
+   "optionNotes": [
+    "अनुच्छेद 48 कृषि, पशुपालन और गो-वध से सम्बन्धित है।",
+    "अनुच्छेद 46 अनुसूचित जातियों, जनजातियों और दुर्बल वर्गों के शैक्षिक और आर्थिक हितों से सम्बन्धित है।",
+    "अनुच्छेद 42 कार्य की न्यायसंगत और मानवोचित दशाओं तथा प्रसूति सहायता से सम्बन्धित है।",
+    "सही: अनुच्छेद 47 — पोषाहार, जीवन-स्तर, लोक स्वास्थ्य और प्रतिषेध।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0059",
+  "subtopic": "rights-dpsp-duties",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Directive Principles are often grouped as socialistic, Gandhian and liberal-intellectual. Which of the following is NOT a Gandhian principle?",
+  "options": [
+   "Article 44 – Uniform Civil Code",
+   "Article 40 – organisation of village panchayats",
+   "Article 43 – promotion of cottage industries in rural areas",
+   "Article 47 – prohibition of intoxicating drinks and drugs"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 40, 43, 44, 47; M. Laxmikanth, Indian Polity (chapter on Directive Principles: classification)",
+  "solution": {
+   "concept": "Gandhian DPSP: Arts 40, 43, 43B, 46, 47, 48. Liberal-intellectual: Arts 44, 45, 48, 48A, 49, 50, 51. Socialistic: Arts 38, 39, 39A, 41, 42, 43, 43A, 47. (Some Articles appear in more than one group in different books; Article 44 is liberal-intellectual in all of them.)",
+   "optionNotes": [
+    "Correct: the Uniform Civil Code is a liberal-intellectual principle.",
+    "Village panchayats reflect Gandhi's idea of gram swaraj.",
+    "Cottage industries on an individual or co-operative basis are a Gandhian idea.",
+    "Prohibition of intoxicants is a Gandhian idea."
+   ]
+  },
+  "hi": {
+   "question": "नीति निदेशक तत्त्वों को प्रायः समाजवादी, गाँधीवादी और उदार-बौद्धिक में बाँटा जाता है। निम्नलिखित में से कौन-सा गाँधीवादी सिद्धान्त नहीं है?",
+   "options": [
+    "अनुच्छेद 44 – समान नागरिक संहिता",
+    "अनुच्छेद 40 – ग्राम पंचायतों का संगठन",
+    "अनुच्छेद 43 – ग्रामीण क्षेत्रों में कुटीर उद्योगों को बढ़ावा",
+    "अनुच्छेद 47 – मादक पेयों और ओषधियों का प्रतिषेध"
+   ],
+   "concept": "गाँधीवादी निदेशक तत्त्व: अनु. 40, 43, 43B, 46, 47, 48। उदार-बौद्धिक: अनु. 44, 45, 48, 48A, 49, 50, 51। समाजवादी: अनु. 38, 39, 39A, 41, 42, 43, 43A, 47। (कुछ अनुच्छेद विभिन्न पुस्तकों में एक से अधिक समूह में आते हैं; अनुच्छेद 44 सभी में उदार-बौद्धिक है।)",
+   "optionNotes": [
+    "सही: समान नागरिक संहिता उदार-बौद्धिक सिद्धान्त है।",
+    "ग्राम पंचायतें गाँधी के ग्राम स्वराज के विचार को दर्शाती हैं।",
+    "व्यक्तिगत या सहकारी आधार पर कुटीर उद्योग गाँधीवादी विचार है।",
+    "मादक पदार्थों का प्रतिषेध गाँधीवादी विचार है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0060",
+  "subtopic": "rights-dpsp-duties",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following Supreme Court judgments on Fundamental Rights in chronological order:\nA. Maneka Gandhi v. Union of India\nB. A.K. Gopalan v. State of Madras\nC. Minerva Mills v. Union of India\nD. Justice K.S. Puttaswamy (Retd.) v. Union of India (right to privacy)",
+  "options": [
+   "B, A, D, C",
+   "B, A, C, D",
+   "A, B, C, D",
+   "B, C, A, D"
+  ],
+  "answer": 1,
+  "source": "A.K. Gopalan (1950); Maneka Gandhi (1978); Minerva Mills (1980); K.S. Puttaswamy (2017)",
+  "solution": {
+   "concept": "Gopalan read Article 21 narrowly; Maneka Gandhi required just, fair and reasonable procedure; Minerva Mills held the balance between Parts III and IV to be a basic feature; Puttaswamy declared privacy a Fundamental Right.",
+   "optionNotes": [
+    "Puttaswamy (2017) is the latest; Minerva Mills (1980) came before it.",
+    "Correct: Gopalan (1950) → Maneka Gandhi (1978) → Minerva Mills (1980) → Puttaswamy (2017).",
+    "Gopalan (1950) came long before Maneka Gandhi (1978), which overturned its narrow reading of Article 21.",
+    "Minerva Mills (1980) came after Maneka Gandhi (1978)."
+   ]
+  },
+  "hi": {
+   "question": "मौलिक अधिकारों पर उच्चतम न्यायालय के निम्नलिखित निर्णयों को कालक्रमानुसार व्यवस्थित कीजिए:\nA. मेनका गाँधी बनाम भारत संघ\nB. ए.के. गोपालन बनाम मद्रास राज्य\nC. मिनर्वा मिल्स बनाम भारत संघ\nD. न्यायमूर्ति के.एस. पुट्टस्वामी (सेवानिवृत्त) बनाम भारत संघ (निजता का अधिकार)",
+   "options": [
+    "B, A, D, C",
+    "B, A, C, D",
+    "A, B, C, D",
+    "B, C, A, D"
+   ],
+   "concept": "गोपालन ने अनुच्छेद 21 को संकीर्ण रूप से पढ़ा; मेनका गाँधी ने न्यायसंगत, उचित और युक्तियुक्त प्रक्रिया अपेक्षित की; मिनर्वा मिल्स ने भाग III और IV के बीच सन्तुलन को आधारभूत लक्षण माना; पुट्टस्वामी ने निजता को मौलिक अधिकार घोषित किया।",
+   "optionNotes": [
+    "पुट्टस्वामी (2017) सबसे बाद का है; मिनर्वा मिल्स (1980) उससे पहले आया।",
+    "सही: गोपालन (1950) → मेनका गाँधी (1978) → मिनर्वा मिल्स (1980) → पुट्टस्वामी (2017)।",
+    "गोपालन (1950) मेनका गाँधी (1978) से बहुत पहले आया, जिसने अनुच्छेद 21 की उसकी संकीर्ण व्याख्या को पलट दिया।",
+    "मिनर्वा मिल्स (1980) मेनका गाँधी (1978) के बाद आया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0061",
+  "subtopic": "rights-dpsp-duties",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "In Maneka Gandhi v. Union of India (1978), the Supreme Court held that the 'procedure established by law' under Article 21 must be:",
+  "options": [
+   "approved by both Houses of Parliament by a special majority",
+   "applicable only to citizens and not to foreigners",
+   "just, fair and reasonable, and not arbitrary, fanciful or oppressive",
+   "any procedure laid down by a validly enacted law, however unfair it may be"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 21; Maneka Gandhi v. Union of India, AIR 1978 SC 597",
+  "solution": {
+   "concept": "After Maneka Gandhi, Article 21 works much like the American 'due process' clause: a law depriving liberty must be fair and reasonable in procedure.",
+   "optionNotes": [
+    "No special-majority requirement exists for laws affecting Article 21.",
+    "Article 21 protects every 'person', including foreigners.",
+    "Correct: the Court linked Articles 14, 19 and 21 and required fairness in the procedure itself.",
+    "This was the narrow A.K. Gopalan (1950) view that Maneka Gandhi rejected."
+   ]
+  },
+  "hi": {
+   "question": "मेनका गाँधी बनाम भारत संघ (1978) में उच्चतम न्यायालय ने कहा कि अनुच्छेद 21 के अन्तर्गत 'विधि द्वारा स्थापित प्रक्रिया' होनी चाहिए:",
+   "options": [
+    "संसद के दोनों सदनों द्वारा विशेष बहुमत से अनुमोदित",
+    "केवल नागरिकों पर लागू, विदेशियों पर नहीं",
+    "न्यायसंगत, उचित और युक्तियुक्त, तथा मनमानी, काल्पनिक या दमनकारी नहीं",
+    "विधिवत् अधिनियमित विधि द्वारा निर्धारित कोई भी प्रक्रिया, चाहे वह कितनी भी अनुचित हो"
+   ],
+   "concept": "मेनका गाँधी के बाद अनुच्छेद 21 बहुत कुछ अमेरिकी 'विधि की सम्यक् प्रक्रिया' खण्ड की तरह कार्य करता है: स्वतन्त्रता से वंचित करने वाली विधि की प्रक्रिया उचित और युक्तियुक्त होनी चाहिए।",
+   "optionNotes": [
+    "अनुच्छेद 21 को प्रभावित करने वाली विधियों के लिए कोई विशेष-बहुमत की अपेक्षा नहीं है।",
+    "अनुच्छेद 21 प्रत्येक 'व्यक्ति' की रक्षा करता है, विदेशियों सहित।",
+    "सही: न्यायालय ने अनुच्छेद 14, 19 और 21 को जोड़ा और प्रक्रिया में ही निष्पक्षता अपेक्षित की।",
+    "यह संकीर्ण ए.के. गोपालन (1950) का मत था जिसे मेनका गाँधी ने अस्वीकार किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0062",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In Justice K.S. Puttaswamy (Retd.) v. Union of India (2017), a nine-judge Bench of the Supreme Court held that the right to privacy is:",
+  "options": [
+   "only a common-law right and not a Fundamental Right",
+   "a Directive Principle under Part IV",
+   "a Fundamental Duty under Article 51A",
+   "a Fundamental Right, protected mainly as part of life and personal liberty under Article 21"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 21; Justice K.S. Puttaswamy (Retd.) v. Union of India, (2017) 10 SCC 1",
+  "solution": {
+   "concept": "Puttaswamy (24 August 2017) unanimously recognised privacy as a Fundamental Right, subject to reasonable restrictions that meet the tests of legality, need and proportionality.",
+   "optionNotes": [
+    "The Court overruled M.P. Sharma (1954) and Kharak Singh (1962) to the extent they denied privacy as a Fundamental Right.",
+    "Privacy was placed in Part III, not Part IV.",
+    "Fundamental Duties are obligations of citizens, not rights.",
+    "Correct: privacy is intrinsic to Article 21 and to the freedoms in Part III."
+   ]
+  },
+  "hi": {
+   "question": "न्यायमूर्ति के.एस. पुट्टस्वामी (सेवानिवृत्त) बनाम भारत संघ (2017) में उच्चतम न्यायालय की नौ-न्यायाधीशों की पीठ ने माना कि निजता का अधिकार है:",
+   "options": [
+    "केवल सामान्य विधि का अधिकार, मौलिक अधिकार नहीं",
+    "भाग IV के अन्तर्गत नीति निदेशक तत्त्व",
+    "अनुच्छेद 51A के अन्तर्गत मौलिक कर्तव्य",
+    "मौलिक अधिकार, जो मुख्यतः अनुच्छेद 21 के अन्तर्गत प्राण और दैहिक स्वतन्त्रता के भाग के रूप में संरक्षित है"
+   ],
+   "concept": "पुट्टस्वामी (24 अगस्त 2017) ने सर्वसम्मति से निजता को मौलिक अधिकार माना, जो वैधता, आवश्यकता और आनुपातिकता की कसौटियों को पूरा करने वाले युक्तियुक्त निर्बन्धनों के अधीन है।",
+   "optionNotes": [
+    "न्यायालय ने एम.पी. शर्मा (1954) और खड़क सिंह (1962) को उस सीमा तक पलट दिया जहाँ उन्होंने निजता को मौलिक अधिकार मानने से इनकार किया था।",
+    "निजता को भाग III में रखा गया, भाग IV में नहीं।",
+    "मौलिक कर्तव्य नागरिकों के दायित्व हैं, अधिकार नहीं।",
+    "सही: निजता अनुच्छेद 21 और भाग III की स्वतन्त्रताओं में अन्तर्निहित है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0063",
+  "subtopic": "rights-dpsp-duties",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Citizens have the right to assemble peaceably and without arms.\nReason (R): The State may impose reasonable restrictions on this right in the interests of the sovereignty and integrity of India or public order.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 19(1)(b), 19(3)",
+  "solution": {
+   "concept": "Each freedom in Article 19(1) has a matching restriction clause in Article 19(2)–(6); for assembly it is Article 19(3).",
+   "optionNotes": [
+    "R is a limitation on the right, not the reason the right exists, so it does not explain A.",
+    "Correct: A is Article 19(1)(b); R is Article 19(3). Both are true, but a restriction clause does not explain why the right is granted.",
+    "R is true: Article 19(3) permits such restrictions.",
+    "A is true: Article 19(1)(b)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 19(1)(b): 'to assemble peaceably and without arms'; Art. 19(3) permits reasonable restrictions 'in the interests of the sovereignty and integrity of India or public order'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): नागरिकों को शान्तिपूर्वक और निरायुध सम्मेलन करने का अधिकार है।\nकारण (R): राज्य भारत की प्रभुता और अखण्डता या लोक व्यवस्था के हित में इस अधिकार पर युक्तियुक्त निर्बन्धन लगा सकता है।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "अनुच्छेद 19(1) की प्रत्येक स्वतन्त्रता का अनुच्छेद 19(2)–(6) में एक सम्बन्धित निर्बन्धन खण्ड है; सम्मेलन के लिए यह अनुच्छेद 19(3) है।",
+   "optionNotes": [
+    "R अधिकार पर सीमा है, अधिकार के अस्तित्व का कारण नहीं, अतः यह A की व्याख्या नहीं करता।",
+    "सही: A अनुच्छेद 19(1)(ख) है; R अनुच्छेद 19(3) है। दोनों सही हैं, परन्तु निर्बन्धन खण्ड यह नहीं बताता कि अधिकार क्यों दिया गया।",
+    "R सही है: अनुच्छेद 19(3) ऐसे निर्बन्धनों की अनुमति देता है।",
+    "A सही है: अनुच्छेद 19(1)(ख)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0064",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "After the 44th Amendment (1978), the right to property in India is:",
+  "options": [
+   "a constitutional (legal) right under Article 300A",
+   "a Fundamental Right under Article 31",
+   "a Fundamental Right under Article 19(1)(f)",
+   "a Directive Principle under Article 39(b)"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 300A; Constitution (44th Amendment) Act, 1978",
+  "solution": {
+   "concept": "As a constitutional right under Article 300A, property is protected against executive action without law, but a violation cannot be taken directly to the Supreme Court under Article 32.",
+   "optionNotes": [
+    "Correct: Article 300A — no person shall be deprived of property save by authority of law.",
+    "Article 31 was repealed by the 44th Amendment.",
+    "Article 19(1)(f) was deleted by the 44th Amendment.",
+    "Article 39(b) is about distribution of material resources; it does not create a right to property."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 300A: 'No person shall be deprived of his property save by authority of law.' Art. 31 'Omitted by the Constitution (Forty-fourth Amendment) Act'; 19(1)(f) omitted by the same Act",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "44वें संशोधन (1978) के बाद भारत में सम्पत्ति का अधिकार है:",
+   "options": [
+    "अनुच्छेद 300A के अन्तर्गत संवैधानिक (विधिक) अधिकार",
+    "अनुच्छेद 31 के अन्तर्गत मौलिक अधिकार",
+    "अनुच्छेद 19(1)(च) के अन्तर्गत मौलिक अधिकार",
+    "अनुच्छेद 39(ख) के अन्तर्गत नीति निदेशक तत्त्व"
+   ],
+   "concept": "अनुच्छेद 300A के अन्तर्गत संवैधानिक अधिकार के रूप में सम्पत्ति विधि के बिना कार्यपालिका की कार्रवाई से संरक्षित है, परन्तु उल्लंघन को अनुच्छेद 32 के अन्तर्गत सीधे उच्चतम न्यायालय में नहीं ले जाया जा सकता।",
+   "optionNotes": [
+    "सही: अनुच्छेद 300A — किसी व्यक्ति को विधि के प्राधिकार के बिना उसकी सम्पत्ति से वंचित नहीं किया जाएगा।",
+    "अनुच्छेद 31 को 44वें संशोधन ने निरसित किया।",
+    "अनुच्छेद 19(1)(च) को 44वें संशोधन ने हटा दिया।",
+    "अनुच्छेद 39(ख) भौतिक संसाधनों के वितरण से सम्बन्धित है; यह सम्पत्ति का अधिकार नहीं बनाता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0065",
+  "subtopic": "rights-dpsp-duties",
+  "type": "application",
+  "difficulty": 2,
+  "question": "A State government offers free bus travel only to women. Which provision allows such a special provision even though Article 15 bars discrimination on the ground of sex?",
+  "options": [
+   "Article 14",
+   "Article 15(3)",
+   "Article 15(4)",
+   "Article 16(4)"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 15(1), 15(3)",
+  "solution": {
+   "concept": "Article 15(3) is an enabling clause for protective discrimination in favour of women and children.",
+   "optionNotes": [
+    "Article 14 allows reasonable classification, but the express enabling clause for women is Article 15(3).",
+    "Correct: Article 15(3) — nothing in Article 15 prevents the State from making any special provision for women and children.",
+    "Article 15(4) is about socially and educationally backward classes, SCs and STs.",
+    "Article 16(4) is about reservation in public appointments for backward classes."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 15(3): 'Nothing in this article shall prevent the State from making any special provision for women and children.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "एक राज्य सरकार केवल महिलाओं को निःशुल्क बस यात्रा देती है। अनुच्छेद 15 लिंग के आधार पर विभेद रोकता है, फिर भी कौन-सा उपबन्ध ऐसे विशेष उपबन्ध की अनुमति देता है?",
+   "options": [
+    "अनुच्छेद 14",
+    "अनुच्छेद 15(3)",
+    "अनुच्छेद 15(4)",
+    "अनुच्छेद 16(4)"
+   ],
+   "concept": "अनुच्छेद 15(3) महिलाओं और बच्चों के पक्ष में संरक्षणात्मक विभेद के लिए समर्थकारी खण्ड है।",
+   "optionNotes": [
+    "अनुच्छेद 14 युक्तियुक्त वर्गीकरण की अनुमति देता है, परन्तु महिलाओं के लिए स्पष्ट समर्थकारी खण्ड अनुच्छेद 15(3) है।",
+    "सही: अनुच्छेद 15(3) — अनुच्छेद 15 की कोई बात राज्य को स्त्रियों और बालकों के लिए कोई विशेष उपबन्ध करने से नहीं रोकेगी।",
+    "अनुच्छेद 15(4) सामाजिक और शैक्षिक रूप से पिछड़े वर्गों, अनुसूचित जातियों और जनजातियों के बारे में है।",
+    "अनुच्छेद 16(4) पिछड़े वर्गों के लिए लोक नियुक्तियों में आरक्षण के बारे में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0066",
+  "subtopic": "rights-dpsp-duties",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The protection in Article 29(1) for conserving a distinct language, script or culture is available to any section of citizens, and not only to minorities.\nReason (R): Article 30 gives religious and linguistic minorities the right to establish and administer educational institutions of their choice.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 29(1), 30(1)",
+  "solution": {
+   "concept": "Article 29 protects any section of citizens with a distinct language, script or culture; Article 30 is limited to religious and linguistic minorities.",
+   "optionNotes": [
+    "R is about a different right (minority educational institutions); it does not explain the reach of Article 29(1).",
+    "Correct: A follows from the words 'any section of the citizens' in Article 29(1); R is a true but separate guarantee.",
+    "R is true: Article 30(1).",
+    "A is true: Article 29(1) uses 'any section of the citizens', and the Supreme Court has read it to include the majority as well."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 29(1): 'Any section of the citizens ... having a distinct language, script or culture of its own shall have the right to conserve the same.' Art. 30(1): 'All minorities'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): विशिष्ट भाषा, लिपि या संस्कृति के संरक्षण के लिए अनुच्छेद 29(1) का संरक्षण नागरिकों के किसी भी वर्ग को उपलब्ध है, केवल अल्पसंख्यकों को नहीं।\nकारण (R): अनुच्छेद 30 धार्मिक और भाषायी अल्पसंख्यकों को अपनी पसन्द की शिक्षा संस्थाओं की स्थापना और प्रशासन का अधिकार देता है।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "अनुच्छेद 29 विशिष्ट भाषा, लिपि या संस्कृति वाले नागरिकों के किसी भी वर्ग की रक्षा करता है; अनुच्छेद 30 केवल धार्मिक और भाषायी अल्पसंख्यकों तक सीमित है।",
+   "optionNotes": [
+    "R एक भिन्न अधिकार (अल्पसंख्यक शिक्षा संस्थाएँ) के बारे में है; यह अनुच्छेद 29(1) की पहुँच की व्याख्या नहीं करता।",
+    "सही: A अनुच्छेद 29(1) के शब्दों 'नागरिकों का कोई भी वर्ग' से निकलता है; R एक सही परन्तु पृथक प्रत्याभूति है।",
+    "R सही है: अनुच्छेद 30(1)।",
+    "A सही है: अनुच्छेद 29(1) 'नागरिकों का कोई भी वर्ग' शब्द प्रयुक्त करता है, और उच्चतम न्यायालय ने इसे बहुसंख्यकों को भी सम्मिलित करने वाला माना है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0067",
+  "subtopic": "rights-dpsp-duties",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about Article 14:\nI. 'Equality before law' is a concept of British origin.\nII. 'Equal protection of the laws' is drawn from the American Constitution.\nIII. Article 14 is available only to citizens of India.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and III only",
+   "I, II and III",
+   "I and II only",
+   "II and III only"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 14",
+  "solution": {
+   "concept": "Equality before law is a negative concept (no special privileges); equal protection is a positive concept (equal treatment in equal circumstances), which permits reasonable classification.",
+   "optionNotes": [
+    "III is false, so this combination fails.",
+    "III is false, so 'all three' cannot be right.",
+    "Correct: the first limb is British (rule of law) and the second American (14th Amendment); III is false.",
+    "III is false: Article 14 protects 'any person', including foreigners and legal persons."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 14: 'The State shall not deny to any person equality before the law or the equal protection of the laws'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 14 के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. 'विधि के समक्ष समता' ब्रिटिश मूल की अवधारणा है।\nII. 'विधियों का समान संरक्षण' अमेरिकी संविधान से लिया गया है।\nIII. अनुच्छेद 14 केवल भारत के नागरिकों को उपलब्ध है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और III",
+    "I, II और III",
+    "केवल I और II",
+    "केवल II और III"
+   ],
+   "concept": "विधि के समक्ष समता नकारात्मक अवधारणा है (कोई विशेषाधिकार नहीं); विधियों का समान संरक्षण सकारात्मक अवधारणा है (समान परिस्थितियों में समान व्यवहार), जो युक्तियुक्त वर्गीकरण की अनुमति देती है।",
+   "optionNotes": [
+    "III गलत है, अतः यह संयोजन विफल है।",
+    "III गलत है, अतः 'तीनों' सही नहीं हो सकते।",
+    "सही: पहला अंग ब्रिटिश (विधि का शासन) और दूसरा अमेरिकी (14वाँ संशोधन) है; III गलत है।",
+    "III गलत है: अनुच्छेद 14 'किसी भी व्यक्ति' की रक्षा करता है, विदेशियों और विधिक व्यक्तियों सहित।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0068",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The 99th Constitutional Amendment and the National Judicial Appointments Commission (NJAC) Act were struck down by the Supreme Court in:",
+  "options": [
+   "1993, in the Second Judges Case",
+   "1998, in the Third Judges Case (Presidential reference)",
+   "1981, in the First Judges Case (S.P. Gupta v. Union of India)",
+   "2015, in the Fourth Judges Case (Supreme Court Advocates-on-Record Association v. Union of India)"
+  ],
+  "answer": 3,
+  "source": "Constitution (99th Amendment) Act, 2014; Supreme Court Advocates-on-Record Association v. Union of India, (2016) 5 SCC 1",
+  "solution": {
+   "concept": "With NJAC struck down, appointments to the higher judiciary continue through the collegium system evolved in the Second and Third Judges Cases.",
+   "optionNotes": [
+    "The Second Judges Case (1993) created the collegium system; NJAC did not exist then.",
+    "The Third Judges Case (1998) expanded the collegium to the CJI and four senior-most judges.",
+    "The First Judges Case (1981) gave primacy to the executive; it predates NJAC by decades.",
+    "Correct: on 16 October 2015 a five-judge Bench held the NJAC unconstitutional (4:1) as it affected judicial independence, a basic feature."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Footnote to Art. 127: 'This amendment has been struck down by the Supreme Court vide its order dated the 16th October, 2015 in the Supreme Court Advocates-on-Record Association'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "99वाँ संविधान संशोधन और राष्ट्रीय न्यायिक नियुक्ति आयोग (NJAC) अधिनियम उच्चतम न्यायालय ने किस वाद में निरस्त किए?",
+   "options": [
+    "1993, द्वितीय न्यायाधीश वाद में",
+    "1998, तृतीय न्यायाधीश वाद (राष्ट्रपति का निर्देश) में",
+    "1981, प्रथम न्यायाधीश वाद (एस.पी. गुप्ता बनाम भारत संघ) में",
+    "2015, चतुर्थ न्यायाधीश वाद (सुप्रीम कोर्ट एडवोकेट्स-ऑन-रिकॉर्ड एसोसिएशन बनाम भारत संघ) में"
+   ],
+   "concept": "NJAC के निरस्त होने से उच्च न्यायपालिका में नियुक्तियाँ द्वितीय और तृतीय न्यायाधीश वादों में विकसित कॉलेजियम प्रणाली से जारी हैं।",
+   "optionNotes": [
+    "द्वितीय न्यायाधीश वाद (1993) ने कॉलेजियम प्रणाली बनाई; तब NJAC अस्तित्व में नहीं था।",
+    "तृतीय न्यायाधीश वाद (1998) ने कॉलेजियम का विस्तार मुख्य न्यायमूर्ति और चार वरिष्ठतम न्यायाधीशों तक किया।",
+    "प्रथम न्यायाधीश वाद (1981) ने कार्यपालिका को प्रधानता दी; वह NJAC से दशकों पहले का है।",
+    "सही: 16 अक्टूबर 2015 को पाँच-न्यायाधीशों की पीठ ने NJAC को (4:1 से) असंवैधानिक ठहराया क्योंकि यह न्यायपालिका की स्वतन्त्रता, जो आधारभूत लक्षण है, को प्रभावित करता था।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0069",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "When there is a lack of quorum of permanent judges, the Chief Justice of India may, with the previous consent of the President and after consulting the Chief Justice of the High Court concerned, request a qualified High Court judge to sit in the Supreme Court as an ad hoc judge. This is provided in:",
+  "options": [
+   "Article 127",
+   "Article 128",
+   "Article 126",
+   "Article 224A"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 126, 127, 128, 224A",
+  "solution": {
+   "concept": "Article 126: acting CJI; Article 127: ad hoc judges (serving High Court judges); Article 128: retired judges at sittings of the Supreme Court.",
+   "optionNotes": [
+    "Correct: Article 127 — appointment of ad hoc judges.",
+    "Article 128 allows retired Supreme Court (and qualified High Court) judges to sit in the Supreme Court.",
+    "Article 126 is about appointing an acting Chief Justice of India.",
+    "Article 224A allows retired judges to sit in High Courts."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 127(1): 'If at any time there should not be a quorum of the Judges of the Supreme Court available ... request in writing the attendance ... as an ad hoc Judge'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जब स्थायी न्यायाधीशों की गणपूर्ति का अभाव हो, तो भारत का मुख्य न्यायमूर्ति राष्ट्रपति की पूर्व सहमति से और सम्बन्धित उच्च न्यायालय के मुख्य न्यायमूर्ति से परामर्श करके किसी अर्हता-प्राप्त उच्च न्यायालय के न्यायाधीश से उच्चतम न्यायालय में तदर्थ न्यायाधीश के रूप में बैठने का अनुरोध कर सकता है। यह किसमें उपबन्धित है?",
+   "options": [
+    "अनुच्छेद 127",
+    "अनुच्छेद 128",
+    "अनुच्छेद 126",
+    "अनुच्छेद 224A"
+   ],
+   "concept": "अनुच्छेद 126: कार्यकारी मुख्य न्यायमूर्ति; अनुच्छेद 127: तदर्थ न्यायाधीश (कार्यरत उच्च न्यायालय न्यायाधीश); अनुच्छेद 128: उच्चतम न्यायालय की बैठकों में सेवानिवृत्त न्यायाधीश।",
+   "optionNotes": [
+    "सही: अनुच्छेद 127 — तदर्थ न्यायाधीशों की नियुक्ति।",
+    "अनुच्छेद 128 सेवानिवृत्त उच्चतम न्यायालय (और अर्हता-प्राप्त उच्च न्यायालय) के न्यायाधीशों को उच्चतम न्यायालय में बैठने की अनुमति देता है।",
+    "अनुच्छेद 126 कार्यकारी भारत के मुख्य न्यायमूर्ति की नियुक्ति के बारे में है।",
+    "अनुच्छेद 224A सेवानिवृत्त न्यायाधीशों को उच्च न्यायालयों में बैठने की अनुमति देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0070",
+  "subtopic": "judiciary",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): During a Financial Emergency, the President may direct a reduction in the salaries and allowances of judges of the Supreme Court and the High Courts.\nReason (R): The salaries and allowances of Supreme Court judges are charged on the Consolidated Fund of India and are not subject to the vote of Parliament.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 112(3)(d), 125, 360(4)(b)",
+  "solution": {
+   "concept": "Outside a Financial Emergency, judges' service conditions cannot be varied to their disadvantage after appointment (Art 125(2) for SC judges); charging salaries on the Consolidated Fund (Art 112(3)(d)) keeps them out of the annual vote. These are separate safeguards of judicial independence.",
+   "optionNotes": [
+    "Being charged on the Consolidated Fund explains why the salaries are not voted on each year; the power to cut them in a Financial Emergency comes from a separate provision, Article 360(4)(b).",
+    "Correct: A is Article 360(4)(b) and R is Article 112(3)(d); both are true, but R does not explain A.",
+    "R is true: Article 112(3)(d) charges Supreme Court judges' salaries, allowances and pensions on the Consolidated Fund of India.",
+    "A is true: Article 360(4)(b) expressly allows such a direction during a Financial Emergency."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 360(4)(b): 'reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of the Union including the Judges of the Supreme Court and the High Courts'; Art. 112(3)(d)(i): SC judges' salaries charged",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): वित्तीय आपात के दौरान राष्ट्रपति उच्चतम न्यायालय और उच्च न्यायालयों के न्यायाधीशों के वेतन और भत्तों में कटौती का निदेश दे सकता है।\nकारण (R): उच्चतम न्यायालय के न्यायाधीशों के वेतन और भत्ते भारत की संचित निधि पर भारित हैं और संसद के मतदान के अधीन नहीं हैं।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "वित्तीय आपात के बाहर, न्यायाधीशों की सेवा-शर्तें नियुक्ति के बाद उनके अहित में परिवर्तित नहीं की जा सकतीं (उच्चतम न्यायालय के न्यायाधीशों के लिए अनु. 125(2)); वेतन को संचित निधि पर भारित करना (अनु. 112(3)(घ)) उन्हें वार्षिक मतदान से बाहर रखता है। ये न्यायिक स्वतन्त्रता के पृथक रक्षोपाय हैं।",
+   "optionNotes": [
+    "संचित निधि पर भारित होना बताता है कि वेतन पर प्रतिवर्ष मतदान क्यों नहीं होता; वित्तीय आपात में उनकी कटौती की शक्ति एक पृथक उपबन्ध, अनुच्छेद 360(4)(ख), से आती है।",
+    "सही: A अनुच्छेद 360(4)(ख) है और R अनुच्छेद 112(3)(घ); दोनों सही हैं, परन्तु R, A की व्याख्या नहीं करता।",
+    "R सही है: अनुच्छेद 112(3)(घ) उच्चतम न्यायालय के न्यायाधीशों के वेतन, भत्ते और पेंशन को भारत की संचित निधि पर भारित करता है।",
+    "A सही है: अनुच्छेद 360(4)(ख) वित्तीय आपात के दौरान ऐसे निदेश की स्पष्ट अनुमति देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0071",
+  "subtopic": "judiciary",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT a qualification for appointment as a judge of the Supreme Court under Article 124(3)?",
+  "options": [
+   "Being, in the opinion of the President, a distinguished jurist",
+   "Having attained the age of 45 years",
+   "Having been a judge of a High Court for at least five years",
+   "Having been an advocate of a High Court for at least ten years"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 124(3)",
+  "solution": {
+   "concept": "Article 124(3): a citizen of India who has been a High Court judge for 5 years, or a High Court advocate for 10 years, or is a distinguished jurist in the President's opinion.",
+   "optionNotes": [
+    "This is Article 124(3)(c).",
+    "Correct: the Constitution prescribes no minimum age for a Supreme Court judge.",
+    "This is Article 124(3)(a); the person must also be a citizen of India.",
+    "This is Article 124(3)(b)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 124(3): citizen of India and '(a) has been for at least five years a Judge of a High Court ... (b) ... at least ten years an advocate ... (c) is, in the opinion of the President, a distinguished jurist.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी अनुच्छेद 124(3) के अन्तर्गत उच्चतम न्यायालय के न्यायाधीश की नियुक्ति के लिए अर्हता नहीं है?",
+   "options": [
+    "राष्ट्रपति की राय में पारंगत विधिवेत्ता होना",
+    "45 वर्ष की आयु पूर्ण करना",
+    "कम से कम पाँच वर्ष तक उच्च न्यायालय का न्यायाधीश रहा होना",
+    "कम से कम दस वर्ष तक उच्च न्यायालय का अधिवक्ता रहा होना"
+   ],
+   "concept": "अनुच्छेद 124(3): भारत का नागरिक जो 5 वर्ष तक उच्च न्यायालय का न्यायाधीश रहा हो, या 10 वर्ष तक उच्च न्यायालय का अधिवक्ता रहा हो, या राष्ट्रपति की राय में पारंगत विधिवेत्ता हो।",
+   "optionNotes": [
+    "यह अनुच्छेद 124(3)(ग) है।",
+    "सही: संविधान उच्चतम न्यायालय के न्यायाधीश के लिए कोई न्यूनतम आयु निर्धारित नहीं करता।",
+    "यह अनुच्छेद 124(3)(क) है; व्यक्ति को भारत का नागरिक भी होना चाहिए।",
+    "यह अनुच्छेद 124(3)(ख) है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0072",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Under Article 217, a judge of a High Court (other than the Chief Justice) is appointed by the President after consultation with:",
+  "options": [
+   "the Union Law Minister alone",
+   "the Speaker of the State Legislative Assembly and the Chief Justice of that High Court",
+   "the Chief Justice of India, the Governor of the State and the Chief Justice of that High Court",
+   "the Chief Minister and the Governor of the State"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 217(1)",
+  "solution": {
+   "concept": "In practice, under the collegium system, the CJI's opinion is formed together with senior judges of the Supreme Court.",
+   "optionNotes": [
+    "The Law Minister is not a consultee under Article 217.",
+    "The Speaker has no role in judicial appointments.",
+    "Correct: Article 217(1) names the CJI, the Governor, and (for other judges) the Chief Justice of the High Court.",
+    "The Chief Minister is not named in Article 217."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 217(1): 'Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal' (99th Amendment wording, struck down per footnote)",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 217 के अन्तर्गत उच्च न्यायालय के न्यायाधीश (मुख्य न्यायमूर्ति के अतिरिक्त) की नियुक्ति राष्ट्रपति किससे परामर्श के बाद करता है?",
+   "options": [
+    "अकेले संघ विधि मन्त्री",
+    "राज्य विधान सभा के अध्यक्ष और उस उच्च न्यायालय के मुख्य न्यायमूर्ति",
+    "भारत के मुख्य न्यायमूर्ति, राज्य के राज्यपाल और उस उच्च न्यायालय के मुख्य न्यायमूर्ति",
+    "मुख्यमन्त्री और राज्य के राज्यपाल"
+   ],
+   "concept": "व्यवहार में, कॉलेजियम प्रणाली के अन्तर्गत मुख्य न्यायमूर्ति की राय उच्चतम न्यायालय के वरिष्ठ न्यायाधीशों के साथ मिलकर बनती है।",
+   "optionNotes": [
+    "अनुच्छेद 217 के अन्तर्गत विधि मन्त्री परामर्शदाता नहीं है।",
+    "न्यायिक नियुक्तियों में अध्यक्ष की कोई भूमिका नहीं है।",
+    "सही: अनुच्छेद 217(1) में भारत के मुख्य न्यायमूर्ति, राज्यपाल और (अन्य न्यायाधीशों के लिए) उच्च न्यायालय के मुख्य न्यायमूर्ति का नाम है।",
+    "अनुच्छेद 217 में मुख्यमन्त्री का नाम नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0073",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "District judges in a State are appointed, posted and promoted by:",
+  "options": [
+   "the Chief Justice of the High Court alone",
+   "the President, in consultation with the Chief Justice of India",
+   "the State Public Service Commission alone",
+   "the Governor, in consultation with the High Court"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 233, 234, 235",
+  "solution": {
+   "concept": "Article 233: district judges are appointed by the Governor in consultation with the High Court; Article 235 vests control over subordinate courts in the High Court.",
+   "optionNotes": [
+    "The High Court is consulted, but the appointing authority is the Governor.",
+    "The President appoints Supreme Court and High Court judges, not district judges.",
+    "The State PSC is consulted for other judicial service posts under Article 234, but it does not appoint district judges.",
+    "Correct: Article 233(1)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 233(1): 'Appointments of persons to be, and the posting and promotion of, district judges in any State shall be made by the Governor of the State in consultation with the High Court'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किसी राज्य में जिला न्यायाधीशों की नियुक्ति, पदस्थापना और पदोन्नति कौन करता है?",
+   "options": [
+    "अकेले उच्च न्यायालय का मुख्य न्यायमूर्ति",
+    "राष्ट्रपति, भारत के मुख्य न्यायमूर्ति से परामर्श करके",
+    "अकेले राज्य लोक सेवा आयोग",
+    "राज्यपाल, उच्च न्यायालय से परामर्श करके"
+   ],
+   "concept": "अनुच्छेद 233: जिला न्यायाधीशों की नियुक्ति राज्यपाल उच्च न्यायालय से परामर्श करके करता है; अनुच्छेद 235 अधीनस्थ न्यायालयों का नियन्त्रण उच्च न्यायालय में निहित करता है।",
+   "optionNotes": [
+    "उच्च न्यायालय से परामर्श किया जाता है, परन्तु नियुक्ति प्राधिकारी राज्यपाल है।",
+    "राष्ट्रपति उच्चतम न्यायालय और उच्च न्यायालय के न्यायाधीशों की नियुक्ति करता है, जिला न्यायाधीशों की नहीं।",
+    "अनुच्छेद 234 के अन्तर्गत अन्य न्यायिक सेवा पदों के लिए राज्य लोक सेवा आयोग से परामर्श किया जाता है, परन्तु वह जिला न्यायाधीशों की नियुक्ति नहीं करता।",
+    "सही: अनुच्छेद 233(1)।"
+   ]
+  }
+ }
+]

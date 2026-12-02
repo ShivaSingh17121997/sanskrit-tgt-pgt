@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "GS-GA-0073",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who presided over the first meeting of the Constituent Assembly on 9 December 1946 as its temporary Chairman?",
+  "options": [
+   "Dr Rajendra Prasad",
+   "Dr Sachchidananda Sinha",
+   "Dr B.R. Ambedkar",
+   "Jawaharlal Nehru"
+  ],
+  "answer": 1,
+  "source": "Constituent Assembly Debates, Vol. I (9 December 1946)",
+  "solution": {
+   "concept": "At its first sitting on 9 December 1946, Dr Sachchidananda Sinha, the oldest member, was the temporary Chairman. Dr Rajendra Prasad was elected permanent President on 11 December 1946.",
+   "optionNotes": [
+    "Rajendra Prasad was elected permanent President two days later, on 11 December 1946.",
+    "Correct: Sachchidananda Sinha was the temporary (provisional) Chairman.",
+    "Ambedkar chaired the Drafting Committee, set up in August 1947.",
+    "Nehru moved the Objectives Resolution on 13 December 1946 but did not preside."
+   ]
+  },
+  "hi": {
+   "question": "9 दिसंबर 1946 को संविधान सभा की प्रथम बैठक की अध्यक्षता अस्थायी सभापति के रूप में किसने की?",
+   "options": [
+    "डॉ. राजेंद्र प्रसाद",
+    "डॉ. सच्चिदानंद सिन्हा",
+    "डॉ. बी.आर. अंबेडकर",
+    "जवाहरलाल नेहरू"
+   ],
+   "concept": "9 दिसंबर 1946 की प्रथम बैठक में सबसे वरिष्ठ सदस्य डॉ. सच्चिदानंद सिन्हा अस्थायी सभापति थे। डॉ. राजेंद्र प्रसाद 11 दिसंबर 1946 को स्थायी अध्यक्ष चुने गए।",
+   "optionNotes": [
+    "राजेंद्र प्रसाद दो दिन बाद, 11 दिसंबर 1946 को स्थायी अध्यक्ष चुने गए।",
+    "सही: सच्चिदानंद सिन्हा अस्थायी (कार्यकारी) सभापति थे।",
+    "अंबेडकर ने अगस्त 1947 में गठित प्रारूप समिति की अध्यक्षता की।",
+    "नेहरू ने 13 दिसंबर 1946 को उद्देश्य प्रस्ताव रखा, परंतु अध्यक्षता नहीं की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0074",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which words were added to the Preamble by the Constitution (42nd Amendment) Act, 1976?",
+  "options": [
+   "Sovereign, Socialist and Secular",
+   "Socialist, Secular and Integrity",
+   "Socialist, Secular and Fraternity",
+   "Democratic, Republic and Integrity"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Preamble; Constitution (Forty-second Amendment) Act, 1976",
+  "solution": {
+   "concept": "The 42nd Amendment changed 'Sovereign Democratic Republic' to 'Sovereign Socialist Secular Democratic Republic' and 'unity of the Nation' to 'unity and integrity of the Nation'.",
+   "optionNotes": [
+    "'Sovereign' was in the original 1949 Preamble.",
+    "Correct: 'Socialist', 'Secular' and 'Integrity' were added in 1976.",
+    "'Fraternity' was in the original Preamble.",
+    "'Democratic' and 'Republic' were in the original Preamble."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Preamble: \"SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC\" ... \"unity and integrity of the Nation\" (both footnoted as amended)",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संविधान (42वाँ संशोधन) अधिनियम, 1976 द्वारा प्रस्तावना में कौन-से शब्द जोड़े गए?",
+   "options": [
+    "संप्रभु, समाजवादी और पंथनिरपेक्ष",
+    "समाजवादी, पंथनिरपेक्ष और अखंडता",
+    "समाजवादी, पंथनिरपेक्ष और बंधुता",
+    "लोकतंत्रात्मक, गणराज्य और अखंडता"
+   ],
+   "concept": "42वें संशोधन ने 'संपूर्ण प्रभुत्व-संपन्न लोकतंत्रात्मक गणराज्य' को 'संपूर्ण प्रभुत्व-संपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य' और 'राष्ट्र की एकता' को 'राष्ट्र की एकता और अखंडता' में बदल दिया।",
+   "optionNotes": [
+    "'संप्रभु' 1949 की मूल प्रस्तावना में था।",
+    "सही: 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' 1976 में जोड़े गए।",
+    "'बंधुता' मूल प्रस्तावना में थी।",
+    "'लोकतंत्रात्मक' और 'गणराज्य' मूल प्रस्तावना में थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0075",
+  "subtopic": "constitution-making",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Schedule of the Constitution) with List-II (subject):\nList-I\nA. Seventh Schedule\nB. Eighth Schedule\nC. Tenth Schedule\nD. Eleventh Schedule\nList-II\n1. Powers and functions of Panchayats\n2. Languages\n3. Union, State and Concurrent Lists\n4. Disqualification on grounds of defection",
+  "options": [
+   "A-2, B-3, C-4, D-1",
+   "A-3, B-2, C-1, D-4",
+   "A-3, B-4, C-2, D-1",
+   "A-3, B-2, C-4, D-1"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Seventh, Eighth, Tenth and Eleventh Schedules",
+  "solution": {
+   "concept": "Seventh Schedule – division of legislative powers; Eighth – recognised languages (22 now); Tenth – anti-defection (52nd Amendment, 1985); Eleventh – 29 subjects for Panchayats (73rd Amendment, 1992).",
+   "optionNotes": [
+    "Swaps the Seventh and Eighth Schedules.",
+    "Swaps the Tenth and Eleventh Schedules.",
+    "Swaps the Eighth and Tenth Schedules.",
+    "Correct: A-3, B-2, C-4, D-1."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Eighth Schedule: \"[Articles 344(1) and 351] Languages\"; Ninth Schedule: \"(Article 31B)\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (संविधान की अनुसूची) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. सातवीं अनुसूची\nB. आठवीं अनुसूची\nC. दसवीं अनुसूची\nD. ग्यारहवीं अनुसूची\nसूची-II\n1. पंचायतों की शक्तियाँ और कार्य\n2. भाषाएँ\n3. संघ, राज्य और समवर्ती सूचियाँ\n4. दल-बदल के आधार पर निरर्हता",
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-3, B-2, C-1, D-4",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "concept": "सातवीं अनुसूची – विधायी शक्तियों का विभाजन; आठवीं – मान्यता प्राप्त भाषाएँ (अब 22); दसवीं – दल-बदल विरोधी (52वाँ संशोधन, 1985); ग्यारहवीं – पंचायतों के लिए 29 विषय (73वाँ संशोधन, 1992)।",
+   "optionNotes": [
+    "सातवीं और आठवीं अनुसूचियों की अदला-बदली है।",
+    "दसवीं और ग्यारहवीं अनुसूचियों की अदला-बदली है।",
+    "आठवीं और दसवीं अनुसूचियों की अदला-बदली है।",
+    "सही: A-3, B-2, C-4, D-1।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0076",
+  "subtopic": "constitution-making",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about constitutional amendments:\nI. The 44th Amendment removed the right to property from the list of Fundamental Rights.\nII. The 61st Amendment reduced the voting age from 21 to 18 years.\nIII. The 73rd Amendment gave constitutional status to Panchayati Raj institutions.\nIV. The 52nd Amendment added the Fundamental Duties to the Constitution.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III only",
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 0,
+  "source": "Constitution (44th, 52nd, 61st and 73rd Amendment) Acts",
+  "solution": {
+   "concept": "44th (1978) – property ceased to be a Fundamental Right; 61st (Act of 1988, in force from 28 March 1989) – voting age 18; 73rd (1992) – Panchayats; 52nd (1985) – anti-defection (Tenth Schedule). Fundamental Duties came through the 42nd Amendment (1976).",
+   "optionNotes": [
+    "Correct: I, II and III are true; IV is false.",
+    "Leaves out III, which is true.",
+    "Includes IV; the 52nd Amendment is the anti-defection law.",
+    "IV is false, so all four cannot be correct."
+   ],
+   "trap": "42nd = Fundamental Duties; 52nd = anti-defection. The similar numbers cause confusion."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 326 fn: \"Subs. by the Constitution (Sixty-first Amendment) Act, 1988, s. 2, for 'twenty-one years' (w.e.f. 28-3-1989)\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संवैधानिक संशोधनों के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. 44वें संशोधन ने संपत्ति के अधिकार को मौलिक अधिकारों की सूची से हटा दिया।\nII. 61वें संशोधन ने मतदान की आयु 21 से घटाकर 18 वर्ष कर दी।\nIII. 73वें संशोधन ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया।\nIV. 52वें संशोधन ने संविधान में मौलिक कर्तव्य जोड़े।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I, II और III",
+    "केवल I और II",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "44वाँ (1978) – संपत्ति मौलिक अधिकार नहीं रही; 61वाँ (1988 का अधिनियम, 28 मार्च 1989 से प्रभावी) – मतदान आयु 18; 73वाँ (1992) – पंचायतें; 52वाँ (1985) – दल-बदल विरोधी (दसवीं अनुसूची)। मौलिक कर्तव्य 42वें संशोधन (1976) से आए।",
+   "optionNotes": [
+    "सही: I, II और III सत्य हैं; IV असत्य है।",
+    "III को छोड़ देता है, जो सत्य है।",
+    "IV को सम्मिलित करता है; 52वाँ संशोधन दल-बदल विरोधी कानून है।",
+    "IV असत्य है, इसलिए चारों सही नहीं हो सकते।"
+   ],
+   "trap": "42वाँ = मौलिक कर्तव्य; 52वाँ = दल-बदल विरोधी। मिलती-जुलती संख्याएँ भ्रम पैदा करती हैं।"
+  }
+ },
+ {
+  "id": "GS-GA-0077",
+  "subtopic": "constitution-making",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The framers of the Indian Constitution borrowed the idea of the Directive Principles of State Policy from the Constitution of:",
+  "options": [
+   "the United States",
+   "Canada",
+   "Ireland",
+   "Australia"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Constitution: Why and How?'",
+  "solution": {
+   "concept": "The Directive Principles were modelled on the Irish Constitution (1937), which itself had taken them from the Spanish Constitution.",
+   "optionNotes": [
+    "From the US came Fundamental Rights, judicial review and independence of the judiciary.",
+    "From Canada came a quasi-federal form with a strong Centre and residuary powers with the Centre.",
+    "Correct: the DPSP idea came from the Irish Constitution.",
+    "From Australia came the Concurrent List and freedom of trade and commerce."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keps2/keps201.txt",
+   "quote": "Provisions adapted from constitutions of different countries: ... Irish Constitution - Directive Principles of State Policy",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारतीय संविधान निर्माताओं ने राज्य के नीति निदेशक तत्त्वों का विचार किस देश के संविधान से लिया?",
+   "options": [
+    "संयुक्त राज्य अमेरिका",
+    "कनाडा",
+    "आयरलैंड",
+    "ऑस्ट्रेलिया"
+   ],
+   "concept": "नीति निदेशक तत्त्व आयरलैंड के संविधान (1937) पर आधारित हैं, जिसने स्वयं उन्हें स्पेन के संविधान से लिया था।",
+   "optionNotes": [
+    "अमेरिका से मौलिक अधिकार, न्यायिक पुनर्विलोकन और न्यायपालिका की स्वतंत्रता आई।",
+    "कनाडा से सशक्त केंद्र वाला अर्ध-संघात्मक स्वरूप और अवशिष्ट शक्तियाँ केंद्र के पास रखना आया।",
+    "सही: DPSP का विचार आयरलैंड के संविधान से आया।",
+    "ऑस्ट्रेलिया से समवर्ती सूची और व्यापार-वाणिज्य की स्वतंत्रता आई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0078",
+  "subtopic": "constitution-making",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Constitution of India came into force on 26 January 1950, although it was adopted on 26 November 1949.\nReason (R): 26 January had been observed as Independence (Purna Swaraj) Day since 1930, following the Lahore Congress resolution.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 394; Constituent Assembly Debates (26 November 1949)",
+  "solution": {
+   "concept": "The Constitution was adopted on 26 November 1949; a few provisions came into force at once (Art. 394), and the rest on 26 January 1950. That date was chosen to honour 26 January 1930, when Purna Swaraj Day was first observed.",
+   "optionNotes": [
+    "Correct: the date was deliberately chosen because of its Purna Swaraj association.",
+    "R is the actual reason for choosing the date, so it does explain A.",
+    "R is true: Purna Swaraj Day was observed on 26 January 1930.",
+    "A is true: adopted 26 November 1949, in force 26 January 1950."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 394: \"...shall come into force at once, and the remaining provisions of this Constitution shall come into force on the twenty-sixth day of January, 1950\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): भारत का संविधान 26 जनवरी 1950 को लागू हुआ, यद्यपि इसे 26 नवंबर 1949 को अंगीकार किया गया था।\nकारण (R): लाहौर कांग्रेस प्रस्ताव के बाद से 1930 से 26 जनवरी को स्वतंत्रता (पूर्ण स्वराज) दिवस के रूप में मनाया जाता रहा था।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "संविधान 26 नवंबर 1949 को अंगीकार हुआ; कुछ उपबंध तुरंत लागू हो गए (अनु. 394), और शेष 26 जनवरी 1950 को। यह तिथि 26 जनवरी 1930 के सम्मान में चुनी गई, जब पहली बार पूर्ण स्वराज दिवस मनाया गया था।",
+   "optionNotes": [
+    "सही: तिथि पूर्ण स्वराज से जुड़ाव के कारण जान-बूझकर चुनी गई।",
+    "R तिथि चुनने का वास्तविक कारण है, अतः यह A की व्याख्या करता है।",
+    "R सत्य है: पूर्ण स्वराज दिवस 26 जनवरी 1930 को मनाया गया।",
+    "A सत्य है: 26 नवंबर 1949 को अंगीकृत, 26 जनवरी 1950 को लागू।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0079",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which Article of the Constitution abolishes 'untouchability' and forbids its practice in any form?",
+  "options": [
+   "Article 15",
+   "Article 16",
+   "Article 18",
+   "Article 17"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Part III, Art. 15–18",
+  "solution": {
+   "concept": "Article 17 abolishes untouchability; enforcing any disability arising out of it is an offence punishable by law (Protection of Civil Rights Act, 1955).",
+   "optionNotes": [
+    "Article 15 prohibits discrimination on grounds of religion, race, caste, sex or place of birth.",
+    "Article 16 guarantees equality of opportunity in public employment.",
+    "Article 18 abolishes titles (other than military and academic distinctions).",
+    "Correct: Article 17 abolishes untouchability."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 17: \"\\\"Untouchability\\\" is abolished and its practice in any form is forbidden.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता' का अंत करता है और किसी भी रूप में उसके आचरण को निषिद्ध करता है?",
+   "options": [
+    "अनुच्छेद 15",
+    "अनुच्छेद 16",
+    "अनुच्छेद 18",
+    "अनुच्छेद 17"
+   ],
+   "concept": "अनुच्छेद 17 अस्पृश्यता का अंत करता है; इससे उत्पन्न किसी निर्योग्यता को लागू करना विधि द्वारा दंडनीय अपराध है (सिविल अधिकार संरक्षण अधिनियम, 1955)।",
+   "optionNotes": [
+    "अनुच्छेद 15 धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर विभेद का प्रतिषेध करता है।",
+    "अनुच्छेद 16 लोक नियोजन में अवसर की समता की गारंटी देता है।",
+    "अनुच्छेद 18 उपाधियों का अंत करता है (सैनिक और विद्या संबंधी सम्मानों को छोड़कर)।",
+    "सही: अनुच्छेद 17 अस्पृश्यता का अंत करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0080",
+  "subtopic": "rights-dpsp-duties",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Article) with List-II (provision):\nList-I\nA. Article 21A\nB. Article 23\nC. Article 24\nD. Article 29\nList-II\n1. Prohibition of traffic in human beings and forced labour\n2. Prohibition of employment of children below 14 in factories, mines and hazardous work\n3. Free and compulsory education for children of 6–14 years\n4. Protection of interests of minorities (language, script, culture)",
+  "options": [
+   "A-1, B-3, C-2, D-4",
+   "A-3, B-1, C-2, D-4",
+   "A-3, B-2, C-1, D-4",
+   "A-3, B-1, C-4, D-2"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Part III, Art. 21A, 23, 24, 29",
+  "solution": {
+   "concept": "Art. 21A (86th Amendment, 2002) – right to education; Art. 23 – no trafficking or begar; Art. 24 – no child labour below 14 in hazardous work; Art. 29 – protection of interests of minorities.",
+   "optionNotes": [
+    "Swaps Articles 21A and 23.",
+    "Correct: A-3, B-1, C-2, D-4.",
+    "Swaps Articles 23 and 24.",
+    "Swaps Articles 24 and 29."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 24: \"No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (उपबंध) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 21A\nB. अनुच्छेद 23\nC. अनुच्छेद 24\nD. अनुच्छेद 29\nसूची-II\n1. मानव के दुर्व्यापार और बलात श्रम का प्रतिषेध\n2. 14 वर्ष से कम आयु के बच्चों को कारख़ानों, खानों और जोखिम भरे काम में नियोजित करने का प्रतिषेध\n3. 6–14 वर्ष के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा\n4. अल्पसंख्यकों के हितों का संरक्षण (भाषा, लिपि, संस्कृति)",
+   "options": [
+    "A-1, B-3, C-2, D-4",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "concept": "अनु. 21A (86वाँ संशोधन, 2002) – शिक्षा का अधिकार; अनु. 23 – दुर्व्यापार और बेगार का निषेध; अनु. 24 – 14 वर्ष से कम के बच्चों से जोखिम भरा काम कराने का निषेध; अनु. 29 – अल्पसंख्यकों के हितों का संरक्षण।",
+   "optionNotes": [
+    "अनुच्छेद 21A और 23 की अदला-बदली है।",
+    "सही: A-3, B-1, C-2, D-4।",
+    "अनुच्छेद 23 और 24 की अदला-बदली है।",
+    "अनुच्छेद 24 और 29 की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0081",
+  "subtopic": "rights-dpsp-duties",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Directive Principles of State Policy:\nI. They are not enforceable by any court.\nII. Article 44 asks the State to secure a Uniform Civil Code for citizens.\nIII. Article 45 deals with the organisation of village panchayats.\nIV. Article 48A deals with the protection of the environment, forests and wildlife.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Part IV, Art. 37, 40, 44, 45, 48A",
+  "solution": {
+   "concept": "Art. 37 says the DPSP are not enforceable by courts but are fundamental in governance. Art. 40 deals with village panchayats; Art. 45 (as substituted in 2002) with early childhood care and education below six years; Art. 44 with a Uniform Civil Code; Art. 48A with the environment.",
+   "optionNotes": [
+    "Leaves out IV, which is true (added by the 42nd Amendment).",
+    "Includes III, which is false, and leaves out I.",
+    "Correct: I, II and IV are true; village panchayats are in Article 40, not 45.",
+    "III is false, so all four cannot be correct."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Part IV contents: \"40. Organisation of village panchayats\", \"45. Provision for early childhood care and education to children below the age of six years\", \"48A. Protection and improvement of environment\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राज्य के नीति निदेशक तत्त्वों के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. वे किसी न्यायालय द्वारा प्रवर्तनीय नहीं हैं।\nII. अनुच्छेद 44 राज्य से नागरिकों के लिए समान नागरिक संहिता सुनिश्चित करने को कहता है।\nIII. अनुच्छेद 45 ग्राम पंचायतों के संगठन से संबंधित है।\nIV. अनुच्छेद 48A पर्यावरण, वनों और वन्यजीवों के संरक्षण से संबंधित है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II, III और IV",
+    "केवल I, II और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "अनु. 37 कहता है कि DPSP न्यायालयों द्वारा प्रवर्तनीय नहीं हैं, परंतु शासन में मूलभूत हैं। अनु. 40 ग्राम पंचायतों से संबंधित है; अनु. 45 (2002 में प्रतिस्थापित) छह वर्ष से कम की बाल्यावस्था की देखभाल और शिक्षा से; अनु. 44 समान नागरिक संहिता से; अनु. 48A पर्यावरण से।",
+   "optionNotes": [
+    "IV को छोड़ देता है, जो सत्य है (42वें संशोधन द्वारा जोड़ा गया)।",
+    "III को सम्मिलित करता है, जो असत्य है, और I को छोड़ देता है।",
+    "सही: I, II और IV सत्य हैं; ग्राम पंचायतें अनुच्छेद 40 में हैं, 45 में नहीं।",
+    "III असत्य है, इसलिए चारों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0082",
+  "subtopic": "rights-dpsp-duties",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Fundamental Duties were added to the Constitution on the recommendation of the:",
+  "options": [
+   "Swaran Singh Committee",
+   "Sarkaria Commission",
+   "Balwant Rai Mehta Committee",
+   "Justice J.S. Verma Committee"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Part IVA, Art. 51A; Constitution (42nd Amendment) Act, 1976",
+  "solution": {
+   "concept": "The Swaran Singh Committee (1976) recommended Fundamental Duties; the 42nd Amendment added Part IVA (Art. 51A) with ten duties. The eleventh (education of children 6–14) was added by the 86th Amendment (2002).",
+   "optionNotes": [
+    "Correct: the Swaran Singh Committee recommended them in 1976.",
+    "The Sarkaria Commission (1983) examined Centre–State relations.",
+    "The Balwant Rai Mehta Committee (1957) recommended three-tier Panchayati Raj.",
+    "The Verma Committee (1999) dealt with operationalising the existing duties, long after they were added."
+   ]
+  },
+  "hi": {
+   "question": "संविधान में मौलिक कर्तव्य किसकी अनुशंसा पर जोड़े गए?",
+   "options": [
+    "स्वर्ण सिंह समिति",
+    "सरकारिया आयोग",
+    "बलवंत राय मेहता समिति",
+    "न्यायमूर्ति जे.एस. वर्मा समिति"
+   ],
+   "concept": "स्वर्ण सिंह समिति (1976) ने मौलिक कर्तव्यों की अनुशंसा की; 42वें संशोधन ने भाग IVक (अनु. 51क) जोड़ा, जिसमें दस कर्तव्य थे। ग्यारहवाँ (6–14 वर्ष के बच्चों की शिक्षा) 86वें संशोधन (2002) द्वारा जोड़ा गया।",
+   "optionNotes": [
+    "सही: स्वर्ण सिंह समिति ने 1976 में इनकी अनुशंसा की।",
+    "सरकारिया आयोग (1983) ने केंद्र–राज्य संबंधों की जाँच की।",
+    "बलवंत राय मेहता समिति (1957) ने त्रिस्तरीय पंचायती राज की अनुशंसा की।",
+    "वर्मा समिति (1999) मौजूदा कर्तव्यों को प्रभावी बनाने से संबंधित थी, जो उनके जोड़े जाने के बहुत बाद की है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0083",
+  "subtopic": "rights-dpsp-duties",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): The freedoms guaranteed by Article 19 are suspended when a National Emergency is declared on the ground of war or external aggression.\nReason (R): During a National Emergency, the President can suspend the enforcement of the rights under Articles 20 and 21.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 358 and 359 (as amended by the 44th Amendment Act, 1978)",
+  "solution": {
+   "concept": "Under Art. 358, Art. 19 is suspended automatically when an emergency is proclaimed on the ground of war or external aggression. Under Art. 359, the President may suspend enforcement of other rights, but since the 44th Amendment, never Articles 20 and 21.",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false, so 'both true' is wrong.",
+    "Correct: A is true (Art. 358); R is false because Arts. 20 and 21 cannot be suspended even in an emergency.",
+    "A is true: Art. 358 suspends Art. 19 in a war/external-aggression emergency."
+   ],
+   "trap": "Before 1978 Article 21 could be suspended (as in 1975–77); the 44th Amendment ended that."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 359(1): \"the rights conferred by Part III (except articles 20 and 21)\"; Art. 358: \"While a Proclamation of Emergency declaring that the security of India ... is threatened by war or by external aggression is in operation, nothing in article 19 shall restrict...\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): युद्ध या बाह्य आक्रमण के आधार पर राष्ट्रीय आपातकाल घोषित होने पर अनुच्छेद 19 द्वारा गारंटीकृत स्वतंत्रताएँ निलंबित हो जाती हैं।\nकारण (R): राष्ट्रीय आपातकाल के दौरान राष्ट्रपति अनुच्छेद 20 और 21 के अधीन अधिकारों के प्रवर्तन को निलंबित कर सकता है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "अनु. 358 के अधीन युद्ध या बाह्य आक्रमण के आधार पर आपातकाल की उद्घोषणा होने पर अनु. 19 स्वतः निलंबित हो जाता है। अनु. 359 के अधीन राष्ट्रपति अन्य अधिकारों का प्रवर्तन निलंबित कर सकता है, परंतु 44वें संशोधन के बाद अनुच्छेद 20 और 21 को कभी नहीं।",
+   "optionNotes": [
+    "R असत्य है, इसलिए A की व्याख्या नहीं कर सकता।",
+    "R असत्य है, इसलिए 'दोनों सत्य' गलत है।",
+    "सही: A सत्य है (अनु. 358); R असत्य है क्योंकि अनुच्छेद 20 और 21 आपातकाल में भी निलंबित नहीं हो सकते।",
+    "A सत्य है: युद्ध/बाह्य आक्रमण के आपातकाल में अनु. 358 अनु. 19 को निलंबित करता है।"
+   ],
+   "trap": "1978 से पहले अनुच्छेद 21 निलंबित हो सकता था (जैसे 1975–77 में); 44वें संशोधन ने इसे समाप्त किया।"
+  }
+ },
+ {
+  "id": "GS-GA-0084",
+  "subtopic": "rights-dpsp-duties",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following Fundamental Rights is NOT available to a foreigner in India?",
+  "options": [
+   "Article 14 – equality before law",
+   "Article 20 – protection in respect of conviction for offences",
+   "Article 15 – prohibition of discrimination on grounds of religion, race, caste, sex or place of birth",
+   "Article 21 – protection of life and personal liberty"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Part III, Art. 14, 15, 20, 21",
+  "solution": {
+   "concept": "Articles 15, 16, 19 and 29 speak of 'citizens', so they are available only to citizens. Article 30 speaks of 'all minorities' (courts have read it as minorities of citizens). Articles 14, 20 and 21 use the word 'person' and so also protect foreigners.",
+   "optionNotes": [
+    "Article 14 applies to 'any person', including foreigners.",
+    "Article 20 protects any person accused of an offence.",
+    "Correct: Article 15 says 'the State shall not discriminate against any citizen', so it is for citizens only.",
+    "Article 21 protects every person, citizen or not."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 15(1): The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them.",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा मौलिक अधिकार भारत में किसी विदेशी को उपलब्ध नहीं है?",
+   "options": [
+    "अनुच्छेद 14 – विधि के समक्ष समता",
+    "अनुच्छेद 20 – अपराधों के लिए दोषसिद्धि के संबंध में संरक्षण",
+    "अनुच्छेद 15 – धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर विभेद का प्रतिषेध",
+    "अनुच्छेद 21 – प्राण और दैहिक स्वतंत्रता का संरक्षण"
+   ],
+   "concept": "अनुच्छेद 15, 16, 19 और 29 'नागरिकों' की बात करते हैं, इसलिए वे केवल नागरिकों को उपलब्ध हैं। अनुच्छेद 30 'सभी अल्पसंख्यकों' की बात करता है (न्यायालयों ने इसे नागरिक अल्पसंख्यकों के रूप में पढ़ा है)। अनुच्छेद 14, 20 और 21 'व्यक्ति' शब्द प्रयोग करते हैं और इसलिए विदेशियों की भी रक्षा करते हैं।",
+   "optionNotes": [
+    "अनुच्छेद 14 'किसी भी व्यक्ति' पर लागू होता है, विदेशियों सहित।",
+    "अनुच्छेद 20 अपराध के अभियुक्त किसी भी व्यक्ति की रक्षा करता है।",
+    "सही: अनुच्छेद 15 कहता है 'राज्य किसी नागरिक के विरुद्ध विभेद नहीं करेगा', अतः यह केवल नागरिकों के लिए है।",
+    "अनुच्छेद 21 प्रत्येक व्यक्ति की रक्षा करता है, नागरिक हो या नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0085",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "What is the minimum age required to be elected as President of India?",
+  "options": [
+   "35 years",
+   "25 years",
+   "30 years",
+   "40 years"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 58",
+  "solution": {
+   "concept": "Article 58: a candidate for President must be a citizen of India, at least 35 years old, and qualified for election as a member of the Lok Sabha.",
+   "optionNotes": [
+    "Correct: 35 years (Art. 58).",
+    "25 years is the minimum age for the Lok Sabha and State Legislative Assemblies.",
+    "30 years is the minimum age for the Rajya Sabha and Legislative Councils.",
+    "40 years is not a constitutional requirement for any of these offices."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 58(1)(b): \"has completed the age of thirty-five years\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के राष्ट्रपति के रूप में निर्वाचित होने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+   "options": [
+    "35 वर्ष",
+    "25 वर्ष",
+    "30 वर्ष",
+    "40 वर्ष"
+   ],
+   "concept": "अनुच्छेद 58: राष्ट्रपति पद का अभ्यर्थी भारत का नागरिक, कम से कम 35 वर्ष की आयु का और लोकसभा का सदस्य निर्वाचित होने के योग्य होना चाहिए।",
+   "optionNotes": [
+    "सही: 35 वर्ष (अनु. 58)।",
+    "25 वर्ष लोकसभा और राज्य विधानसभाओं की न्यूनतम आयु है।",
+    "30 वर्ष राज्यसभा और विधान परिषदों की न्यूनतम आयु है।",
+    "40 वर्ष इनमें से किसी पद के लिए संवैधानिक अपेक्षा नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0086",
+  "subtopic": "parliament-executive",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about a Money Bill:\nI. It can be introduced only in the Lok Sabha.\nII. The Rajya Sabha must return it within 14 days, with or without recommendations.\nIII. If a question arises whether a Bill is a Money Bill, the decision of the Speaker is final.\nIV. A deadlock between the two Houses over a Money Bill is resolved by a joint sitting.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 108, 109, 110",
+  "solution": {
+   "concept": "Art. 109: Money Bills originate only in the Lok Sabha and the Rajya Sabha has 14 days. Art. 110(3): the Speaker's decision is final. Art. 108 provides joint sittings only for ordinary Bills, not Money Bills; the Lok Sabha prevails anyway.",
+   "optionNotes": [
+    "Leaves out III, but Art. 110(3) makes the Speaker's decision final.",
+    "Includes IV, which is false, and leaves out II.",
+    "IV is false, so all four cannot be correct.",
+    "Correct: I, II and III are true; there is no joint sitting on a Money Bill."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 109(2): \"...Council of States shall within a period of fourteen days ... return the Bill\"; Art. 110(3): \"decision of the Speaker of the House of the People thereon shall be final\"; Art. 108(1) proviso: \"nothing in this clause shall apply to a Money Bill.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "धन विधेयक के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसे केवल लोकसभा में पुरःस्थापित किया जा सकता है।\nII. राज्यसभा को इसे 14 दिन के भीतर, सिफ़ारिशों सहित या उनके बिना, लौटाना होता है।\nIII. यदि यह प्रश्न उठे कि कोई विधेयक धन विधेयक है या नहीं, तो अध्यक्ष का निर्णय अंतिम होता है।\nIV. धन विधेयक पर दोनों सदनों के बीच गतिरोध का समाधान संयुक्त बैठक द्वारा होता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, III और IV",
+    "I, II, III और IV",
+    "केवल I, II और III"
+   ],
+   "concept": "अनु. 109: धन विधेयक केवल लोकसभा में उत्पन्न होते हैं और राज्यसभा को 14 दिन मिलते हैं। अनु. 110(3): अध्यक्ष का निर्णय अंतिम है। अनु. 108 संयुक्त बैठक केवल साधारण विधेयकों के लिए देता है, धन विधेयकों के लिए नहीं; वैसे भी लोकसभा की ही चलती है।",
+   "optionNotes": [
+    "III को छोड़ देता है, परंतु अनु. 110(3) अध्यक्ष के निर्णय को अंतिम बनाता है।",
+    "IV को सम्मिलित करता है, जो असत्य है, और II को छोड़ देता है।",
+    "IV असत्य है, इसलिए चारों सही नहीं हो सकते।",
+    "सही: I, II और III सत्य हैं; धन विधेयक पर संयुक्त बैठक नहीं होती।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0087",
+  "subtopic": "parliament-executive",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Article) with List-II (subject):\nList-I\nA. Article 52\nB. Article 74\nC. Article 112\nD. Article 123\nList-II\n1. Power of the President to promulgate Ordinances\n2. The President of India\n3. Council of Ministers to aid and advise the President\n4. Annual Financial Statement (Budget)",
+  "options": [
+   "A-3, B-2, C-4, D-1",
+   "A-2, B-3, C-4, D-1",
+   "A-2, B-3, C-1, D-4",
+   "A-2, B-4, C-3, D-1"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 52, 74, 112, 123",
+  "solution": {
+   "concept": "Art. 52 – there shall be a President; Art. 74 – Council of Ministers headed by the PM to aid and advise; Art. 112 – Annual Financial Statement; Art. 123 – ordinance-making power during recess of Parliament.",
+   "optionNotes": [
+    "Swaps Articles 52 and 74.",
+    "Correct: A-2, B-3, C-4, D-1.",
+    "Swaps Articles 112 and 123.",
+    "Swaps Articles 74 and 112."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 52: \"There shall be a President of India.\"; Art. 112(1): \"annual financial statement\"; Art. 123(1): \"promulgate such Ordinances\"; Art. 74: \"Council of Ministers to aid and advise President\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 52\nB. अनुच्छेद 74\nC. अनुच्छेद 112\nD. अनुच्छेद 123\nसूची-II\n1. अध्यादेश प्रख्यापित करने की राष्ट्रपति की शक्ति\n2. भारत का राष्ट्रपति\n3. राष्ट्रपति को सहायता और सलाह देने के लिए मंत्रिपरिषद\n4. वार्षिक वित्तीय विवरण (बजट)",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "concept": "अनु. 52 – भारत का एक राष्ट्रपति होगा; अनु. 74 – प्रधानमंत्री की अध्यक्षता में मंत्रिपरिषद सहायता और सलाह देगी; अनु. 112 – वार्षिक वित्तीय विवरण; अनु. 123 – संसद के विश्रांतिकाल में अध्यादेश बनाने की शक्ति।",
+   "optionNotes": [
+    "अनुच्छेद 52 और 74 की अदला-बदली है।",
+    "सही: A-2, B-3, C-4, D-1।",
+    "अनुच्छेद 112 और 123 की अदला-बदली है।",
+    "अनुच्छेद 74 और 112 की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0088",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "A joint sitting of both Houses of Parliament is presided over by:",
+  "options": [
+   "the Vice-President, as Chairman of the Rajya Sabha",
+   "the Speaker of the Lok Sabha",
+   "the President of India",
+   "the Deputy Chairman of the Rajya Sabha"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 108 and 118(4)",
+  "solution": {
+   "concept": "The President summons a joint sitting under Art. 108. Under Art. 118(4) it is presided over by the Speaker; in the Speaker's absence, by such person as the rules of procedure determine (under those rules, the Deputy Speaker, and failing him the Deputy Chairman of the Rajya Sabha).",
+   "optionNotes": [
+    "The Chairman of the Rajya Sabha does not preside over joint sittings.",
+    "Correct: the Speaker presides (Art. 118(4)).",
+    "The President summons the joint sitting but does not preside over it.",
+    "Under the rules of procedure for joint sittings, the Deputy Chairman presides only if both the Speaker and the Deputy Speaker are absent."
+   ],
+   "trap": "Summons: President. Presides: Speaker."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 118(4): \"At a joint sitting of the two Houses the Speaker of the House of the People, or in his absence such person as may be determined by rules of procedure made under clause (3), shall preside.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+   "options": [
+    "उपराष्ट्रपति, राज्यसभा के सभापति के रूप में",
+    "लोकसभा का अध्यक्ष",
+    "भारत का राष्ट्रपति",
+    "राज्यसभा का उपसभापति"
+   ],
+   "concept": "राष्ट्रपति अनु. 108 के अधीन संयुक्त बैठक आहूत करता है। अनु. 118(4) के अनुसार इसकी अध्यक्षता अध्यक्ष करता है; अध्यक्ष की अनुपस्थिति में ऐसा व्यक्ति जो प्रक्रिया नियमों द्वारा निर्धारित हो (उन नियमों के अधीन उपाध्यक्ष, और उसके अभाव में राज्यसभा का उपसभापति)।",
+   "optionNotes": [
+    "राज्यसभा का सभापति संयुक्त बैठकों की अध्यक्षता नहीं करता।",
+    "सही: अध्यक्ष अध्यक्षता करता है (अनु. 118(4))।",
+    "राष्ट्रपति संयुक्त बैठक आहूत करता है, परंतु उसकी अध्यक्षता नहीं करता।",
+    "संयुक्त बैठकों के प्रक्रिया नियमों के अनुसार उपसभापति तभी अध्यक्षता करता है जब अध्यक्ष और उपाध्यक्ष दोनों अनुपस्थित हों।"
+   ],
+   "trap": "आहूत करता है: राष्ट्रपति। अध्यक्षता करता है: अध्यक्ष।"
+  }
+ },
+ {
+  "id": "GS-GA-0089",
+  "subtopic": "parliament-executive",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Governor of a State may reserve certain Bills passed by the State Legislature for the consideration of the President.\nReason (R): Article 200 of the Constitution gives the Governor the option, when a Bill is presented, to reserve it for the consideration of the President.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 155 and 200",
+  "solution": {
+   "concept": "Art. 200: when a Bill passed by the State Legislature is presented, the Governor may assent, withhold assent, return it (if not a Money Bill), or reserve it for the President's consideration; Art. 201 then governs what the President does.",
+   "optionNotes": [
+    "Correct: A is true, and R states the constitutional provision (Art. 200) that creates this power, so R explains A.",
+    "R is the very source of the power described in A, so it does explain A.",
+    "R is true: Art. 200 lists reserving a Bill for the President as one of the Governor's options.",
+    "A is true: Governors do reserve Bills (a Bill that would curtail the powers of the High Court must be reserved)."
+   ],
+   "trap": "Don't confuse the source of the power (Art. 200) with how the Governor is appointed (Art. 155)."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 200: \"the Governor shall declare either that he assents to the Bill or that he withholds assent therefrom or that he reserves the Bill for the consideration of the President\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): राज्य का राज्यपाल राज्य विधानमंडल द्वारा पारित कुछ विधेयकों को राष्ट्रपति के विचारार्थ आरक्षित कर सकता है।\nकारण (R): संविधान का अनुच्छेद 200 राज्यपाल को यह विकल्प देता है कि विधेयक प्रस्तुत होने पर वह उसे राष्ट्रपति के विचारार्थ आरक्षित कर दे।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "अनु. 200: राज्य विधानमंडल द्वारा पारित विधेयक प्रस्तुत होने पर राज्यपाल अनुमति दे सकता है, अनुमति रोक सकता है, उसे (यदि धन विधेयक न हो) लौटा सकता है, या राष्ट्रपति के विचारार्थ आरक्षित कर सकता है; इसके बाद राष्ट्रपति क्या करे, यह अनु. 201 में है।",
+   "optionNotes": [
+    "सही: A सत्य है, और R वह संवैधानिक उपबंध (अनु. 200) बताता है जो यह शक्ति देता है, अतः R, A की व्याख्या करता है।",
+    "R ही A में वर्णित शक्ति का स्रोत है, अतः यह A की व्याख्या करता है।",
+    "R सत्य है: अनु. 200 में विधेयक को राष्ट्रपति के लिए आरक्षित करना राज्यपाल के विकल्पों में गिना गया है।",
+    "A सत्य है: राज्यपाल विधेयक आरक्षित करते हैं (उच्च न्यायालय की शक्तियों को कम करने वाला विधेयक आरक्षित करना अनिवार्य है)।"
+   ],
+   "trap": "शक्ति के स्रोत (अनु. 200) को राज्यपाल की नियुक्ति (अनु. 155) से न मिलाएँ।"
+  }
+ },
+ {
+  "id": "GS-GA-0090",
+  "subtopic": "parliament-executive",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Who among the following does NOT take part in the election of the President of India?",
+  "options": [
+   "Elected members of the Rajya Sabha",
+   "Elected members of the Legislative Assembly of Delhi",
+   "Elected members of the Lok Sabha",
+   "Members of the State Legislative Councils"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 54 and 55",
+  "solution": {
+   "concept": "The electoral college consists of elected members of both Houses of Parliament and elected members of the Legislative Assemblies of the States, including Delhi and Puducherry (70th Amendment). Nominated members and members of Legislative Councils have no vote.",
+   "optionNotes": [
+    "Elected Rajya Sabha members vote in the presidential election.",
+    "The 70th Amendment (1992) added elected members of the Delhi and Puducherry Assemblies.",
+    "Elected Lok Sabha members vote in the presidential election.",
+    "Correct: members of Legislative Councils are not in the electoral college."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 54: \"electoral college consisting of (a) the elected members of both Houses of Parliament; and (b) the elected members of the Legislative Assemblies of the States\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन भारत के राष्ट्रपति के निर्वाचन में भाग नहीं लेता?",
+   "options": [
+    "राज्यसभा के निर्वाचित सदस्य",
+    "दिल्ली विधानसभा के निर्वाचित सदस्य",
+    "लोकसभा के निर्वाचित सदस्य",
+    "राज्य विधान परिषदों के सदस्य"
+   ],
+   "concept": "निर्वाचक मंडल में संसद के दोनों सदनों के निर्वाचित सदस्य और राज्यों की विधानसभाओं के निर्वाचित सदस्य होते हैं, जिनमें दिल्ली और पुदुचेरी भी सम्मिलित हैं (70वाँ संशोधन)। नामनिर्दिष्ट सदस्यों और विधान परिषदों के सदस्यों को मत देने का अधिकार नहीं है।",
+   "optionNotes": [
+    "राज्यसभा के निर्वाचित सदस्य राष्ट्रपति निर्वाचन में मत देते हैं।",
+    "70वें संशोधन (1992) ने दिल्ली और पुदुचेरी विधानसभाओं के निर्वाचित सदस्यों को जोड़ा।",
+    "लोकसभा के निर्वाचित सदस्य राष्ट्रपति निर्वाचन में मत देते हैं।",
+    "सही: विधान परिषदों के सदस्य निर्वाचक मंडल में नहीं हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0091",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under which Article can the President seek the opinion of the Supreme Court on a question of law or fact of public importance?",
+  "options": [
+   "Article 143",
+   "Article 131",
+   "Article 136",
+   "Article 226"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 131, 136, 143, 226",
+  "solution": {
+   "concept": "Article 143 gives the Supreme Court advisory jurisdiction: the President may refer a question of law or fact of public importance; the Court's opinion is not binding on the President.",
+   "optionNotes": [
+    "Correct: Article 143 is the advisory jurisdiction.",
+    "Article 131 is the original jurisdiction in disputes between the Centre and States.",
+    "Article 136 is special leave to appeal.",
+    "Article 226 is the writ jurisdiction of the High Courts."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 143(1): \"...a question of law or fact has arisen ... of such public importance that it is expedient to obtain the opinion of the Supreme Court upon it, he may refer the question to that Court\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "लोक महत्व के विधि या तथ्य के प्रश्न पर राष्ट्रपति किस अनुच्छेद के अधीन उच्चतम न्यायालय की राय माँग सकता है?",
+   "options": [
+    "अनुच्छेद 143",
+    "अनुच्छेद 131",
+    "अनुच्छेद 136",
+    "अनुच्छेद 226"
+   ],
+   "concept": "अनुच्छेद 143 उच्चतम न्यायालय को परामर्शी अधिकारिता देता है: राष्ट्रपति लोक महत्व का विधि या तथ्य का प्रश्न निर्दिष्ट कर सकता है; न्यायालय की राय राष्ट्रपति पर बाध्यकारी नहीं है।",
+   "optionNotes": [
+    "सही: अनुच्छेद 143 परामर्शी अधिकारिता है।",
+    "अनुच्छेद 131 केंद्र और राज्यों के बीच विवादों में मूल अधिकारिता है।",
+    "अनुच्छेद 136 अपील की विशेष इजाज़त है।",
+    "अनुच्छेद 226 उच्च न्यायालयों की रिट अधिकारिता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0092",
+  "subtopic": "judiciary",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "A judge of the Supreme Court can be removed from office:",
+  "options": [
+   "by the Chief Justice of India after an in-house inquiry",
+   "by the President on the advice of the Union Council of Ministers alone",
+   "by an order of the President after an address by each House of Parliament, passed by a special majority, on the ground of proved misbehaviour or incapacity",
+   "by a resolution of the Lok Sabha passed by a simple majority"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 124(4); Judges (Inquiry) Act, 1968",
+  "solution": {
+   "concept": "Art. 124(4): the address must be supported by a majority of the total membership of each House and by at least two-thirds of the members present and voting, in the same session, on proved misbehaviour or incapacity.",
+   "optionNotes": [
+    "An in-house inquiry by the CJI cannot remove a judge; only Parliament's procedure can.",
+    "The executive alone cannot remove a judge; this protects judicial independence.",
+    "Correct: removal needs a special-majority address by both Houses followed by the President's order.",
+    "Both Houses are needed, and with a special majority, not one House by simple majority."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 124(4): \"not be removed ... except by an order of the President passed after an address by each House ... supported by a majority of the total membership ... and by ... two-thirds ... present and voting ... proved misbehaviour or incapacity.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "उच्चतम न्यायालय के न्यायाधीश को पद से कैसे हटाया जा सकता है?",
+   "options": [
+    "भारत के मुख्य न्यायाधीश द्वारा आंतरिक जाँच के बाद",
+    "केवल केंद्रीय मंत्रिपरिषद की सलाह पर राष्ट्रपति द्वारा",
+    "सिद्ध कदाचार या असमर्थता के आधार पर संसद के प्रत्येक सदन द्वारा विशेष बहुमत से पारित समावेदन के बाद राष्ट्रपति के आदेश द्वारा",
+    "लोकसभा द्वारा साधारण बहुमत से पारित प्रस्ताव द्वारा"
+   ],
+   "concept": "अनु. 124(4): समावेदन को एक ही सत्र में प्रत्येक सदन की कुल सदस्य संख्या के बहुमत और उपस्थित तथा मत देने वाले सदस्यों के कम से कम दो-तिहाई का समर्थन मिलना चाहिए, सिद्ध कदाचार या असमर्थता के आधार पर।",
+   "optionNotes": [
+    "मुख्य न्यायाधीश की आंतरिक जाँच न्यायाधीश को नहीं हटा सकती; केवल संसद की प्रक्रिया से ऐसा हो सकता है।",
+    "अकेले कार्यपालिका न्यायाधीश को नहीं हटा सकती; यह न्यायिक स्वतंत्रता की रक्षा करता है।",
+    "सही: हटाने के लिए दोनों सदनों का विशेष बहुमत से समावेदन और उसके बाद राष्ट्रपति का आदेश आवश्यक है।",
+    "दोनों सदन आवश्यक हैं, और विशेष बहुमत से, किसी एक सदन के साधारण बहुमत से नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0093",
+  "subtopic": "judiciary",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (writ) with List-II (purpose):\nList-I\nA. Habeas Corpus\nB. Mandamus\nC. Quo Warranto\nD. Certiorari\nList-II\n1. To produce a detained person before the court\n2. To ask by what authority a person holds a public office\n3. To command a public authority to perform its legal duty\n4. To quash an order of a lower court or tribunal",
+  "options": [
+   "A-3, B-1, C-2, D-4",
+   "A-1, B-3, C-4, D-2",
+   "A-1, B-2, C-3, D-4",
+   "A-1, B-3, C-2, D-4"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 32 and 226",
+  "solution": {
+   "concept": "Habeas corpus ('have the body') – against illegal detention; Mandamus ('we command') – to perform a public duty; Quo warranto ('by what authority') – against unlawful holding of public office; Certiorari ('to be certified') – to quash orders of inferior courts.",
+   "optionNotes": [
+    "Swaps Habeas Corpus and Mandamus.",
+    "Swaps Quo Warranto and Certiorari.",
+    "Swaps Mandamus and Quo Warranto.",
+    "Correct: A-1, B-3, C-2, D-4."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (रिट) का सूची-II (उद्देश्य) से मिलान कीजिए:\nसूची-I\nA. बंदी प्रत्यक्षीकरण\nB. परमादेश\nC. अधिकार पृच्छा\nD. उत्प्रेषण\nसूची-II\n1. निरुद्ध व्यक्ति को न्यायालय के समक्ष प्रस्तुत करना\n2. यह पूछना कि कोई व्यक्ति किस अधिकार से सार्वजनिक पद धारण करता है\n3. किसी लोक प्राधिकारी को अपना विधिक कर्तव्य निभाने का आदेश देना\n4. अधीनस्थ न्यायालय या अधिकरण के आदेश को रद्द करना",
+   "options": [
+    "A-3, B-1, C-2, D-4",
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "concept": "बंदी प्रत्यक्षीकरण ('शरीर प्रस्तुत करो') – अवैध निरोध के विरुद्ध; परमादेश ('हम आदेश देते हैं') – लोक कर्तव्य निभाने के लिए; अधिकार पृच्छा ('किस अधिकार से') – सार्वजनिक पद के अवैध धारण के विरुद्ध; उत्प्रेषण ('प्रमाणित किया जाना') – अधीनस्थ न्यायालयों के आदेश रद्द करने के लिए।",
+   "optionNotes": [
+    "बंदी प्रत्यक्षीकरण और परमादेश की अदला-बदली है।",
+    "अधिकार पृच्छा और उत्प्रेषण की अदला-बदली है।",
+    "परमादेश और अधिकार पृच्छा की अदला-बदली है।",
+    "सही: A-1, B-3, C-2, D-4।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0094",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Provisions relating to Panchayats are contained in which Part of the Constitution?",
+  "options": [
+   "Part IX-A",
+   "Part IX",
+   "Part VIII",
+   "Part X"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Part IX (Art. 243–243O)",
+  "solution": {
+   "concept": "The 73rd Amendment (1992) inserted Part IX (The Panchayats) and the Eleventh Schedule. The 74th Amendment inserted Part IX-A (The Municipalities) and the Twelfth Schedule.",
+   "optionNotes": [
+    "Part IX-A deals with Municipalities.",
+    "Correct: Part IX deals with Panchayats.",
+    "Part VIII deals with Union Territories.",
+    "Part X deals with Scheduled and Tribal Areas."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Part IX: \"THE PANCHAYATS\" (Arts 243-243O); Part IXA: Municipalities; Part VIII: \"THE UNION TERRITORIES\"; Part X: \"THE SCHEDULED AND TRIBAL AREAS\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पंचायतों से संबंधित उपबंध संविधान के किस भाग में हैं?",
+   "options": [
+    "भाग IX-क",
+    "भाग IX",
+    "भाग VIII",
+    "भाग X"
+   ],
+   "concept": "73वें संशोधन (1992) ने भाग IX (पंचायतें) और ग्यारहवीं अनुसूची जोड़ी। 74वें संशोधन ने भाग IX-क (नगरपालिकाएँ) और बारहवीं अनुसूची जोड़ी।",
+   "optionNotes": [
+    "भाग IX-क नगरपालिकाओं से संबंधित है।",
+    "सही: भाग IX पंचायतों से संबंधित है।",
+    "भाग VIII संघ राज्यक्षेत्रों से संबंधित है।",
+    "भाग X अनुसूचित और जनजातीय क्षेत्रों से संबंधित है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0095",
+  "subtopic": "local-government",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Following the Balwant Rai Mehta Committee's recommendations, Panchayati Raj was first inaugurated on 2 October 1959 at:",
+  "options": [
+   "Wardha, Maharashtra",
+   "Champaran, Bihar",
+   "Nagaur, Rajasthan",
+   "Kheda, Gujarat"
+  ],
+  "answer": 2,
+  "source": "Ministry of Panchayati Raj, Government of India; Balwant Rai Mehta Committee Report (1957)",
+  "solution": {
+   "concept": "The Balwant Rai Mehta Committee (1957) recommended a three-tier system of 'democratic decentralisation'. Prime Minister Nehru inaugurated it at Nagaur, Rajasthan, on 2 October 1959.",
+   "optionNotes": [
+    "Wardha is linked with Gandhiji's Sevagram ashram and the basic education scheme, not the 1959 launch.",
+    "Champaran is the site of Gandhiji's 1917 satyagraha.",
+    "Correct: Panchayati Raj was inaugurated at Nagaur on 2 October 1959.",
+    "Kheda is the site of the 1918 peasant satyagraha."
+   ]
+  },
+  "hi": {
+   "question": "बलवंत राय मेहता समिति की सिफ़ारिशों के बाद, पंचायती राज का पहली बार 2 अक्तूबर 1959 को कहाँ उद्घाटन हुआ?",
+   "options": [
+    "वर्धा, महाराष्ट्र",
+    "चंपारण, बिहार",
+    "नागौर, राजस्थान",
+    "खेड़ा, गुजरात"
+   ],
+   "concept": "बलवंत राय मेहता समिति (1957) ने 'लोकतांत्रिक विकेंद्रीकरण' की त्रिस्तरीय व्यवस्था की अनुशंसा की। प्रधानमंत्री नेहरू ने 2 अक्तूबर 1959 को नागौर, राजस्थान में इसका उद्घाटन किया।",
+   "optionNotes": [
+    "वर्धा गांधीजी के सेवाग्राम आश्रम और बुनियादी शिक्षा योजना से जुड़ा है, 1959 के शुभारंभ से नहीं।",
+    "चंपारण गांधीजी के 1917 के सत्याग्रह का स्थल है।",
+    "सही: पंचायती राज का उद्घाटन 2 अक्तूबर 1959 को नागौर में हुआ।",
+    "खेड़ा 1918 के किसान सत्याग्रह का स्थल है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0096",
+  "subtopic": "local-government",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the 73rd Constitutional Amendment:\nI. Not less than one-third of the seats in Panchayats are reserved for women.\nII. Elections to Panchayats are conducted by the State Election Commission.\nIII. The Governor constitutes a State Finance Commission every five years to review the finances of Panchayats.\nIV. The normal term of a Panchayat is six years.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III only",
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 243D, 243E, 243I, 243K",
+  "solution": {
+   "concept": "Art. 243D reserves at least one-third of seats (and chairperson posts) for women; Art. 243K – State Election Commission; Art. 243I – State Finance Commission every five years; Art. 243E – term of five years.",
+   "optionNotes": [
+    "Correct: I, II and III are true; the term is five years.",
+    "Leaves out III, which is true (Art. 243I).",
+    "Includes IV (six-year term), which is false.",
+    "IV is false, so all four cannot be correct."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243E(1): \"...shall continue for five years\"; Art. 243D(3): \"Not less than one-third ... of the total number of seats ... shall be reserved for women\"; Art. 243-I: \"at the expiration of every fifth year\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "73वें संविधान संशोधन के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. पंचायतों में कम से कम एक-तिहाई स्थान महिलाओं के लिए आरक्षित हैं।\nII. पंचायतों के चुनाव राज्य निर्वाचन आयोग द्वारा कराए जाते हैं।\nIII. राज्यपाल पंचायतों की वित्तीय स्थिति की समीक्षा के लिए प्रत्येक पाँच वर्ष में राज्य वित्त आयोग गठित करता है।\nIV. पंचायत का सामान्य कार्यकाल छह वर्ष है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I, II और III",
+    "केवल I और II",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "अनु. 243D कम से कम एक-तिहाई स्थान (और अध्यक्ष पद) महिलाओं के लिए आरक्षित करता है; अनु. 243K – राज्य निर्वाचन आयोग; अनु. 243I – प्रत्येक पाँच वर्ष में राज्य वित्त आयोग; अनु. 243E – कार्यकाल पाँच वर्ष।",
+   "optionNotes": [
+    "सही: I, II और III सत्य हैं; कार्यकाल पाँच वर्ष है।",
+    "III को छोड़ देता है, जो सत्य है (अनु. 243I)।",
+    "IV (छह वर्ष का कार्यकाल) को सम्मिलित करता है, जो असत्य है।",
+    "IV असत्य है, इसलिए चारों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0097",
+  "subtopic": "local-government",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Article) with List-II (subject):\nList-I\nA. Article 243G\nB. Article 243K\nC. Article 243ZD\nD. Article 243ZE\nList-II\n1. Powers, authority and responsibilities of Panchayats\n2. Committee for Metropolitan Planning\n3. Committee for District Planning\n4. Elections to Panchayats",
+  "options": [
+   "A-4, B-1, C-3, D-2",
+   "A-1, B-4, C-2, D-3",
+   "A-1, B-4, C-3, D-2",
+   "A-1, B-3, C-4, D-2"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 243G, 243K, 243ZD, 243ZE",
+  "solution": {
+   "concept": "Art. 243G – powers and responsibilities of Panchayats (with the Eleventh Schedule); Art. 243K – State Election Commission for Panchayat elections; Art. 243ZD – District Planning Committee; Art. 243ZE – Metropolitan Planning Committee.",
+   "optionNotes": [
+    "Swaps 243G and 243K.",
+    "Swaps the District and Metropolitan Planning Committees.",
+    "Correct: A-1, B-4, C-3, D-2.",
+    "Swaps 243K and 243ZD."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243ZD: \"Committee for district planning\"; Art. 243ZE: \"Committee for Metropolitan planning\"; Art. 243G: \"Powers, authority and responsibilities of Panchayats\"; Art. 243K: \"Elections to the Panchayats\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 243G\nB. अनुच्छेद 243K\nC. अनुच्छेद 243ZD\nD. अनुच्छेद 243ZE\nसूची-II\n1. पंचायतों की शक्तियाँ, प्राधिकार और उत्तरदायित्व\n2. महानगर योजना के लिए समिति\n3. ज़िला योजना के लिए समिति\n4. पंचायतों के चुनाव",
+   "options": [
+    "A-4, B-1, C-3, D-2",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "concept": "अनु. 243G – पंचायतों की शक्तियाँ और उत्तरदायित्व (ग्यारहवीं अनुसूची सहित); अनु. 243K – पंचायत चुनावों के लिए राज्य निर्वाचन आयोग; अनु. 243ZD – ज़िला योजना समिति; अनु. 243ZE – महानगर योजना समिति।",
+   "optionNotes": [
+    "243G और 243K की अदला-बदली है।",
+    "ज़िला और महानगर योजना समितियों की अदला-बदली है।",
+    "सही: A-1, B-4, C-3, D-2।",
+    "243K और 243ZD की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0098",
+  "subtopic": "local-government",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The Twelfth Schedule, which lists 18 functional items for Municipalities, was added to the Constitution by the:",
+  "options": [
+   "74th Amendment Act, 1992",
+   "73rd Amendment Act, 1992",
+   "42nd Amendment Act, 1976",
+   "86th Amendment Act, 2002"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Part IX-A and Twelfth Schedule; Constitution (74th Amendment) Act, 1992",
+  "solution": {
+   "concept": "The 74th Amendment inserted Part IX-A (Municipalities) and the Twelfth Schedule with 18 items such as urban planning, water supply and slum improvement.",
+   "optionNotes": [
+    "Correct: the 74th Amendment added the Twelfth Schedule.",
+    "The 73rd Amendment added the Eleventh Schedule (29 items for Panchayats).",
+    "The 42nd Amendment added Fundamental Duties and changed the Preamble.",
+    "The 86th Amendment added the right to education (Art. 21A)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Twelfth Schedule fn: \"Added by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 4\"; last entry \"18. Regulation of slaughter houses and tanneries.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बारहवीं अनुसूची, जिसमें नगरपालिकाओं के लिए 18 कार्यात्मक विषय सूचीबद्ध हैं, संविधान में किसके द्वारा जोड़ी गई?",
+   "options": [
+    "74वाँ संशोधन अधिनियम, 1992",
+    "73वाँ संशोधन अधिनियम, 1992",
+    "42वाँ संशोधन अधिनियम, 1976",
+    "86वाँ संशोधन अधिनियम, 2002"
+   ],
+   "concept": "74वें संशोधन ने भाग IX-क (नगरपालिकाएँ) और 18 विषयों वाली बारहवीं अनुसूची जोड़ी, जैसे नगर नियोजन, जल आपूर्ति और झुग्गी सुधार।",
+   "optionNotes": [
+    "सही: 74वें संशोधन ने बारहवीं अनुसूची जोड़ी।",
+    "73वें संशोधन ने ग्यारहवीं अनुसूची (पंचायतों के 29 विषय) जोड़ी।",
+    "42वें संशोधन ने मौलिक कर्तव्य जोड़े और प्रस्तावना बदली।",
+    "86वें संशोधन ने शिक्षा का अधिकार (अनु. 21A) जोड़ा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0099",
+  "subtopic": "local-government",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Gram Sabha consists of all persons registered in the electoral rolls relating to a village within the area of a village-level Panchayat.\nReason (R): The members of the Gram Sabha are elected every five years by the Gram Panchayat.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 243(b) and 243A",
+  "solution": {
+   "concept": "Under Art. 243(b), every adult voter of the village is automatically a member of the Gram Sabha; nobody is elected to it. The Gram Sabha is the general body to which the elected Panchayat is answerable.",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false, so 'both true' is wrong.",
+    "Correct: A is the constitutional definition; R is false because Gram Sabha membership comes from the voters' list, not election.",
+    "A is true: it is the definition in Art. 243(b)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 243(b): \"\\\"Gram Sabha\\\" means a body consisting of persons registered in the electoral rolls relating to a village comprised within the area of Panchayat at the village level\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): ग्राम सभा में ग्राम-स्तरीय पंचायत के क्षेत्र के भीतर किसी गाँव की निर्वाचक नामावली में पंजीकृत सभी व्यक्ति सम्मिलित होते हैं।\nकारण (R): ग्राम सभा के सदस्यों का निर्वाचन ग्राम पंचायत द्वारा प्रत्येक पाँच वर्ष में किया जाता है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "अनु. 243(ख) के अधीन गाँव का प्रत्येक वयस्क मतदाता स्वतः ग्राम सभा का सदस्य होता है; किसी का इसमें निर्वाचन नहीं होता। ग्राम सभा वह सामान्य निकाय है जिसके प्रति निर्वाचित पंचायत उत्तरदायी होती है।",
+   "optionNotes": [
+    "R असत्य है, इसलिए A की व्याख्या नहीं कर सकता।",
+    "R असत्य है, इसलिए 'दोनों सत्य' गलत है।",
+    "सही: A संवैधानिक परिभाषा है; R असत्य है क्योंकि ग्राम सभा की सदस्यता मतदाता सूची से मिलती है, निर्वाचन से नहीं।",
+    "A सत्य है: यह अनु. 243(ख) की परिभाषा है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0100",
+  "subtopic": "constitutional-bodies",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The audit reports of the Comptroller and Auditor General (CAG) relating to the accounts of the Union are submitted to:",
+  "options": [
+   "the Speaker of the Lok Sabha directly",
+   "the Prime Minister",
+   "the Union Finance Minister",
+   "the President, who causes them to be laid before Parliament"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 148 and 151",
+  "solution": {
+   "concept": "Article 151(1): the CAG's reports on Union accounts are submitted to the President, who causes them to be laid before each House of Parliament. They are then examined by the Public Accounts Committee.",
+   "optionNotes": [
+    "The Speaker receives them only when they are laid before the House; they are not submitted to the Speaker.",
+    "The Prime Minister is not the constitutional recipient of CAG reports.",
+    "The Finance Ministry is among the audited bodies; reports do not go to the Finance Minister.",
+    "Correct: reports go to the President, who lays them before Parliament."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 151(1): \"The reports of the Comptroller and Auditor-General of India relating to the accounts of the Union shall be submitted to the President, who shall cause them to be laid before each House of Parliament.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संघ के लेखाओं से संबंधित नियंत्रक एवं महालेखा परीक्षक (CAG) के लेखा परीक्षा प्रतिवेदन किसे प्रस्तुत किए जाते हैं?",
+   "options": [
+    "सीधे लोकसभा अध्यक्ष को",
+    "प्रधानमंत्री को",
+    "केंद्रीय वित्त मंत्री को",
+    "राष्ट्रपति को, जो उन्हें संसद के समक्ष रखवाता है"
+   ],
+   "concept": "अनुच्छेद 151(1): संघ के लेखाओं पर CAG के प्रतिवेदन राष्ट्रपति को प्रस्तुत किए जाते हैं, जो उन्हें संसद के प्रत्येक सदन के समक्ष रखवाता है। इसके बाद लोक लेखा समिति उनकी जाँच करती है।",
+   "optionNotes": [
+    "अध्यक्ष उन्हें तभी प्राप्त करता है जब वे सदन के समक्ष रखे जाते हैं; वे अध्यक्ष को प्रस्तुत नहीं किए जाते।",
+    "प्रधानमंत्री CAG प्रतिवेदनों का संवैधानिक प्राप्तकर्ता नहीं है।",
+    "वित्त मंत्रालय लेखा-परीक्षित निकायों में से एक है; प्रतिवेदन वित्त मंत्री को नहीं जाते।",
+    "सही: प्रतिवेदन राष्ट्रपति को जाते हैं, जो उन्हें संसद के समक्ष रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0101",
+  "subtopic": "constitutional-bodies",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (constitutional body/office) with List-II (Article):\nList-I\nA. Election Commission\nB. Union Public Service Commission\nC. Finance Commission\nD. Attorney General for India\nList-II\n1. Article 315\n2. Article 76\n3. Article 324\n4. Article 280",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-4, D-2",
+   "A-3, B-1, C-2, D-4",
+   "A-3, B-4, C-1, D-2"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 76, 280, 315, 324",
+  "solution": {
+   "concept": "Art. 324 – Election Commission; Art. 315 – Public Service Commissions for the Union and States; Art. 280 – Finance Commission; Art. 76 – Attorney General.",
+   "optionNotes": [
+    "Swaps the Election Commission and UPSC.",
+    "Correct: A-3, B-1, C-4, D-2.",
+    "Swaps the Finance Commission and Attorney General.",
+    "Swaps UPSC and the Finance Commission."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 280(1): Finance Commission; Art. 76(1): \"Attorney-General for India\"; Art. 315: \"Public Service Commissions for the Union and for the States\"; Art. 324: Election Commission",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (संवैधानिक निकाय/पद) का सूची-II (अनुच्छेद) से मिलान कीजिए:\nसूची-I\nA. निर्वाचन आयोग\nB. संघ लोक सेवा आयोग\nC. वित्त आयोग\nD. भारत का महान्यायवादी\nसूची-II\n1. अनुच्छेद 315\n2. अनुच्छेद 76\n3. अनुच्छेद 324\n4. अनुच्छेद 280",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "concept": "अनु. 324 – निर्वाचन आयोग; अनु. 315 – संघ और राज्यों के लिए लोक सेवा आयोग; अनु. 280 – वित्त आयोग; अनु. 76 – महान्यायवादी।",
+   "optionNotes": [
+    "निर्वाचन आयोग और UPSC की अदला-बदली है।",
+    "सही: A-3, B-1, C-4, D-2।",
+    "वित्त आयोग और महान्यायवादी की अदला-बदली है।",
+    "UPSC और वित्त आयोग की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0102",
+  "subtopic": "constitutional-bodies",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Finance Commission of India:\nI. It is constituted by the President every fifth year or earlier as needed.\nII. It consists of a Chairman and four other members.\nIII. Its recommendations are binding on the Union Government.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 280 and 281; Finance Commission (Miscellaneous Provisions) Act, 1951",
+  "solution": {
+   "concept": "The President constitutes the Finance Commission every five years or earlier; it has a Chairman and four members. Its recommendations, laid before Parliament with an explanatory memorandum (Art. 281), are advisory, not binding.",
+   "optionNotes": [
+    "Includes III and leaves out I.",
+    "Correct: I and II are true; the recommendations are advisory.",
+    "Includes III, which is false.",
+    "III is false, so all three cannot be correct."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 280(1): \"at the expiration of every fifth year or at such earlier time as the President considers necessary ... a Finance Commission which shall consist of a Chairman and four other members\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के वित्त आयोग के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसे राष्ट्रपति प्रत्येक पाँचवें वर्ष या आवश्यकतानुसार उससे पहले गठित करता है।\nII. इसमें एक अध्यक्ष और चार अन्य सदस्य होते हैं।\nIII. इसकी सिफ़ारिशें केंद्र सरकार पर बाध्यकारी हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल II और III",
+    "केवल I और II",
+    "केवल I और III",
+    "I, II और III"
+   ],
+   "concept": "राष्ट्रपति वित्त आयोग को प्रत्येक पाँच वर्ष में या उससे पहले गठित करता है; इसमें एक अध्यक्ष और चार सदस्य होते हैं। इसकी सिफ़ारिशें, जो व्याख्यात्मक ज्ञापन सहित संसद के समक्ष रखी जाती हैं (अनु. 281), परामर्शी हैं, बाध्यकारी नहीं।",
+   "optionNotes": [
+    "III को सम्मिलित करता है और I को छोड़ देता है।",
+    "सही: I और II सत्य हैं; सिफ़ारिशें परामर्शी हैं।",
+    "III को सम्मिलित करता है, जो असत्य है।",
+    "III असत्य है, इसलिए तीनों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0103",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In December 2024, D. Gukesh became the youngest undisputed World Chess Champion by defeating which player in the World Championship match held in Singapore?",
+  "options": [
+   "Magnus Carlsen",
+   "Ian Nepomniachtchi",
+   "Fabiano Caruana",
+   "Ding Liren"
+  ],
+  "answer": 3,
+  "source": "FIDE World Championship 2024 (Singapore), official result, December 2024",
+  "asOf": "2024-12",
+  "solution": {
+   "concept": "Gukesh Dommaraju beat the defending champion Ding Liren of China 7.5–6.5 in Singapore in December 2024, becoming world champion at 18.",
+   "optionNotes": [
+    "Magnus Carlsen had given up the title and did not play the 2023 or 2024 match.",
+    "Nepomniachtchi lost the 2023 match to Ding Liren; he did not play Gukesh in the 2024 title match.",
+    "Caruana played for the title in 2018 (against Carlsen), not in 2024.",
+    "Correct: Gukesh defeated the reigning champion Ding Liren."
+   ]
+  },
+  "hi": {
+   "question": "दिसंबर 2024 में डी. गुकेश सिंगापुर में आयोजित विश्व चैंपियनशिप मैच में किस खिलाड़ी को हराकर सबसे कम आयु के निर्विवाद विश्व शतरंज चैंपियन बने?",
+   "options": [
+    "मैग्नस कार्लसन",
+    "इयान नेपोम्नियाची",
+    "फ़ैबियानो कारुआना",
+    "डिंग लिरेन"
+   ],
+   "concept": "गुकेश डोम्माराजू ने दिसंबर 2024 में सिंगापुर में गत चैंपियन चीन के डिंग लिरेन को 7.5–6.5 से हराया और 18 वर्ष की आयु में विश्व चैंपियन बने।",
+   "optionNotes": [
+    "मैग्नस कार्लसन ने खिताब छोड़ दिया था और 2023 या 2024 का मैच नहीं खेला।",
+    "नेपोम्नियाची 2023 का मैच डिंग लिरेन से हारे; उन्होंने 2024 के खिताबी मैच में गुकेश से नहीं खेला।",
+    "कारुआना ने 2018 में खिताब के लिए (कार्लसन के विरुद्ध) खेला, 2024 में नहीं।",
+    "सही: गुकेश ने गत चैंपियन डिंग लिरेन को हराया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0104",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The general election to the 18th Lok Sabha (April–June 2024) was conducted by the Election Commission of India in how many phases?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "9"
+  ],
+  "answer": 0,
+  "source": "Election Commission of India, schedule for General Election to Lok Sabha 2024",
+  "asOf": "2024-06",
+  "solution": {
+   "concept": "Polling for the 2024 Lok Sabha election was held in seven phases from 19 April to 1 June 2024; votes were counted on 4 June 2024.",
+   "optionNotes": [
+    "Correct: seven phases (19 April – 1 June 2024).",
+    "Five phases were used in 2009, not 2024.",
+    "Six is not the number of phases in 2024.",
+    "Nine phases were used in 2014, not 2024."
+   ]
+  },
+  "hi": {
+   "question": "18वीं लोकसभा के लिए आम चुनाव (अप्रैल–जून 2024) भारत निर्वाचन आयोग ने कितने चरणों में कराया?",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "9"
+   ],
+   "concept": "2024 के लोकसभा चुनाव का मतदान 19 अप्रैल से 1 जून 2024 तक सात चरणों में हुआ; मतगणना 4 जून 2024 को हुई।",
+   "optionNotes": [
+    "सही: सात चरण (19 अप्रैल – 1 जून 2024)।",
+    "पाँच चरण 2009 में प्रयुक्त हुए थे, 2024 में नहीं।",
+    "छह 2024 में चरणों की संख्या नहीं है।",
+    "नौ चरण 2014 में प्रयुक्त हुए थे, 2024 में नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0105",
+  "subtopic": "current-affairs",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Maha Kumbh 2025 at Prayagraj began on Paush Purnima (13 January 2025) and concluded on 26 February 2025, the day of:",
+  "options": [
+   "Makar Sankranti",
+   "Mauni Amavasya",
+   "Maha Shivratri",
+   "Basant Panchami"
+  ],
+  "answer": 2,
+  "source": "Government of Uttar Pradesh, Maha Kumbh Mela 2025 official schedule",
+  "asOf": "2025-02",
+  "solution": {
+   "concept": "Maha Kumbh 2025 ran from 13 January to 26 February 2025, ending with the snan on Maha Shivratri. The Amrit Snans fell on Makar Sankranti (14 January), Mauni Amavasya (29 January) and Basant Panchami (3 February).",
+   "optionNotes": [
+    "Makar Sankranti (14 January) was the first Amrit Snan, at the start of the Mela.",
+    "Mauni Amavasya (29 January) was the biggest bathing day, not the last.",
+    "Correct: the Mela ended on Maha Shivratri, 26 February 2025.",
+    "Basant Panchami (3 February) was the third Amrit Snan."
+   ]
+  },
+  "hi": {
+   "question": "प्रयागराज में महाकुंभ 2025 पौष पूर्णिमा (13 जनवरी 2025) को आरंभ हुआ और 26 फ़रवरी 2025 को संपन्न हुआ, जो किस पर्व का दिन था?",
+   "options": [
+    "मकर संक्रांति",
+    "मौनी अमावस्या",
+    "महाशिवरात्रि",
+    "बसंत पंचमी"
+   ],
+   "concept": "महाकुंभ 2025 13 जनवरी से 26 फ़रवरी 2025 तक चला और महाशिवरात्रि के स्नान के साथ समाप्त हुआ। अमृत स्नान मकर संक्रांति (14 जनवरी), मौनी अमावस्या (29 जनवरी) और बसंत पंचमी (3 फ़रवरी) को पड़े।",
+   "optionNotes": [
+    "मकर संक्रांति (14 जनवरी) मेले के आरंभ में पहला अमृत स्नान था।",
+    "मौनी अमावस्या (29 जनवरी) सबसे बड़ा स्नान-दिवस था, अंतिम नहीं।",
+    "सही: मेला 26 फ़रवरी 2025 को महाशिवरात्रि पर समाप्त हुआ।",
+    "बसंत पंचमी (3 फ़रवरी) तीसरा अमृत स्नान था।"
+   ]
+  }
+ }
+]

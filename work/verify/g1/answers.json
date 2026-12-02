@@ -1,0 +1,608 @@
+{
+ "SKT-BA-0001": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0002": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0003": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "Henry Sweet vs others for samanvaya theory; recall uncertain"
+ },
+ "SKT-BA-0004": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0005": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "terminology: agglutinative = ashlisht yogatmak assumed"
+ },
+ "SKT-BA-0006": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0007": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "Flawed: both Sanskrit (0) and Greek (1) are antarmukhi inflecting languages"
+ },
+ "SKT-BA-0008": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0009": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0010": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0011": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0012": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0013": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0014": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0015": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0016": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0017": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0018": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0019": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0020": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0021": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "could be metathesis vs assimilation debate"
+ },
+ "SKT-BA-0022": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0023": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0024": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "asura degradation is arthapakarsha; no such option; arthadesha closest"
+ },
+ "SKT-BA-0025": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0026": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0027": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0028": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0029": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0030": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "fisherman speaks Magadhi per tradition; some editions differ"
+ },
+ "SKT-BA-0031": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0032": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0033": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0034": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0035": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0036": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0037": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0038": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0039": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0040": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0041": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0042": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0043": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0044": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0045": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0046": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0047": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0048": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0049": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0050": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0051": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0052": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0053": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0054": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0055": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0056": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0057": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0058": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0059": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0060": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0061": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "Flawed: both vriddhirechi and etyedhatyuthsu apply; apavada etyedhatyuthsu chosen"
+ },
+ "SKT-BA-0062": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0063": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0064": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0065": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0066": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0067": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0068": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0069": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0070": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0071": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0072": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "sh to chh also via shashchho ati; stuna shchuna precedes"
+ },
+ "SKT-BA-0073": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "vaa padantasya also relevant to parasavarna option; chose mo anusvaarah"
+ },
+ "SKT-BA-0074": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "ambiguous: nashchapadantasya jhali also yields nasal context; parasavarna chosen"
+ },
+ "SKT-BA-0075": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0076": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0077": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0078": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0079": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0080": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0081": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0082": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0083": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0084": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0085": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0086": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0087": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0088": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0089": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0090": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0091": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0092": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-BA-0093": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-BA-0094": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-BA-0095": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-BA-0096": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0001": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0002": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0003": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0004": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0005": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0006": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0007": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0008": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0009": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0010": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0011": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0012": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0013": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0014": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0015": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0016": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0017": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0018": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0019": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0020": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0021": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0022": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0023": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0024": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0025": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0026": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0027": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0028": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0029": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0030": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "dhanikah via than; ok"
+ },
+ "SKT-PA-0031": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "tva vs tal; question asks for tva"
+ },
+ "SKT-PA-0032": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0033": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0034": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0035": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0036": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0037": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0038": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0039": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0040": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0041": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0042": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0043": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0044": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0045": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-PA-0046": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "nartaki via shid-gaura-adibhyash ca (ngish) assumed"
+ },
+ "SKT-PA-0047": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "kumari: vayasi prathame ngip; some texts ngish"
+ },
+ "SKT-PA-0048": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0049": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-PA-0050": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-PA-0051": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-PA-0052": {
+  "answer": 1,
+  "confidence": "high"
+ }
+}

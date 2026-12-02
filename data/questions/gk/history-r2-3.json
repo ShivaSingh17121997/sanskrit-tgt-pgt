@@ -1,0 +1,1572 @@
+[
+ {
+  "id": "GS-HB-0081",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Ryotwari system of land revenue, introduced in parts of the Madras Presidency, is associated with:",
+  "options": [
+   "Thomas Munro",
+   "Lord Cornwallis",
+   "Holt Mackenzie",
+   "John Shore"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8, Our Pasts III, Ch 'Ruling the Countryside'",
+  "solution": {
+   "concept": "Under the Ryotwari system, developed by Alexander Read and Thomas Munro, revenue was settled directly with the cultivators (ryots) rather than with zamindars.",
+   "optionNotes": [
+    "Correct: Thomas Munro developed and extended the Ryotwari system.",
+    "Cornwallis introduced the Permanent Settlement with zamindars in Bengal.",
+    "Holt Mackenzie devised the Mahalwari settlement in the North-Western Provinces.",
+    "John Shore helped shape the Permanent Settlement, not the Ryotwari system."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Ryotwari is described for Bombay Deccan (Themes III) but Thomas Munro is not named.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मद्रास प्रेसीडेंसी के कुछ भागों में लागू भू-राजस्व की रैयतवाड़ी प्रणाली किससे सम्बन्धित है?",
+   "options": [
+    "थॉमस मुनरो",
+    "लॉर्ड कॉर्नवालिस",
+    "होल्ट मैकेंज़ी",
+    "जॉन शोर"
+   ],
+   "concept": "रैयतवाड़ी प्रणाली में, जिसे अलेक्ज़ेंडर रीड और थॉमस मुनरो ने विकसित किया, राजस्व का निर्धारण ज़मींदारों के बजाय सीधे कृषकों (रैयतों) से किया जाता था।",
+   "optionNotes": [
+    "सही: थॉमस मुनरो ने रैयतवाड़ी प्रणाली विकसित और विस्तारित की।",
+    "कॉर्नवालिस ने बंगाल में ज़मींदारों के साथ स्थायी बन्दोबस्त लागू किया।",
+    "होल्ट मैकेंज़ी ने उत्तर-पश्चिमी प्रान्तों में महालवाड़ी बन्दोबस्त तैयार किया।",
+    "जॉन शोर ने स्थायी बन्दोबस्त को आकार देने में सहायता की, रैयतवाड़ी को नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0082",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which Mughal emperor was proclaimed leader by the rebel sepoys in 1857 and was later exiled to Rangoon?",
+  "options": [
+   "Shah Alam II",
+   "Akbar II",
+   "Bahadur Shah II (Zafar)",
+   "Muhammad Shah"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'From Trade to Territory'",
+  "solution": {
+   "concept": "Sepoys from Meerut reached Delhi on 11 May 1857 and proclaimed the aged Bahadur Shah Zafar their leader. After the revolt he was tried and exiled to Rangoon, where he died in 1862.",
+   "optionNotes": [
+    "Shah Alam II granted the Diwani in 1765 and died in 1806.",
+    "Akbar II was Bahadur Shah's father and died in 1837.",
+    "Correct: Bahadur Shah Zafar was the last Mughal emperor.",
+    "Muhammad Shah ruled in the 18th century (Nadir Shah's invasion, 1739)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "hess2/hess202.txt",
+   "quote": "Bahadur Shah Zafar, the Mughal emperor at the time, was seen as the natural leader.",
+   "note": "Exile to Rangoon not stated ('forced to leave the kingdom').",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1857 में विद्रोही सिपाहियों ने किस मुग़ल सम्राट को अपना नेता घोषित किया और जिसे बाद में रंगून निर्वासित किया गया?",
+   "options": [
+    "शाह आलम द्वितीय",
+    "अकबर द्वितीय",
+    "बहादुर शाह द्वितीय (ज़फ़र)",
+    "मुहम्मद शाह"
+   ],
+   "concept": "मेरठ के सिपाही 11 मई 1857 को दिल्ली पहुँचे और वृद्ध बहादुर शाह ज़फ़र को अपना नेता घोषित किया। विद्रोह के बाद उन पर मुकदमा चला और रंगून निर्वासित किए गए, जहाँ 1862 में उनकी मृत्यु हुई।",
+   "optionNotes": [
+    "शाह आलम द्वितीय ने 1765 में दीवानी प्रदान की और 1806 में उनकी मृत्यु हुई।",
+    "अकबर द्वितीय बहादुर शाह के पिता थे और 1837 में उनकी मृत्यु हुई।",
+    "सही: बहादुर शाह ज़फ़र अन्तिम मुग़ल सम्राट थे।",
+    "मुहम्मद शाह ने 18वीं शताब्दी में शासन किया (नादिर शाह का आक्रमण, 1739)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0083",
+  "subtopic": "modern-colonial",
+  "type": "assertion-reason",
+  "difficulty": 1,
+  "question": "Assertion (A): The new Enfield rifle became a cause of resentment among the sepoys of the Bengal Army in 1857.\nReason (R): Its cartridges, which had to be bitten open, were rumoured to be greased with the fat of cows and pigs.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History III, Ch 'Rebels and the Raj'",
+  "solution": {
+   "concept": "The rumour that the cartridges were coated with cow and pig fat offended both Hindu and Muslim sepoys and became the immediate cause of the revolt.",
+   "optionNotes": [
+    "Correct: the rumour about the greased cartridges explains the resentment.",
+    "R is the direct reason for A, so this option is wrong.",
+    "R is true: the greased-cartridge rumour is well documented.",
+    "A is true: refusal to use the cartridges sparked the Meerut uprising."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs3/lehs302.txt",
+   "quote": "cartridges of the Enfield rifles which had just been given to them ... rumour that the new cartridges were greased with the fat of",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): 1857 में नई एनफ़ील्ड राइफ़ल बंगाल सेना के सिपाहियों में असन्तोष का कारण बनी।\nकारण (R): उसके कारतूस, जिन्हें दाँत से काटना पड़ता था, के बारे में अफ़वाह थी कि उन पर गाय और सूअर की चर्बी लगी है।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "कारतूसों पर गाय और सूअर की चर्बी लगे होने की अफ़वाह ने हिन्दू और मुसलमान दोनों सिपाहियों को आहत किया और यह विद्रोह का तात्कालिक कारण बनी।",
+   "optionNotes": [
+    "सही: चर्बी लगे कारतूसों की अफ़वाह असन्तोष की व्याख्या करती है।",
+    "R, A का प्रत्यक्ष कारण है, अतः यह विकल्प गलत है।",
+    "R सही है: चर्बी लगे कारतूसों की अफ़वाह भली-भाँति प्रमाणित है।",
+    "A सही है: कारतूस प्रयोग करने से इनकार ने मेरठ विद्रोह भड़काया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0084",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The 'Young Bengal' movement of radical students at Hindu College, Calcutta, was inspired by:",
+  "options": [
+   "Keshab Chandra Sen",
+   "Debendranath Tagore",
+   "Henry Louis Vivian Derozio",
+   "Ishwar Chandra Vidyasagar"
+  ],
+  "answer": 2,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum), Ch on Socio-Religious Reform Movements",
+  "solution": {
+   "concept": "Derozio, a young teacher at Hindu College (1826–31), encouraged free thinking and questioning of tradition; his followers came to be called Young Bengal.",
+   "optionNotes": [
+    "Keshab Chandra Sen led the Brahmo Samaj of India after a split.",
+    "Debendranath Tagore founded the Tattvabodhini Sabha and revived the Brahmo Samaj.",
+    "Correct: Derozio inspired Young Bengal.",
+    "Vidyasagar campaigned for widow remarriage and girls' education."
+   ]
+  },
+  "hi": {
+   "question": "कलकत्ता के हिन्दू कॉलेज के उग्र छात्रों का 'यंग बंगाल' आन्दोलन किससे प्रेरित था?",
+   "options": [
+    "केशव चन्द्र सेन",
+    "देवेन्द्रनाथ टैगोर",
+    "हेनरी लुइस विवियन डेरोज़ियो",
+    "ईश्वर चन्द्र विद्यासागर"
+   ],
+   "concept": "हिन्दू कॉलेज के युवा शिक्षक डेरोज़ियो (1826–31) ने स्वतन्त्र चिन्तन और परम्परा पर प्रश्न उठाने को प्रोत्साहित किया; उनके अनुयायी यंग बंगाल कहलाए।",
+   "optionNotes": [
+    "केशव चन्द्र सेन ने विभाजन के बाद भारतवर्षीय ब्रह्म समाज का नेतृत्व किया।",
+    "देवेन्द्रनाथ टैगोर ने तत्त्वबोधिनी सभा की स्थापना की और ब्रह्म समाज को पुनर्जीवित किया।",
+    "सही: डेरोज़ियो ने यंग बंगाल को प्रेरित किया।",
+    "विद्यासागर ने विधवा-पुनर्विवाह और बालिका शिक्षा के लिए अभियान चलाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0085",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Which document of 1854 is often called the 'Magna Carta of English education in India'?",
+  "options": [
+   "Wood's Despatch",
+   "Macaulay's Minute",
+   "Hunter Commission report",
+   "Sadler Commission report"
+  ],
+  "answer": 0,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum), Ch on Development of Education; NCERT Class 8, Our Pasts III, Ch 'Civilising the Native, Educating the Nation'",
+  "solution": {
+   "concept": "Charles Wood's Despatch (1854) proposed a graded system from village schools to universities, grants-in-aid and departments of education; universities at Calcutta, Bombay and Madras followed in 1857.",
+   "optionNotes": [
+    "Correct: Wood's Despatch (1854).",
+    "Macaulay's Minute (1835) argued for English education but is not the 1854 document.",
+    "The Hunter Commission (1882) reviewed primary and secondary education.",
+    "The Sadler (Calcutta University) Commission reported in 1917–19."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Wood's Despatch not found in downloaded NCERT texts.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1854 का कौन-सा दस्तावेज़ प्रायः 'भारत में अंग्रेज़ी शिक्षा का मैग्नाकार्टा' कहलाता है?",
+   "options": [
+    "वुड का डिस्पैच",
+    "मैकाले का विवरण-पत्र",
+    "हण्टर आयोग की रिपोर्ट",
+    "सैडलर आयोग की रिपोर्ट"
+   ],
+   "concept": "चार्ल्स वुड के डिस्पैच (1854) ने गाँव के विद्यालयों से विश्वविद्यालयों तक श्रेणीबद्ध प्रणाली, सहायता अनुदान और शिक्षा विभागों का प्रस्ताव रखा; 1857 में कलकत्ता, बम्बई और मद्रास में विश्वविद्यालय स्थापित हुए।",
+   "optionNotes": [
+    "सही: वुड का डिस्पैच (1854)।",
+    "मैकाले का विवरण-पत्र (1835) अंग्रेज़ी शिक्षा के पक्ष में था, परन्तु वह 1854 का दस्तावेज़ नहीं है।",
+    "हण्टर आयोग (1882) ने प्राथमिक और माध्यमिक शिक्षा की समीक्षा की।",
+    "सैडलर (कलकत्ता विश्वविद्यालय) आयोग ने 1917–19 में रिपोर्ट दी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0086",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Santhal rebellion (hul) of 1855–56 was led by:",
+  "options": [
+   "Birsa Munda",
+   "Alluri Sitarama Raju",
+   "Sidhu and Kanhu",
+   "Tilka Manjhi"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History III, Ch 'Colonialism and the Countryside'",
+  "solution": {
+   "concept": "The Santhals of the Rajmahal hills rose in 1855 under the brothers Sidhu and Kanhu against moneylenders, zamindars and the colonial state; afterwards the Santhal Pargana was created.",
+   "optionNotes": [
+    "Birsa Munda led the Munda ulgulan of 1899–1900.",
+    "Alluri Sitarama Raju led the Rampa rebellion (1922–24).",
+    "Correct: Sidhu and Kanhu Murmu led the Santhal hul.",
+    "Tilka Manjhi led an earlier Paharia/Santhal resistance in the 1780s."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs3/lehs301.txt",
+   "quote": "Sidhu Manjhi, the leader of the ... Santhal rebellion",
+   "note": "Only Sidhu is named; Kanhu is not.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1855–56 का सन्थाल विद्रोह (हूल) किसके नेतृत्व में हुआ?",
+   "options": [
+    "बिरसा मुण्डा",
+    "अल्लूरी सीताराम राजू",
+    "सिद्धू और कान्हू",
+    "तिलका माँझी"
+   ],
+   "concept": "राजमहल की पहाड़ियों के सन्थालों ने 1855 में सिद्धू और कान्हू भाइयों के नेतृत्व में साहूकारों, ज़मींदारों और औपनिवेशिक राज्य के विरुद्ध विद्रोह किया; बाद में सन्थाल परगना बनाया गया।",
+   "optionNotes": [
+    "बिरसा मुण्डा ने 1899–1900 का मुण्डा उलगुलान चलाया।",
+    "अल्लूरी सीताराम राजू ने रम्पा विद्रोह (1922–24) का नेतृत्व किया।",
+    "सही: सिद्धू और कान्हू मुर्मू ने सन्थाल हूल का नेतृत्व किया।",
+    "तिलका माँझी ने 1780 के दशक में पहले के पहाड़िया/सन्थाल प्रतिरोध का नेतृत्व किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0087",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The partition of Bengal (1905), which triggered the Swadeshi movement, was carried out under which Viceroy?",
+  "options": [
+   "Lord Curzon",
+   "Lord Minto",
+   "Lord Ripon",
+   "Lord Hardinge"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "Lord Curzon partitioned Bengal in 1905, officially for administrative convenience; nationalists saw it as an attempt to divide Bengal on religious lines.",
+   "optionNotes": [
+    "Correct: the partition took place under Curzon.",
+    "Minto succeeded Curzon (1905) and is linked with the 1909 reforms.",
+    "Ripon (1880–84) is known for local self-government and the Ilbert Bill.",
+    "Hardinge II was Viceroy when the partition was annulled (1911)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "In 1905 Viceroy Curzon partitioned",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बंगाल का विभाजन (1905), जिसने स्वदेशी आन्दोलन को जन्म दिया, किस वायसराय के अधीन हुआ?",
+   "options": [
+    "लॉर्ड कर्ज़न",
+    "लॉर्ड मिण्टो",
+    "लॉर्ड रिपन",
+    "लॉर्ड हार्डिंग"
+   ],
+   "concept": "लॉर्ड कर्ज़न ने 1905 में बंगाल का विभाजन किया, जो आधिकारिक रूप से प्रशासनिक सुविधा के लिए बताया गया; राष्ट्रवादियों ने इसे बंगाल को धार्मिक आधार पर बाँटने का प्रयास माना।",
+   "optionNotes": [
+    "सही: विभाजन कर्ज़न के अधीन हुआ।",
+    "मिण्टो कर्ज़न के उत्तराधिकारी बने (1905) और 1909 के सुधारों से जुड़े हैं।",
+    "रिपन (1880–84) स्थानीय स्वशासन और इल्बर्ट बिल के लिए जाने जाते हैं।",
+    "हार्डिंग द्वितीय वायसराय थे जब विभाजन रद्द हुआ (1911)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0088",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Separate electorates for Muslims were first introduced by:",
+  "options": [
+   "the Indian Councils Act, 1892",
+   "the Government of India Act, 1919",
+   "the Indian Councils Act, 1909",
+   "the Communal Award, 1932"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "The Morley–Minto Reforms (Indian Councils Act, 1909) created separate electorates for Muslims, in response to the demand of the Muslim League.",
+   "optionNotes": [
+    "The 1892 Act enlarged the councils and allowed indirect election, but no separate electorates.",
+    "The 1919 Act extended separate electorates to Sikhs and others; it did not introduce them.",
+    "Correct: the 1909 Act introduced separate Muslim electorates.",
+    "The Communal Award (1932) extended separate electorates to the Depressed Classes."
+   ],
+   "trap": "Introduced 1909, extended 1919 (Sikhs etc.), extended again 1932 (Depressed Classes, later changed by the Poona Pact)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "separate electorates for Muslims, a demand conceded by the government in 1909.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मुसलमानों के लिए पृथक निर्वाचन मण्डल सबसे पहले किसके द्वारा लागू किए गए?",
+   "options": [
+    "भारतीय परिषद अधिनियम, 1892",
+    "भारत सरकार अधिनियम, 1919",
+    "भारतीय परिषद अधिनियम, 1909",
+    "साम्प्रदायिक निर्णय, 1932"
+   ],
+   "concept": "मॉर्ले–मिण्टो सुधारों (भारतीय परिषद अधिनियम, 1909) ने मुस्लिम लीग की माँग के उत्तर में मुसलमानों के लिए पृथक निर्वाचन मण्डल बनाए।",
+   "optionNotes": [
+    "1892 के अधिनियम ने परिषदों का विस्तार किया और अप्रत्यक्ष निर्वाचन की अनुमति दी, परन्तु पृथक निर्वाचन मण्डल नहीं दिए।",
+    "1919 के अधिनियम ने पृथक निर्वाचन मण्डल सिखों और अन्य को दिए; इसने उन्हें आरम्भ नहीं किया।",
+    "सही: 1909 के अधिनियम ने पृथक मुस्लिम निर्वाचन मण्डल आरम्भ किए।",
+    "साम्प्रदायिक निर्णय (1932) ने पृथक निर्वाचन मण्डल दलित वर्गों तक बढ़ाए।"
+   ],
+   "trap": "आरम्भ 1909, विस्तार 1919 (सिख आदि), पुनः विस्तार 1932 (दलित वर्ग, जिसे पूना समझौते ने बदला)।"
+  }
+ },
+ {
+  "id": "GS-HB-0089",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Ghadar Party, founded in 1913 at San Francisco, is most associated with:",
+  "options": [
+   "Lala Har Dayal",
+   "Rash Behari Bose",
+   "Shyamji Krishna Varma",
+   "Madam Bhikaji Cama"
+  ],
+  "answer": 0,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the First World War and Indian Nationalism; NCERT Class 8, Our Pasts III",
+  "solution": {
+   "concept": "The Ghadar Party (Hindustan Ghadar Party), led by Lala Har Dayal with Sohan Singh Bhakna and others, published the 'Ghadar' newspaper and planned armed revolt during the First World War.",
+   "optionNotes": [
+    "Correct: Har Dayal was the key leader of the Ghadar movement.",
+    "Rash Behari Bose worked with the Ghadarites in India in 1915 and later in Japan, but did not found the party.",
+    "Shyamji Krishna Varma founded India House in London (1905).",
+    "Madam Cama unfurled an Indian flag at Stuttgart (1907); she did not found the Ghadar Party."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Ghadar Party/Lala Har Dayal not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1913 में सैन फ़्रांसिस्को में स्थापित ग़दर पार्टी मुख्यतः किससे जुड़ी है?",
+   "options": [
+    "लाला हरदयाल",
+    "रास बिहारी बोस",
+    "श्यामजी कृष्ण वर्मा",
+    "मैडम भीकाजी कामा"
+   ],
+   "concept": "ग़दर पार्टी (हिन्दुस्तान ग़दर पार्टी), जिसका नेतृत्व लाला हरदयाल ने सोहन सिंह भकना और अन्य के साथ किया, ने 'ग़दर' समाचार-पत्र प्रकाशित किया और प्रथम विश्वयुद्ध के दौरान सशस्त्र विद्रोह की योजना बनाई।",
+   "optionNotes": [
+    "सही: हरदयाल ग़दर आन्दोलन के प्रमुख नेता थे।",
+    "रास बिहारी बोस ने 1915 में भारत में और बाद में जापान में ग़दरवादियों के साथ काम किया, परन्तु पार्टी की स्थापना नहीं की।",
+    "श्यामजी कृष्ण वर्मा ने लन्दन में इण्डिया हाउस (1905) की स्थापना की।",
+    "मैडम कामा ने स्टुटगार्ट (1907) में भारतीय ध्वज फहराया; उन्होंने ग़दर पार्टी की स्थापना नहीं की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0090",
+  "subtopic": "national-movement",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Home Rule Leagues:\nI. Tilak set up his Home Rule League in April 1916.\nII. Annie Besant's Home Rule League was based at Madras (Adyar).\nIII. Both Leagues were launched after the Non-Cooperation Movement was called off.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "II only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Home Rule Movement",
+  "solution": {
+   "concept": "Tilak's League (April 1916) worked in Maharashtra (except Bombay city), Karnataka, the Central Provinces and Berar; Besant's League (September 1916) covered the rest of India from Madras. Non-Cooperation came much later (1920–22).",
+   "optionNotes": [
+    "Leaves out I, but Tilak's League was set up in April 1916.",
+    "III is false: the Leagues date from 1916, four years before Non-Cooperation.",
+    "III is false, so all three cannot be correct.",
+    "Correct: I and II are true; III is false because the Leagues (1916) preceded Non-Cooperation (1920)."
+   ]
+  },
+  "hi": {
+   "question": "होम रूल लीगों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. तिलक ने अपनी होम रूल लीग अप्रैल 1916 में स्थापित की।\nII. एनी बेसेंट की होम रूल लीग का केन्द्र मद्रास (अडयार) था।\nIII. दोनों लीगें असहयोग आन्दोलन वापस लिए जाने के बाद आरम्भ हुईं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल II",
+    "केवल I और III",
+    "I, II और III",
+    "केवल I और II"
+   ],
+   "concept": "तिलक की लीग (अप्रैल 1916) ने महाराष्ट्र (बम्बई नगर को छोड़कर), कर्नाटक, मध्य प्रान्त और बरार में कार्य किया; बेसेंट की लीग (सितम्बर 1916) ने मद्रास से शेष भारत को समेटा। असहयोग बहुत बाद में (1920–22) आया।",
+   "optionNotes": [
+    "I को छोड़ देता है, परन्तु तिलक की लीग अप्रैल 1916 में स्थापित हुई थी।",
+    "III गलत है: लीगें 1916 की हैं, असहयोग से चार वर्ष पहले।",
+    "III गलत है, अतः तीनों सही नहीं हो सकते।",
+    "सही: I और II सही हैं; III गलत है क्योंकि लीगें (1916) असहयोग (1920) से पहले थीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0091",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who renounced his knighthood in protest against the Jallianwala Bagh massacre of 1919?",
+  "options": [
+   "Mahatma Gandhi",
+   "Motilal Nehru",
+   "Rabindranath Tagore",
+   "Syed Ahmad Khan"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "Rabindranath Tagore gave up the knighthood conferred on him in 1915, writing to the Viceroy after the massacre of 13 April 1919.",
+   "optionNotes": [
+    "Gandhi returned his Kaiser-i-Hind medal (1920); he was never knighted.",
+    "Motilal Nehru was not a knight.",
+    "Correct: Tagore renounced his knighthood.",
+    "Syed Ahmad Khan died in 1898; he had been knighted, but long before 1919."
+   ],
+   "trap": "Tagore — knighthood; Gandhi — Kaiser-i-Hind medal."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "Rabindranath Tagore expressed the pain and anger of the country by renouncing his knighthood.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1919 के जलियाँवाला बाग हत्याकाण्ड के विरोध में किसने अपनी नाइटहुड की उपाधि त्याग दी?",
+   "options": [
+    "महात्मा गाँधी",
+    "मोतीलाल नेहरू",
+    "रवीन्द्रनाथ टैगोर",
+    "सैयद अहमद ख़ाँ"
+   ],
+   "concept": "रवीन्द्रनाथ टैगोर ने 13 अप्रैल 1919 के हत्याकाण्ड के बाद वायसराय को पत्र लिखकर 1915 में प्रदत्त नाइटहुड त्याग दी।",
+   "optionNotes": [
+    "गाँधी ने क़ैसर-ए-हिन्द पदक (1920) लौटाया; उन्हें कभी नाइटहुड नहीं मिली थी।",
+    "मोतीलाल नेहरू नाइट नहीं थे।",
+    "सही: टैगोर ने नाइटहुड त्याग दी।",
+    "सैयद अहमद ख़ाँ की मृत्यु 1898 में हुई; उन्हें नाइटहुड मिली थी, परन्तु 1919 से बहुत पहले।"
+   ],
+   "trap": "टैगोर — नाइटहुड; गाँधी — क़ैसर-ए-हिन्द पदक।"
+  }
+ },
+ {
+  "id": "GS-HB-0092",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Khilafat movement in India was led by:",
+  "options": [
+   "Aga Khan and Nawab Salimullah",
+   "Muhammad Ali and Shaukat Ali",
+   "Syed Ahmad Khan and Mohsin-ul-Mulk",
+   "Muhammad Iqbal and M.A. Jinnah"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "The Ali brothers led the Khilafat movement (1919–1920) in defence of the Ottoman Caliph; Gandhi linked it with Non-Cooperation.",
+   "optionNotes": [
+    "The Aga Khan and Salimullah of Dhaka are associated with the founding of the Muslim League (1906).",
+    "Correct: the Ali brothers led the Khilafat movement.",
+    "Syed Ahmad Khan and Mohsin-ul-Mulk led the Aligarh movement in the 19th century.",
+    "Iqbal and Jinnah did not lead the Khilafat movement."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "The leaders of the Khilafat agitation, Mohammad Ali and Shaukat Ali, now wished to initiate a full-fledged Non-Cooperation Movement.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत में ख़िलाफ़त आन्दोलन का नेतृत्व किसने किया?",
+   "options": [
+    "आग़ा ख़ाँ और नवाब सलीमुल्लाह",
+    "मुहम्मद अली और शौकत अली",
+    "सैयद अहमद ख़ाँ और मोहसिन-उल-मुल्क",
+    "मुहम्मद इक़बाल और एम.ए. जिन्ना"
+   ],
+   "concept": "अली बन्धुओं ने उस्मानी ख़लीफ़ा की रक्षा के लिए ख़िलाफ़त आन्दोलन (1919–1920) का नेतृत्व किया; गाँधी ने इसे असहयोग से जोड़ा।",
+   "optionNotes": [
+    "आग़ा ख़ाँ और ढाका के सलीमुल्लाह मुस्लिम लीग की स्थापना (1906) से जुड़े हैं।",
+    "सही: अली बन्धुओं ने ख़िलाफ़त आन्दोलन का नेतृत्व किया।",
+    "सैयद अहमद ख़ाँ और मोहसिन-उल-मुल्क ने 19वीं शताब्दी में अलीगढ़ आन्दोलन का नेतृत्व किया।",
+    "इक़बाल और जिन्ना ने ख़िलाफ़त आन्दोलन का नेतृत्व नहीं किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0093",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Swaraj Party, formed in 1923 to contest elections to the councils, was founded by:",
+  "options": [
+   "Bal Gangadhar Tilak and Annie Besant",
+   "C.R. Das and Motilal Nehru",
+   "Jawaharlal Nehru and Subhas Chandra Bose",
+   "Vallabhbhai Patel and Rajendra Prasad"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 India and the Contemporary World II, Ch 'Nationalism in India'",
+  "solution": {
+   "concept": "After Non-Cooperation was withdrawn, C.R. Das and Motilal Nehru argued for entering the councils to oppose the government from within; they formed the Swaraj Party.",
+   "optionNotes": [
+    "Tilak had died in 1920; Tilak and Besant are linked with the Home Rule Leagues.",
+    "Correct: C.R. Das and Motilal Nehru founded the Swaraj Party.",
+    "Nehru and Bose formed the Independence for India League (1928).",
+    "Patel and Rajendra Prasad were 'No-changers' who opposed council entry."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess3/jess302.txt",
+   "quote": "C. R. Das and Motilal Nehru formed the Swaraj Party within the Congress to argue for a return to council politics.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1923 में परिषदों के चुनाव लड़ने के लिए गठित स्वराज पार्टी की स्थापना किसने की?",
+   "options": [
+    "बाल गंगाधर तिलक और एनी बेसेंट",
+    "सी.आर. दास और मोतीलाल नेहरू",
+    "जवाहरलाल नेहरू और सुभाष चन्द्र बोस",
+    "वल्लभभाई पटेल और राजेन्द्र प्रसाद"
+   ],
+   "concept": "असहयोग वापस लिए जाने के बाद सी.आर. दास और मोतीलाल नेहरू ने परिषदों में प्रवेश करके भीतर से सरकार का विरोध करने का तर्क दिया; उन्होंने स्वराज पार्टी बनाई।",
+   "optionNotes": [
+    "तिलक की मृत्यु 1920 में हो चुकी थी; तिलक और बेसेंट होम रूल लीगों से जुड़े हैं।",
+    "सही: सी.आर. दास और मोतीलाल नेहरू ने स्वराज पार्टी की स्थापना की।",
+    "नेहरू और बोस ने इण्डिपेण्डेन्स फ़ॉर इण्डिया लीग (1928) बनाई।",
+    "पटेल और राजेन्द्र प्रसाद 'अपरिवर्तनवादी' थे जिन्होंने परिषद-प्रवेश का विरोध किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0094",
+  "subtopic": "national-movement",
+  "type": "assertion-reason",
+  "difficulty": 1,
+  "question": "Assertion (A): Indian political parties, including the Congress, boycotted the Simon Commission.\nReason (R): The Simon Commission did not include a single Indian member.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "The all-white Simon Commission (1927, arrived 1928) was greeted with 'Simon Go Back' because Indians were excluded from deciding India's constitutional future.",
+   "optionNotes": [
+    "Correct: the absence of Indian members was the reason for the boycott.",
+    "R directly explains A, so this option is wrong.",
+    "R is true: all seven members were British MPs.",
+    "A is true: the boycott is well documented."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "The Commission had no Indian representative. ... All political groups decided to boycott the Commission.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): कांग्रेस सहित भारतीय राजनीतिक दलों ने साइमन आयोग का बहिष्कार किया।\nकारण (R): साइमन आयोग में एक भी भारतीय सदस्य नहीं था।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "सर्वथा श्वेत साइमन आयोग (1927 में गठित, 1928 में आया) का 'साइमन गो बैक' के नारों से स्वागत हुआ क्योंकि भारत के संवैधानिक भविष्य के निर्णय से भारतीयों को बाहर रखा गया था।",
+   "optionNotes": [
+    "सही: भारतीय सदस्यों का अभाव बहिष्कार का कारण था।",
+    "R, A की प्रत्यक्ष व्याख्या करता है, अतः यह विकल्प गलत है।",
+    "R सही है: सभी सात सदस्य ब्रिटिश सांसद थे।",
+    "A सही है: बहिष्कार भली-भाँति प्रमाणित है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0095",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "After the Bardoli Satyagraha (1928), which leader came to be called 'Sardar'?",
+  "options": [
+   "Rajendra Prasad",
+   "Mahadev Desai",
+   "Vinoba Bhave",
+   "Vallabhbhai Patel"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 India and the Contemporary World II, Ch 'Nationalism in India'",
+  "solution": {
+   "concept": "Vallabhbhai Patel led the Bardoli peasants against a revenue increase in 1928; the women of Bardoli gave him the title 'Sardar'.",
+   "optionNotes": [
+    "Rajendra Prasad worked with Gandhi in Champaran (1917), not Bardoli.",
+    "Mahadev Desai was Gandhi's secretary.",
+    "Vinoba Bhave is known as the first individual satyagrahi (1940) and for Bhoodan.",
+    "Correct: Patel led Bardoli and became 'Sardar'."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "jess3/jess302.txt",
+   "quote": "In 1928, Vallabhbhai Patel led the peasant movement in Bardoli, a taluka in Gujarat, against enhancement of land revenue.",
+   "note": "The title 'Sardar' is not explained in the downloaded text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बारडोली सत्याग्रह (1928) के बाद किस नेता को 'सरदार' कहा जाने लगा?",
+   "options": [
+    "राजेन्द्र प्रसाद",
+    "महादेव देसाई",
+    "विनोबा भावे",
+    "वल्लभभाई पटेल"
+   ],
+   "concept": "वल्लभभाई पटेल ने 1928 में राजस्व वृद्धि के विरुद्ध बारडोली के किसानों का नेतृत्व किया; बारडोली की महिलाओं ने उन्हें 'सरदार' की उपाधि दी।",
+   "optionNotes": [
+    "राजेन्द्र प्रसाद ने गाँधी के साथ चम्पारण (1917) में कार्य किया, बारडोली में नहीं।",
+    "महादेव देसाई गाँधी के सचिव थे।",
+    "विनोबा भावे प्रथम व्यक्तिगत सत्याग्रही (1940) और भूदान के लिए जाने जाते हैं।",
+    "सही: पटेल ने बारडोली का नेतृत्व किया और 'सरदार' बने।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0096",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Nehru Report (1928), drafted by a committee headed by Motilal Nehru, demanded that India be given:",
+  "options": [
+   "complete independence (Purna Swaraj)",
+   "separate electorates for all minorities",
+   "a federation with residuary powers for the provinces",
+   "dominion status"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Simon Commission and the Nehru Report",
+  "solution": {
+   "concept": "The Nehru Report asked for dominion status, joint electorates with reservation of seats for minorities, and a list of fundamental rights. Younger leaders wanted complete independence, which the Lahore session adopted in 1929.",
+   "optionNotes": [
+    "Purna Swaraj was adopted at Lahore in 1929, partly in reaction to the limited demand of the report.",
+    "The report rejected separate electorates and proposed joint electorates.",
+    "It proposed residuary powers for the Centre, not the provinces.",
+    "Correct: the report asked for dominion status."
+   ]
+  },
+  "hi": {
+   "question": "नेहरू रिपोर्ट (1928), जो मोतीलाल नेहरू की अध्यक्षता वाली समिति ने तैयार की, ने भारत को क्या दिए जाने की माँग की?",
+   "options": [
+    "पूर्ण स्वराज (पूर्ण स्वतन्त्रता)",
+    "सभी अल्पसंख्यकों के लिए पृथक निर्वाचन मण्डल",
+    "प्रान्तों को अवशिष्ट शक्तियों वाला संघ",
+    "औपनिवेशिक स्वराज (डोमिनियन स्टेटस)"
+   ],
+   "concept": "नेहरू रिपोर्ट ने औपनिवेशिक स्वराज, अल्पसंख्यकों के लिए सीटों के आरक्षण सहित संयुक्त निर्वाचन मण्डल और मौलिक अधिकारों की सूची माँगी। युवा नेता पूर्ण स्वतन्त्रता चाहते थे, जिसे 1929 के लाहौर अधिवेशन ने अपनाया।",
+   "optionNotes": [
+    "पूर्ण स्वराज 1929 में लाहौर में अपनाया गया, कुछ अंश तक रिपोर्ट की सीमित माँग की प्रतिक्रिया में।",
+    "रिपोर्ट ने पृथक निर्वाचन मण्डल अस्वीकार किए और संयुक्त निर्वाचन मण्डल प्रस्तावित किए।",
+    "इसने अवशिष्ट शक्तियाँ केन्द्र को देने का प्रस्ताव रखा, प्रान्तों को नहीं।",
+    "सही: रिपोर्ट ने औपनिवेशिक स्वराज की माँग की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0097",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which Round Table Conference did Mahatma Gandhi attend as the sole representative of the Congress?",
+  "options": [
+   "The Second, in 1931",
+   "The First, in 1930",
+   "The Third, in 1932",
+   "All three conferences"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 India and the Contemporary World II, Ch 'Nationalism in India'",
+  "solution": {
+   "concept": "Under the Gandhi–Irwin Pact (March 1931) the Congress agreed to attend the Second Round Table Conference in London (Sept–Dec 1931). The Congress boycotted the first and third conferences.",
+   "optionNotes": [
+    "Correct: Gandhi attended only the Second Round Table Conference.",
+    "The Congress boycotted the First Conference (1930) during Civil Disobedience.",
+    "The Congress did not attend the Third Conference (1932).",
+    "Gandhi attended only one of the three."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "jess3/jess302.txt",
+   "quote": "In December 1931, Gandhiji went to London for the conference, but the negotiations broke down",
+   "note": "Congress boycotted the first conference (same passage); 'sole representative' is not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "महात्मा गाँधी ने कांग्रेस के एकमात्र प्रतिनिधि के रूप में किस गोलमेज़ सम्मेलन में भाग लिया?",
+   "options": [
+    "द्वितीय, 1931 में",
+    "प्रथम, 1930 में",
+    "तृतीय, 1932 में",
+    "तीनों सम्मेलनों में"
+   ],
+   "concept": "गाँधी–इरविन समझौते (मार्च 1931) के अन्तर्गत कांग्रेस लन्दन में द्वितीय गोलमेज़ सम्मेलन (सितम्बर–दिसम्बर 1931) में भाग लेने पर सहमत हुई। कांग्रेस ने प्रथम और तृतीय सम्मेलनों का बहिष्कार किया।",
+   "optionNotes": [
+    "सही: गाँधी केवल द्वितीय गोलमेज़ सम्मेलन में सम्मिलित हुए।",
+    "कांग्रेस ने सविनय अवज्ञा के दौरान प्रथम सम्मेलन (1930) का बहिष्कार किया।",
+    "कांग्रेस तृतीय सम्मेलन (1932) में सम्मिलित नहीं हुई।",
+    "गाँधी तीनों में से केवल एक में सम्मिलित हुए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0098",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Poona Pact of September 1932 was an agreement between:",
+  "options": [
+   "Mahatma Gandhi and Lord Irwin",
+   "Mahatma Gandhi and B.R. Ambedkar",
+   "Mahatma Gandhi and M.A. Jinnah",
+   "Jawaharlal Nehru and B.R. Ambedkar"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 India and the Contemporary World II, Ch 'Nationalism in India'",
+  "solution": {
+   "concept": "Gandhi fasted in Yerawada jail against separate electorates for the Depressed Classes under the Communal Award. The Poona Pact replaced them with reserved seats in joint electorates.",
+   "optionNotes": [
+    "The Gandhi–Irwin Pact was signed in March 1931 in Delhi.",
+    "Correct: the Pact was between Gandhi and Ambedkar.",
+    "Gandhi and Jinnah held talks in 1944, not 1932.",
+    "Nehru was not a party to the Poona Pact."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess3/jess302.txt",
+   "quote": "Ambedkar ultimately accepted Gandhiji's position and the result was the Poona Pact of September 1932.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सितम्बर 1932 का पूना समझौता किनके बीच हुआ?",
+   "options": [
+    "महात्मा गाँधी और लॉर्ड इरविन",
+    "महात्मा गाँधी और बी.आर. अम्बेडकर",
+    "महात्मा गाँधी और एम.ए. जिन्ना",
+    "जवाहरलाल नेहरू और बी.आर. अम्बेडकर"
+   ],
+   "concept": "गाँधी ने साम्प्रदायिक निर्णय के अन्तर्गत दलित वर्गों के लिए पृथक निर्वाचन मण्डल के विरुद्ध यरवदा जेल में उपवास किया। पूना समझौते ने उनके स्थान पर संयुक्त निर्वाचन मण्डल में आरक्षित सीटें दीं।",
+   "optionNotes": [
+    "गाँधी–इरविन समझौता मार्च 1931 में दिल्ली में हुआ।",
+    "सही: समझौता गाँधी और अम्बेडकर के बीच था।",
+    "गाँधी और जिन्ना की वार्ता 1944 में हुई, 1932 में नहीं।",
+    "नेहरू पूना समझौते के पक्षकार नहीं थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0099",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Khudai Khidmatgars ('Servants of God', also called the 'Red Shirts') of the North-West Frontier Province were founded by:",
+  "options": [
+   "Maulana Abul Kalam Azad",
+   "Dr. Saifuddin Kitchlew",
+   "Hakim Ajmal Khan",
+   "Khan Abdul Ghaffar Khan"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Civil Disobedience Movement",
+  "solution": {
+   "concept": "Khan Abdul Ghaffar Khan ('Frontier Gandhi') organised the non-violent Khudai Khidmatgars, who took a major part in Civil Disobedience in 1930.",
+   "optionNotes": [
+    "Maulana Azad was a Congress leader and editor of Al-Hilal.",
+    "Saifuddin Kitchlew was arrested in Amritsar in 1919 before the Jallianwala Bagh massacre.",
+    "Hakim Ajmal Khan was a Khilafat and Congress leader, linked with Jamia Millia Islamia.",
+    "Correct: Khan Abdul Ghaffar Khan founded the Khudai Khidmatgars."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर-पश्चिम सीमा प्रान्त के ख़ुदाई ख़िदमतगार ('ईश्वर के सेवक', जिन्हें 'लाल कुर्ती' भी कहा जाता है) की स्थापना किसने की?",
+   "options": [
+    "मौलाना अबुल कलाम आज़ाद",
+    "डॉ. सैफ़ुद्दीन किचलू",
+    "हकीम अजमल ख़ाँ",
+    "ख़ान अब्दुल ग़फ़्फ़ार ख़ाँ"
+   ],
+   "concept": "ख़ान अब्दुल ग़फ़्फ़ार ख़ाँ ('सीमान्त गाँधी') ने अहिंसक ख़ुदाई ख़िदमतगारों को संगठित किया, जिन्होंने 1930 में सविनय अवज्ञा में प्रमुख भाग लिया।",
+   "optionNotes": [
+    "मौलाना आज़ाद कांग्रेस नेता और 'अल-हिलाल' के सम्पादक थे।",
+    "सैफ़ुद्दीन किचलू को जलियाँवाला बाग हत्याकाण्ड से पहले 1919 में अमृतसर में गिरफ़्तार किया गया था।",
+    "हकीम अजमल ख़ाँ ख़िलाफ़त और कांग्रेस के नेता थे, जो जामिया मिलिया इस्लामिया से जुड़े हैं।",
+    "सही: ख़ान अब्दुल ग़फ़्फ़ार ख़ाँ ने ख़ुदाई ख़िदमतगारों की स्थापना की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0100",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The trials of officers of the Indian National Army in 1945–46, defended by Bhulabhai Desai and others, were held at:",
+  "options": [
+   "the Cellular Jail, Port Blair",
+   "the Red Fort, Delhi",
+   "Fort William, Calcutta",
+   "Yerawada Jail, Pune"
+  ],
+  "answer": 1,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Post-War National Upsurge",
+  "solution": {
+   "concept": "Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon were tried at the Red Fort; the trials sparked nationwide protests.",
+   "optionNotes": [
+    "The Cellular Jail held political prisoners; the INA trials were not held there.",
+    "Correct: the INA trials were held at the Red Fort.",
+    "Fort William was the army headquarters in Calcutta, not the trial venue.",
+    "Yerawada Jail is linked with Gandhi's imprisonment and the Poona Pact."
+   ]
+  },
+  "hi": {
+   "question": "1945–46 में भूलाभाई देसाई और अन्य द्वारा बचाव किए गए भारतीय राष्ट्रीय सेना (INA) के अधिकारियों के मुकदमे कहाँ चले?",
+   "options": [
+    "सेल्युलर जेल, पोर्ट ब्लेयर",
+    "लाल क़िला, दिल्ली",
+    "फ़ोर्ट विलियम, कलकत्ता",
+    "यरवदा जेल, पुणे"
+   ],
+   "concept": "शाह नवाज़ ख़ाँ, प्रेम सहगल और गुरबख़्श सिंह ढिल्लों पर लाल क़िले में मुकदमा चला; इन मुकदमों ने देशव्यापी विरोध भड़काया।",
+   "optionNotes": [
+    "सेल्युलर जेल में राजनीतिक बन्दी रखे जाते थे; INA के मुकदमे वहाँ नहीं चले।",
+    "सही: INA के मुकदमे लाल क़िले में चले।",
+    "फ़ोर्ट विलियम कलकत्ता में सेना का मुख्यालय था, मुकदमे का स्थल नहीं।",
+    "यरवदा जेल गाँधी के कारावास और पूना समझौते से जुड़ी है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0101",
+  "subtopic": "national-movement",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Which of the following was NOT a member of the Cabinet Mission that came to India in 1946?",
+  "options": [
+   "Lord Pethick-Lawrence",
+   "Lord Wavell",
+   "Sir Stafford Cripps",
+   "A.V. Alexander"
+  ],
+  "answer": 1,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on Freedom and Partition; Rajiv Ahir, A Brief History of Modern India (Spectrum)",
+  "solution": {
+   "concept": "The Cabinet Mission had three British cabinet ministers: Pethick-Lawrence (Secretary of State for India), Stafford Cripps and A.V. Alexander. Lord Wavell, the Viceroy, worked with them but was not a member.",
+   "optionNotes": [
+    "Pethick-Lawrence, Secretary of State for India, led the Mission.",
+    "Correct: Wavell was the Viceroy, not a member of the Mission.",
+    "Cripps (who had also led the 1942 mission) was a member.",
+    "A.V. Alexander, First Lord of the Admiralty, was a member."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन 1946 में भारत आए कैबिनेट मिशन का सदस्य नहीं था?",
+   "options": [
+    "लॉर्ड पैथिक-लॉरेन्स",
+    "लॉर्ड वेवेल",
+    "सर स्टैफ़ोर्ड क्रिप्स",
+    "ए.वी. अलेक्ज़ेंडर"
+   ],
+   "concept": "कैबिनेट मिशन में तीन ब्रिटिश कैबिनेट मन्त्री थे: पैथिक-लॉरेन्स (भारत सचिव), स्टैफ़ोर्ड क्रिप्स और ए.वी. अलेक्ज़ेंडर। वायसराय लॉर्ड वेवेल ने उनके साथ कार्य किया, परन्तु वे सदस्य नहीं थे।",
+   "optionNotes": [
+    "भारत सचिव पैथिक-लॉरेन्स ने मिशन का नेतृत्व किया।",
+    "सही: वेवेल वायसराय थे, मिशन के सदस्य नहीं।",
+    "क्रिप्स (जिन्होंने 1942 के मिशन का भी नेतृत्व किया था) सदस्य थे।",
+    "एडमिरल्टी के फ़र्स्ट लॉर्ड ए.वी. अलेक्ज़ेंडर सदस्य थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0102",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The plan for the partition of India and the transfer of power, known as the Mountbatten Plan, was announced on:",
+  "options": [
+   "20 February 1947",
+   "3 June 1947",
+   "18 July 1947",
+   "15 August 1947"
+  ],
+  "answer": 1,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on Freedom and Partition; Rajiv Ahir, A Brief History of Modern India (Spectrum)",
+  "solution": {
+   "concept": "Attlee announced on 20 February 1947 that the British would leave by June 1948. Mountbatten's plan was announced on 3 June 1947; the Indian Independence Act received royal assent on 18 July 1947.",
+   "optionNotes": [
+    "20 February 1947 was Attlee's statement announcing withdrawal by June 1948.",
+    "Correct: the 3 June Plan.",
+    "18 July 1947 is when the Indian Independence Act received royal assent.",
+    "15 August 1947 is the date of independence."
+   ]
+  },
+  "hi": {
+   "question": "भारत विभाजन और सत्ता हस्तान्तरण की योजना, जिसे माउण्टबेटन योजना कहा जाता है, कब घोषित की गई?",
+   "options": [
+    "20 फ़रवरी 1947",
+    "3 जून 1947",
+    "18 जुलाई 1947",
+    "15 अगस्त 1947"
+   ],
+   "concept": "एटली ने 20 फ़रवरी 1947 को घोषणा की कि अंग्रेज़ जून 1948 तक चले जाएँगे। माउण्टबेटन की योजना 3 जून 1947 को घोषित हुई; भारतीय स्वतन्त्रता अधिनियम को 18 जुलाई 1947 को शाही स्वीकृति मिली।",
+   "optionNotes": [
+    "20 फ़रवरी 1947 एटली का वह वक्तव्य था जिसमें जून 1948 तक वापसी की घोषणा की गई।",
+    "सही: 3 जून की योजना।",
+    "18 जुलाई 1947 वह तिथि है जब भारतीय स्वतन्त्रता अधिनियम को शाही स्वीकृति मिली।",
+    "15 अगस्त 1947 स्वतन्त्रता की तिथि है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0103",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Royal Indian Navy revolt of February 1946 began among the ratings of HMIS Talwar at:",
+  "options": [
+   "Karachi",
+   "Calcutta",
+   "Madras",
+   "Bombay"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Post-War National Upsurge",
+  "solution": {
+   "concept": "On 18 February 1946 the ratings of HMIS Talwar in Bombay went on strike against racial discrimination and poor food; the revolt spread to Karachi and other ports.",
+   "optionNotes": [
+    "Karachi joined later as the revolt spread.",
+    "Calcutta also saw protests, but the revolt started in Bombay.",
+    "Madras also saw solidarity action, but was not the starting point.",
+    "Correct: the revolt began in Bombay."
+   ]
+  },
+  "hi": {
+   "question": "फ़रवरी 1946 का रॉयल इण्डियन नेवी विद्रोह HMIS तलवार के नौसैनिकों के बीच कहाँ से आरम्भ हुआ?",
+   "options": [
+    "कराची",
+    "कलकत्ता",
+    "मद्रास",
+    "बम्बई"
+   ],
+   "concept": "18 फ़रवरी 1946 को बम्बई में HMIS तलवार के नौसैनिकों ने नस्लीय भेदभाव और खराब भोजन के विरुद्ध हड़ताल की; विद्रोह कराची और अन्य बन्दरगाहों तक फैल गया।",
+   "optionNotes": [
+    "विद्रोह फैलने पर कराची बाद में जुड़ा।",
+    "कलकत्ता में भी प्रदर्शन हुए, परन्तु विद्रोह बम्बई से आरम्भ हुआ।",
+    "मद्रास में भी समर्थन में कार्रवाई हुई, परन्तु वह आरम्भ-स्थल नहीं था।",
+    "सही: विद्रोह बम्बई में आरम्भ हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0104",
+  "subtopic": "national-movement",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (newspaper) with List-II (person associated with it):\nList-I\nA. Kesari\nB. Young India\nC. Al-Hilal\nD. Comrade\nList-II\n1. Maulana Abul Kalam Azad\n2. Bal Gangadhar Tilak\n3. Mohammad Ali\n4. Mahatma Gandhi",
+  "options": [
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-1, C-4, D-3"
+  ],
+  "answer": 0,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum), Ch on Press and Nationalism; Bipan Chandra et al., India's Struggle for Independence",
+  "solution": {
+   "concept": "Kesari (Marathi) — Tilak; Young India (English weekly) — Gandhi; Al-Hilal (Urdu, 1912) — Maulana Azad; Comrade (English, 1911) — Mohammad Ali.",
+   "optionNotes": [
+    "Correct: Tilak, Gandhi, Azad, Mohammad Ali.",
+    "Swaps Azad and Mohammad Ali.",
+    "Swaps Tilak and Gandhi.",
+    "Swaps Gandhi and Azad."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (समाचार-पत्र) का सूची-II (सम्बद्ध व्यक्ति) से मिलान कीजिए:\nसूची-I\nA. केसरी\nB. यंग इण्डिया\nC. अल-हिलाल\nD. कॉमरेड\nसूची-II\n1. मौलाना अबुल कलाम आज़ाद\n2. बाल गंगाधर तिलक\n3. मुहम्मद अली\n4. महात्मा गाँधी",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "concept": "केसरी (मराठी) — तिलक; यंग इण्डिया (अंग्रेज़ी साप्ताहिक) — गाँधी; अल-हिलाल (उर्दू, 1912) — मौलाना आज़ाद; कॉमरेड (अंग्रेज़ी, 1911) — मुहम्मद अली।",
+   "optionNotes": [
+    "सही: तिलक, गाँधी, आज़ाद, मुहम्मद अली।",
+    "आज़ाद और मुहम्मद अली को आपस में बदल देता है।",
+    "तिलक और गाँधी को आपस में बदल देता है।",
+    "गाँधी और आज़ाद को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0105",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Mahatma Gandhi undertook his first hunger strike in India during:",
+  "options": [
+   "the Champaran satyagraha (1917)",
+   "the Kheda satyagraha (1918)",
+   "the Rowlatt satyagraha (1919)",
+   "the Ahmedabad mill strike (1918)"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Early Gandhian Movements",
+  "solution": {
+   "concept": "In the dispute between Ahmedabad mill owners and workers in 1918, Gandhi advised a strike for a 35% wage rise and went on a fast to strengthen the workers' resolve; the workers won.",
+   "optionNotes": [
+    "Champaran (1917) was his first satyagraha in India, but it involved no hunger strike.",
+    "Kheda (1918) was a no-revenue campaign without a fast by Gandhi.",
+    "The Rowlatt satyagraha (1919) was his first all-India campaign, not his first fast.",
+    "Correct: the Ahmedabad mill strike saw Gandhi's first fast in India."
+   ],
+   "trap": "First satyagraha — Champaran; first hunger strike — Ahmedabad."
+  },
+  "hi": {
+   "question": "महात्मा गाँधी ने भारत में अपना प्रथम भूख हड़ताल (उपवास) किस दौरान किया?",
+   "options": [
+    "चम्पारण सत्याग्रह (1917)",
+    "खेड़ा सत्याग्रह (1918)",
+    "रॉलट सत्याग्रह (1919)",
+    "अहमदाबाद मिल हड़ताल (1918)"
+   ],
+   "concept": "1918 में अहमदाबाद के मिल-मालिकों और मज़दूरों के विवाद में गाँधी ने 35% वेतन वृद्धि के लिए हड़ताल की सलाह दी और मज़दूरों का संकल्प दृढ़ करने के लिए उपवास किया; मज़दूरों की जीत हुई।",
+   "optionNotes": [
+    "चम्पारण (1917) भारत में उनका पहला सत्याग्रह था, परन्तु उसमें कोई उपवास नहीं हुआ।",
+    "खेड़ा (1918) कर-न-देने का अभियान था, जिसमें गाँधी ने उपवास नहीं किया।",
+    "रॉलट सत्याग्रह (1919) उनका पहला अखिल भारतीय अभियान था, पहला उपवास नहीं।",
+    "सही: अहमदाबाद मिल हड़ताल में गाँधी ने भारत में अपना पहला उपवास किया।"
+   ],
+   "trap": "प्रथम सत्याग्रह — चम्पारण; प्रथम भूख हड़ताल — अहमदाबाद।"
+  }
+ },
+ {
+  "id": "GS-HB-0106",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "On 8 April 1929, who threw bombs in the Central Legislative Assembly in Delhi 'to make the deaf hear'?",
+  "options": [
+   "Chandrashekhar Azad and Rajguru",
+   "Ram Prasad Bismil and Ashfaqulla Khan",
+   "Bhagat Singh and Batukeshwar Dutt",
+   "Sukhdev and Jatin Das"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "Bhagat Singh and B.K. Dutt of the HSRA threw harmless bombs in the Assembly to protest against the Public Safety and Trade Disputes Bills, and courted arrest.",
+   "optionNotes": [
+    "Azad and Rajguru were HSRA members but did not throw the Assembly bombs.",
+    "Bismil and Ashfaqulla were executed in 1927 for the Kakori case.",
+    "Correct: Bhagat Singh and B.K. Dutt.",
+    "Jatin Das died on hunger strike in jail in 1929; he did not throw the bombs."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "He threw a bomb in the Central Legislative Assembly on 8 April 1929. The aim ... was not to kill but, 'to make the deaf hear'",
+   "note": "Passage names Bhagat Singh along with fellow nationalist B.K. Dutt.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "8 अप्रैल 1929 को दिल्ली की केन्द्रीय विधान सभा में 'बहरों को सुनाने के लिए' बम किसने फेंके?",
+   "options": [
+    "चन्द्रशेखर आज़ाद और राजगुरु",
+    "राम प्रसाद बिस्मिल और अशफ़ाकउल्ला ख़ाँ",
+    "भगत सिंह और बटुकेश्वर दत्त",
+    "सुखदेव और जतिन दास"
+   ],
+   "concept": "HSRA के भगत सिंह और बी.के. दत्त ने पब्लिक सेफ़्टी और ट्रेड डिस्प्यूट्स बिलों के विरोध में सभा में हानिरहित बम फेंके और गिरफ़्तारी दी।",
+   "optionNotes": [
+    "आज़ाद और राजगुरु HSRA के सदस्य थे, परन्तु उन्होंने सभा में बम नहीं फेंके।",
+    "बिस्मिल और अशफ़ाकउल्ला को 1927 में काकोरी मामले में फाँसी दी गई।",
+    "सही: भगत सिंह और बी.के. दत्त।",
+    "जतिन दास की 1929 में जेल में भूख हड़ताल के दौरान मृत्यु हुई; उन्होंने बम नहीं फेंके।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0107",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Chittagong armoury raid of April 1930 was led by:",
+  "options": [
+   "Jatin Das",
+   "Surya Sen",
+   "Khudiram Bose",
+   "Bagha Jatin"
+  ],
+  "answer": 1,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on Bhagat Singh, Surya Sen and the Revolutionary Terrorists",
+  "solution": {
+   "concept": "Surya Sen ('Masterda') and his Indian Republican Army raided the Chittagong armoury on 18 April 1930; he was captured in 1933 and hanged in 1934.",
+   "optionNotes": [
+    "Jatin Das died on hunger strike in Lahore jail in 1929.",
+    "Correct: Surya Sen led the raid.",
+    "Khudiram Bose was hanged in 1908 for the Muzaffarpur bomb attack.",
+    "Bagha Jatin (Jatindranath Mukherjee) died fighting at Balasore in 1915."
+   ]
+  },
+  "hi": {
+   "question": "अप्रैल 1930 का चटगाँव शस्त्रागार छापा किसके नेतृत्व में हुआ?",
+   "options": [
+    "जतिन दास",
+    "सूर्य सेन",
+    "खुदीराम बोस",
+    "बाघा जतिन"
+   ],
+   "concept": "सूर्य सेन ('मास्टरदा') और उनकी इण्डियन रिपब्लिकन आर्मी ने 18 अप्रैल 1930 को चटगाँव शस्त्रागार पर छापा मारा; वे 1933 में पकड़े गए और 1934 में फाँसी दी गई।",
+   "optionNotes": [
+    "जतिन दास की 1929 में लाहौर जेल में भूख हड़ताल के दौरान मृत्यु हुई।",
+    "सही: सूर्य सेन ने छापे का नेतृत्व किया।",
+    "खुदीराम बोस को 1908 में मुज़फ़्फ़रपुर बम-हमले के लिए फाँसी दी गई।",
+    "बाघा जतिन (जतीन्द्रनाथ मुखर्जी) 1915 में बालासोर में लड़ते हुए शहीद हुए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0108",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Who was chosen by Gandhiji as the first satyagrahi of the Individual Satyagraha launched in 1940?",
+  "options": [
+   "Jawaharlal Nehru",
+   "Vallabhbhai Patel",
+   "Vinoba Bhave",
+   "C. Rajagopalachari"
+  ],
+  "answer": 2,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Second World War and Nationalist Response",
+  "solution": {
+   "concept": "After the August Offer (1940), Gandhi launched a limited Individual Satyagraha; Vinoba Bhave was the first to offer satyagraha and Nehru the second.",
+   "optionNotes": [
+    "Nehru was the second.",
+    "Patel was not the first.",
+    "Correct: Vinoba Bhave was the first individual satyagrahi.",
+    "Rajagopalachari was not the first."
+   ]
+  },
+  "hi": {
+   "question": "1940 में आरम्भ व्यक्तिगत सत्याग्रह के प्रथम सत्याग्रही के रूप में गाँधीजी ने किसे चुना?",
+   "options": [
+    "जवाहरलाल नेहरू",
+    "वल्लभभाई पटेल",
+    "विनोबा भावे",
+    "सी. राजगोपालाचारी"
+   ],
+   "concept": "अगस्त प्रस्ताव (1940) के बाद गाँधी ने सीमित व्यक्तिगत सत्याग्रह आरम्भ किया; विनोबा भावे सत्याग्रह करने वाले प्रथम और नेहरू द्वितीय थे।",
+   "optionNotes": [
+    "नेहरू द्वितीय थे।",
+    "पटेल प्रथम नहीं थे।",
+    "सही: विनोबा भावे प्रथम व्यक्तिगत सत्याग्रही थे।",
+    "राजगोपालाचारी प्रथम नहीं थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0109",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The 'drain of wealth' theory was set out in the book 'Poverty and Un-British Rule in India' by:",
+  "options": [
+   "R.C. Dutt",
+   "M.G. Ranade",
+   "G.K. Gokhale",
+   "Dadabhai Naoroji"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Economic Critique of Colonialism",
+  "solution": {
+   "concept": "Dadabhai Naoroji argued that a part of India's wealth was being drained to Britain without any return; his book appeared in 1901.",
+   "optionNotes": [
+    "R.C. Dutt wrote 'The Economic History of India', also a critique, but not this book.",
+    "Ranade was an economist and social reformer (Prarthana Samaj) but did not write this book.",
+    "Gokhale criticised government finance in the councils; this book is Naoroji's.",
+    "Correct: Dadabhai Naoroji wrote the book."
+   ]
+  },
+  "hi": {
+   "question": "'धन के निकास' का सिद्धान्त 'पॉवर्टी एण्ड अन-ब्रिटिश रूल इन इण्डिया' पुस्तक में किसने प्रतिपादित किया?",
+   "options": [
+    "आर.सी. दत्त",
+    "एम.जी. रानाडे",
+    "जी.के. गोखले",
+    "दादाभाई नौरोजी"
+   ],
+   "concept": "दादाभाई नौरोजी ने तर्क दिया कि भारत के धन का एक भाग बिना किसी प्रतिदान के ब्रिटेन चला जा रहा था; उनकी पुस्तक 1901 में प्रकाशित हुई।",
+   "optionNotes": [
+    "आर.सी. दत्त ने 'द इकोनॉमिक हिस्ट्री ऑफ़ इण्डिया' लिखी, जो भी आलोचना है, परन्तु यह पुस्तक नहीं।",
+    "रानाडे अर्थशास्त्री और समाज-सुधारक (प्रार्थना समाज) थे, परन्तु उन्होंने यह पुस्तक नहीं लिखी।",
+    "गोखले ने परिषदों में सरकारी वित्त की आलोचना की; यह पुस्तक नौरोजी की है।",
+    "सही: दादाभाई नौरोजी ने यह पुस्तक लिखी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0110",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Who was the first Indian woman to preside over a session of the Indian National Congress (Kanpur, 1925)?",
+  "options": [
+   "Annie Besant",
+   "Nellie Sengupta",
+   "Sarojini Naidu",
+   "Vijaya Lakshmi Pandit"
+  ],
+  "answer": 2,
+  "source": "Indian National Congress, list of presidents; Bipan Chandra et al., India's Struggle for Independence",
+  "solution": {
+   "concept": "Annie Besant (Calcutta, 1917) was the first woman president of the Congress; Sarojini Naidu (Kanpur, 1925) was the first Indian woman president.",
+   "optionNotes": [
+    "Annie Besant was the first woman president (1917) but she was British-born, not the first Indian woman.",
+    "Nellie Sengupta presided in 1933, after Naidu.",
+    "Correct: Sarojini Naidu presided at Kanpur in 1925.",
+    "Vijaya Lakshmi Pandit never presided over a Congress session."
+   ],
+   "trap": "First woman — Besant (1917); first Indian woman — Naidu (1925)."
+  },
+  "hi": {
+   "question": "भारतीय राष्ट्रीय कांग्रेस के अधिवेशन (कानपुर, 1925) की अध्यक्षता करने वाली प्रथम भारतीय महिला कौन थीं?",
+   "options": [
+    "एनी बेसेंट",
+    "नेल्ली सेनगुप्ता",
+    "सरोजिनी नायडू",
+    "विजयलक्ष्मी पण्डित"
+   ],
+   "concept": "एनी बेसेंट (कलकत्ता, 1917) कांग्रेस की प्रथम महिला अध्यक्ष थीं; सरोजिनी नायडू (कानपुर, 1925) प्रथम भारतीय महिला अध्यक्ष थीं।",
+   "optionNotes": [
+    "एनी बेसेंट प्रथम महिला अध्यक्ष (1917) थीं, परन्तु वे ब्रिटेन में जन्मी थीं, प्रथम भारतीय महिला नहीं।",
+    "नेल्ली सेनगुप्ता ने नायडू के बाद 1933 में अध्यक्षता की।",
+    "सही: सरोजिनी नायडू ने 1925 में कानपुर में अध्यक्षता की।",
+    "विजयलक्ष्मी पण्डित ने कभी कांग्रेस अधिवेशन की अध्यक्षता नहीं की।"
+   ],
+   "trap": "प्रथम महिला — बेसेंट (1917); प्रथम भारतीय महिला — नायडू (1925)।"
+  }
+ },
+ {
+  "id": "GS-HB-0111",
+  "subtopic": "national-movement",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following in chronological order:\nI. Gandhi–Irwin Pact\nII. Poona Pact\nIII. Arrival of the Simon Commission in India\nIV. August Offer",
+  "options": [
+   "III, II, I, IV",
+   "III, I, II, IV",
+   "I, III, II, IV",
+   "III, I, IV, II"
+  ],
+  "answer": 1,
+  "source": "Bipan Chandra et al., India's Struggle for Independence",
+  "solution": {
+   "concept": "Simon Commission arrived: February 1928. Gandhi–Irwin Pact: March 1931. Poona Pact: September 1932. August Offer: August 1940.",
+   "optionNotes": [
+    "Puts the Poona Pact (1932) before the Gandhi–Irwin Pact (1931).",
+    "Correct: 1928 → 1931 → 1932 → 1940.",
+    "Puts the Gandhi–Irwin Pact before the Simon Commission's arrival.",
+    "Puts the August Offer (1940) before the Poona Pact (1932)."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित को कालक्रमानुसार व्यवस्थित कीजिए:\nI. गाँधी–इरविन समझौता\nII. पूना समझौता\nIII. साइमन आयोग का भारत आगमन\nIV. अगस्त प्रस्ताव",
+   "options": [
+    "III, II, I, IV",
+    "III, I, II, IV",
+    "I, III, II, IV",
+    "III, I, IV, II"
+   ],
+   "concept": "साइमन आयोग का आगमन: फ़रवरी 1928। गाँधी–इरविन समझौता: मार्च 1931। पूना समझौता: सितम्बर 1932। अगस्त प्रस्ताव: अगस्त 1940।",
+   "optionNotes": [
+    "पूना समझौते (1932) को गाँधी–इरविन समझौते (1931) से पहले रखता है।",
+    "सही: 1928 → 1931 → 1932 → 1940।",
+    "गाँधी–इरविन समझौते को साइमन आयोग के आगमन से पहले रखता है।",
+    "अगस्त प्रस्ताव (1940) को पूना समझौते (1932) से पहले रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0112",
+  "subtopic": "national-movement",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): The Montagu–Chelmsford Reforms (Government of India Act, 1919) introduced dyarchy in the provinces.\nReason (R): Under dyarchy, the 'reserved' subjects were administered by ministers responsible to the provincial legislature.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "Bipan Chandra et al., India's Struggle for Independence; Laxmikanth, Indian Polity, Ch 1 (Historical Background)",
+  "solution": {
+   "concept": "Dyarchy divided provincial subjects into 'transferred' subjects (education, health, local government — under ministers responsible to the legislature) and 'reserved' subjects (law and order, finance — under the Governor and his executive council).",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false, so both cannot be true.",
+    "Correct: A is true; R wrongly describes reserved subjects — it was the transferred subjects that went to ministers.",
+    "A is true: the 1919 Act did introduce provincial dyarchy."
+   ],
+   "trap": "Transferred → ministers (responsible to legislature); reserved → Governor's executive council."
+  },
+  "hi": {
+   "question": "अभिकथन (A): मॉन्टेग्यू–चेम्सफ़ोर्ड सुधारों (भारत सरकार अधिनियम, 1919) ने प्रान्तों में द्वैध शासन लागू किया।\nकारण (R): द्वैध शासन के अन्तर्गत 'आरक्षित' विषयों का प्रशासन प्रान्तीय विधान-मण्डल के प्रति उत्तरदायी मन्त्री करते थे।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "द्वैध शासन ने प्रान्तीय विषयों को 'हस्तान्तरित' विषयों (शिक्षा, स्वास्थ्य, स्थानीय स्वशासन — विधान-मण्डल के प्रति उत्तरदायी मन्त्रियों के अधीन) और 'आरक्षित' विषयों (कानून-व्यवस्था, वित्त — गवर्नर और उसकी कार्यकारी परिषद के अधीन) में बाँटा।",
+   "optionNotes": [
+    "R गलत है, अतः यह A की व्याख्या नहीं कर सकता।",
+    "R गलत है, अतः दोनों सही नहीं हो सकते।",
+    "सही: A सही है; R आरक्षित विषयों का गलत वर्णन करता है — मन्त्रियों को हस्तान्तरित विषय मिले थे।",
+    "A सही है: 1919 के अधिनियम ने प्रान्तीय द्वैध शासन लागू किया।"
+   ],
+   "trap": "हस्तान्तरित → मन्त्री (विधान-मण्डल के प्रति उत्तरदायी); आरक्षित → गवर्नर की कार्यकारी परिषद।"
+  }
+ },
+ {
+  "id": "GS-HB-0113",
+  "subtopic": "national-movement",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Congress ministries in the provinces resigned in October–November 1939.\nReason (R): The Viceroy declared India a party to the Second World War without consulting Indian opinion.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Second World War and Nationalist Response; NCERT Class 8, Our Pasts III",
+  "solution": {
+   "concept": "Linlithgow declared India at war with Germany on 3 September 1939 without consulting Indian leaders; the Congress ministries resigned in protest.",
+   "optionNotes": [
+    "Correct: the unilateral declaration of war was the cause of the resignations.",
+    "R is the direct reason for A, so this option is wrong.",
+    "R is true: Indians were not consulted.",
+    "A is true: the ministries did resign in 1939."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT confirms Congress ministries resigned, but gives a different reason (British refused independence after the war), not the Viceroy declaring war without consultation.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): प्रान्तों में कांग्रेस मन्त्रिमण्डलों ने अक्टूबर–नवम्बर 1939 में त्यागपत्र दे दिया।\nकारण (R): वायसराय ने भारतीय मत से परामर्श किए बिना भारत को द्वितीय विश्वयुद्ध में पक्षकार घोषित कर दिया।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "लिनलिथगो ने 3 सितम्बर 1939 को भारतीय नेताओं से परामर्श किए बिना भारत को जर्मनी के साथ युद्धरत घोषित कर दिया; कांग्रेस मन्त्रिमण्डलों ने विरोध में त्यागपत्र दिया।",
+   "optionNotes": [
+    "सही: एकतरफ़ा युद्ध-घोषणा त्यागपत्रों का कारण थी।",
+    "R, A का प्रत्यक्ष कारण है, अतः यह विकल्प गलत है।",
+    "R सही है: भारतीयों से परामर्श नहीं किया गया।",
+    "A सही है: मन्त्रिमण्डलों ने 1939 में त्यागपत्र दिया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0114",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "In the Congress presidential election of 1939, before the Tripuri session, Subhas Chandra Bose defeated:",
+  "options": [
+   "Pattabhi Sitaramayya",
+   "Maulana Abul Kalam Azad",
+   "Rajendra Prasad",
+   "J.B. Kripalani"
+  ],
+  "answer": 0,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Struggle within the Congress",
+  "solution": {
+   "concept": "Bose won re-election against Gandhi's candidate Pattabhi Sitaramayya in 1939. Gandhi called Sitaramayya's defeat his own; Bose later resigned and Rajendra Prasad became president.",
+   "optionNotes": [
+    "Correct: Bose defeated Pattabhi Sitaramayya.",
+    "Azad withdrew from the contest; Sitaramayya was the candidate.",
+    "Rajendra Prasad became president after Bose resigned; he was not Bose's opponent.",
+    "Kripalani was not the candidate against Bose."
+   ],
+   "trap": "Bose resigned in 1939 and then formed the Forward Bloc."
+  },
+  "hi": {
+   "question": "त्रिपुरी अधिवेशन से पूर्व 1939 के कांग्रेस अध्यक्ष चुनाव में सुभाष चन्द्र बोस ने किसे पराजित किया?",
+   "options": [
+    "पट्टाभि सीतारमैया",
+    "मौलाना अबुल कलाम आज़ाद",
+    "राजेन्द्र प्रसाद",
+    "जे.बी. कृपलानी"
+   ],
+   "concept": "बोस 1939 में गाँधी के उम्मीदवार पट्टाभि सीतारमैया के विरुद्ध पुनः निर्वाचित हुए। गाँधी ने सीतारमैया की हार को अपनी हार बताया; बोस ने बाद में त्यागपत्र दे दिया और राजेन्द्र प्रसाद अध्यक्ष बने।",
+   "optionNotes": [
+    "सही: बोस ने पट्टाभि सीतारमैया को पराजित किया।",
+    "आज़ाद ने चुनाव-मैदान से नाम वापस ले लिया; उम्मीदवार सीतारमैया थे।",
+    "राजेन्द्र प्रसाद बोस के त्यागपत्र के बाद अध्यक्ष बने; वे बोस के प्रतिद्वन्द्वी नहीं थे।",
+    "कृपलानी बोस के विरुद्ध उम्मीदवार नहीं थे।"
+   ],
+   "trap": "बोस ने 1939 में त्यागपत्र दिया और फिर फ़ॉरवर्ड ब्लॉक बनाया।"
+  }
+ },
+ {
+  "id": "GS-HB-0115",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who was the only Indian to serve as Governor-General of independent India?",
+  "options": [
+   "C. Rajagopalachari",
+   "Rajendra Prasad",
+   "Vallabhbhai Patel",
+   "Jawaharlal Nehru"
+  ],
+  "answer": 0,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum); Laxmikanth, Indian Polity, Ch 1",
+  "solution": {
+   "concept": "Lord Mountbatten was the first Governor-General of independent India (1947–48). C. Rajagopalachari succeeded him (1948–50) and was the last Governor-General before India became a republic.",
+   "optionNotes": [
+    "Correct: C. Rajagopalachari (1948–1950).",
+    "Rajendra Prasad became the first President in 1950.",
+    "Patel was Deputy Prime Minister and Home Minister.",
+    "Nehru was Prime Minister."
+   ],
+   "trap": "Mountbatten = first GG of independent India; Rajaji = first and last Indian GG."
+  },
+  "hi": {
+   "question": "स्वतन्त्र भारत के गवर्नर-जनरल के रूप में सेवा करने वाला एकमात्र भारतीय कौन था?",
+   "options": [
+    "सी. राजगोपालाचारी",
+    "राजेन्द्र प्रसाद",
+    "वल्लभभाई पटेल",
+    "जवाहरलाल नेहरू"
+   ],
+   "concept": "लॉर्ड माउण्टबेटन स्वतन्त्र भारत के प्रथम गवर्नर-जनरल (1947–48) थे। सी. राजगोपालाचारी उनके उत्तराधिकारी (1948–50) बने और भारत के गणराज्य बनने से पहले अन्तिम गवर्नर-जनरल थे।",
+   "optionNotes": [
+    "सही: सी. राजगोपालाचारी (1948–1950)।",
+    "राजेन्द्र प्रसाद 1950 में प्रथम राष्ट्रपति बने।",
+    "पटेल उप-प्रधानमन्त्री और गृह मन्त्री थे।",
+    "नेहरू प्रधानमन्त्री थे।"
+   ],
+   "trap": "माउण्टबेटन = स्वतन्त्र भारत के प्रथम GG; राजाजी = प्रथम और अन्तिम भारतीय GG।"
+  }
+ },
+ {
+  "id": "GS-HB-0116",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The call 'Give me blood, and I will give you freedom!' is associated with:",
+  "options": [
+   "Bhagat Singh",
+   "Bal Gangadhar Tilak",
+   "Lala Lajpat Rai",
+   "Subhas Chandra Bose"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on the Post-War National Upsurge; NCERT Class 8, Our Pasts III",
+  "solution": {
+   "concept": "Subhas Chandra Bose used this call in 1944 while addressing Indians in Burma as head of the Indian National Army.",
+   "optionNotes": [
+    "Bhagat Singh is associated with 'Inquilab Zindabad'.",
+    "Tilak declared 'Swaraj is my birthright and I shall have it'.",
+    "Lala Lajpat Rai is known as 'Punjab Kesari'.",
+    "Correct: the slogan is Bose's."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Bose's 'Give me blood' slogan not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'तुम मुझे ख़ून दो, मैं तुम्हें आज़ादी दूँगा!' का आह्वान किससे जुड़ा है?",
+   "options": [
+    "भगत सिंह",
+    "बाल गंगाधर तिलक",
+    "लाला लाजपत राय",
+    "सुभाष चन्द्र बोस"
+   ],
+   "concept": "सुभाष चन्द्र बोस ने 1944 में भारतीय राष्ट्रीय सेना के प्रमुख के रूप में बर्मा में भारतीयों को सम्बोधित करते हुए यह आह्वान किया।",
+   "optionNotes": [
+    "भगत सिंह 'इन्क़लाब ज़िन्दाबाद' से जुड़े हैं।",
+    "तिलक ने घोषित किया 'स्वराज्य मेरा जन्मसिद्ध अधिकार है और मैं उसे लेकर रहूँगा'।",
+    "लाला लाजपत राय 'पंजाब केसरी' के नाम से जाने जाते हैं।",
+    "सही: यह नारा बोस का है।"
+   ]
+  }
+ }
+]

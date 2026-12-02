@@ -1,0 +1,1885 @@
+[
+ {
+  "id": "GS-GE-0001",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The mainland of India extends between which latitudes?",
+  "options": [
+   "6°45′N and 37°6′N",
+   "8°4′N and 35°30′N",
+   "8°4′N and 37°6′N",
+   "68°7′N and 97°25′N"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'India - Size and Location'",
+  "solution": {
+   "concept": "India's mainland lies between 8°4′N and 37°6′N latitudes and 68°7′E and 97°25′E longitudes.",
+   "optionNotes": [
+    "6°45′N is Indira Point in Great Nicobar, the southern limit of the Indian Union, not of the mainland.",
+    "The northern limit is wrong; the mainland reaches about 37°6′N in Ladakh.",
+    "Correct: These are the southern (Kanyakumari) and northern limits of the mainland.",
+    "These numbers are India's longitudes (east), wrongly written as latitudes."
+   ],
+   "trap": "Mixing the mainland's southern tip (Kanyakumari, 8°4′N) with the Union's southern tip (Indira Point, 6°45′N)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess101.txt",
+   "quote": "land extends between latitudes 8°4'N and 37°6'N and longitudes 68°7'E and 97°25'E",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत की मुख्य भूमि किन अक्षांशों के बीच विस्तृत है?",
+   "options": [
+    "6°45′N and 37°6′N",
+    "8°4′N and 35°30′N",
+    "8°4′N and 37°6′N",
+    "68°7′N and 97°25′N"
+   ],
+   "concept": "भारत की मुख्य भूमि 8°4′ उत्तर से 37°6′ उत्तर अक्षांशों तथा 68°7′ पूर्व से 97°25′ पूर्व देशांतरों के बीच स्थित है।",
+   "optionNotes": [
+    "6°45′ उत्तर ग्रेट निकोबार में इंदिरा पॉइंट है, जो भारतीय संघ की दक्षिणी सीमा है, मुख्य भूमि की नहीं।",
+    "उत्तरी सीमा गलत है; मुख्य भूमि लद्दाख में लगभग 37°6′ उत्तर तक फैली है।",
+    "सही: ये मुख्य भूमि की दक्षिणी (कन्याकुमारी) तथा उत्तरी सीमाएँ हैं।",
+    "ये संख्याएँ भारत के देशांतर (पूर्व) हैं, जिन्हें गलती से अक्षांश लिख दिया गया है।"
+   ],
+   "trap": "मुख्य भूमि के दक्षिणी छोर (कन्याकुमारी, 8°4′ उ.) को संघ के दक्षिणी छोर (इंदिरा पॉइंट, 6°45′ उ.) के साथ मिला देना।"
+  }
+ },
+ {
+  "id": "GS-GE-0002",
+  "subtopic": "physical-india",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "India's east–west longitudinal extent is about 30°. The local time at the easternmost point (Arunachal Pradesh) is therefore ahead of the westernmost point (Gujarat) by about:",
+  "options": [
+   "1 hour",
+   "2 hours",
+   "4 hours",
+   "30 minutes"
+  ],
+  "answer": 1,
+  "calc": "30*4/60",
+  "source": "NCERT Class 9 Contemporary India I, Ch 'India - Size and Location'",
+  "solution": {
+   "concept": "The Earth turns 360° in 24 hours, i.e. 1° in 4 minutes. Local time changes by 4 minutes per degree of longitude.",
+   "steps": [
+    "Time difference = 30° × 4 min/degree = 120 min.",
+    "120 min = 2 hours; the east is ahead because the Sun rises there first."
+   ],
+   "optionNotes": [
+    "Uses 2 min per degree instead of 4 min.",
+    "Correct: 30° × 4 min = 120 min = 2 hours.",
+    "Uses 8 min per degree (double the real rate).",
+    "Treats 1 minute of time per degree of longitude."
+   ],
+   "trap": "This 2-hour lag is why India uses one Standard Meridian (82°30′E) for the whole country."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess101.txt",
+   "quote": "there is a time lag of two hours",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत का पूर्व–पश्चिम देशांतरीय विस्तार लगभग 30° है। अतः सबसे पूर्वी बिंदु (अरुणाचल प्रदेश) का स्थानीय समय सबसे पश्चिमी बिंदु (गुजरात) से लगभग कितना आगे है?",
+   "options": [
+    "1 घंटा",
+    "2 घंटे",
+    "4 घंटे",
+    "30 मिनट"
+   ],
+   "concept": "पृथ्वी 24 घंटे में 360° घूमती है, अर्थात 1° में 4 मिनट। प्रत्येक देशांतर पर स्थानीय समय 4 मिनट बदलता है।",
+   "optionNotes": [
+    "4 मिनट के स्थान पर प्रति अंश 2 मिनट मान लिया गया है।",
+    "सही: 30° × 4 मिनट = 120 मिनट = 2 घंटे।",
+    "प्रति अंश 8 मिनट (वास्तविक दर का दुगुना) मान लिया गया है।",
+    "प्रति देशांतर अंश 1 मिनट समय माना गया है।"
+   ],
+   "trap": "यही 2 घंटे का अंतर है, इसीलिए भारत पूरे देश के लिए एक मानक याम्योत्तर (82°30′ पूर्व) का उपयोग करता है।"
+  }
+ },
+ {
+  "id": "GS-GE-0003",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "India's land area (about 3.28 million sq km) is roughly what share of the total geographical area of the world?",
+  "options": [
+   "17.5%",
+   "4%",
+   "7%",
+   "2.4%"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'India - Size and Location'",
+  "solution": {
+   "concept": "India covers about 2.4% of the world's land area but holds a far larger share (about 17–18%) of its population.",
+   "optionNotes": [
+    "This is close to India's share of the world's population, not area.",
+    "Overstates the area share.",
+    "Confuses the share with India's rank (7th largest country by area).",
+    "Correct: NCERT gives about 2.4% of the world's area."
+   ],
+   "trap": "Area share (2.4%) vs population share (~17.5%) vs area rank (7th)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess101.txt",
+   "quote": "for about 2.4 per cent of the total geographical",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत का भूमि क्षेत्रफल (लगभग 32.8 लाख वर्ग किमी) विश्व के कुल भौगोलिक क्षेत्रफल का लगभग कितना भाग है?",
+   "options": [
+    "17.5%",
+    "4%",
+    "7%",
+    "2.4%"
+   ],
+   "concept": "भारत विश्व के भूमि क्षेत्र का लगभग 2.4% है, परंतु विश्व की जनसंख्या का इससे कहीं बड़ा भाग (लगभग 17–18%) यहाँ रहता है।",
+   "optionNotes": [
+    "यह भारत के जनसंख्या-अंश के निकट है, क्षेत्रफल-अंश के नहीं।",
+    "क्षेत्रफल-अंश को अधिक बताता है।",
+    "अंश को भारत की क्षेत्रफल-क्रम (क्षेत्रफल में 7वाँ सबसे बड़ा देश) से भ्रमित कर दिया गया है।",
+    "सही: NCERT के अनुसार विश्व के क्षेत्रफल का लगभग 2.4%।"
+   ],
+   "trap": "क्षेत्रफल-अंश (2.4%), जनसंख्या-अंश (~17.5%) और क्षेत्रफल-क्रम (7वाँ) में भ्रम।"
+  }
+ },
+ {
+  "id": "GS-GE-0004",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The total length of India's coastline, including the island groups of Andaman & Nicobar and Lakshadweep, is about:",
+  "options": [
+   "7,516.6 km",
+   "6,100 km",
+   "15,200 km",
+   "3,214 km"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'India - Size and Location'",
+  "solution": {
+   "concept": "India's coastline (mainland + islands) is about 7,516.6 km; its land frontier is about 15,200 km.",
+   "optionNotes": [
+    "Correct: This is the NCERT figure for mainland plus islands.",
+    "Roughly the mainland coastline only, without the islands.",
+    "This is the length of India's land boundary.",
+    "This is India's north–south extent (Kashmir to Kanyakumari), not a coastline."
+   ],
+   "trap": "Do not mix the coastline (7,516.6 km) with the land boundary (15,200 km)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess101.txt",
+   "quote": "is 7,516.6 km.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अंडमान-निकोबार और लक्षद्वीप द्वीप-समूहों सहित भारत की तटरेखा की कुल लंबाई लगभग है:",
+   "options": [
+    "7,516.6 km",
+    "6,100 km",
+    "15,200 km",
+    "3,214 km"
+   ],
+   "concept": "भारत की तटरेखा (मुख्य भूमि + द्वीप) लगभग 7,516.6 किमी है; इसकी स्थलीय सीमा लगभग 15,200 किमी है।",
+   "optionNotes": [
+    "सही: मुख्य भूमि तथा द्वीपों सहित यह NCERT का आँकड़ा है।",
+    "लगभग केवल मुख्य भूमि की तटरेखा, द्वीपों के बिना।",
+    "यह भारत की स्थल सीमा की लंबाई है।",
+    "यह भारत का उत्तर–दक्षिण विस्तार (कश्मीर से कन्याकुमारी) है, तटरेखा नहीं।"
+   ],
+   "trap": "तटरेखा (7,516.6 किमी) को स्थल सीमा (15,200 किमी) से न मिलाएँ।"
+  }
+ },
+ {
+  "id": "GS-GE-0005",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The southernmost point of the Indian Union, Indira Point, is located in:",
+  "options": [
+   "Kanyakumari, Tamil Nadu",
+   "Minicoy Island, Lakshadweep",
+   "Great Nicobar Island",
+   "Rameswaram Island"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 1 (Indira Point); Class 11 India Physical Environment, Ch 'Natural Vegetation' (Great Nicobar as southernmost island)",
+  "solution": {
+   "concept": "Indira Point (6°45′N) on Great Nicobar is the southernmost point of India; Kanyakumari is the southernmost point of the mainland.",
+   "optionNotes": [
+    "Kanyakumari is the southern tip of the mainland, not of the whole Union.",
+    "Minicoy is the southernmost Lakshadweep island but lies far north of 6°45′N.",
+    "Correct: Indira Point (about 6°45′N) is on Great Nicobar.",
+    "Rameswaram (Pamban) lies near the Palk Strait, about 9°N."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess101.txt",
+   "quote": "The southernmost point of the Indian Union- 'Indira Point' got submerged under the sea water in 2004",
+   "note": "Class 9 names Indira Point as southernmost point, but its Great Nicobar location comes only from kegy1/kegy105.txt (Great Nicobar: southern most island of A&N).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारतीय संघ का सबसे दक्षिणी बिंदु, इंदिरा पॉइंट, कहाँ स्थित है?",
+   "options": [
+    "कन्याकुमारी, तमिलनाडु",
+    "मिनिकॉय द्वीप, लक्षद्वीप",
+    "ग्रेट निकोबार द्वीप",
+    "रामेश्वरम द्वीप"
+   ],
+   "concept": "ग्रेट निकोबार पर इंदिरा पॉइंट (6°45′ उ.) भारत का सबसे दक्षिणी बिंदु है; कन्याकुमारी मुख्य भूमि का सबसे दक्षिणी बिंदु है।",
+   "optionNotes": [
+    "कन्याकुमारी मुख्य भूमि का दक्षिणी छोर है, पूरे संघ का नहीं।",
+    "मिनिकॉय लक्षद्वीप का सबसे दक्षिणी द्वीप है, परंतु यह 6°45′ उ. से बहुत उत्तर में है।",
+    "सही: इंदिरा पॉइंट (लगभग 6°45′ उ.) ग्रेट निकोबार में है।",
+    "रामेश्वरम (पंबन) पाक जलडमरूमध्य के निकट, लगभग 9° उ. पर है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0006",
+  "subtopic": "physical-india",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (water body) with List-II (what it separates):\nList-I\nA. Ten Degree Channel\nB. Nine Degree Channel\nC. Eight Degree Channel\nD. Palk Strait\nList-II\n1. Minicoy Island and the Maldives\n2. Andaman Islands and Nicobar Islands\n3. India and Sri Lanka\n4. Minicoy and the main Lakshadweep group",
+  "options": [
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-3, B-4, C-1, D-2"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 2 (Structure and Physiography); NCERT Class 9 Contemporary India I, Ch 1",
+  "solution": {
+   "concept": "Ten Degree Channel: Andaman–Nicobar. Nine Degree: Minicoy–main Lakshadweep. Eight Degree: Minicoy–Maldives. Palk Strait (with the Gulf of Mannar): India–Sri Lanka.",
+   "optionNotes": [
+    "Swaps the Nine and Eight Degree Channels; the Eight Degree Channel is the one next to the Maldives.",
+    "Correct: Each channel matched correctly.",
+    "Puts the Ten Degree Channel in Lakshadweep; it actually lies in the Bay of Bengal between Andaman and Nicobar.",
+    "Gives the Palk Strait to the Andaman–Nicobar gap; the Palk Strait lies between Tamil Nadu and Sri Lanka."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Ten Degree Channel (Andaman/Nicobar), Nine Degree Channel (Amini/Cannanore, Lakshadweep) and Palk Strait (India/Sri Lanka) appear in kegy1/kegy102.txt and iess1/iess101.txt, but Eight Degree Channel and the Minicoy-Maldives / Minicoy-main-group separations are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (जलमार्ग) का सूची-II (जो उसे अलग करता है) से मिलान कीजिए:\nसूची-I\nA. टेन डिग्री चैनल\nB. नाइन डिग्री चैनल\nC. एट डिग्री चैनल\nD. पाक जलडमरूमध्य\nसूची-II\n1. मिनिकॉय द्वीप और मालदीव\n2. अंडमान द्वीप और निकोबार द्वीप\n3. भारत और श्रीलंका\n4. मिनिकॉय और मुख्य लक्षद्वीप समूह",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "concept": "टेन डिग्री चैनल: अंडमान–निकोबार। नाइन डिग्री: मिनिकॉय–मुख्य लक्षद्वीप। एट डिग्री: मिनिकॉय–मालदीव। पाक जलडमरूमध्य (मन्नार की खाड़ी सहित): भारत–श्रीलंका।",
+   "optionNotes": [
+    "नाइन और एट डिग्री चैनलों की अदला-बदली है; एट डिग्री चैनल मालदीव के पास है।",
+    "सही: प्रत्येक चैनल का मिलान सही है।",
+    "टेन डिग्री चैनल को लक्षद्वीप में रखा गया है; वास्तव में यह बंगाल की खाड़ी में अंडमान और निकोबार के बीच है।",
+    "पाक जलडमरूमध्य को अंडमान–निकोबार के अंतराल से जोड़ा गया है; यह तमिलनाडु और श्रीलंका के बीच है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0007",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "India's only active volcano, Barren Island, lies in:",
+  "options": [
+   "the Lakshadweep Islands",
+   "the Gulf of Kachchh",
+   "the Deccan Traps of Maharashtra",
+   "the Andaman and Nicobar Islands"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Structure and Physiography'",
+  "solution": {
+   "concept": "Barren Island in the Andaman and Nicobar Islands is the only active volcano in India.",
+   "optionNotes": [
+    "Lakshadweep islands are coral islands with no volcanoes.",
+    "There are no active volcanoes in the Gulf of Kachchh.",
+    "The Deccan Traps are ancient lava flows, not an active volcano.",
+    "Correct: Barren Island is in the Andaman Sea, part of the Andaman and Nicobar group."
+   ],
+   "trap": "The Deccan Traps are volcanic in origin but extinct for millions of years."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy102.txt",
+   "quote": "Barren island, the only active volcano in India is also situated in the Nicobar islands",
+   "note": "NCERT says 'Nicobar islands'; the key's 'Andaman and Nicobar Islands' fits.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत का एकमात्र सक्रिय ज्वालामुखी, बैरन द्वीप, कहाँ स्थित है?",
+   "options": [
+    "लक्षद्वीप द्वीप-समूह में",
+    "कच्छ की खाड़ी में",
+    "महाराष्ट्र के दक्कन ट्रैप में",
+    "अंडमान और निकोबार द्वीप-समूह में"
+   ],
+   "concept": "अंडमान और निकोबार द्वीप-समूह का बैरन द्वीप भारत का एकमात्र सक्रिय ज्वालामुखी है।",
+   "optionNotes": [
+    "लक्षद्वीप प्रवाल द्वीप हैं, उनमें कोई ज्वालामुखी नहीं है।",
+    "कच्छ की खाड़ी में कोई सक्रिय ज्वालामुखी नहीं है।",
+    "दक्कन ट्रैप प्राचीन लावा प्रवाह हैं, सक्रिय ज्वालामुखी नहीं।",
+    "सही: बैरन द्वीप अंडमान सागर में है और अंडमान-निकोबार समूह का भाग है।"
+   ],
+   "trap": "दक्कन ट्रैप ज्वालामुखीय उत्पत्ति के हैं, परंतु लाखों वर्षों से शांत हैं।"
+  }
+ },
+ {
+  "id": "GS-GE-0008",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "With which neighbouring country does India share its longest international land border?",
+  "options": [
+   "Bangladesh",
+   "China",
+   "Pakistan",
+   "Nepal"
+  ],
+  "answer": 0,
+  "source": "Ministry of Home Affairs, Department of Border Management (land border lengths)",
+  "solution": {
+   "concept": "India–Bangladesh (≈4,096.7 km) is India's longest land border, followed by China (≈3,488 km) and Pakistan (≈3,323 km).",
+   "optionNotes": [
+    "Correct: About 4,096 km, the longest of India's land borders.",
+    "About 3,488 km, the second longest.",
+    "About 3,323 km.",
+    "About 1,751 km."
+   ],
+   "trap": "Many guess China because of the Himalayan frontier."
+  },
+  "hi": {
+   "question": "भारत किस पड़ोसी देश के साथ अपनी सबसे लंबी अंतरराष्ट्रीय स्थल सीमा साझा करता है?",
+   "options": [
+    "बांग्लादेश",
+    "चीन",
+    "पाकिस्तान",
+    "नेपाल"
+   ],
+   "concept": "भारत–बांग्लादेश (≈4,096.7 किमी) भारत की सबसे लंबी स्थल सीमा है, उसके बाद चीन (≈3,488 किमी) और पाकिस्तान (≈3,323 किमी) हैं।",
+   "optionNotes": [
+    "सही: लगभग 4,096 किमी, भारत की स्थल सीमाओं में सबसे लंबी।",
+    "लगभग 3,488 किमी, दूसरी सबसे लंबी।",
+    "लगभग 3,323 किमी।",
+    "लगभग 1,751 किमी।"
+   ],
+   "trap": "हिमालयी सीमा के कारण बहुत लोग चीन का अनुमान लगा लेते हैं।"
+  }
+ },
+ {
+  "id": "GS-GE-0009",
+  "subtopic": "physical-india",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following states does NOT share a border with Nepal?",
+  "options": [
+   "Uttarakhand",
+   "Sikkim",
+   "Himachal Pradesh",
+   "Bihar"
+  ],
+  "answer": 2,
+  "source": "Survey of India political map; Ministry of Home Affairs, Department of Border Management",
+  "solution": {
+   "concept": "Five Indian states touch Nepal: Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim.",
+   "optionNotes": [
+    "Borders Nepal along the Kali (Mahakali) river.",
+    "Borders Nepal on its west.",
+    "Correct: Himachal borders China (Tibet), not Nepal; Uttarakhand lies between it and Nepal.",
+    "Has a long border with Nepal in the north."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा राज्य नेपाल के साथ सीमा साझा नहीं करता?",
+   "options": [
+    "उत्तराखंड",
+    "सिक्किम",
+    "हिमाचल प्रदेश",
+    "बिहार"
+   ],
+   "concept": "पाँच भारतीय राज्य नेपाल से लगते हैं: उत्तराखंड, उत्तर प्रदेश, बिहार, पश्चिम बंगाल और सिक्किम।",
+   "optionNotes": [
+    "काली (महाकाली) नदी के साथ नेपाल की सीमा बनाता है।",
+    "अपने पश्चिम में नेपाल से लगता है।",
+    "सही: हिमाचल की सीमा चीन (तिब्बत) से लगती है, नेपाल से नहीं; उसके और नेपाल के बीच उत्तराखंड है।",
+    "उत्तर में नेपाल के साथ इसकी लंबी सीमा है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0010",
+  "subtopic": "physical-india",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (regional division of the Himalaya) with List-II (the rivers that bound it):\nList-I\nA. Punjab Himalaya\nB. Kumaon Himalaya\nC. Nepal Himalaya\nD. Assam Himalaya\nList-II\n1. Between the Satluj and the Kali\n2. Between the Teesta and the Dihang\n3. Between the Indus and the Satluj\n4. Between the Kali and the Teesta",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-4, D-2",
+   "A-3, B-1, C-2, D-4",
+   "A-3, B-4, C-1, D-2"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "River valleys divide the Himalaya from west to east: Punjab (Indus–Satluj), Kumaon (Satluj–Kali), Nepal (Kali–Teesta), Assam (Teesta–Dihang).",
+   "optionNotes": [
+    "Swaps Punjab and Kumaon; Punjab Himalaya is the westernmost (Indus–Satluj).",
+    "Correct: West to east: Indus–Satluj, Satluj–Kali, Kali–Teesta, Teesta–Dihang.",
+    "Swaps Nepal and Assam; the Teesta–Dihang stretch is the easternmost.",
+    "Puts Kumaon east of the Kali; Kumaon lies west of the Kali, which is the India–Nepal border."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "part of Himalayas lying between Satluj and Kali rivers is known as Kumaon Himalayas. The Kali and Teesta rivers demarcate the Nepal Himalayas",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (हिमालय का क्षेत्रीय विभाजन) का सूची-II (उसे घेरने वाली नदियाँ) से मिलान कीजिए:\nसूची-I\nA. पंजाब हिमालय\nB. कुमाऊँ हिमालय\nC. नेपाल हिमालय\nD. असम हिमालय\nसूची-II\n1. सतलुज और काली के बीच\n2. तीस्ता और दिहांग के बीच\n3. सिंधु और सतलुज के बीच\n4. काली और तीस्ता के बीच",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "concept": "नदी घाटियाँ हिमालय को पश्चिम से पूर्व बाँटती हैं: पंजाब (सिंधु–सतलुज), कुमाऊँ (सतलुज–काली), नेपाल (काली–तीस्ता), असम (तीस्ता–दिहांग)।",
+   "optionNotes": [
+    "पंजाब और कुमाऊँ की अदला-बदली है; पंजाब हिमालय सबसे पश्चिम में (सिंधु–सतलुज) है।",
+    "सही: पश्चिम से पूर्व: सिंधु–सतलुज, सतलुज–काली, काली–तीस्ता, तीस्ता–दिहांग।",
+    "नेपाल और असम की अदला-बदली है; तीस्ता–दिहांग खंड सबसे पूर्व में है।",
+    "कुमाऊँ को काली के पूर्व में रखा गया है; कुमाऊँ काली के पश्चिम में है, जो भारत–नेपाल सीमा है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0011",
+  "subtopic": "physical-india",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Which of the following hills is NOT a part of the Purvachal (Eastern hills) of the Himalaya?",
+  "options": [
+   "Patkai Hills",
+   "Naga Hills",
+   "Mizo Hills",
+   "Khasi Hills"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Purvachal (Patkai, Naga, Manipur and Mizo hills) is made mostly of sandstone. The Meghalaya plateau (Garo, Khasi, Jaintia hills) is an extension of the old Peninsular block.",
+   "optionNotes": [
+    "Part of the Purvachal along the Myanmar border.",
+    "Part of the Purvachal.",
+    "Part of the Purvachal (Lushai hills).",
+    "Correct: The Garo–Khasi–Jaintia hills form the Meghalaya plateau, an extension of the Peninsular Plateau."
+   ],
+   "trap": "The Khasi hills lie in the north-east, but geologically they belong to the Peninsular Plateau, not the Himalaya."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "The Purvachal comprises the Patkai hills, the Naga hills, the Manipur hills and the Mizo hills.",
+   "note": "Khasi Hills are in the Meghalaya plateau (kegy1/kegy102.txt), not Purvachal.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी पहाड़ी हिमालय के पूर्वाचल (पूर्वी पहाड़ियों) का भाग नहीं है?",
+   "options": [
+    "पटकाई पहाड़ियाँ",
+    "नागा पहाड़ियाँ",
+    "मिज़ो पहाड़ियाँ",
+    "खासी पहाड़ियाँ"
+   ],
+   "concept": "पूर्वाचल (पटकाई, नागा, मणिपुर और मिज़ो पहाड़ियाँ) अधिकतर बलुआ पत्थर से बना है। मेघालय पठार (गारो, खासी, जयंतिया पहाड़ियाँ) प्रायद्वीपीय खंड का ही प्राचीन विस्तार है।",
+   "optionNotes": [
+    "म्यांमार सीमा पर पूर्वाचल का भाग।",
+    "पूर्वाचल का भाग।",
+    "पूर्वाचल का भाग (लुशाई पहाड़ियाँ)।",
+    "सही: गारो–खासी–जयंतिया पहाड़ियाँ मेघालय पठार बनाती हैं, जो प्रायद्वीपीय पठार का विस्तार है।"
+   ],
+   "trap": "खासी पहाड़ियाँ उत्तर-पूर्व में हैं, परंतु भू-वैज्ञानिक रूप से वे हिमालय की नहीं, प्रायद्वीपीय पठार की हैं।"
+  }
+ },
+ {
+  "id": "GS-GE-0012",
+  "subtopic": "physical-india",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (feature of the Northern Plains) with List-II (description):\nList-I\nA. Bhabar\nB. Terai\nC. Bhangar\nD. Khadar\nList-II\n1. Wet, swampy belt where streams re-emerge\n2. Older alluvium on terraces above flood level, with kankar\n3. Newer, younger alluvium of flood plains, renewed almost every year\n4. Narrow belt of pebbles at the foot of the Shiwaliks where streams disappear",
+  "options": [
+   "A-4, B-1, C-2, D-3",
+   "A-1, B-4, C-2, D-3",
+   "A-4, B-1, C-3, D-2",
+   "A-1, B-4, C-3, D-2"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "From the hills outward: Bhabar (8–16 km of pebbles, streams sink), Terai (swampy, streams reappear), then the plains of older Bhangar and newer Khadar alluvium.",
+   "optionNotes": [
+    "Correct: Bhabar → pebbles, Terai → marshy, Bhangar → old alluvium, Khadar → new alluvium.",
+    "Swaps Bhabar and Terai; streams vanish in the porous Bhabar and re-emerge in the Terai.",
+    "Swaps Bhangar and Khadar; Bhangar is the older alluvium.",
+    "Swaps both pairs."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "known as bhabar. All the streams disappear in this bhabar belt... wet, swampy and marshy region known as terai... older alluvium... bhangar... khadar",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (उत्तरी मैदान की विशेषता) का सूची-II (विवरण) से मिलान कीजिए:\nसूची-I\nA. भाबर\nB. तराई\nC. भांगर\nD. खादर\nसूची-II\n1. नम, दलदली पट्टी जहाँ धाराएँ पुनः प्रकट होती हैं\n2. बाढ़ स्तर से ऊपर वेदिकाओं पर पुराना जलोढ़, कंकड़ सहित\n3. बाढ़ के मैदानों का नया, नवीन जलोढ़, जो लगभग प्रतिवर्ष नवीनीकृत होता है\n4. शिवालिक के पाद पर कंकड़-पत्थरों की संकरी पट्टी जहाँ धाराएँ लुप्त हो जाती हैं",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "concept": "पहाड़ियों से बाहर की ओर: भाबर (8–16 किमी कंकड़-पत्थर, धाराएँ समा जाती हैं), तराई (दलदली, धाराएँ पुनः प्रकट), फिर पुराने भांगर और नए खादर जलोढ़ के मैदान।",
+   "optionNotes": [
+    "सही: भाबर → कंकड़-पत्थर, तराई → दलदली, भांगर → पुराना जलोढ़, खादर → नया जलोढ़।",
+    "भाबर और तराई की अदला-बदली; छिद्रयुक्त भाबर में धाराएँ लुप्त होती हैं और तराई में पुनः प्रकट होती हैं।",
+    "भांगर और खादर की अदला-बदली; भांगर पुराना जलोढ़ है।",
+    "दोनों युग्मों की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0013",
+  "subtopic": "physical-india",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "In the Northern Plains, the term 'doab' refers to:",
+  "options": [
+   "a crescent-shaped sand dune",
+   "a longitudinal valley between the Lesser Himalaya and the Shiwaliks",
+   "the land between two confluent rivers",
+   "a backwater lagoon along the Kerala coast"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "Doab means the land lying between two rivers that meet, such as the Punjab doabs or the Ganga–Yamuna doab.",
+   "optionNotes": [
+    "That is a barchan.",
+    "That is a dun, e.g. Dehradun.",
+    "Correct: 'do' = two, 'ab' = water; e.g. the Ganga–Yamuna doab.",
+    "That is a kayal."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "'Doab' is made up of two words - 'do' meaning two and 'ab' meaning water.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "उत्तरी मैदान में 'दोआब' शब्द का अर्थ है:",
+   "options": [
+    "अर्धचंद्राकार रेत का टीला",
+    "लघु हिमालय और शिवालिक के बीच अनुदैर्ध्य घाटी",
+    "दो मिलने वाली नदियों के बीच की भूमि",
+    "केरल तट की लैगून (अनूप) कायल"
+   ],
+   "concept": "दोआब का अर्थ है दो मिलने वाली नदियों के बीच की भूमि, जैसे पंजाब के दोआब या गंगा–यमुना दोआब।",
+   "optionNotes": [
+    "यह बरखान है।",
+    "यह दून है, जैसे देहरादून।",
+    "सही: 'दो' = दो, 'आब' = पानी; जैसे गंगा–यमुना दोआब।",
+    "यह कायल है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0014",
+  "subtopic": "physical-india",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Indian Desert:\nI. It lies to the west of the Aravali hills.\nII. Crescent-shaped dunes called barchans cover large areas of it.\nIII. It receives more than 500 mm of rainfall a year.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Thar lies west of the Aravalis, receives below 150 mm of rain a year, has barchans over large areas, and its only large river is the Luni.",
+   "optionNotes": [
+    "III is false; rainfall is below 150 mm a year.",
+    "Correct: I and II are true; III is false because the desert gets below 150 mm a year.",
+    "I is true and III is false.",
+    "II is true (barchans are common) and III is false."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "Indian desert lies towards the western margins of the Aravali Hills... rainfall below 150 mm per year. Barchans (crescent-shaped dunes)",
+   "note": "Statement III (>500 mm) is false; NCERT says below 150 mm.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारतीय मरुस्थल के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह अरावली पहाड़ियों के पश्चिम में स्थित है।\nII. बरखान नामक अर्धचंद्राकार टीले इसके बड़े क्षेत्रों में फैले हैं।\nIII. यहाँ प्रति वर्ष 500 मिमी से अधिक वर्षा होती है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "I, II और III",
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I और III"
+   ],
+   "concept": "थार अरावली के पश्चिम में है, यहाँ वार्षिक वर्षा 150 मिमी से कम होती है, बड़े क्षेत्रों में बरखान हैं और इसकी एकमात्र बड़ी नदी लूनी है।",
+   "optionNotes": [
+    "III असत्य है; वर्षा प्रति वर्ष 150 मिमी से कम होती है।",
+    "सही: I और II सत्य हैं; III असत्य है क्योंकि मरुस्थल में 150 मिमी से कम वर्षा होती है।",
+    "I सत्य है और III असत्य है।",
+    "II सत्य है (बरखान सामान्य हैं) और III असत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0015",
+  "subtopic": "physical-india",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements:\nI. The Western Ghats are higher than the Eastern Ghats.\nII. The Eastern Ghats are continuous and can be crossed only through passes.\nIII. The height of the Western Ghats increases from north to south.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Western Ghats are continuous (crossed only through passes), average 900–1600 m and rise from north to south. The Eastern Ghats are lower (about 600 m) and broken by the Mahanadi, Godavari, Krishna and Kaveri.",
+   "optionNotes": [
+    "II is false; the Eastern Ghats are broken by rivers flowing into the Bay of Bengal.",
+    "II is false.",
+    "II is false.",
+    "Correct: I and III are true; II describes the Western Ghats, not the Eastern Ghats."
+   ],
+   "trap": "The two Ghats' descriptions are easy to swap. Continuous = Western; broken = Eastern."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "The Western Ghats are higher than the Eastern Ghats... Eastern Ghats are discontinuous... height of the Western Ghats progressively increases from north to south",
+   "note": "Statement II is false: it is the Western Ghats that are continuous and crossed only through passes.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित कथनों पर विचार कीजिए:\nI. पश्चिमी घाट पूर्वी घाट से ऊँचे हैं।\nII. पूर्वी घाट सतत हैं और उन्हें केवल दर्रों से ही पार किया जा सकता है।\nIII. पश्चिमी घाट की ऊँचाई उत्तर से दक्षिण की ओर बढ़ती है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और III"
+   ],
+   "concept": "पश्चिमी घाट सतत हैं (केवल दर्रों से पार), औसतन 900–1600 मीटर ऊँचे हैं और उत्तर से दक्षिण की ओर ऊँचे होते जाते हैं। पूर्वी घाट नीचे (लगभग 600 मीटर) हैं और महानदी, गोदावरी, कृष्णा तथा कावेरी द्वारा कटे हुए हैं।",
+   "optionNotes": [
+    "II असत्य है; पूर्वी घाट बंगाल की खाड़ी में गिरने वाली नदियों से कटे हुए हैं।",
+    "II असत्य है।",
+    "II असत्य है।",
+    "सही: I और III सत्य हैं; II पश्चिमी घाट का वर्णन है, पूर्वी घाट का नहीं।"
+   ],
+   "trap": "दोनों घाटों के वर्णन आसानी से उलट जाते हैं। सतत = पश्चिमी; कटे हुए = पूर्वी।"
+  }
+ },
+ {
+  "id": "GS-GE-0016",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The northern part of the eastern coastal plain of India is known as the:",
+  "options": [
+   "Northern Circar",
+   "Coromandel Coast",
+   "Konkan Coast",
+   "Malabar Coast"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "East coast: Northern Circar (north) and Coromandel (south). West coast: Konkan (north), Kannad plain (centre), Malabar (south).",
+   "optionNotes": [
+    "Correct: The northern part of the east coast.",
+    "The southern part of the east coast.",
+    "The northern part of the west coast (Mumbai–Goa).",
+    "The southern part of the west coast (Kerala)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "In the northern part, it is referred to as the Northern Circar",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के पूर्वी तटीय मैदान का उत्तरी भाग किस नाम से जाना जाता है?",
+   "options": [
+    "उत्तरी सरकार",
+    "कोरोमंडल तट",
+    "कोंकण तट",
+    "मालाबार तट"
+   ],
+   "concept": "पूर्वी तट: उत्तरी सरकार (उत्तर) और कोरोमंडल (दक्षिण)। पश्चिमी तट: कोंकण (उत्तर), कन्नड़ मैदान (मध्य), मालाबार (दक्षिण)।",
+   "optionNotes": [
+    "सही: पूर्वी तट का उत्तरी भाग।",
+    "पूर्वी तट का दक्षिणी भाग।",
+    "पश्चिमी तट का उत्तरी भाग (मुंबई–गोवा)।",
+    "पश्चिमी तट का दक्षिणी भाग (केरल)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0017",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Chilika Lake, the largest salt-water lake in India, lies in:",
+  "options": [
+   "Andhra Pradesh, on the Godavari delta",
+   "Tamil Nadu–Andhra border",
+   "Odisha, south of the Mahanadi delta",
+   "Rajasthan"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "Chilika is a coastal lagoon on the Odisha coast, south of the Mahanadi delta, and the largest salt-water lake in India.",
+   "optionNotes": [
+    "Kolleru, a freshwater lake, lies between the Godavari and Krishna deltas.",
+    "That is Pulicat Lake.",
+    "Correct: NCERT places it in Odisha, south of the Mahanadi delta.",
+    "Sambhar is Rajasthan's salt lake, inland, not a coastal lagoon."
+   ],
+   "trap": "Pulicat (AP–TN) and Chilika (Odisha) are both east-coast lagoons."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "largest salt water lake in India. It lies in the state of Odisha, to the south of the Mahanadi delta.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत की सबसे बड़ी खारे पानी की झील, चिल्का झील, कहाँ स्थित है?",
+   "options": [
+    "आंध्र प्रदेश में, गोदावरी डेल्टा पर",
+    "तमिलनाडु–आंध्र सीमा पर",
+    "ओडिशा में, महानदी डेल्टा के दक्षिण में",
+    "राजस्थान में"
+   ],
+   "concept": "चिल्का ओडिशा तट पर, महानदी डेल्टा के दक्षिण में स्थित एक तटीय लैगून है और भारत की सबसे बड़ी खारे पानी की झील है।",
+   "optionNotes": [
+    "कोलेरू मीठे पानी की झील है, जो गोदावरी और कृष्णा डेल्टा के बीच है।",
+    "यह पुलिकट झील है।",
+    "सही: NCERT इसे ओडिशा में, महानदी डेल्टा के दक्षिण में बताती है।",
+    "सांभर राजस्थान की नमकीन झील है, भीतरी भाग में, तटीय लैगून नहीं।"
+   ],
+   "trap": "पुलिकट (आंध्र–तमिलनाडु) और चिल्का (ओडिशा) दोनों पूर्वी तट की लैगून हैं।"
+  }
+ },
+ {
+  "id": "GS-GE-0018",
+  "subtopic": "physical-india",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "'Kayals', used for fishing, inland navigation and tourism, are a feature of the:",
+  "options": [
+   "Coromandel Coast",
+   "Malabar Coast",
+   "Konkan Coast",
+   "Northern Circar"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Structure and Physiography'",
+  "solution": {
+   "concept": "Kayals are backwaters (lagoons) along the Malabar Coast of Kerala, used for fishing, navigation and tourism (e.g. the Nehru Trophy boat race in Punnamada Kayal).",
+   "optionNotes": [
+    "Known for deltas and lagoons like Pulicat, not kayals.",
+    "Correct: Kayals are the backwaters of the Malabar (Kerala) coast.",
+    "A rocky, indented coast without the typical backwaters.",
+    "Known for the Mahanadi–Godavari deltas and Chilika."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy102.txt",
+   "quote": "Malabar coast has got certain distinguishing features in the form of 'Kayals' (backwaters), which are used for fishing, inland navigation",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मछली पकड़ने, अंतर्देशीय नौवहन और पर्यटन के लिए प्रयुक्त 'कायल' किसकी विशेषता है?",
+   "options": [
+    "कोरोमंडल तट",
+    "मालाबार तट",
+    "कोंकण तट",
+    "उत्तरी सरकार"
+   ],
+   "concept": "कायल केरल के मालाबार तट के अनूप (लैगून) हैं, जो मछली पकड़ने, नौवहन और पर्यटन के काम आते हैं (जैसे पुन्नमडा कायल में नेहरू ट्रॉफी नौका दौड़)।",
+   "optionNotes": [
+    "डेल्टाओं और पुलिकट जैसी लैगूनों के लिए प्रसिद्ध, कायल के लिए नहीं।",
+    "सही: कायल मालाबार (केरल) तट के अनूप हैं।",
+    "चट्टानी, कटा-फटा तट, जिसमें विशिष्ट अनूप नहीं हैं।",
+    "महानदी–गोदावरी डेल्टा और चिल्का के लिए प्रसिद्ध।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0019",
+  "subtopic": "physical-india",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The Deccan Trap region of the Peninsular Plateau is made of:",
+  "options": [
+   "sedimentary sandstones laid down in the Tethys Sea",
+   "recent alluvium deposited by the Godavari and Krishna",
+   "coral limestone",
+   "basaltic lava flows, i.e. igneous rocks of volcanic origin"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Deccan Trap is of volcanic origin. Its basalt weathers into black (regur) soil.",
+   "optionNotes": [
+    "Tethys sediments built the Himalaya, not the Deccan Trap.",
+    "Alluvium covers deltas, not the trap plateau.",
+    "Coral forms Lakshadweep, not the Deccan.",
+    "Correct: The Deccan Trap was built by fissure eruptions of basalt."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "black soil area known as Deccan Trap. This is of volcanic origin, hence, the rocks are igneous.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "प्रायद्वीपीय पठार का दक्कन ट्रैप क्षेत्र किससे बना है?",
+   "options": [
+    "टेथिस सागर में जमे अवसादी बलुआ पत्थर",
+    "गोदावरी और कृष्णा द्वारा जमा नवीन जलोढ़",
+    "प्रवाल चूना पत्थर",
+    "बेसाल्ट लावा प्रवाह, अर्थात ज्वालामुखीय उत्पत्ति की आग्नेय चट्टानें"
+   ],
+   "concept": "दक्कन ट्रैप ज्वालामुखीय उत्पत्ति का है। इसका बेसाल्ट अपक्षयित होकर काली (रेगुर) मिट्टी बनाता है।",
+   "optionNotes": [
+    "टेथिस के अवसादों से हिमालय बना, दक्कन ट्रैप नहीं।",
+    "जलोढ़ डेल्टाओं में पाया जाता है, ट्रैप पठार में नहीं।",
+    "प्रवाल से लक्षद्वीप बना है, दक्कन नहीं।",
+    "सही: दक्कन ट्रैप बेसाल्ट के दरार उद्भेदन से बना।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0020",
+  "subtopic": "physical-india",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Which highly eroded, broken hills on the north-western margin of the Peninsular Plateau run from Gujarat to Delhi in a south-west–north-east direction?",
+  "options": [
+   "The Aravali hills",
+   "The Satpura range",
+   "The Vindhya range",
+   "The Shiwaliks"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Aravalis are among the oldest fold mountains in the world, now heavily eroded and seen as broken hills from Gujarat to Delhi.",
+   "optionNotes": [
+    "Correct: Old, eroded relict mountains running SW–NE from Gujarat to Delhi.",
+    "Runs east–west, between the Narmada and the Tapi.",
+    "Runs east–west, north of the Narmada.",
+    "The young outer range of the Himalaya, not part of the Peninsula."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "Aravali Hills... highly eroded hills and are found as broken hills. They extend from Gujarat to Delhi in a southwest-northeast direction.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "प्रायद्वीपीय पठार के उत्तर-पश्चिमी किनारे की कौन-सी अत्यधिक अपरदित, टूटी हुई पहाड़ियाँ गुजरात से दिल्ली तक दक्षिण-पश्चिम–उत्तर-पूर्व दिशा में फैली हैं?",
+   "options": [
+    "अरावली पहाड़ियाँ",
+    "सतपुड़ा श्रेणी",
+    "विंध्य श्रेणी",
+    "शिवालिक"
+   ],
+   "concept": "अरावली विश्व के सबसे प्राचीन वलित पर्वतों में हैं, जो अब अत्यधिक अपरदित होकर गुजरात से दिल्ली तक टूटी पहाड़ियों के रूप में दिखती हैं।",
+   "optionNotes": [
+    "सही: प्राचीन, अपरदित अवशिष्ट पर्वत जो गुजरात से दिल्ली तक द.प.–उ.पू. दिशा में फैले हैं।",
+    "पूर्व–पश्चिम दिशा में, नर्मदा और ताप्ती के बीच फैली है।",
+    "पूर्व–पश्चिम दिशा में, नर्मदा के उत्तर में फैली है।",
+    "हिमालय की नवीन बाह्य श्रेणी, प्रायद्वीप का भाग नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0021",
+  "subtopic": "physical-india",
+  "type": "application",
+  "difficulty": 3,
+  "question": "The Chambal, Sind, Betwa and Ken rivers of the Central Highlands all flow from south-west to north-east. This tells us that:",
+  "options": [
+   "the Central Highlands slope towards the south-west",
+   "these rivers flow through rift valleys",
+   "the Central Highlands slope towards the north-east",
+   "these rivers drain into the Arabian Sea"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Central Highlands (north of the Narmada) are wider in the west and slope to the north-east. Their rivers flow SW → NE into the Yamuna–Ganga system.",
+   "optionNotes": [
+    "The rivers would then flow towards the south-west.",
+    "That is true of the Narmada and Tapi, which flow west, not of these rivers.",
+    "Correct: Rivers follow the slope, so their common direction shows the slope.",
+    "They reach the Yamuna/Ganga and finally the Bay of Bengal."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "the Chambal, the Sind, the Betwa and the Ken is from southwest to northeast, thus indicating the slope.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मध्य उच्चभूमि की चंबल, सिंध, बेतवा और केन नदियाँ सभी दक्षिण-पश्चिम से उत्तर-पूर्व की ओर बहती हैं। इससे ज्ञात होता है कि:",
+   "options": [
+    "मध्य उच्चभूमि का ढाल दक्षिण-पश्चिम की ओर है",
+    "ये नदियाँ भ्रंश घाटियों से होकर बहती हैं",
+    "मध्य उच्चभूमि का ढाल उत्तर-पूर्व की ओर है",
+    "ये नदियाँ अरब सागर में गिरती हैं"
+   ],
+   "concept": "मध्य उच्चभूमि (नर्मदा के उत्तर) पश्चिम में चौड़ी है और उत्तर-पूर्व की ओर ढालू है। इसकी नदियाँ द.प. → उ.पू. बहकर यमुना–गंगा तंत्र में मिलती हैं।",
+   "optionNotes": [
+    "तब नदियाँ दक्षिण-पश्चिम की ओर बहतीं।",
+    "यह नर्मदा और ताप्ती के लिए सत्य है, जो पश्चिम में बहती हैं, इन नदियों के लिए नहीं।",
+    "सही: नदियाँ ढाल का अनुसरण करती हैं, अतः उनकी सामान्य दिशा ढाल को दर्शाती है।",
+    "ये यमुना/गंगा में मिलती हैं और अंततः बंगाल की खाड़ी में पहुँचती हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0022",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Chotanagpur plateau, the eastern extension of the Central Highlands, is drained mainly by the:",
+  "options": [
+   "Chambal",
+   "Damodar",
+   "Tapi",
+   "Krishna"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Chotanagpur plateau (Jharkhand) is drained by the Damodar, which flows east through a rift valley rich in coal.",
+   "optionNotes": [
+    "Drains the Malwa region of the western Central Highlands.",
+    "Correct: NCERT names the Damodar as the river draining the Chotanagpur plateau.",
+    "Flows west through a rift valley south of the Satpura.",
+    "A Deccan river rising near Mahabaleshwar."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "The Chotanagpur plateau marks the further eastward extension, drained by the Damodar river.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मध्य उच्चभूमि का पूर्वी विस्तार, छोटानागपुर पठार, मुख्यतः किस नदी द्वारा अपवाहित है?",
+   "options": [
+    "चंबल",
+    "दामोदर",
+    "ताप्ती",
+    "कृष्णा"
+   ],
+   "concept": "छोटानागपुर पठार (झारखंड) का अपवाह दामोदर करती है, जो कोयला-समृद्ध भ्रंश घाटी से होकर पूर्व की ओर बहती है।",
+   "optionNotes": [
+    "मध्य उच्चभूमि के पश्चिमी भाग, मालवा क्षेत्र का अपवाह करती है।",
+    "सही: NCERT छोटानागपुर पठार का अपवाह करने वाली नदी दामोदर बताती है।",
+    "सतपुड़ा के दक्षिण में भ्रंश घाटी से होकर पश्चिम की ओर बहती है।",
+    "महाबलेश्वर के निकट से निकलने वाली दक्कन की नदी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0023",
+  "subtopic": "physical-india",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Himalayan pass) with List-II (state/UT):\nList-I\nA. Shipki La\nB. Nathu La\nC. Zoji La\nD. Bomdi La\nList-II\n1. Himachal Pradesh\n2. Arunachal Pradesh\n3. Sikkim\n4. Ladakh (on the Srinagar–Leh route)",
+  "options": [
+   "A-1, B-2, C-4, D-3",
+   "A-4, B-3, C-1, D-2",
+   "A-3, B-1, C-4, D-2",
+   "A-1, B-3, C-4, D-2"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 2 (Structure and Physiography); Survey of India physical map",
+  "solution": {
+   "concept": "Shipki La is where the Satluj enters India (HP); Nathu La links Sikkim with Tibet; Zoji La links the Kashmir valley with Ladakh; Bomdi La is in western Arunachal Pradesh.",
+   "optionNotes": [
+    "Swaps Nathu La and Bomdi La.",
+    "Swaps Shipki La and Zoji La.",
+    "Puts Shipki La in Sikkim and Nathu La in Himachal.",
+    "Correct: Shipki La (HP, Satluj gorge), Nathu La (Sikkim), Zoji La (Srinagar–Leh), Bomdi La (Arunachal)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Passes Shipki La, Nathu La, Bomdi La are only named (kegy1/kegy101.txt); their states, and Zoji La, are not given in the downloaded NCERT text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (हिमालयी दर्रा) का सूची-II (राज्य/केंद्र शासित प्रदेश) से मिलान कीजिए:\nसूची-I\nA. शिपकी ला\nB. नाथू ला\nC. ज़ोजी ला\nD. बोमडी ला\nसूची-II\n1. हिमाचल प्रदेश\n2. अरुणाचल प्रदेश\n3. सिक्किम\n4. लद्दाख (श्रीनगर–लेह मार्ग पर)",
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "concept": "शिपकी ला वह स्थान है जहाँ सतलुज भारत में प्रवेश करती है (हिमाचल); नाथू ला सिक्किम को तिब्बत से जोड़ता है; ज़ोजी ला कश्मीर घाटी को लद्दाख से जोड़ता है; बोमडी ला पश्चिमी अरुणाचल प्रदेश में है।",
+   "optionNotes": [
+    "नाथू ला और बोमडी ला की अदला-बदली है।",
+    "शिपकी ला और ज़ोजी ला की अदला-बदली है।",
+    "शिपकी ला को सिक्किम में और नाथू ला को हिमाचल में रखा गया है।",
+    "सही: शिपकी ला (हिमाचल, सतलुज गॉर्ज), नाथू ला (सिक्किम), ज़ोजी ला (श्रीनगर–लेह), बोमडी ला (अरुणाचल)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0024",
+  "subtopic": "physical-india",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "The 'Karewa' formations of the Kashmir Himalaya are important because they are:",
+  "options": [
+   "thick glacial and lake deposits used for growing saffron (zafran)",
+   "the main tea-growing slopes of the Himalaya",
+   "volcanic cones yielding sulphur",
+   "coral platforms in the high lakes of Ladakh"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 2 (Structure and Physiography)",
+  "solution": {
+   "concept": "Karewas are thick deposits of glacial clay and other material with moraines, found in the Kashmir valley and used for saffron.",
+   "optionNotes": [
+    "Correct: NCERT notes Karewas are useful for cultivating zafran, a local saffron.",
+    "Tea is grown in Assam and Darjeeling, not on Karewas.",
+    "Karewas are sedimentary deposits, not volcanoes.",
+    "Coral needs warm shallow seas; it does not grow in Himalayan lakes."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Karewa formations and saffron are not mentioned anywhere in the downloaded NCERT text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कश्मीर हिमालय की 'करेवा' संरचनाएँ इसलिए महत्वपूर्ण हैं क्योंकि वे:",
+   "options": [
+    "हिमानी और झील के मोटे निक्षेप हैं जिनमें केसर (ज़ाफ़रान) उगाया जाता है",
+    "हिमालय की मुख्य चाय-उत्पादक ढलानें हैं",
+    "गंधक देने वाले ज्वालामुखी शंकु हैं",
+    "लद्दाख की ऊँची झीलों में प्रवाल मंच हैं"
+   ],
+   "concept": "करेवा हिमानी चिकनी मिट्टी और अन्य पदार्थों के, हिमोढ़ सहित, मोटे निक्षेप हैं, जो कश्मीर घाटी में मिलते हैं और केसर की खेती के काम आते हैं।",
+   "optionNotes": [
+    "सही: NCERT के अनुसार करेवा ज़ाफ़रान (स्थानीय केसर) की खेती के लिए उपयोगी हैं।",
+    "चाय असम और दार्जिलिंग में उगती है, करेवा पर नहीं।",
+    "करेवा अवसादी निक्षेप हैं, ज्वालामुखी नहीं।",
+    "प्रवाल को गर्म उथले सागर चाहिए; यह हिमालयी झीलों में नहीं उगता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0025",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which is the longest and most important range of the Himachal (Lesser Himalaya)?",
+  "options": [
+   "Dhaula Dhar",
+   "Zaskar",
+   "Pir Panjal",
+   "Karakoram"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Himachal (Lesser Himalaya) includes the Pir Panjal (longest), the Dhaula Dhar and the Mahabharat ranges. It also has the Kashmir, Kangra and Kullu valleys.",
+   "optionNotes": [
+    "A prominent Lesser Himalayan range but shorter than the Pir Panjal.",
+    "A range of the Trans/Greater Himalaya, not the Himachal.",
+    "Correct: NCERT names the Pir Panjal as the longest and most important range.",
+    "A Trans-Himalayan range north of the Great Himalaya."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "While the Pir Panjal range forms the longest and the most important range",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हिमाचल (लघु हिमालय) की सबसे लंबी और सबसे महत्वपूर्ण श्रेणी कौन-सी है?",
+   "options": [
+    "धौलाधार",
+    "ज़ास्कर",
+    "पीर पंजाल",
+    "काराकोरम"
+   ],
+   "concept": "हिमाचल (लघु हिमालय) में पीर पंजाल (सबसे लंबी), धौलाधार और महाभारत श्रेणियाँ हैं। इसमें कश्मीर, कांगड़ा और कुल्लू घाटियाँ भी हैं।",
+   "optionNotes": [
+    "लघु हिमालय की प्रमुख श्रेणी, परंतु पीर पंजाल से छोटी।",
+    "ट्रांस/महान हिमालय की श्रेणी, हिमाचल की नहीं।",
+    "सही: NCERT पीर पंजाल को सबसे लंबी और सबसे महत्वपूर्ण श्रेणी बताती है।",
+    "महान हिमालय के उत्तर में ट्रांस-हिमालयी श्रेणी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0026",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The highest peak of the Andaman and Nicobar Islands, Saddle Peak, is located in:",
+  "options": [
+   "Great Nicobar",
+   "North Andaman",
+   "South Andaman",
+   "Middle Andaman"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Structure and Physiography'",
+  "solution": {
+   "concept": "Peaks of the islands: Saddle Peak (North Andaman, ≈738 m, highest), Mount Diavolo (Middle Andaman), Mount Koyob (South Andaman), Mount Thuiller (Great Nicobar).",
+   "optionNotes": [
+    "Mount Thuiller is the high point of Great Nicobar.",
+    "Correct: NCERT lists Saddle Peak (about 738 m) in North Andaman.",
+    "Mount Koyob is the South Andaman peak.",
+    "Mount Diavolo is the Middle Andaman peak."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy102.txt",
+   "quote": "Saddle peak (North Andaman - 738 m)",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अंडमान और निकोबार द्वीप-समूह की सबसे ऊँची चोटी, सैडल पीक, कहाँ स्थित है?",
+   "options": [
+    "ग्रेट निकोबार",
+    "उत्तरी अंडमान",
+    "दक्षिणी अंडमान",
+    "मध्य अंडमान"
+   ],
+   "concept": "द्वीपों की चोटियाँ: सैडल पीक (उत्तरी अंडमान, ≈738 मीटर, सबसे ऊँची), माउंट डियावोलो (मध्य अंडमान), माउंट कोयोब (दक्षिणी अंडमान), माउंट थुइलर (ग्रेट निकोबार)।",
+   "optionNotes": [
+    "माउंट थुइलर ग्रेट निकोबार का सबसे ऊँचा स्थान है।",
+    "सही: NCERT सैडल पीक (लगभग 738 मीटर) को उत्तरी अंडमान में बताती है।",
+    "माउंट कोयोब दक्षिणी अंडमान की चोटी है।",
+    "माउंट डियावोलो मध्य अंडमान की चोटी है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0027",
+  "subtopic": "physical-india",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The Deccan Plateau is a triangular landmass south of the Narmada. Which range flanks its broad base in the north?",
+  "options": [
+   "The Aravali range",
+   "The Nilgiri hills",
+   "The Kaimur hills",
+   "The Satpura range"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Deccan Plateau is bounded by the Satpura in the north, the Mahadev–Kaimur–Maikal in the north-east, and the Western and Eastern Ghats on its sides.",
+   "optionNotes": [
+    "Lies on the north-west margin of the Central Highlands.",
+    "Lie at the southern apex, where the Ghats meet.",
+    "Form the plateau's eastern extension, with the Mahadev hills and the Maikal range.",
+    "Correct: NCERT: the Satpura flanks the broad northern base of the Deccan Plateau."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "The Satpura range flanks its broad base in the north",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "दक्कन पठार नर्मदा के दक्षिण में एक त्रिभुजाकार भूखंड है। उसके चौड़े आधार को उत्तर में कौन-सी श्रेणी घेरती है?",
+   "options": [
+    "अरावली श्रेणी",
+    "नीलगिरि पहाड़ियाँ",
+    "कैमूर पहाड़ियाँ",
+    "सतपुड़ा श्रेणी"
+   ],
+   "concept": "दक्कन पठार की उत्तरी सीमा पर सतपुड़ा, उत्तर-पूर्व में महादेव–कैमूर–मैकाल, तथा पार्श्वों पर पश्चिमी और पूर्वी घाट हैं।",
+   "optionNotes": [
+    "मध्य उच्चभूमि के उत्तर-पश्चिमी किनारे पर स्थित है।",
+    "दक्षिणी शीर्ष पर स्थित हैं, जहाँ घाट मिलते हैं।",
+    "महादेव पहाड़ियों और मैकाल श्रेणी के साथ पठार का पूर्वी विस्तार बनाती हैं।",
+    "सही: NCERT: सतपुड़ा दक्कन पठार के चौड़े उत्तरी आधार को घेरती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0028",
+  "subtopic": "physical-india",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Fossils of marine organisms are found in the rocks of the Himalaya.\nReason (R): The Himalaya were formed by the folding of sediments laid down in the Tethys Sea when the Indian plate collided with the Eurasian plate.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 2 (Physical Features of India); NCERT Class 11 India: Physical Environment, Ch 2",
+  "solution": {
+   "concept": "The northward-moving Indian plate pushed against Eurasia, and the Tethys Sea sediments between them were folded up into the Himalaya. This is why marine fossils occur there.",
+   "optionNotes": [
+    "Correct: Both are true, and sea-floor sediments folded upwards explain marine fossils at high altitudes.",
+    "R directly explains why sea fossils occur on land at great heights.",
+    "R is the accepted plate-tectonic explanation of Himalayan origin.",
+    "A is true; marine fossils (e.g. ammonites) are found in the Himalaya."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Collision of Indian plate with Asia and the Tethys Sea are in kegy2/kegy204.txt, but marine fossils in Himalayan rocks and folding of Tethys sediments are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): हिमालय की चट्टानों में समुद्री जीवों के जीवाश्म मिलते हैं।\nकारण (R): जब भारतीय प्लेट यूरेशियाई प्लेट से टकराई, तब टेथिस सागर में जमे अवसादों के वलन से हिमालय का निर्माण हुआ।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "उत्तर की ओर बढ़ती भारतीय प्लेट यूरेशिया से टकराई और उनके बीच के टेथिस सागर के अवसाद मुड़कर हिमालय बन गए। इसीलिए वहाँ समुद्री जीवाश्म मिलते हैं।",
+   "optionNotes": [
+    "सही: दोनों सत्य हैं, और ऊपर की ओर मुड़े समुद्र-तल के अवसाद ऊँचाई पर समुद्री जीवाश्मों की व्याख्या करते हैं।",
+    "R सीधे बताता है कि अत्यधिक ऊँचाई पर स्थल में समुद्री जीवाश्म क्यों मिलते हैं।",
+    "R हिमालय की उत्पत्ति की मान्य प्लेट-विवर्तनिकी व्याख्या है।",
+    "A सत्य है; हिमालय में समुद्री जीवाश्म (जैसे अमोनाइट) मिलते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0029",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "According to NCERT, the physical features of India can be grouped into how many physiographic divisions?",
+  "options": [
+   "Four",
+   "Three",
+   "Six",
+   "Eight"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The six divisions: Himalayan Mountains, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains, Islands.",
+   "optionNotes": [
+    "Leaves out the Indian Desert and the Islands.",
+    "Only the Himalaya, Plains and Plateau, an incomplete list.",
+    "Correct: Himalaya, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains and Islands.",
+    "There is no eight-fold NCERT division."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "India can be divided into the following physiographic divisions (six listed: Himalayan Mountains, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains, Islands)",
+   "note": "Class 11 (kegy1/kegy102.txt) lists five divisions without the Islands; Class 9 gives six.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "NCERT के अनुसार भारत की भौतिक आकृतियों को कितने भौतिक प्रदेशों में बाँटा जा सकता है?",
+   "options": [
+    "चार",
+    "तीन",
+    "छह",
+    "आठ"
+   ],
+   "concept": "छह विभाग: हिमालय पर्वत, उत्तरी मैदान, प्रायद्वीपीय पठार, भारतीय मरुस्थल, तटीय मैदान, द्वीप।",
+   "optionNotes": [
+    "भारतीय मरुस्थल और द्वीपों को छोड़ देता है।",
+    "केवल हिमालय, मैदान और पठार, अधूरी सूची।",
+    "सही: हिमालय, उत्तरी मैदान, प्रायद्वीपीय पठार, भारतीय मरुस्थल, तटीय मैदान और द्वीप।",
+    "NCERT में आठ-विभागीय वर्गीकरण नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0030",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Western Ghats and the Eastern Ghats meet each other in the:",
+  "options": [
+   "Cardamom hills",
+   "Nilgiri hills",
+   "Javadi hills",
+   "Mahendragiri hills"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Structure and Physiography'",
+  "solution": {
+   "concept": "The Eastern Ghats run south-west and join the Western Ghats in the Nilgiri hills.",
+   "optionNotes": [
+    "Lie further south in Kerala–Tamil Nadu, part of the Western Ghats only.",
+    "Correct: The two Ghats join at the Nilgiris (Doddabetta region).",
+    "A part of the Eastern Ghats in Tamil Nadu.",
+    "In Odisha, at the northern end of the Eastern Ghats."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy102.txt",
+   "quote": "The Eastern and the Western Ghats meet each other at the Nilgiri hills.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पश्चिमी घाट और पूर्वी घाट एक-दूसरे से कहाँ मिलते हैं?",
+   "options": [
+    "इलायची की पहाड़ियाँ",
+    "नीलगिरि पहाड़ियाँ",
+    "जावादी पहाड़ियाँ",
+    "महेंद्रगिरि पहाड़ियाँ"
+   ],
+   "concept": "पूर्वी घाट दक्षिण-पश्चिम की ओर चलकर नीलगिरि पहाड़ियों में पश्चिमी घाट से मिल जाते हैं।",
+   "optionNotes": [
+    "केरल–तमिलनाडु में और दक्षिण में स्थित, केवल पश्चिमी घाट का भाग।",
+    "सही: दोनों घाट नीलगिरि (डोडाबेट्टा क्षेत्र) में मिलते हैं।",
+    "तमिलनाडु में पूर्वी घाट का एक भाग।",
+    "ओडिशा में, पूर्वी घाट के उत्तरी छोर पर।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0031",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under the Indus Water Treaty of 1960, India can use about what share of the total water carried by the Indus river system?",
+  "options": [
+   "50 per cent",
+   "80 per cent",
+   "33 per cent",
+   "20 per cent"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "The 1960 treaty gives India about 20% of the Indus system's water (mainly the eastern rivers), used for irrigation in Punjab, Haryana and south-western Rajasthan.",
+   "optionNotes": [
+    "Assumes an equal split, which the treaty does not make.",
+    "This is roughly Pakistan's share, the reverse of India's.",
+    "No such one-third rule exists in the treaty.",
+    "Correct: NCERT: India can use only 20% of the Indus system's water."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "According to the regulations of the Indus Water Treaty (1960), India can use only 20 per cent of the total water carried by the Indus river system.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1960 की सिंधु जल संधि के अंतर्गत भारत सिंधु नदी तंत्र के कुल जल का लगभग कितना भाग उपयोग कर सकता है?",
+   "options": [
+    "50 प्रतिशत",
+    "80 प्रतिशत",
+    "33 प्रतिशत",
+    "20 प्रतिशत"
+   ],
+   "concept": "1960 की संधि भारत को सिंधु तंत्र के जल का लगभग 20% (मुख्यतः पूर्वी नदियाँ) देती है, जिसका उपयोग पंजाब, हरियाणा और दक्षिण-पश्चिमी राजस्थान में सिंचाई के लिए होता है।",
+   "optionNotes": [
+    "बराबर बँटवारा मान लेता है, जो संधि में नहीं है।",
+    "यह लगभग पाकिस्तान का हिस्सा है, भारत के हिस्से का उलटा।",
+    "संधि में ऐसा एक-तिहाई का कोई नियम नहीं है।",
+    "सही: NCERT: भारत सिंधु तंत्र के जल का केवल 20% उपयोग कर सकता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0032",
+  "subtopic": "rivers-climate-soils",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following is NOT a tributary of the Indus?",
+  "options": [
+   "Ghaghara",
+   "Chenab",
+   "Shyok",
+   "Zaskar"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "Indus tributaries include the Zaskar, Shyok, Nubra and Hunza in the mountains and the Jhelum, Chenab, Ravi, Beas and Satluj in the plains.",
+   "optionNotes": [
+    "Correct: The Ghaghara is a left-bank tributary of the Ganga.",
+    "One of the five Punjab rivers that join the Indus.",
+    "Rises in the Karakoram and joins the Indus near Skardu.",
+    "Joins the Indus near Leh."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "Several tributaries, the Zaskar, the Nubra, the Shyok and the Hunza, join it in the Kashmir region",
+   "note": "Ghaghara is a tributary of the Ganga (iess1/iess103.txt).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी सिंधु की सहायक नदी नहीं है?",
+   "options": [
+    "घाघरा",
+    "चिनाब",
+    "श्योक",
+    "ज़ास्कर"
+   ],
+   "concept": "सिंधु की सहायक नदियों में पर्वतों में ज़ास्कर, श्योक, नुब्रा और हुंजा तथा मैदानों में झेलम, चिनाब, रावी, ब्यास और सतलुज सम्मिलित हैं।",
+   "optionNotes": [
+    "सही: घाघरा गंगा की बाएँ तट की सहायक नदी है।",
+    "सिंधु में मिलने वाली पंजाब की पाँच नदियों में से एक।",
+    "काराकोरम से निकलकर स्कर्दू के निकट सिंधु में मिलती है।",
+    "लेह के निकट सिंधु में मिलती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0033",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Brahmaputra is called the Tsang Po in Tibet and the Dihang where it enters Arunachal Pradesh. In Bangladesh, after the Teesta joins it, it is known as the:",
+  "options": [
+   "Padma",
+   "Meghna",
+   "Jamuna",
+   "Hooghly"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "Brahmaputra names: Tsang Po (Tibet) → Dihang (Arunachal) → Brahmaputra (Assam) → Jamuna (Bangladesh). It joins the Padma and then the Meghna.",
+   "optionNotes": [
+    "This is the name of the Ganga in Bangladesh.",
+    "The name of the combined stream after the Padma joins the Meghna.",
+    "Correct: In Bangladesh the Brahmaputra is called the Jamuna before it meets the Padma.",
+    "A distributary of the Ganga in West Bengal."
+   ],
+   "trap": "Padma = Ganga, Jamuna = Brahmaputra, in Bangladesh."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "Brahmaputra is known as the Tsang Po in Tibet and Jamuna in Bangladesh.",
+   "note": "Cited Class 11 drainage chapter does not use 'Jamuna'; Class 9 does.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "ब्रह्मपुत्र तिब्बत में सांग पो और अरुणाचल प्रदेश में प्रवेश करने पर दिहांग कहलाती है। बांग्लादेश में तीस्ता के मिलने के बाद इसे क्या कहा जाता है?",
+   "options": [
+    "पद्मा",
+    "मेघना",
+    "जमुना",
+    "हुगली"
+   ],
+   "concept": "ब्रह्मपुत्र के नाम: सांग पो (तिब्बत) → दिहांग (अरुणाचल) → ब्रह्मपुत्र (असम) → जमुना (बांग्लादेश)। यह पद्मा और फिर मेघना से मिलती है।",
+   "optionNotes": [
+    "यह बांग्लादेश में गंगा का नाम है।",
+    "पद्मा के मेघना से मिलने के बाद संयुक्त धारा का नाम।",
+    "सही: बांग्लादेश में ब्रह्मपुत्र पद्मा से मिलने से पहले जमुना कहलाती है।",
+    "पश्चिम बंगाल में गंगा की एक वितरिका।"
+   ],
+   "trap": "बांग्लादेश में पद्मा = गंगा, जमुना = ब्रह्मपुत्र।"
+  }
+ },
+ {
+  "id": "GS-GE-0034",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Majuli, the largest inhabited riverine island in the world, lies in which river?",
+  "options": [
+   "Ganga, in Bihar",
+   "Brahmaputra, in Assam",
+   "Godavari, in Andhra Pradesh",
+   "Mahanadi, in Odisha"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "Majuli in the braided Brahmaputra of Assam is the world's largest inhabited river island.",
+   "optionNotes": [
+    "The Ganga has sandbars and char islands but not Majuli.",
+    "Correct: NCERT: Majuli in the Brahmaputra is the largest inhabited riverine island in the world.",
+    "The Godavari delta has no island of this size.",
+    "Majuli is not on the Mahanadi."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "Majuli, in the Brahmaputra river, is the largest inhabited riverine island in the world.",
+   "note": "Majuli is in Class 9 Physical Features, not the Drainage chapter.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "विश्व का सबसे बड़ा आबाद नदीय द्वीप माजुली किस नदी में स्थित है?",
+   "options": [
+    "गंगा, बिहार में",
+    "ब्रह्मपुत्र, असम में",
+    "गोदावरी, आंध्र प्रदेश में",
+    "महानदी, ओडिशा में"
+   ],
+   "concept": "असम की गुंफित ब्रह्मपुत्र में स्थित माजुली विश्व का सबसे बड़ा आबाद नदी द्वीप है।",
+   "optionNotes": [
+    "गंगा में रेत के टीले और चार द्वीप हैं, परंतु माजुली नहीं।",
+    "सही: NCERT: ब्रह्मपुत्र का माजुली विश्व का सबसे बड़ा आबाद नदीय द्वीप है।",
+    "गोदावरी डेल्टा में इस आकार का कोई द्वीप नहीं है।",
+    "माजुली महानदी में नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0035",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The Sundarban delta, formed by the Ganga and the Brahmaputra, gets its name from:",
+  "options": [
+   "the Sundarban tiger reserve",
+   "a local ruler named Sundar",
+   "the beauty ('sundar') of its rivers",
+   "the Sundari tree, which grows well in its marshland"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "The Sundarban, the world's largest and fastest-growing delta, is named after the Sundari tree (a mangrove) and is home to the Royal Bengal tiger.",
+   "optionNotes": [
+    "The reserve is named after the delta, not the other way round.",
+    "There is no such origin.",
+    "A popular guess, but NCERT links the name to the Sundari tree.",
+    "Correct: NCERT says the name comes from the Sundari tree."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "The Sundarban Delta derived its name from the Sundari tree, which grows well in this region.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "गंगा और ब्रह्मपुत्र द्वारा निर्मित सुंदरबन डेल्टा का नाम किससे पड़ा है?",
+   "options": [
+    "सुंदरबन बाघ अभयारण्य से",
+    "सुंदर नामक एक स्थानीय शासक से",
+    "इसकी नदियों की सुंदरता ('सुंदर') से",
+    "सुंदरी वृक्ष से, जो इसके दलदली क्षेत्र में भली-भाँति उगता है"
+   ],
+   "concept": "सुंदरबन विश्व का सबसे बड़ा और सबसे तेज़ बढ़ने वाला डेल्टा है, जिसका नाम सुंदरी वृक्ष (एक मैंग्रोव) पर पड़ा है और यह रॉयल बंगाल टाइगर का घर है।",
+   "optionNotes": [
+    "अभयारण्य का नाम डेल्टा के नाम पर है, उलटा नहीं।",
+    "ऐसी कोई उत्पत्ति नहीं है।",
+    "लोकप्रिय अनुमान, परंतु NCERT नाम को सुंदरी वृक्ष से जोड़ती है।",
+    "सही: NCERT के अनुसार नाम सुंदरी वृक्ष से आया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0036",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which is the largest Peninsular river, also called the 'Dakshin Ganga'?",
+  "options": [
+   "Godavari",
+   "Krishna",
+   "Kaveri",
+   "Narmada"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "The Godavari (about 1500 km) rises in Nashik district (Maharashtra) and has the largest basin among Peninsular rivers.",
+   "optionNotes": [
+    "Correct: NCERT: the Godavari is the largest Peninsular river and is called the Dakshin Ganga.",
+    "The second-largest east-flowing Peninsular river.",
+    "Known for its steady flow, not the largest.",
+    "The largest west-flowing river of the Peninsula, not the largest overall."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "The Godavari is the largest Peninsular river... also known as the Dakshin Ganga.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "प्रायद्वीप की सबसे बड़ी नदी, जिसे 'दक्षिण गंगा' भी कहते हैं, कौन-सी है?",
+   "options": [
+    "गोदावरी",
+    "कृष्णा",
+    "कावेरी",
+    "नर्मदा"
+   ],
+   "concept": "गोदावरी (लगभग 1500 किमी) नासिक जिले (महाराष्ट्र) से निकलती है और प्रायद्वीपीय नदियों में इसका बेसिन सबसे बड़ा है।",
+   "optionNotes": [
+    "सही: NCERT: गोदावरी प्रायद्वीप की सबसे बड़ी नदी है और दक्षिण गंगा कहलाती है।",
+    "प्रायद्वीप की दूसरी सबसे बड़ी पूर्व की ओर बहने वाली नदी।",
+    "अपने स्थिर प्रवाह के लिए प्रसिद्ध, सबसे बड़ी नहीं।",
+    "प्रायद्वीप की पश्चिम की ओर बहने वाली सबसे बड़ी नदी, कुल मिलाकर सबसे बड़ी नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0037",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Kaveri rises in the:",
+  "options": [
+   "Mahabaleshwar area of the Western Ghats",
+   "Amarkantak plateau",
+   "Brahmagiri range of the Western Ghats",
+   "Nashik district"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "The Kaveri rises in the Brahmagiri range and reaches the Bay of Bengal south of Cuddalore. Its basin is shared by Karnataka, Kerala and Tamil Nadu.",
+   "optionNotes": [
+    "That is the source of the Krishna.",
+    "Source of the Narmada and the Son.",
+    "Correct: NCERT: the Kaveri rises in the Brahmagiri range (Kodagu, Karnataka).",
+    "Source of the Godavari."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "The Kaveri rises in the Brahmagri range of the Western Ghats",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कावेरी का उद्गम कहाँ है?",
+   "options": [
+    "पश्चिमी घाट का महाबलेश्वर क्षेत्र",
+    "अमरकंटक पठार",
+    "पश्चिमी घाट की ब्रह्मगिरि श्रेणी",
+    "नासिक जिला"
+   ],
+   "concept": "कावेरी ब्रह्मगिरि श्रेणी से निकलती है और कुड्डालोर के दक्षिण में बंगाल की खाड़ी में गिरती है। इसका बेसिन कर्नाटक, केरल और तमिलनाडु में साझा है।",
+   "optionNotes": [
+    "यह कृष्णा का उद्गम है।",
+    "नर्मदा और सोन का उद्गम।",
+    "सही: NCERT: कावेरी ब्रह्मगिरि श्रेणी (कोडागु, कर्नाटक) से निकलती है।",
+    "गोदावरी का उद्गम।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0038",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Tapi (Tapti), a west-flowing river, rises in the:",
+  "options": [
+   "Amarkantak hills, Madhya Pradesh",
+   "Satpura ranges in Betul district, Madhya Pradesh",
+   "Aravali hills near Ajmer",
+   "Western Ghats near Nashik"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "The Tapi rises in the Satpura ranges (Betul, MP), flows west in a rift valley parallel to the Narmada, and enters the Arabian Sea near Surat.",
+   "optionNotes": [
+    "That is the source of the Narmada.",
+    "Correct: NCERT gives this as the Tapi's source.",
+    "Source of the Luni.",
+    "Source of the Godavari, which flows east."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "The Tapi rises in the Satpura ranges, in the Betul district of Madhya Pradesh.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पश्चिम की ओर बहने वाली ताप्ती (तापी) नदी का उद्गम कहाँ है?",
+   "options": [
+    "अमरकंटक पहाड़ियाँ, मध्य प्रदेश",
+    "सतपुड़ा श्रेणियाँ, बैतूल जिला, मध्य प्रदेश",
+    "अजमेर के निकट अरावली पहाड़ियाँ",
+    "नासिक के निकट पश्चिमी घाट"
+   ],
+   "concept": "ताप्ती सतपुड़ा श्रेणियों (बैतूल, म.प्र.) से निकलती है, नर्मदा के समानांतर भ्रंश घाटी में पश्चिम की ओर बहती है और सूरत के निकट अरब सागर में गिरती है।",
+   "optionNotes": [
+    "यह नर्मदा का उद्गम है।",
+    "सही: NCERT इसे ताप्ती का उद्गम बताती है।",
+    "लूनी का उद्गम।",
+    "गोदावरी का उद्गम, जो पूर्व की ओर बहती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0039",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Hirakud dam is built across which river?",
+  "options": [
+   "Damodar",
+   "Satluj",
+   "Krishna",
+   "Mahanadi"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Water Resources'",
+  "solution": {
+   "concept": "Hirakud, on the Mahanadi in Odisha, is among the longest earthen dams in the world.",
+   "optionNotes": [
+    "Has DVC dams such as Maithon and Panchet.",
+    "The Bhakra–Nangal dam is on the Satluj.",
+    "The Nagarjuna Sagar dam is on the Krishna.",
+    "Correct: Hirakud, near Sambalpur in Odisha, is on the Mahanadi."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess103.txt",
+   "quote": "the Hirakud project in the Mahanadi basin integrates conservation of water with flood control.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हीराकुड बाँध किस नदी पर बना है?",
+   "options": [
+    "दामोदर",
+    "सतलुज",
+    "कृष्णा",
+    "महानदी"
+   ],
+   "concept": "ओडिशा में महानदी पर बना हीराकुड विश्व के सबसे लंबे मिट्टी के बाँधों में से एक है।",
+   "optionNotes": [
+    "इस पर मैथन और पंचेत जैसे DVC बाँध हैं।",
+    "भाखड़ा–नांगल बाँध सतलुज पर है।",
+    "नागार्जुन सागर बाँध कृष्णा पर है।",
+    "सही: ओडिशा में संबलपुर के निकट हीराकुड महानदी पर है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0040",
+  "subtopic": "rivers-climate-soils",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT a tributary of the Krishna?",
+  "options": [
+   "Wainganga",
+   "Tungabhadra",
+   "Bhima",
+   "Koyna"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "Krishna tributaries: Tungabhadra, Koyna, Ghatprabha, Musi, Bhima. Godavari tributaries: Purna, Wardha, Pranhita, Manjra, Wainganga, Penganga.",
+   "optionNotes": [
+    "Correct: The Wainganga is a tributary of the Godavari.",
+    "A major right-bank tributary of the Krishna.",
+    "Joins the Krishna in Karnataka.",
+    "Joins the Krishna near Karad in Maharashtra."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "The Godavari is joined by... the Wainganga and the Penganga; Krishna tributaries: Tungabhadra, Koyana, Ghatprabha, Musi, Bhima",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी कृष्णा की सहायक नदी नहीं है?",
+   "options": [
+    "वैनगंगा",
+    "तुंगभद्रा",
+    "भीमा",
+    "कोयना"
+   ],
+   "concept": "कृष्णा की सहायक नदियाँ: तुंगभद्रा, कोयना, घटप्रभा, मूसी, भीमा। गोदावरी की सहायक नदियाँ: पूर्णा, वर्धा, प्राणहिता, मंजरा, वैनगंगा, पेनगंगा।",
+   "optionNotes": [
+    "सही: वैनगंगा गोदावरी की सहायक नदी है।",
+    "कृष्णा की प्रमुख दाएँ तट की सहायक नदी।",
+    "कर्नाटक में कृष्णा से मिलती है।",
+    "महाराष्ट्र में कराड के निकट कृष्णा से मिलती है।"
+   ]
+  }
+ }
+]

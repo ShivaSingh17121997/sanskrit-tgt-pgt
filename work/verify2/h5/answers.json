@@ -1,0 +1,311 @@
+{
+ "SKT-RA-0001": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0002": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0003": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0004": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "elephant conch ornament vs moon; unsure"
+ },
+ "SKT-RA-0005": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0006": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0007": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0008": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "unsure of exact Kadambari wording"
+ },
+ "SKT-RA-0009": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0010": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "unsure"
+ },
+ "SKT-RA-0011": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0012": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0013": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0014": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0015": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "unsure of exact word"
+ },
+ "SKT-RA-0016": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0017": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0018": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "unsure"
+ },
+ "SKT-RA-0019": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0020": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0021": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0022": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0023": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0024": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0025": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0026": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0027": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "Mekhalaka vs Krishna"
+ },
+ "SKT-RA-0028": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0029": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0030": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0031": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0032": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0033": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0034": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0035": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0036": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0037": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0038": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0039": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0040": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0041": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0042": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0043": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0044": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0045": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0046": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0047": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "speaker uncertain; none clearly fits"
+ },
+ "SKT-RA-0048": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0049": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0050": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0051": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0052": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0053": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "story fits washerman but Hitopadesha text may say field-owner"
+ },
+ "SKT-RA-0054": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0055": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0056": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0057": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0058": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0059": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0060": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "Chakravaka vs Dirghamukha uncertain"
+ },
+ "SKT-RA-0061": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0062": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0063": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0064": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0065": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0066": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0067": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0068": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0069": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0070": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RA-0071": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0072": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RA-0073": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RA-0074": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RA-0075": {
+  "answer": 0,
+  "confidence": "high"
+ }
+}

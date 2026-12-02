@@ -1,0 +1,1665 @@
+[
+ {
+  "id": "GS-GA-0037",
+  "subtopic": "physical-india",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "The Tropic of Cancer does NOT pass through which of the following states?",
+  "options": [
+   "Tripura",
+   "Jharkhand",
+   "Mizoram",
+   "Odisha"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'India - Size and Location'",
+  "solution": {
+   "concept": "The Tropic of Cancer (23°30′N) passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+   "optionNotes": [
+    "Tripura is crossed by the Tropic of Cancer.",
+    "Jharkhand is crossed by the Tropic of Cancer (near Ranchi).",
+    "Mizoram is crossed by the Tropic of Cancer.",
+    "Correct: Odisha lies wholly south of the Tropic of Cancer."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess101.txt",
+   "quote": "The Tropic of Cancer does not pass through (a) Rajasthan (b) Odisha (c) Chhattisgarh (d) Tripura",
+   "note": "Only the end-of-chapter exercise implies it; no running-text list of states.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कर्क रेखा निम्नलिखित में से किस राज्य से नहीं गुज़रती?",
+   "options": [
+    "त्रिपुरा",
+    "झारखंड",
+    "मिज़ोरम",
+    "ओडिशा"
+   ],
+   "concept": "कर्क रेखा (23°30′उ.) आठ राज्यों से गुज़रती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।",
+   "optionNotes": [
+    "त्रिपुरा से कर्क रेखा गुज़रती है।",
+    "झारखंड से कर्क रेखा गुज़रती है (राँची के निकट)।",
+    "मिज़ोरम से कर्क रेखा गुज़रती है।",
+    "सही: ओडिशा पूर्णतः कर्क रेखा के दक्षिण में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0038",
+  "subtopic": "physical-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Standard Meridian of India (82°30′E), on which Indian Standard Time is based, passes through:",
+  "options": [
+   "Ujjain (Madhya Pradesh)",
+   "Mirzapur (Uttar Pradesh)",
+   "Nagpur (Maharashtra)",
+   "Jhansi (Uttar Pradesh)"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'India - Size and Location'",
+  "solution": {
+   "concept": "82°30′E, passing through Mirzapur in Uttar Pradesh, is taken as the Standard Meridian; IST is 5 h 30 min ahead of GMT.",
+   "optionNotes": [
+    "Ujjain was the prime meridian of traditional Indian astronomy, not of IST.",
+    "Correct: NCERT names Mirzapur as the town on the Standard Meridian.",
+    "Nagpur is near the geographic centre of India but lies at about 79°E.",
+    "Jhansi lies at about 78.5°E, well west of 82°30′E."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess101.txt",
+   "quote": "Standard Meridian of India (82 30'E) passing through Mirzapur (in Uttar Pradesh) is taken as the standard time for the whole country",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत का मानक याम्योत्तर (82°30′पू.), जिस पर भारतीय मानक समय आधारित है, कहाँ से गुज़रता है?",
+   "options": [
+    "उज्जैन (मध्य प्रदेश)",
+    "मिर्ज़ापुर (उत्तर प्रदेश)",
+    "नागपुर (महाराष्ट्र)",
+    "झाँसी (उत्तर प्रदेश)"
+   ],
+   "concept": "उत्तर प्रदेश के मिर्ज़ापुर से गुज़रने वाला 82°30′पू. मानक याम्योत्तर माना गया है; IST, GMT से 5 घंटे 30 मिनट आगे है।",
+   "optionNotes": [
+    "उज्जैन पारंपरिक भारतीय खगोल का शून्य याम्योत्तर था, IST का नहीं।",
+    "सही: NCERT मिर्ज़ापुर को मानक याम्योत्तर पर स्थित नगर बताती है।",
+    "नागपुर भारत के भौगोलिक केंद्र के निकट है, परंतु लगभग 79°पू. पर है।",
+    "झाँसी लगभग 78.5°पू. पर है, 82°30′पू. से काफ़ी पश्चिम में।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0039",
+  "subtopic": "physical-india",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Himalaya:\nI. The Himadri (Greater Himalaya) is the northernmost and highest range.\nII. The Shiwaliks, the outermost range, are made of unconsolidated sediments brought down by rivers.\nIII. Longitudinal valleys such as Dehradun, lying between the Lesser Himalaya and the Shiwaliks, are called Duns.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "The Himalaya has three parallel ranges: Himadri (highest, north), Himachal (Lesser Himalaya) and the Shiwaliks (outermost, of unconsolidated sediments). The longitudinal valleys between the Himachal and the Shiwaliks are called Duns (Dehra Dun, Kotli Dun, Patli Dun).",
+   "optionNotes": [
+    "Leaves out III, but NCERT explicitly calls these valleys Duns.",
+    "Leaves out I, but the Himadri is indeed the northernmost and highest range.",
+    "Correct: all three statements are true.",
+    "Leaves out II, but the Shiwaliks are made of unconsolidated sediments."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "Shiwaliks are known as Duns. Dehra Dun, Kotli Dun and Patli Dun ... composed of unconsolidated sediments brought down by rivers",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हिमालय के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. हिमाद्रि (महान हिमालय) सबसे उत्तरी और सबसे ऊँची श्रेणी है।\nII. शिवालिक, सबसे बाहरी श्रेणी, नदियों द्वारा लाए गए असंगठित अवसादों से बनी है।\nIII. लघु हिमालय और शिवालिक के बीच स्थित देहरादून जैसी अनुदैर्ध्य घाटियाँ दून कहलाती हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और III"
+   ],
+   "concept": "हिमालय में तीन समानांतर श्रेणियाँ हैं: हिमाद्रि (सबसे ऊँची, उत्तर में), हिमाचल (लघु हिमालय) और शिवालिक (सबसे बाहरी, असंगठित अवसादों की)। हिमाचल और शिवालिक के बीच की अनुदैर्ध्य घाटियाँ दून कहलाती हैं (देहरादून, कोटली दून, पटली दून)।",
+   "optionNotes": [
+    "III को छोड़ देता है, परंतु NCERT इन घाटियों को स्पष्टतः दून कहती है।",
+    "I को छोड़ देता है, परंतु हिमाद्रि वास्तव में सबसे उत्तरी और सबसे ऊँची श्रेणी है।",
+    "सही: तीनों कथन सत्य हैं।",
+    "II को छोड़ देता है, परंतु शिवालिक असंगठित अवसादों से बनी है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0040",
+  "subtopic": "physical-india",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (peak) with List-II (range):\nList-I\nA. Anamudi\nB. Doddabetta\nC. Mahendragiri\nD. Guru Shikhar\nList-II\n1. Aravalli\n2. Nilgiri Hills\n3. Eastern Ghats\n4. Anaimalai Hills (Western Ghats)",
+  "options": [
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-1, D-3",
+   "A-4, B-3, C-2, D-1"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, chapter 'Physical Features of India'",
+  "solution": {
+   "concept": "Anamudi (2,695 m, Anaimalai Hills) is the highest peak of peninsular India; Doddabetta (2,637 m) is in the Nilgiris; NCERT gives Mahendragiri (1,501 m) as the highest peak of the Eastern Ghats; Guru Shikhar (Mount Abu) is the highest point of the Aravallis.",
+   "optionNotes": [
+    "Correct: A-4, B-2, C-3, D-1.",
+    "Swaps Anamudi and Doddabetta; Anamudi is in the Anaimalai Hills, Doddabetta in the Nilgiris.",
+    "Swaps Mahendragiri and Guru Shikhar; Guru Shikhar is at Mount Abu in the Aravallis.",
+    "Places Doddabetta in the Eastern Ghats and Mahendragiri in the Nilgiris."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT gives Anai Mudi (highest Western Ghats) and Mahendragiri (highest Eastern Ghats) in iess1/iess102.txt, but Doddabetta-Nilgiri and Guru Shikhar-Aravalli are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (शिखर) का सूची-II (श्रेणी) से मिलान कीजिए:\nसूची-I\nA. अनाईमुडी\nB. डोडाबेट्टा\nC. महेंद्रगिरि\nD. गुरु शिखर\nसूची-II\n1. अरावली\n2. नीलगिरि पहाड़ियाँ\n3. पूर्वी घाट\n4. अनामलाई पहाड़ियाँ (पश्चिमी घाट)",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "concept": "अनाईमुडी (2,695 मीटर, अनामलाई पहाड़ियाँ) प्रायद्वीपीय भारत की सर्वोच्च चोटी है; डोडाबेट्टा (2,637 मीटर) नीलगिरि में है; NCERT महेंद्रगिरि (1,501 मीटर) को पूर्वी घाट की सर्वोच्च चोटी बताती है; गुरु शिखर (माउंट आबू) अरावली का सर्वोच्च बिंदु है।",
+   "optionNotes": [
+    "सही: A-4, B-2, C-3, D-1।",
+    "अनाईमुडी और डोडाबेट्टा की अदला-बदली है; अनाईमुडी अनामलाई पहाड़ियों में और डोडाबेट्टा नीलगिरि में है।",
+    "महेंद्रगिरि और गुरु शिखर की अदला-बदली है; गुरु शिखर अरावली में माउंट आबू पर है।",
+    "डोडाबेट्टा को पूर्वी घाट में और महेंद्रगिरि को नीलगिरि में रखा गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0041",
+  "subtopic": "physical-india",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Peninsular Plateau is one of the oldest landmasses of India.\nReason (R): It is a fragment of the ancient Gondwana landmass and is made up of very old crystalline, igneous and metamorphic rocks.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "NCERT: the Peninsular Plateau, made of old crystalline, igneous and metamorphic rocks, was formed due to the breaking and drifting of Gondwana land, and is thus a part of the oldest landmass.",
+   "optionNotes": [
+    "Correct: being a fragment of Gondwana land is why the plateau is among the oldest landmasses.",
+    "R is exactly the reason NCERT gives for the plateau being old, so it does explain A.",
+    "R is true: the plateau is a fragment of Gondwana land built of very old rocks.",
+    "A is true: the plateau is built of very old rocks."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "composed of the old crystalline, igneous and metamorphic rocks. It was formed due to the breaking and drifting of the Gondwana land and thus, making it a part of the oldest landmass",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): प्रायद्वीपीय पठार भारत के सबसे प्राचीन भूखंडों में से एक है।\nकारण (R): यह प्राचीन गोंडवाना भूखंड का एक खंड है और बहुत पुरानी क्रिस्टलीय, आग्नेय और रूपांतरित चट्टानों से बना है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "NCERT: प्राचीन क्रिस्टलीय, आग्नेय और रूपांतरित चट्टानों से बना प्रायद्वीपीय पठार गोंडवाना भूमि के टूटने और खिसकने से बना, और इस प्रकार सबसे प्राचीन भूखंड का भाग है।",
+   "optionNotes": [
+    "सही: गोंडवाना भूमि का खंड होना ही कारण है कि पठार सबसे प्राचीन भूखंडों में है।",
+    "R ठीक वही कारण है जो NCERT पठार के प्राचीन होने के लिए देती है, अतः यह A की व्याख्या करता है।",
+    "R सत्य है: पठार गोंडवाना भूमि का खंड है जो बहुत पुरानी चट्टानों से बना है।",
+    "A सत्य है: पठार बहुत पुरानी चट्टानों से बना है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0042",
+  "subtopic": "physical-india",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The Lakshadweep group of islands in the Arabian Sea is mainly of:",
+  "options": [
+   "volcanic origin",
+   "continental (detached mainland) origin",
+   "coral origin",
+   "deltaic origin"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Physical Features of India'",
+  "solution": {
+   "concept": "Lakshadweep is made up of small coral islands (atolls), with Kavaratti as its administrative headquarters. Barren Island in the Andaman Sea is India's active volcano.",
+   "optionNotes": [
+    "Volcanic origin applies to Barren and Narcondam islands in the Andaman Sea, not Lakshadweep.",
+    "The Andaman and Nicobar Islands are largely an extension of submerged mountain ranges, not Lakshadweep.",
+    "Correct: Lakshadweep is formed of coral atolls.",
+    "Deltaic islands such as the Sundarbans form at river mouths, not in the open Arabian Sea."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess102.txt",
+   "quote": "group of islands is composed of small coral isalnds",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अरब सागर में लक्षद्वीप द्वीप-समूह मुख्यतः किस उत्पत्ति का है?",
+   "options": [
+    "ज्वालामुखीय उत्पत्ति",
+    "महाद्वीपीय (टूटी मुख्य भूमि) उत्पत्ति",
+    "प्रवाल उत्पत्ति",
+    "डेल्टाई उत्पत्ति"
+   ],
+   "concept": "लक्षद्वीप छोटे प्रवाल द्वीपों (एटॉल) से बना है, जिसका प्रशासनिक मुख्यालय कवरत्ती है। अंडमान सागर का बैरन द्वीप भारत का सक्रिय ज्वालामुखी है।",
+   "optionNotes": [
+    "ज्वालामुखीय उत्पत्ति अंडमान सागर के बैरन और नारकोंडम द्वीपों पर लागू होती है, लक्षद्वीप पर नहीं।",
+    "अंडमान और निकोबार द्वीप मुख्यतः जलमग्न पर्वत श्रेणियों का विस्तार हैं, लक्षद्वीप नहीं।",
+    "सही: लक्षद्वीप प्रवाल एटॉलों से बना है।",
+    "सुंदरबन जैसे डेल्टाई द्वीप नदी-मुहानों पर बनते हैं, खुले अरब सागर में नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0043",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Bhagirathi and the Alaknanda join to form the Ganga at:",
+  "options": [
+   "Devprayag",
+   "Rudraprayag",
+   "Karnaprayag",
+   "Haridwar"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "The headwaters of the Ganga, the Bhagirathi (from Gangotri glacier) and the Alaknanda, meet at Devprayag in Uttarakhand; from here the river is called the Ganga.",
+   "optionNotes": [
+    "Correct: they meet at Devprayag.",
+    "At Rudraprayag the Mandakini joins the Alaknanda.",
+    "At Karnaprayag the Pindar joins the Alaknanda.",
+    "At Haridwar the Ganga leaves the mountains and enters the plains; it is not the confluence."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "Bhagirathi is fed by the Gangotri Glacier and joined by the Alaknanda at Devaprayag in Uttarakhand",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भागीरथी और अलकनंदा किस स्थान पर मिलकर गंगा बनाती हैं?",
+   "options": [
+    "देवप्रयाग",
+    "रुद्रप्रयाग",
+    "कर्णप्रयाग",
+    "हरिद्वार"
+   ],
+   "concept": "गंगा की प्रमुख धाराएँ, भागीरथी (गंगोत्री हिमनद से) और अलकनंदा, उत्तराखंड के देवप्रयाग में मिलती हैं; यहाँ से नदी गंगा कहलाती है।",
+   "optionNotes": [
+    "सही: वे देवप्रयाग में मिलती हैं।",
+    "रुद्रप्रयाग में मंदाकिनी अलकनंदा से मिलती है।",
+    "कर्णप्रयाग में पिंडर अलकनंदा से मिलती है।",
+    "हरिद्वार में गंगा पर्वतों से निकलकर मैदानों में प्रवेश करती है; यह संगम नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0044",
+  "subtopic": "rivers-climate-soils",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following rivers does NOT drain into the Bay of Bengal?",
+  "options": [
+   "Mahanadi",
+   "Godavari",
+   "Krishna",
+   "Tapi"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "Most peninsular rivers flow east into the Bay of Bengal. The Narmada and the Tapi are the main west-flowing rivers; they flow through rift valleys into the Arabian Sea and form estuaries.",
+   "optionNotes": [
+    "The Mahanadi flows east into the Bay of Bengal through Odisha.",
+    "The Godavari, the largest peninsular river, drains into the Bay of Bengal.",
+    "The Krishna also drains into the Bay of Bengal.",
+    "Correct: the Tapi flows west into the Arabian Sea."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "Mahanadi, the Godavari, the Krishna and the Kaveri flow eastwards ... The Narmada and the Tapi are the only long rivers, which flow west and make esturies",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी नदी बंगाल की खाड़ी में नहीं गिरती?",
+   "options": [
+    "महानदी",
+    "गोदावरी",
+    "कृष्णा",
+    "ताप्ती"
+   ],
+   "concept": "अधिकांश प्रायद्वीपीय नदियाँ पूर्व की ओर बंगाल की खाड़ी में बहती हैं। नर्मदा और ताप्ती प्रमुख पश्चिम-वाहिनी नदियाँ हैं; वे भ्रंश घाटियों से होकर अरब सागर में गिरती हैं और ज्वारनदमुख बनाती हैं।",
+   "optionNotes": [
+    "महानदी ओडिशा से होकर पूर्व की ओर बंगाल की खाड़ी में बहती है।",
+    "प्रायद्वीप की सबसे बड़ी नदी गोदावरी बंगाल की खाड़ी में गिरती है।",
+    "कृष्णा भी बंगाल की खाड़ी में गिरती है।",
+    "सही: ताप्ती पश्चिम की ओर अरब सागर में बहती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0045",
+  "subtopic": "rivers-climate-soils",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (soil) with List-II (characteristic):\nList-I\nA. Black soil\nB. Laterite soil\nC. Alluvial soil\nD. Arid soil\nList-II\n1. Formed by intense leaching under high temperature and heavy rainfall\n2. Most widespread soil, deposited by rivers\n3. Sandy and saline, often with a kankar layer below\n4. Develops deep cracks in the dry season; ideal for cotton",
+  "options": [
+   "A-1, B-4, C-2, D-3",
+   "A-4, B-1, C-2, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-4, B-1, C-3, D-2"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Resources and Development'",
+  "solution": {
+   "concept": "Black (regur) soil holds moisture and cracks when dry, suits cotton; laterite forms by intense leaching in hot, wet regions; alluvial soil is the most widespread; arid soil is sandy, saline, with kankar in lower horizons.",
+   "optionNotes": [
+    "Swaps black and laterite soils; cracks in dry season are typical of black soil.",
+    "Correct: A-4, B-1, C-2, D-3.",
+    "Swaps laterite and alluvial characteristics; leaching is the laterite process.",
+    "Swaps alluvial and arid soils; kankar is a feature of arid soils."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess101.txt",
+   "quote": "Black soil is ideal for growing cotton ... Laterite soil is the result of intense leaching ... generally sandy ... saline ... Kankar layer",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (मिट्टी) का सूची-II (विशेषता) से मिलान कीजिए:\nसूची-I\nA. काली मिट्टी\nB. लैटेराइट मिट्टी\nC. जलोढ़ मिट्टी\nD. शुष्क मिट्टी\nसूची-II\n1. उच्च तापमान और भारी वर्षा में तीव्र निक्षालन से बनी\n2. सर्वाधिक विस्तृत मिट्टी, नदियों द्वारा जमा की गई\n3. रेतीली और लवणीय, प्रायः नीचे कंकड़ की परत सहित\n4. शुष्क ऋतु में गहरी दरारें पड़ती हैं; कपास के लिए आदर्श",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "concept": "काली (रेगुर) मिट्टी नमी धारण करती है और सूखने पर फटती है, कपास के उपयुक्त; लैटेराइट गर्म, आर्द्र क्षेत्रों में तीव्र निक्षालन से बनती है; जलोढ़ मिट्टी सर्वाधिक विस्तृत है; शुष्क मिट्टी रेतीली, लवणीय होती है और निचले संस्तरों में कंकड़ होता है।",
+   "optionNotes": [
+    "काली और लैटेराइट मिट्टियों की अदला-बदली है; शुष्क ऋतु में दरारें काली मिट्टी की विशेषता हैं।",
+    "सही: A-4, B-1, C-2, D-3।",
+    "लैटेराइट और जलोढ़ की विशेषताओं की अदला-बदली है; निक्षालन लैटेराइट की प्रक्रिया है।",
+    "जलोढ़ और शुष्क मिट्टियों की अदला-बदली है; कंकड़ शुष्क मिट्टियों की विशेषता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0046",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "'Mango showers', the pre-monsoon showers that help in the early ripening of mangoes, are common in:",
+  "options": [
+   "Punjab and Haryana",
+   "Kerala and Karnataka",
+   "West Bengal and Assam",
+   "Rajasthan and Gujarat"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Climate'",
+  "solution": {
+   "concept": "Towards the end of summer, pre-monsoon showers occur in Kerala and Karnataka; they are called mango showers. In Bengal and Assam, the violent evening thunderstorms of this season are the Kaal Baisakhi (Nor'westers).",
+   "optionNotes": [
+    "Punjab and Haryana get winter rain from western disturbances, not mango showers.",
+    "Correct: mango showers are typical of Kerala and Karnataka.",
+    "West Bengal and Assam get Kaal Baisakhi (Nor'westers) before the monsoon.",
+    "Rajasthan and Gujarat get hot, dry 'loo' winds in summer, not mango showers."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess104.txt",
+   "quote": "pre-monsoon showers are common especially, in Kerala and Karnataka. They help in the early ripening of mangoes, ... 'mango showers'",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'आम की बौछार' (मैंगो शावर्स), मानसून-पूर्व बौछारें जो आमों को शीघ्र पकाने में सहायक हैं, कहाँ सामान्य हैं?",
+   "options": [
+    "पंजाब और हरियाणा",
+    "केरल और कर्नाटक",
+    "पश्चिम बंगाल और असम",
+    "राजस्थान और गुजरात"
+   ],
+   "concept": "ग्रीष्म के अंत में केरल और कर्नाटक में मानसून-पूर्व बौछारें होती हैं; इन्हें आम की बौछार कहते हैं। बंगाल और असम में इस ऋतु के प्रचंड सायंकालीन आँधी-तूफ़ान काल बैसाखी (नॉर'वेस्टर) हैं।",
+   "optionNotes": [
+    "पंजाब और हरियाणा में पश्चिमी विक्षोभ से शीतकालीन वर्षा होती है, आम की बौछार नहीं।",
+    "सही: आम की बौछार केरल और कर्नाटक की विशेषता है।",
+    "पश्चिम बंगाल और असम में मानसून से पहले काल बैसाखी (नॉर'वेस्टर) आती है।",
+    "राजस्थान और गुजरात में ग्रीष्म में गर्म, शुष्क 'लू' चलती है, आम की बौछार नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0047",
+  "subtopic": "rivers-climate-soils",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the climate of India:\nI. According to NCERT, Mawsynram receives the highest average annual rainfall in the world.\nII. The Tamil Nadu coast receives a large part of its rainfall during October–November.\nIII. Western cyclonic disturbances bring winter rainfall mainly to Tamil Nadu.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Climate'",
+  "solution": {
+   "concept": "Mawsynram (Meghalaya) has the highest average rainfall in the world. The Tamil Nadu coast gets much of its rain from the retreating/north-east monsoon in October–November. Western disturbances from the Mediterranean bring winter rain to the north-west (Punjab, Haryana), not Tamil Nadu.",
+   "optionNotes": [
+    "Includes III; western disturbances affect north-western India, not the south-east coast.",
+    "Includes III and leaves out the true statement II.",
+    "III is false, so all three cannot be correct.",
+    "Correct: I and II are true; III is false."
+   ],
+   "trap": "Winter rain: north-west India from western disturbances; Tamil Nadu from the north-east (retreating) monsoon."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess104.txt",
+   "quote": "Mawsynram in the southern ranges of the Khasi Hills receives the highest average rainfall in the world.",
+   "note": "NCERT also says Coromandel coast rain comes from Oct-Nov cyclones/retreating monsoon and western disturbances give winter rain to the north.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत की जलवायु के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. NCERT के अनुसार मावसिनराम में विश्व की सर्वाधिक औसत वार्षिक वर्षा होती है।\nII. तमिलनाडु तट पर अक्तूबर–नवंबर में अपनी वर्षा का बड़ा भाग मिलता है।\nIII. पश्चिमी चक्रवाती विक्षोभ मुख्यतः तमिलनाडु में शीतकालीन वर्षा लाते हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III",
+    "केवल I और II"
+   ],
+   "concept": "मावसिनराम (मेघालय) में विश्व की सर्वाधिक औसत वर्षा होती है। तमिलनाडु तट को अक्तूबर–नवंबर में लौटते/उत्तर-पूर्वी मानसून से बहुत वर्षा मिलती है। भूमध्य सागर से आने वाले पश्चिमी विक्षोभ उत्तर-पश्चिम (पंजाब, हरियाणा) में शीतकालीन वर्षा लाते हैं, तमिलनाडु में नहीं।",
+   "optionNotes": [
+    "III को सम्मिलित करता है; पश्चिमी विक्षोभ उत्तर-पश्चिमी भारत को प्रभावित करते हैं, दक्षिण-पूर्वी तट को नहीं।",
+    "III को सम्मिलित करता है और सत्य कथन II को छोड़ देता है।",
+    "III असत्य है, इसलिए तीनों सही नहीं हो सकते।",
+    "सही: I और II सत्य हैं; III असत्य है।"
+   ],
+   "trap": "शीतकालीन वर्षा: उत्तर-पश्चिम भारत में पश्चिमी विक्षोभ से; तमिलनाडु में उत्तर-पूर्वी (लौटते) मानसून से।"
+  }
+ },
+ {
+  "id": "GS-GA-0048",
+  "subtopic": "rivers-climate-soils",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Narmada flows westward through a rift valley and drains into the Arabian Sea.\nReason (R): The Narmada rises near Amarkantak in Madhya Pradesh.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "The Narmada rises near Amarkantak and flows west through a rift valley formed by faulting, between the Vindhya and Satpura ranges. Its westward flow is due to the rift valley, not because of where it rises; the Son also rises near Amarkantak but flows north-east.",
+   "optionNotes": [
+    "R only gives the source; it does not explain the westward flow (the Son rises nearby and flows north-east).",
+    "Correct: both are true, but the source of the river does not explain its direction of flow.",
+    "R is true: the Narmada rises near Amarkantak.",
+    "A is true: the Narmada is a west-flowing river in a rift valley."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "The Tapi ... also flows in a rift valley parallel to the Narmada; The Narmada rises in the Amarkantak hills",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): नर्मदा भ्रंश घाटी से होकर पश्चिम की ओर बहती है और अरब सागर में गिरती है।\nकारण (R): नर्मदा मध्य प्रदेश में अमरकंटक के निकट से निकलती है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "नर्मदा अमरकंटक के निकट से निकलकर विंध्य और सतपुड़ा श्रेणियों के बीच भ्रंशन से बनी भ्रंश घाटी में पश्चिम की ओर बहती है। इसका पश्चिम की ओर बहना भ्रंश घाटी के कारण है, उद्गम-स्थान के कारण नहीं; सोन भी अमरकंटक के निकट से निकलती है, परंतु उत्तर-पूर्व की ओर बहती है।",
+   "optionNotes": [
+    "R केवल उद्गम बताता है; यह पश्चिम की ओर प्रवाह की व्याख्या नहीं करता (सोन निकट ही से निकलकर उत्तर-पूर्व में बहती है)।",
+    "सही: दोनों सत्य हैं, परंतु नदी का उद्गम उसके प्रवाह की दिशा की व्याख्या नहीं करता।",
+    "R सत्य है: नर्मदा अमरकंटक के निकट से निकलती है।",
+    "A सत्य है: नर्मदा भ्रंश घाटी में पश्चिम-वाहिनी नदी है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0049",
+  "subtopic": "economic-geography",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following is a rabi crop and NOT a kharif crop?",
+  "options": [
+   "Wheat",
+   "Paddy (rice)",
+   "Cotton",
+   "Groundnut"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Agriculture'",
+  "solution": {
+   "concept": "Rabi crops are sown in winter (October–December) and harvested in summer (April–June): wheat, barley, peas, gram, mustard. Kharif crops are sown with the monsoon: paddy, maize, jowar, bajra, cotton, groundnut, soybean.",
+   "optionNotes": [
+    "Correct: wheat is the main rabi crop.",
+    "Paddy is the main kharif crop, sown with the onset of the monsoon.",
+    "Cotton is a kharif crop.",
+    "Groundnut is a kharif oilseed crop."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess104.txt",
+   "quote": "Rabi crops are sown in winter from October ... Kharif crops are grown with the onset of monsoon ... paddy, maize, jowar, bajra, ... cotton, jute, groundnut and soyabean",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी रबी फसल है, खरीफ फसल नहीं?",
+   "options": [
+    "गेहूँ",
+    "धान (चावल)",
+    "कपास",
+    "मूँगफली"
+   ],
+   "concept": "रबी फसलें शीत ऋतु (अक्तूबर–दिसंबर) में बोई जाती हैं और ग्रीष्म (अप्रैल–जून) में काटी जाती हैं: गेहूँ, जौ, मटर, चना, सरसों। खरीफ फसलें मानसून के साथ बोई जाती हैं: धान, मक्का, ज्वार, बाजरा, कपास, मूँगफली, सोयाबीन।",
+   "optionNotes": [
+    "सही: गेहूँ मुख्य रबी फसल है।",
+    "धान मुख्य खरीफ फसल है, जो मानसून के आगमन के साथ बोई जाती है।",
+    "कपास खरीफ फसल है।",
+    "मूँगफली खरीफ की तिलहन फसल है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0050",
+  "subtopic": "economic-geography",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (place) with List-II (resource for which it is known):\nList-I\nA. Jharia\nB. Khetri\nC. Kudremukh\nD. Digboi\nList-II\n1. Copper\n2. Petroleum\n3. Iron ore\n4. Coal",
+  "options": [
+   "A-1, B-4, C-3, D-2",
+   "A-4, B-3, C-1, D-2",
+   "A-4, B-1, C-3, D-2",
+   "A-4, B-1, C-2, D-3"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Minerals and Energy Resources'",
+  "solution": {
+   "concept": "Jharia (Jharkhand) – coal; Khetri (Rajasthan) – copper; Kudremukh (Karnataka) – iron ore; Digboi (Assam) – petroleum, India's oldest oil field.",
+   "optionNotes": [
+    "Swaps Jharia and Khetri.",
+    "Swaps Khetri and Kudremukh.",
+    "Correct: coal, copper, iron ore, petroleum.",
+    "Swaps Kudremukh and Digboi."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess105.txt",
+   "quote": "Kudremukh mines ... Khetri mines in Rajasthan ... Jharia, Raniganj, Bokaro ... Digboi",
+   "note": "Each place appears under its resource.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (स्थान) का सूची-II (संसाधन जिसके लिए प्रसिद्ध है) से मिलान कीजिए:\nसूची-I\nA. झरिया\nB. खेतड़ी\nC. कुद्रेमुख\nD. डिगबोई\nसूची-II\n1. ताँबा\n2. पेट्रोलियम\n3. लौह अयस्क\n4. कोयला",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "concept": "झरिया (झारखंड) – कोयला; खेतड़ी (राजस्थान) – ताँबा; कुद्रेमुख (कर्नाटक) – लौह अयस्क; डिगबोई (असम) – पेट्रोलियम, भारत का सबसे पुराना तेल क्षेत्र।",
+   "optionNotes": [
+    "झरिया और खेतड़ी की अदला-बदली है।",
+    "खेतड़ी और कुद्रेमुख की अदला-बदली है।",
+    "सही: कोयला, ताँबा, लौह अयस्क, पेट्रोलियम।",
+    "कुद्रेमुख और डिगबोई की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0051",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "According to Census 2011, the overall literacy rate of India was about:",
+  "options": [
+   "64.84%",
+   "82.14%",
+   "65.46%",
+   "74.04%"
+  ],
+  "answer": 3,
+  "source": "Census of India 2011, Primary Census Abstract",
+  "solution": {
+   "concept": "Census 2011 recorded an overall literacy rate of 74.04% (male 82.14%, female 65.46%), up from 64.84% in 2001.",
+   "optionNotes": [
+    "64.84% was the literacy rate in Census 2001.",
+    "82.14% was the male literacy rate in 2011.",
+    "65.46% was the female literacy rate in 2011.",
+    "Correct: 74.04% overall."
+   ]
+  },
+  "hi": {
+   "question": "2011 की जनगणना के अनुसार भारत की समग्र साक्षरता दर लगभग थी:",
+   "options": [
+    "64.84%",
+    "82.14%",
+    "65.46%",
+    "74.04%"
+   ],
+   "concept": "2011 की जनगणना में समग्र साक्षरता दर 74.04% (पुरुष 82.14%, महिला 65.46%) दर्ज हुई, जो 2001 में 64.84% थी।",
+   "optionNotes": [
+    "64.84% 2001 की जनगणना की साक्षरता दर थी।",
+    "82.14% 2011 में पुरुष साक्षरता दर थी।",
+    "65.46% 2011 में महिला साक्षरता दर थी।",
+    "सही: समग्र 74.04%।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0052",
+  "subtopic": "world-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Challenger Deep, the deepest known point in the oceans, lies in the:",
+  "options": [
+   "Puerto Rico Trench, Atlantic Ocean",
+   "Mariana Trench, Pacific Ocean",
+   "Java (Sunda) Trench, Indian Ocean",
+   "Tonga Trench, Pacific Ocean"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, chapter 'Water (Oceans)'",
+  "solution": {
+   "concept": "The Challenger Deep in the Mariana Trench (western Pacific, near Guam) is about 11 km deep, the deepest known point on Earth.",
+   "optionNotes": [
+    "The Puerto Rico Trench is the deepest point of the Atlantic, but much shallower.",
+    "Correct: the Challenger Deep is in the Mariana Trench.",
+    "The Java (Sunda) Trench is the deepest part of the Indian Ocean.",
+    "The Tonga Trench is the second deepest trench, not the site of the Challenger Deep."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Challenger Deep / Mariana Trench not mentioned in any downloaded Class 11 Fundamentals of Physical Geography chapter.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "महासागरों का सबसे गहरा ज्ञात बिंदु, चैलेंजर डीप, कहाँ स्थित है?",
+   "options": [
+    "प्यूर्टो रिको गर्त, अटलांटिक महासागर",
+    "मेरियाना गर्त, प्रशांत महासागर",
+    "जावा (सुंडा) गर्त, हिंद महासागर",
+    "टोंगा गर्त, प्रशांत महासागर"
+   ],
+   "concept": "मेरियाना गर्त (पश्चिमी प्रशांत, गुआम के निकट) में चैलेंजर डीप लगभग 11 किमी गहरा है, जो पृथ्वी का सबसे गहरा ज्ञात बिंदु है।",
+   "optionNotes": [
+    "प्यूर्टो रिको गर्त अटलांटिक का सबसे गहरा बिंदु है, परंतु बहुत उथला है।",
+    "सही: चैलेंजर डीप मेरियाना गर्त में है।",
+    "जावा (सुंडा) गर्त हिंद महासागर का सबसे गहरा भाग है।",
+    "टोंगा गर्त दूसरा सबसे गहरा गर्त है, चैलेंजर डीप का स्थल नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0053",
+  "subtopic": "world-geography",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the atmosphere:\nI. Most of the ozone in the atmosphere is found in the stratosphere.\nII. Almost all weather phenomena occur in the troposphere.\nIII. In the troposphere, temperature increases with height.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Composition and Structure of Atmosphere'",
+  "solution": {
+   "concept": "The ozone layer lies in the stratosphere. Weather (clouds, rain, storms) happens in the troposphere, where temperature falls with height at about 1 °C per 165 m (normal lapse rate).",
+   "optionNotes": [
+    "Includes III; temperature decreases with height in the troposphere.",
+    "Includes III and leaves out the true statement II.",
+    "Correct: I and II are true; III is false.",
+    "III is false, so all three cannot be correct."
+   ],
+   "trap": "Temperature rises with height in the stratosphere (because ozone absorbs UV), not in the troposphere."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy207.txt",
+   "quote": "stratosphere ... contains the ozone layer ... temperature in this layer decreases at the rate of 1 C for every 165m of height",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वायुमंडल के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. वायुमंडल की अधिकांश ओज़ोन समताप मंडल में पाई जाती है।\nII. लगभग सभी मौसमी घटनाएँ क्षोभ मंडल में होती हैं।\nIII. क्षोभ मंडल में ऊँचाई के साथ तापमान बढ़ता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल II और III",
+    "केवल I और III",
+    "केवल I और II",
+    "I, II और III"
+   ],
+   "concept": "ओज़ोन परत समताप मंडल में है। मौसम (बादल, वर्षा, तूफ़ान) क्षोभ मंडल में होता है, जहाँ तापमान ऊँचाई के साथ लगभग 1 °C प्रति 165 मीटर (सामान्य ह्रास दर) घटता है।",
+   "optionNotes": [
+    "III को सम्मिलित करता है; क्षोभ मंडल में ऊँचाई के साथ तापमान घटता है।",
+    "III को सम्मिलित करता है और सत्य कथन II को छोड़ देता है।",
+    "सही: I और II सत्य हैं; III असत्य है।",
+    "III असत्य है, इसलिए तीनों सही नहीं हो सकते।"
+   ],
+   "trap": "ऊँचाई के साथ तापमान समताप मंडल में बढ़ता है (क्योंकि ओज़ोन पराबैंगनी किरणें अवशोषित करती है), क्षोभ मंडल में नहीं।"
+  }
+ },
+ {
+  "id": "GS-GA-0054",
+  "subtopic": "world-geography",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): The atmosphere is heated mainly from below, by long-wave radiation from the Earth's surface, rather than directly by sunlight.\nReason (R): Incoming solar radiation is mostly short-wave and passes through the atmosphere largely without heating it.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Solar Radiation, Heat Balance and Temperature'",
+  "solution": {
+   "concept": "The atmosphere is largely transparent to short-wave insolation. The heated Earth radiates long-wave (terrestrial) radiation, which greenhouse gases absorb, so the atmosphere is heated indirectly from below.",
+   "optionNotes": [
+    "Correct: because short-wave insolation passes through, the air is heated mainly by terrestrial radiation.",
+    "R is the very reason the atmosphere is heated from below.",
+    "R is true: insolation is mainly short-wave radiation.",
+    "A is true: NCERT states the atmosphere is heated indirectly by terrestrial radiation."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy208.txt",
+   "quote": "The atmosphere is largely transparent to short wave solar radiation ... the atmosphere is indirectly heated by the terrestrial radiation",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): वायुमंडल मुख्यतः नीचे से, पृथ्वी की सतह के दीर्घ-तरंग विकिरण द्वारा गर्म होता है, न कि सीधे सूर्य के प्रकाश से।\nकारण (R): आने वाला सौर विकिरण अधिकतर लघु-तरंग होता है और वायुमंडल को काफ़ी हद तक गर्म किए बिना उससे होकर गुज़र जाता है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "वायुमंडल लघु-तरंग सूर्यातप के लिए बहुत हद तक पारदर्शी है। गर्म पृथ्वी दीर्घ-तरंग (पार्थिव) विकिरण छोड़ती है, जिसे ग्रीनहाउस गैसें अवशोषित करती हैं, इसलिए वायुमंडल अप्रत्यक्ष रूप से नीचे से गर्म होता है।",
+   "optionNotes": [
+    "सही: लघु-तरंग सूर्यातप के गुज़र जाने के कारण वायु मुख्यतः पार्थिव विकिरण से गर्म होती है।",
+    "R ही वह कारण है जिससे वायुमंडल नीचे से गर्म होता है।",
+    "R सत्य है: सूर्यातप मुख्यतः लघु-तरंग विकिरण है।",
+    "A सत्य है: NCERT कहती है कि वायुमंडल पार्थिव विकिरण से अप्रत्यक्ष रूप से गर्म होता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0055",
+  "subtopic": "human-body",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The largest gland in the human body is the:",
+  "options": [
+   "liver",
+   "pancreas",
+   "thyroid",
+   "pituitary"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Biology, Ch 'Excretory Products and their Elimination'",
+  "solution": {
+   "concept": "The liver, weighing about 1.2–1.5 kg in an adult, is the largest gland. It secretes bile, which is stored in the gall bladder.",
+   "optionNotes": [
+    "Correct: the liver is the largest gland.",
+    "The pancreas is the second-largest gland and is both exocrine and endocrine.",
+    "The thyroid is the largest purely endocrine gland, not the largest gland overall.",
+    "The pituitary is a small pea-sized gland, called the 'master gland' for its control role."
+   ],
+   "trap": "Largest gland = liver; largest endocrine gland = thyroid."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo116.txt",
+   "quote": "Liver, the largest gland in our body, secretes bile-containing substances",
+   "note": "Digestion chapter not downloaded.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?",
+   "options": [
+    "यकृत",
+    "अग्न्याशय",
+    "थायरॉइड",
+    "पीयूष"
+   ],
+   "concept": "यकृत, जो वयस्क में लगभग 1.2–1.5 किग्रा का होता है, सबसे बड़ी ग्रंथि है। यह पित्त स्रावित करता है, जो पित्ताशय में संचित रहता है।",
+   "optionNotes": [
+    "सही: यकृत सबसे बड़ी ग्रंथि है।",
+    "अग्न्याशय दूसरी सबसे बड़ी ग्रंथि है और बहिःस्रावी तथा अंतःस्रावी दोनों है।",
+    "थायरॉइड सबसे बड़ी विशुद्ध अंतःस्रावी ग्रंथि है, समग्र रूप से सबसे बड़ी नहीं।",
+    "पीयूष मटर के दाने जितनी छोटी ग्रंथि है, जिसे नियंत्रक भूमिका के कारण 'मास्टर ग्रंथि' कहते हैं।"
+   ],
+   "trap": "सबसे बड़ी ग्रंथि = यकृत; सबसे बड़ी अंतःस्रावी ग्रंथि = थायरॉइड।"
+  }
+ },
+ {
+  "id": "GS-GA-0056",
+  "subtopic": "human-body",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (hormone) with List-II (gland that secretes it):\nList-I\nA. Insulin\nB. Thyroxine\nC. Adrenaline\nD. Melatonin\nList-II\n1. Pineal gland\n2. Pancreas (islets of Langerhans)\n3. Adrenal medulla\n4. Thyroid",
+  "options": [
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-2, B-3, C-4, D-1"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Biology, Ch 'Chemical Coordination and Integration'",
+  "solution": {
+   "concept": "Insulin is made by the β-cells of the islets of Langerhans in the pancreas; thyroxine by the thyroid; adrenaline (epinephrine) by the adrenal medulla; melatonin by the pineal gland.",
+   "optionNotes": [
+    "Swaps insulin and thyroxine.",
+    "Swaps adrenaline and melatonin.",
+    "Correct: pancreas, thyroid, adrenal medulla, pineal.",
+    "Swaps thyroxine and adrenaline."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo119.txt",
+   "quote": "Pineal secretes a hormone called melatonin ... adrenal medulla secretes ... adrenaline ... the beta-cells secrete insulin ... thyroxine (T4)",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (हॉर्मोन) का सूची-II (उसे स्रावित करने वाली ग्रंथि) से मिलान कीजिए:\nसूची-I\nA. इंसुलिन\nB. थायरॉक्सिन\nC. एड्रेनालिन\nD. मेलाटोनिन\nसूची-II\n1. पीनियल ग्रंथि\n2. अग्न्याशय (लैंगरहैंस की द्वीपिकाएँ)\n3. अधिवृक्क मध्यांश\n4. थायरॉइड",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "concept": "इंसुलिन अग्न्याशय की लैंगरहैंस द्वीपिकाओं की β-कोशिकाओं द्वारा बनता है; थायरॉक्सिन थायरॉइड द्वारा; एड्रेनालिन (एपिनेफ्रिन) अधिवृक्क मध्यांश द्वारा; मेलाटोनिन पीनियल ग्रंथि द्वारा।",
+   "optionNotes": [
+    "इंसुलिन और थायरॉक्सिन की अदला-बदली है।",
+    "एड्रेनालिन और मेलाटोनिन की अदला-बदली है।",
+    "सही: अग्न्याशय, थायरॉइड, अधिवृक्क मध्यांश, पीनियल।",
+    "थायरॉक्सिन और एड्रेनालिन की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0057",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "A person with blood group AB is called a 'universal recipient' because:",
+  "options": [
+   "the plasma of an AB person has neither anti-A nor anti-B antibodies",
+   "the red cells of an AB person carry neither antigen A nor antigen B",
+   "the plasma of an AB person has both anti-A and anti-B antibodies",
+   "AB is the most common blood group in the population"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Biology, Ch 'Body Fluids and Circulation'",
+  "solution": {
+   "concept": "Group AB red cells carry both A and B antigens, and the plasma carries no anti-A or anti-B antibodies. So donated red cells of any ABO group are not agglutinated by the recipient's plasma.",
+   "optionNotes": [
+    "Correct: without anti-A and anti-B antibodies, AB plasma does not attack donor red cells of any ABO group.",
+    "Red cells without A and B antigens describe group O, the universal donor.",
+    "Both antibodies are present in group O plasma, not AB.",
+    "AB is in fact the least common ABO group; frequency has nothing to do with being a universal recipient."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "AB blood group: antigens A, B; antibodies in plasma nil ... Persons with AB group can accept blood from ... other groups ... called universal recipients",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "रक्त समूह AB वाले व्यक्ति को 'सार्वत्रिक ग्राही' (यूनिवर्सल रिसीवर) क्यों कहा जाता है?",
+   "options": [
+    "AB व्यक्ति के प्लाज़्मा में न तो एंटी-A और न ही एंटी-B प्रतिरक्षी होते हैं",
+    "AB व्यक्ति की लाल रुधिर कोशिकाओं पर न तो प्रतिजन A होता है और न ही प्रतिजन B",
+    "AB व्यक्ति के प्लाज़्मा में एंटी-A और एंटी-B दोनों प्रतिरक्षी होते हैं",
+    "AB जनसंख्या में सबसे सामान्य रक्त समूह है"
+   ],
+   "concept": "समूह AB की लाल रुधिर कोशिकाओं पर A और B दोनों प्रतिजन होते हैं, और प्लाज़्मा में एंटी-A या एंटी-B प्रतिरक्षी नहीं होते। अतः किसी भी ABO समूह की दान की गई लाल रुधिर कोशिकाएँ ग्राही के प्लाज़्मा से समूहित नहीं होतीं।",
+   "optionNotes": [
+    "सही: एंटी-A और एंटी-B प्रतिरक्षियों के बिना AB का प्लाज़्मा किसी भी ABO समूह की दाता लाल रुधिर कोशिकाओं पर आक्रमण नहीं करता।",
+    "A और B प्रतिजन-रहित लाल रुधिर कोशिकाएँ समूह O का वर्णन करती हैं, जो सार्वत्रिक दाता है।",
+    "दोनों प्रतिरक्षी समूह O के प्लाज़्मा में होते हैं, AB में नहीं।",
+    "AB वास्तव में सबसे कम पाया जाने वाला ABO समूह है; आवृत्ति का सार्वत्रिक ग्राही होने से कोई संबंध नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0058",
+  "subtopic": "human-body",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the human heart and circulation:\nI. The human heart has four chambers.\nII. The pulmonary vein carries deoxygenated blood from the heart to the lungs.\nIII. The sino-atrial (SA) node is called the pacemaker of the heart.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, Ch 'Body Fluids and Circulation'",
+  "solution": {
+   "concept": "The human heart has two atria and two ventricles. The pulmonary ARTERY carries deoxygenated blood to the lungs, and the pulmonary VEINS bring oxygenated blood back to the left atrium. The SA node starts each beat and is the pacemaker.",
+   "optionNotes": [
+    "Includes II, which is false.",
+    "Includes II and leaves out the true statement I.",
+    "II is false, so all three cannot be correct.",
+    "Correct: I and III are true; II describes the pulmonary artery, not the vein."
+   ],
+   "trap": "Pulmonary artery and pulmonary vein are the exceptions to 'arteries carry oxygenated blood'."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "4-chambered heart with two atria and two ventricles ... sino-atrial node ... pacemaker; pulmonary veins ... left atrium",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव हृदय और परिसंचरण के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. मानव हृदय में चार कक्ष होते हैं।\nII. फुफ्फुसीय शिरा हृदय से फेफड़ों तक अनॉक्सीकृत रक्त ले जाती है।\nIII. शिरा-आलिंद (SA) पर्व को हृदय का गति-निर्धारक (पेसमेकर) कहते हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और III"
+   ],
+   "concept": "मानव हृदय में दो आलिंद और दो निलय होते हैं। फुफ्फुसीय धमनी अनॉक्सीकृत रक्त फेफड़ों तक ले जाती है, और फुफ्फुसीय शिराएँ ऑक्सीजनित रक्त बाएँ आलिंद में वापस लाती हैं। SA पर्व प्रत्येक धड़कन आरंभ करता है और गति-निर्धारक है।",
+   "optionNotes": [
+    "II को सम्मिलित करता है, जो असत्य है।",
+    "II को सम्मिलित करता है और सत्य कथन I को छोड़ देता है।",
+    "II असत्य है, इसलिए तीनों सही नहीं हो सकते।",
+    "सही: I और III सत्य हैं; II फुफ्फुसीय धमनी का वर्णन है, शिरा का नहीं।"
+   ],
+   "trap": "फुफ्फुसीय धमनी और फुफ्फुसीय शिरा 'धमनियाँ ऑक्सीजनित रक्त ले जाती हैं' नियम के अपवाद हैं।"
+  }
+ },
+ {
+  "id": "GS-GA-0059",
+  "subtopic": "human-body",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Mature human red blood cells have a large nucleus.\nReason (R): Haemoglobin present in red blood cells transports oxygen.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, Ch 'Body Fluids and Circulation'",
+  "solution": {
+   "concept": "Mature RBCs of humans (as in most mammals) lose their nucleus, which leaves more space for haemoglobin, the iron-containing pigment that carries oxygen.",
+   "optionNotes": [
+    "A is false, so this option cannot be right.",
+    "A is false, so 'both true' is wrong.",
+    "The reverse is true: A is false and R is true.",
+    "Correct: mature human RBCs are without a nucleus (A false); haemoglobin does carry oxygen (R true)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "RBCs are devoid of nucleus in most of the mammals ... haemoglobin",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): परिपक्व मानव लाल रुधिर कोशिकाओं में एक बड़ा केंद्रक होता है।\nकारण (R): लाल रुधिर कोशिकाओं में उपस्थित हीमोग्लोबिन ऑक्सीजन का परिवहन करता है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "मनुष्य की (अधिकांश स्तनधारियों की तरह) परिपक्व RBC अपना केंद्रक खो देती हैं, जिससे लौहयुक्त वर्णक हीमोग्लोबिन के लिए, जो ऑक्सीजन ले जाता है, अधिक स्थान बचता है।",
+   "optionNotes": [
+    "A असत्य है, इसलिए यह विकल्प सही नहीं हो सकता।",
+    "A असत्य है, इसलिए 'दोनों सत्य' गलत है।",
+    "उलटा सत्य है: A असत्य है और R सत्य है।",
+    "सही: परिपक्व मानव RBC केंद्रक-रहित होती हैं (A असत्य); हीमोग्लोबिन ऑक्सीजन ले जाता है (R सत्य)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0060",
+  "subtopic": "human-body",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT a function of the human kidneys?",
+  "options": [
+   "Removing urea from the blood",
+   "Secreting bile",
+   "Regulating water and salt balance of the body",
+   "Secreting renin, which helps regulate blood pressure"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Biology, Ch 'Excretory Products and their Elimination'",
+  "solution": {
+   "concept": "The kidneys filter blood, remove nitrogenous wastes such as urea, regulate water, salt and pH balance, and the juxtaglomerular apparatus secretes renin. Bile is made by the liver.",
+   "optionNotes": [
+    "Removing urea is the main excretory job of the kidneys.",
+    "Correct: bile is secreted by the liver, not the kidneys.",
+    "Osmoregulation (water and salt balance) is a key kidney function.",
+    "Renin is released by the juxtaglomerular cells of the kidney."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo116.txt",
+   "quote": "JG cells to release renin ... Liver, the largest gland in our body, secretes bile-containing substances",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा मानव वृक्कों (गुर्दों) का कार्य नहीं है?",
+   "options": [
+    "रक्त से यूरिया निकालना",
+    "पित्त स्रावित करना",
+    "शरीर के जल और लवण संतुलन का नियमन",
+    "रेनिन स्रावित करना, जो रक्तचाप के नियमन में सहायक है"
+   ],
+   "concept": "वृक्क रक्त को छानते हैं, यूरिया जैसे नाइट्रोजनी अपशिष्ट निकालते हैं, जल, लवण और pH संतुलन का नियमन करते हैं, और जक्स्टाग्लोमेरुलर उपकरण रेनिन स्रावित करता है। पित्त यकृत बनाता है।",
+   "optionNotes": [
+    "यूरिया निकालना वृक्कों का मुख्य उत्सर्जी कार्य है।",
+    "सही: पित्त यकृत स्रावित करता है, वृक्क नहीं।",
+    "परासरण नियमन (जल और लवण संतुलन) वृक्क का प्रमुख कार्य है।",
+    "रेनिन वृक्क की जक्स्टाग्लोमेरुलर कोशिकाओं से मुक्त होता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0061",
+  "subtopic": "health-disease",
+  "type": "match",
+  "difficulty": 1,
+  "question": "Match List-I (vitamin) with List-II (deficiency disease):\nList-I\nA. Vitamin A\nB. Vitamin B₁ (thiamine)\nC. Vitamin C\nD. Vitamin D\nList-II\n1. Night blindness\n2. Scurvy\n3. Rickets\n4. Beriberi",
+  "options": [
+   "A-4, B-1, C-2, D-3",
+   "A-1, B-4, C-2, D-3",
+   "A-1, B-4, C-3, D-2",
+   "A-1, B-2, C-4, D-3"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 6 Science (2006 edition), chapter 'Components of Food'",
+  "solution": {
+   "concept": "Vitamin A – night blindness; Vitamin B₁ – beriberi; Vitamin C – scurvy (bleeding gums); Vitamin D – rickets (soft, bent bones).",
+   "optionNotes": [
+    "Swaps vitamins A and B₁.",
+    "Correct: A-1, B-4, C-2, D-3.",
+    "Swaps vitamins C and D.",
+    "Swaps vitamins B₁ and C."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited Class 6 Science book unavailable; scurvy, beriberi, rickets, night blindness appear nowhere in downloaded text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (विटामिन) का सूची-II (अभाव जनित रोग) से मिलान कीजिए:\nसूची-I\nA. विटामिन A\nB. विटामिन B₁ (थायमिन)\nC. विटामिन C\nD. विटामिन D\nसूची-II\n1. रतौंधी\n2. स्कर्वी\n3. रिकेट्स (सूखा रोग)\n4. बेरीबेरी",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "concept": "विटामिन A – रतौंधी; विटामिन B₁ – बेरीबेरी; विटामिन C – स्कर्वी (मसूड़ों से रक्तस्राव); विटामिन D – रिकेट्स (नरम, मुड़ी हड्डियाँ)।",
+   "optionNotes": [
+    "विटामिन A और B₁ की अदला-बदली है।",
+    "सही: A-1, B-4, C-2, D-3।",
+    "विटामिन C और D की अदला-बदली है।",
+    "विटामिन B₁ और C की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0062",
+  "subtopic": "health-disease",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Malaria is caused by:",
+  "options": [
+   "a virus transmitted by Aedes mosquitoes",
+   "Salmonella typhi, a bacterium",
+   "Wuchereria, a nematode worm",
+   "Plasmodium, a protozoan"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Biology, Ch 'Human Health and Disease'",
+  "solution": {
+   "concept": "Malaria is caused by species of Plasmodium (P. vivax, P. malariae, P. falciparum), protozoans transmitted by the bite of the female Anopheles mosquito.",
+   "optionNotes": [
+    "Aedes mosquitoes transmit viral diseases such as dengue and chikungunya.",
+    "Salmonella typhi causes typhoid.",
+    "Wuchereria causes filariasis (elephantiasis), spread by Culex mosquitoes.",
+    "Correct: Plasmodium, carried by the female Anopheles mosquito."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo107.txt",
+   "quote": "Plasmodium, a tiny protozoan is responsible for this disease [malaria]",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मलेरिया किसके कारण होता है?",
+   "options": [
+    "एडीज़ मच्छरों द्वारा संचारित विषाणु",
+    "साल्मोनेला टायफी, एक जीवाणु",
+    "वुचेरेरिया, एक गोलकृमि",
+    "प्लास्मोडियम, एक प्रोटोज़ोआ"
+   ],
+   "concept": "मलेरिया प्लास्मोडियम की प्रजातियों (P. vivax, P. malariae, P. falciparum) से होता है, जो प्रोटोज़ोआ हैं और मादा एनोफ़िलीज़ मच्छर के काटने से संचारित होते हैं।",
+   "optionNotes": [
+    "एडीज़ मच्छर डेंगू और चिकनगुनिया जैसे विषाणुजनित रोग फैलाते हैं।",
+    "साल्मोनेला टायफी से टाइफ़ाइड (मियादी बुखार) होता है।",
+    "वुचेरेरिया से फाइलेरिया (हाथीपाँव) होता है, जो क्यूलेक्स मच्छरों से फैलता है।",
+    "सही: प्लास्मोडियम, जिसे मादा एनोफ़िलीज़ मच्छर ले जाती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0063",
+  "subtopic": "health-disease",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following diseases is NOT caused by a virus?",
+  "options": [
+   "Typhoid",
+   "Measles",
+   "Poliomyelitis",
+   "Chickenpox"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Biology, Ch 'Human Health and Disease'",
+  "solution": {
+   "concept": "Typhoid is a bacterial disease caused by Salmonella typhi and is confirmed by the Widal test. Measles, polio and chickenpox are viral diseases.",
+   "optionNotes": [
+    "Correct: typhoid is bacterial (Salmonella typhi).",
+    "Measles is caused by a virus.",
+    "Polio is caused by the poliovirus.",
+    "Chickenpox is caused by the varicella-zoster virus."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo107.txt",
+   "quote": "Salmonella typhi is a pathogenic bacterium which causes typhoid fever",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा रोग विषाणु (वायरस) से नहीं होता?",
+   "options": [
+    "टाइफ़ाइड",
+    "खसरा",
+    "पोलियोमाइलाइटिस",
+    "चिकनपॉक्स (छोटी माता)"
+   ],
+   "concept": "टाइफ़ाइड साल्मोनेला टायफी से होने वाला जीवाणुजनित रोग है और विडाल परीक्षण से इसकी पुष्टि होती है। खसरा, पोलियो और चिकनपॉक्स विषाणुजनित रोग हैं।",
+   "optionNotes": [
+    "सही: टाइफ़ाइड जीवाणुजनित है (साल्मोनेला टायफी)।",
+    "खसरा विषाणु से होता है।",
+    "पोलियो पोलियोविषाणु से होता है।",
+    "चिकनपॉक्स वैरिसेला-ज़ोस्टर विषाणु से होता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0064",
+  "subtopic": "plants-ecology",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The oxygen released during photosynthesis comes from:",
+  "options": [
+   "carbon dioxide",
+   "glucose",
+   "water",
+   "chlorophyll"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Science, Ch 'Life Processes'",
+  "solution": {
+   "concept": "Experiments with the isotope ¹⁸O (and van Niel's work on sulphur bacteria) showed that the O₂ released in photosynthesis comes from the splitting (photolysis) of water, not from CO₂.",
+   "optionNotes": [
+    "CO₂ supplies carbon and oxygen for sugars, but not the O₂ released; this was the older wrong view.",
+    "Glucose is a product of photosynthesis, not a source of the released O₂.",
+    "Correct: O₂ comes from photolysis of water.",
+    "Chlorophyll absorbs light energy; it is not consumed to release oxygen."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc105.txt",
+   "quote": "splitting of water molecules into hydrogen and oxygen",
+   "note": "Class 11 Photosynthesis chapter is not downloaded.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "प्रकाश संश्लेषण में मुक्त होने वाली ऑक्सीजन कहाँ से आती है?",
+   "options": [
+    "कार्बन डाइऑक्साइड से",
+    "ग्लूकोज़ से",
+    "जल से",
+    "क्लोरोफ़िल से"
+   ],
+   "concept": "समस्थानिक ¹⁸O के प्रयोगों (और सल्फर जीवाणुओं पर वान नील के कार्य) ने दिखाया कि प्रकाश संश्लेषण में मुक्त O₂ जल के विखंडन (प्रकाश-अपघटन) से आती है, CO₂ से नहीं।",
+   "optionNotes": [
+    "CO₂ शर्कराओं के लिए कार्बन और ऑक्सीजन देती है, परंतु मुक्त O₂ नहीं; यह पुरानी गलत धारणा थी।",
+    "ग्लूकोज़ प्रकाश संश्लेषण का उत्पाद है, मुक्त O₂ का स्रोत नहीं।",
+    "सही: O₂ जल के प्रकाश-अपघटन से आती है।",
+    "क्लोरोफ़िल प्रकाश ऊर्जा अवशोषित करता है; ऑक्सीजन मुक्त करने में वह खर्च नहीं होता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0065",
+  "subtopic": "plants-ecology",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about ecosystems:\nI. Energy flow in an ecosystem is unidirectional.\nII. The '10 per cent law' of energy transfer between trophic levels was given by Lindeman.\nIII. Decomposers act only on the remains of producers, not of consumers.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Biology, Ch 'Ecosystem'",
+  "solution": {
+   "concept": "Energy flows one way, from the sun through producers to consumers, and is lost as heat at each level. Lindeman (1942) gave the 10% law. Decomposers break down dead remains of all organisms, plants and animals alike.",
+   "optionNotes": [
+    "Includes III and leaves out I.",
+    "Includes III; decomposers act on dead plants and animals both.",
+    "III is false, so all three cannot be correct.",
+    "Correct: I and II are true; III is false."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lebo1/lebo112.txt",
+   "quote": "There is unidirectional movement of energy towards the higher trophic levels ... 10 per cent law - only 10 per cent of the energy is transferred to each trophic level",
+   "note": "Lindeman is not named; decomposers act on dead matter generally.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पारितंत्रों के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. पारितंत्र में ऊर्जा प्रवाह एकदिशीय होता है।\nII. पोषण स्तरों के बीच ऊर्जा अंतरण का '10 प्रतिशत नियम' लिंडेमान ने दिया।\nIII. अपघटक केवल उत्पादकों के अवशेषों पर कार्य करते हैं, उपभोक्ताओं के नहीं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III",
+    "केवल I और II"
+   ],
+   "concept": "ऊर्जा एक ही दिशा में, सूर्य से उत्पादकों के माध्यम से उपभोक्ताओं तक प्रवाहित होती है और प्रत्येक स्तर पर ऊष्मा के रूप में नष्ट होती है। लिंडेमान (1942) ने 10% नियम दिया। अपघटक पौधों और जंतुओं, सभी जीवों के मृत अवशेषों को विघटित करते हैं।",
+   "optionNotes": [
+    "III को सम्मिलित करता है और I को छोड़ देता है।",
+    "III को सम्मिलित करता है; अपघटक मृत पौधों और जंतुओं दोनों पर कार्य करते हैं।",
+    "III असत्य है, इसलिए तीनों सही नहीं हो सकते।",
+    "सही: I और II सत्य हैं; III असत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0066",
+  "subtopic": "plants-ecology",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Montreal Protocol (1987) is an international agreement to:",
+  "options": [
+   "set binding targets for greenhouse-gas emissions",
+   "phase out ozone-depleting substances",
+   "conserve wetlands of international importance",
+   "regulate trade in endangered species"
+  ],
+  "answer": 1,
+  "source": "UNEP Ozone Secretariat: Montreal Protocol on Substances that Deplete the Ozone Layer (1987)",
+  "solution": {
+   "concept": "The Montreal Protocol, signed in 1987, controls the production and use of ozone-depleting substances such as CFCs and halons.",
+   "optionNotes": [
+    "Binding greenhouse-gas targets came from the Kyoto Protocol (1997).",
+    "Correct: it phases out ozone-depleting substances such as CFCs.",
+    "Wetlands are covered by the Ramsar Convention (1971).",
+    "Trade in endangered species is regulated by CITES (1973)."
+   ]
+  },
+  "hi": {
+   "question": "मॉन्ट्रियल प्रोटोकॉल (1987) किसके लिए एक अंतरराष्ट्रीय समझौता है?",
+   "options": [
+    "ग्रीनहाउस गैस उत्सर्जन के बाध्यकारी लक्ष्य निर्धारित करना",
+    "ओज़ोन-क्षयकारी पदार्थों को चरणबद्ध रूप से समाप्त करना",
+    "अंतरराष्ट्रीय महत्व की आर्द्रभूमियों का संरक्षण करना",
+    "संकटग्रस्त प्रजातियों के व्यापार को विनियमित करना"
+   ],
+   "concept": "1987 में हस्ताक्षरित मॉन्ट्रियल प्रोटोकॉल CFC और हैलॉन जैसे ओज़ोन-क्षयकारी पदार्थों के उत्पादन और उपयोग को नियंत्रित करता है।",
+   "optionNotes": [
+    "ग्रीनहाउस गैसों के बाध्यकारी लक्ष्य क्योटो प्रोटोकॉल (1997) से आए।",
+    "सही: यह CFC जैसे ओज़ोन-क्षयकारी पदार्थों को चरणबद्ध रूप से समाप्त करता है।",
+    "आर्द्रभूमियाँ रामसर अभिसमय (1971) के अंतर्गत आती हैं।",
+    "संकटग्रस्त प्रजातियों का व्यापार CITES (1973) द्वारा विनियमित है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0067",
+  "subtopic": "everyday-science",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Baking soda, used in cooking and in antacids, is chemically:",
+  "options": [
+   "sodium carbonate decahydrate (Na₂CO₃·10H₂O)",
+   "calcium oxychloride (CaOCl₂)",
+   "sodium hydrogencarbonate (NaHCO₃)",
+   "calcium sulphate hemihydrate (CaSO₄·½H₂O)"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Science, Ch 'Acids, Bases and Salts'",
+  "solution": {
+   "concept": "Baking soda is NaHCO₃. On heating it gives Na₂CO₃, H₂O and CO₂; the CO₂ makes dough rise, and its mild alkalinity neutralises excess stomach acid.",
+   "optionNotes": [
+    "Na₂CO₃·10H₂O is washing soda.",
+    "CaOCl₂ is bleaching powder.",
+    "Correct: baking soda is NaHCO₃.",
+    "CaSO₄·½H₂O is plaster of Paris."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc102.txt",
+   "quote": "0.5 g of sodium hydrogencarbonate ... Use of a mild base like baking soda",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "खाना पकाने और अम्लरोधी (एंटासिड) में प्रयुक्त बेकिंग सोडा रासायनिक रूप से है:",
+   "options": [
+    "सोडियम कार्बोनेट डेकाहाइड्रेट (Na₂CO₃·10H₂O)",
+    "कैल्शियम ऑक्सीक्लोराइड (CaOCl₂)",
+    "सोडियम हाइड्रोजनकार्बोनेट (NaHCO₃)",
+    "कैल्शियम सल्फेट हेमिहाइड्रेट (CaSO₄·½H₂O)"
+   ],
+   "concept": "बेकिंग सोडा NaHCO₃ है। गर्म करने पर यह Na₂CO₃, H₂O और CO₂ देता है; CO₂ आटे को फुलाती है, और इसकी हल्की क्षारीयता पेट के अतिरिक्त अम्ल को उदासीन करती है।",
+   "optionNotes": [
+    "Na₂CO₃·10H₂O धोने का सोडा है।",
+    "CaOCl₂ विरंजक चूर्ण (ब्लीचिंग पाउडर) है।",
+    "सही: बेकिंग सोडा NaHCO₃ है।",
+    "CaSO₄·½H₂O प्लास्टर ऑफ़ पेरिस है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0068",
+  "subtopic": "everyday-science",
+  "type": "application",
+  "difficulty": 2,
+  "question": "Stars appear to twinkle at night mainly because of:",
+  "options": [
+   "atmospheric refraction of starlight",
+   "total internal reflection in the atmosphere",
+   "scattering of light by dust particles",
+   "dispersion of light by water droplets"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Science, Ch 'The Human Eye and the Colourful World'",
+  "solution": {
+   "concept": "Starlight passes through layers of air whose refractive index keeps changing. The apparent position and brightness of the star, a point source, therefore keep fluctuating, which we see as twinkling.",
+   "optionNotes": [
+    "Correct: changing atmospheric refraction causes twinkling.",
+    "Total internal reflection explains mirages and optical fibres, not twinkling.",
+    "Scattering explains the blue sky and red sunsets.",
+    "Dispersion by water droplets produces rainbows."
+   ],
+   "trap": "Planets do not twinkle because they are extended sources; the fluctuations average out."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc110.txt",
+   "quote": "The twinkling of a star is due to atmospheric refraction of starlight.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "रात में तारे मुख्यतः किस कारण टिमटिमाते दिखाई देते हैं?",
+   "options": [
+    "तारों के प्रकाश का वायुमंडलीय अपवर्तन",
+    "वायुमंडल में पूर्ण आंतरिक परावर्तन",
+    "धूल कणों द्वारा प्रकाश का प्रकीर्णन",
+    "जल की बूँदों द्वारा प्रकाश का विक्षेपण"
+   ],
+   "concept": "तारे का प्रकाश वायु की ऐसी परतों से गुज़रता है जिनका अपवर्तनांक निरंतर बदलता रहता है। इसलिए बिंदु-स्रोत तारे की आभासी स्थिति और चमक में उतार-चढ़ाव होता रहता है, जिसे हम टिमटिमाना कहते हैं।",
+   "optionNotes": [
+    "सही: बदलता वायुमंडलीय अपवर्तन टिमटिमाने का कारण है।",
+    "पूर्ण आंतरिक परावर्तन मरीचिका और प्रकाशीय तंतुओं की व्याख्या करता है, टिमटिमाने की नहीं।",
+    "प्रकीर्णन नीले आकाश और लाल सूर्यास्त की व्याख्या करता है।",
+    "जल की बूँदों द्वारा विक्षेपण से इंद्रधनुष बनता है।"
+   ],
+   "trap": "ग्रह नहीं टिमटिमाते क्योंकि वे विस्तारित स्रोत हैं; उतार-चढ़ाव औसत होकर मिट जाते हैं।"
+  }
+ },
+ {
+  "id": "GS-GA-0069",
+  "subtopic": "everyday-science",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Soap does not form lather easily with hard water.\nReason (R): Hard water contains a large amount of dissolved sodium chloride.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Science, Ch 'Carbon and its Compounds'",
+  "solution": {
+   "concept": "Hardness of water is due to dissolved calcium and magnesium salts. These react with soap to form an insoluble precipitate (scum), so lather does not form easily.",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false, so 'both true' is wrong.",
+    "Correct: A is true; R is false because hardness is due to calcium and magnesium salts, not sodium chloride.",
+    "A is true: soap forms scum with hard water."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc104.txt",
+   "quote": "charged ends of these compounds [detergents] do not form insoluble precipitates with the calcium and magnesium ions in hard water",
+   "note": "Hardness is from calcium/magnesium, not NaCl, so R is false as keyed.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): कठोर जल के साथ साबुन आसानी से झाग नहीं बनाता।\nकारण (R): कठोर जल में बड़ी मात्रा में घुला हुआ सोडियम क्लोराइड होता है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "जल की कठोरता घुले हुए कैल्शियम और मैग्नीशियम लवणों के कारण होती है। ये साबुन से अभिक्रिया करके अविलेय अवक्षेप (स्कम) बनाते हैं, इसलिए झाग आसानी से नहीं बनता।",
+   "optionNotes": [
+    "R असत्य है, इसलिए A की व्याख्या नहीं कर सकता।",
+    "R असत्य है, इसलिए 'दोनों सत्य' गलत है।",
+    "सही: A सत्य है; R असत्य है क्योंकि कठोरता कैल्शियम और मैग्नीशियम लवणों से होती है, सोडियम क्लोराइड से नहीं।",
+    "A सत्य है: कठोर जल के साथ साबुन स्कम बनाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0070",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The lander and the rover of India's Chandrayaan-3 mission, which soft-landed near the lunar south pole on 23 August 2023, were named respectively:",
+  "options": [
+   "Pragyan and Vikram",
+   "Aryabhata and Bhaskara",
+   "Vikram and Pragyan",
+   "Vikram and Aditya"
+  ],
+  "answer": 2,
+  "source": "ISRO: Chandrayaan-3 mission page",
+  "solution": {
+   "concept": "Chandrayaan-3's lander was Vikram (after Vikram Sarabhai) and its rover Pragyan. India became the first country to soft-land near the lunar south pole; 23 August is now observed as National Space Day.",
+   "optionNotes": [
+    "Reverses the two names.",
+    "Aryabhata (1975) and Bhaskara (1979) were early Indian satellites.",
+    "Correct: lander Vikram, rover Pragyan.",
+    "Aditya-L1 is India's solar mission, not the Chandrayaan-3 rover."
+   ]
+  },
+  "hi": {
+   "question": "भारत के चंद्रयान-3 मिशन का लैंडर और रोवर, जिसने 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के निकट सॉफ़्ट लैंडिंग की, क्रमशः किन नामों से जाने गए?",
+   "options": [
+    "प्रज्ञान और विक्रम",
+    "आर्यभट और भास्कर",
+    "विक्रम और प्रज्ञान",
+    "विक्रम और आदित्य"
+   ],
+   "concept": "चंद्रयान-3 का लैंडर विक्रम (विक्रम साराभाई के नाम पर) और रोवर प्रज्ञान था। भारत चंद्रमा के दक्षिणी ध्रुव के निकट सॉफ़्ट लैंडिंग करने वाला पहला देश बना; 23 अगस्त अब राष्ट्रीय अंतरिक्ष दिवस के रूप में मनाया जाता है।",
+   "optionNotes": [
+    "दोनों नामों को उलट दिया गया है।",
+    "आर्यभट (1975) और भास्कर (1979) भारत के आरंभिक उपग्रह थे।",
+    "सही: लैंडर विक्रम, रोवर प्रज्ञान।",
+    "आदित्य-L1 भारत का सौर मिशन है, चंद्रयान-3 का रोवर नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0071",
+  "subtopic": "space-tech",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (missile) with List-II (type):\nList-I\nA. Akash\nB. Nag\nC. BrahMos\nD. Agni\nList-II\n1. Anti-tank guided missile\n2. Surface-to-air missile\n3. Long-range surface-to-surface ballistic missile\n4. Supersonic cruise missile developed with Russia",
+  "options": [
+   "A-2, B-1, C-4, D-3",
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-3, D-4",
+   "A-2, B-4, C-1, D-3"
+  ],
+  "answer": 0,
+  "source": "DRDO: Integrated Guided Missile Development Programme; BrahMos Aerospace (India–Russia joint venture)",
+  "solution": {
+   "concept": "Under the IGMDP, DRDO developed Prithvi and Agni (surface-to-surface), Akash and Trishul (surface-to-air) and Nag (anti-tank). BrahMos is a supersonic cruise missile from an India–Russia joint venture.",
+   "optionNotes": [
+    "Correct: A-2, B-1, C-4, D-3.",
+    "Swaps Akash and Nag.",
+    "Swaps BrahMos and Agni; Agni is a ballistic missile, BrahMos a cruise missile.",
+    "Swaps Nag and BrahMos."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (मिसाइल) का सूची-II (प्रकार) से मिलान कीजिए:\nसूची-I\nA. आकाश\nB. नाग\nC. ब्रह्मोस\nD. अग्नि\nसूची-II\n1. टैंक-रोधी निर्देशित मिसाइल\n2. भूमि से हवा में मार करने वाली मिसाइल\n3. लंबी दूरी की भूमि से भूमि में मार करने वाली बैलिस्टिक मिसाइल\n4. रूस के सहयोग से विकसित सुपरसोनिक क्रूज़ मिसाइल",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "concept": "IGMDP के अंतर्गत DRDO ने पृथ्वी और अग्नि (भूमि से भूमि), आकाश और त्रिशूल (भूमि से हवा), तथा नाग (टैंक-रोधी) विकसित कीं। ब्रह्मोस भारत–रूस संयुक्त उपक्रम की सुपरसोनिक क्रूज़ मिसाइल है।",
+   "optionNotes": [
+    "सही: A-2, B-1, C-4, D-3।",
+    "आकाश और नाग की अदला-बदली है।",
+    "ब्रह्मोस और अग्नि की अदला-बदली है; अग्नि बैलिस्टिक मिसाइल है, ब्रह्मोस क्रूज़ मिसाइल।",
+    "नाग और ब्रह्मोस की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0072",
+  "subtopic": "space-tech",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The World Wide Web was invented in 1989 at CERN by:",
+  "options": [
+   "Vint Cerf",
+   "Charles Babbage",
+   "Alan Turing",
+   "Tim Berners-Lee"
+  ],
+  "answer": 3,
+  "source": "CERN: 'The birth of the Web'",
+  "solution": {
+   "concept": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989, creating HTML, HTTP and the first web browser and server.",
+   "optionNotes": [
+    "Vint Cerf co-designed the TCP/IP protocols of the Internet, which is different from the Web.",
+    "Charles Babbage designed the Analytical Engine in the 19th century.",
+    "Alan Turing laid the theoretical foundations of computing (Turing machine).",
+    "Correct: Tim Berners-Lee invented the World Wide Web."
+   ],
+   "trap": "The Internet (network) and the World Wide Web (a service on it) are not the same thing."
+  },
+  "hi": {
+   "question": "वर्ल्ड वाइड वेब का आविष्कार 1989 में CERN में किसने किया?",
+   "options": [
+    "विंट सर्फ़",
+    "चार्ल्स बैबेज",
+    "एलन ट्यूरिंग",
+    "टिम बर्नर्स-ली"
+   ],
+   "concept": "टिम बर्नर्स-ली ने 1989 में CERN में वर्ल्ड वाइड वेब का प्रस्ताव रखा और HTML, HTTP तथा पहला वेब ब्राउज़र और सर्वर बनाया।",
+   "optionNotes": [
+    "विंट सर्फ़ ने इंटरनेट के TCP/IP प्रोटोकॉल की सह-रचना की, जो वेब से भिन्न है।",
+    "चार्ल्स बैबेज ने 19वीं शताब्दी में एनालिटिकल इंजन की रचना की।",
+    "एलन ट्यूरिंग ने कंप्यूटिंग की सैद्धांतिक नींव रखी (ट्यूरिंग मशीन)।",
+    "सही: टिम बर्नर्स-ली ने वर्ल्ड वाइड वेब का आविष्कार किया।"
+   ],
+   "trap": "इंटरनेट (नेटवर्क) और वर्ल्ड वाइड वेब (उस पर एक सेवा) एक ही चीज़ नहीं हैं।"
+  }
+ }
+]

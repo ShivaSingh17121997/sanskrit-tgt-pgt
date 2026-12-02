@@ -1,0 +1,1723 @@
+[
+ {
+  "id": "GS-UP-0001",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Ashokan lion capital that was adopted as the State Emblem of India on 26 January 1950 was found at:",
+  "options": [
+   "Sanchi",
+   "Lauriya Nandangarh",
+   "Sarnath",
+   "Kaushambi"
+  ],
+  "answer": 2,
+  "source": "State Emblem of India (Prohibition of Improper Use) Act, 2005, Schedule; NCERT Class 6 History 'Our Pasts I', Ch 8 (Ashoka)",
+  "solution": {
+   "concept": "The State Emblem is an adaptation of the four-lion capital of the Ashokan pillar at Sarnath (Varanasi), now kept in the Sarnath Museum.",
+   "optionNotes": [
+    "Sanchi (MP) also has an Ashokan four-lion capital, but the emblem was taken from the Sarnath capital.",
+    "Lauriya Nandangarh (Bihar) has a single-lion capital on an Ashokan pillar.",
+    "Correct: the Sarnath lion capital, near Varanasi, is the source of the State Emblem.",
+    "Kaushambi has an Ashokan pillar site, but its capital is not the emblem."
+   ],
+   "trap": "Sanchi also has four back-to-back lions; the emblem is specifically the Sarnath capital."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Lion capital pictured (lehs1/lehs102.txt Fig 2.3) but Sarnath findspot and emblem adoption are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अशोक के सिंह-शीर्ष को, जिसे 26 जनवरी 1950 को भारत के राजचिह्न के रूप में अपनाया गया, कहाँ से प्राप्त किया गया था?",
+   "options": [
+    "साँची",
+    "लौरिया नंदनगढ़",
+    "सारनाथ",
+    "कौशांबी"
+   ],
+   "concept": "राजचिह्न सारनाथ (वाराणसी) के अशोक स्तंभ के चतुर्मुख सिंह-शीर्ष का रूपांतरण है, जो अब सारनाथ संग्रहालय में रखा है।",
+   "optionNotes": [
+    "साँची (म.प्र.) में भी अशोक का चतुर्मुख सिंह-शीर्ष है, पर राजचिह्न सारनाथ के शीर्ष से लिया गया।",
+    "लौरिया नंदनगढ़ (बिहार) में अशोक स्तंभ पर एकल सिंह-शीर्ष है।",
+    "सही: वाराणसी के निकट सारनाथ का सिंह-शीर्ष राजचिह्न का स्रोत है।",
+    "कौशांबी में अशोक स्तंभ स्थल है, पर उसका शीर्ष राजचिह्न नहीं है।"
+   ],
+   "trap": "साँची में भी पीठ से पीठ सटाए चार सिंह हैं; राजचिह्न विशेष रूप से सारनाथ का शीर्ष है।"
+  }
+ },
+ {
+  "id": "GS-UP-0002",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Harshavardhana of the Pushyabhuti dynasty shifted his capital from Thanesar to:",
+  "options": [
+   "Prayag",
+   "Pataliputra",
+   "Ujjain",
+   "Kannauj"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 History, Themes in Indian History I, Kings, Farmers and Towns",
+  "solution": {
+   "concept": "After taking over the kingdom of his brother-in-law's family (the Maukharis), Harsha ruled from Kannauj, which became the leading political centre of north India.",
+   "optionNotes": [
+    "Prayag was where Harsha held his great quinquennial distribution assemblies, not his capital.",
+    "Pataliputra was the Mauryan and Gupta capital and had declined by Harsha's time.",
+    "Ujjain was the capital of Avanti and a Gupta-era centre, not Harsha's capital.",
+    "Correct: Harsha moved his capital from Thanesar to Kannauj."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs1/lehs102.txt",
+   "quote": "Harshavardhana king of Kanauj; Chinese pilgrim Xuan Zang comes in search of Buddhist texts",
+   "note": "Thanesar to Kannauj shift not stated; Kanauj as his capital is.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पुष्यभूति वंश के हर्षवर्धन ने अपनी राजधानी थानेश्वर से कहाँ स्थानांतरित की?",
+   "options": [
+    "प्रयाग",
+    "पाटलिपुत्र",
+    "उज्जैन",
+    "कन्नौज"
+   ],
+   "concept": "अपने बहनोई के परिवार (मौखरियों) का राज्य सँभालने के बाद हर्ष ने कन्नौज से शासन किया, जो उत्तर भारत का प्रमुख राजनीतिक केंद्र बन गया।",
+   "optionNotes": [
+    "प्रयाग में हर्ष अपनी पंचवार्षिक महादान सभाएँ आयोजित करता था, वह उसकी राजधानी नहीं थी।",
+    "पाटलिपुत्र मौर्य और गुप्त राजधानी थी और हर्ष के समय तक उसका पतन हो चुका था।",
+    "उज्जैन अवंती की राजधानी और गुप्तकालीन केंद्र था, हर्ष की राजधानी नहीं।",
+    "सही: हर्ष ने अपनी राजधानी थानेश्वर से कन्नौज स्थानांतरित की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0003",
+  "subtopic": "up-history",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about Kannauj in the age of Harsha:\nI. The Chinese pilgrim Xuanzang (Hiuen Tsang) attended a great religious assembly convened by Harsha at Kannauj.\nII. Harsha held a quinquennial assembly at Prayag at which he gave away his wealth.\nIII. Before Harsha, Kannauj was ruled by the Maukharis, into whose family his sister Rajyashri had married.\nIV. Harsha's biography, the Harshacharita, was written by Kalidasa.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, III and IV only"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 6 History 'Our Pasts I', Ch 11; R.S. Sharma, India's Ancient Past, Ch on Harsha",
+  "solution": {
+   "concept": "Xuanzang attended Harsha's Kannauj assembly and his Prayag assembly; Kannauj came to Harsha after the Maukhari king Grahavarman (Rajyashri's husband) was killed. The Harshacharita is by the court poet Banabhatta.",
+   "optionNotes": [
+    "Leaves out III, which is also true (Grahavarman Maukhari was Rajyashri's husband).",
+    "Correct: I, II and III are true; IV is false because Banabhatta wrote the Harshacharita.",
+    "Includes IV, which wrongly credits Kalidasa (a Gupta-age poet) with the Harshacharita.",
+    "Includes IV and leaves out II, which is a true statement about the Prayag assembly."
+   ],
+   "trap": "Banabhatta, not Kalidasa, was Harsha's court poet."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT confirms Harshacharita by Banabhatta (statement IV false) and Xuan Zang in Harsha time, but not the Kannauj assembly, Prayag quinquennial assembly or Maukhari/Rajyashri link.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हर्ष के युग में कन्नौज के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. चीनी तीर्थयात्री ह्वेनसांग ने कन्नौज में हर्ष द्वारा आयोजित एक विशाल धार्मिक सभा में भाग लिया।\nII. हर्ष ने प्रयाग में पंचवार्षिक सभा आयोजित की जिसमें उसने अपनी संपत्ति दान कर दी।\nIII. हर्ष से पूर्व कन्नौज पर मौखरियों का शासन था, जिनके परिवार में उसकी बहन राज्यश्री का विवाह हुआ था।\nIV. हर्ष की जीवनी हर्षचरित की रचना कालिदास ने की थी।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, II और III",
+    "केवल II, III और IV",
+    "केवल I, III और IV"
+   ],
+   "concept": "ह्वेनसांग ने हर्ष की कन्नौज सभा और प्रयाग सभा में भाग लिया; मौखरी राजा ग्रहवर्मन (राज्यश्री के पति) के मारे जाने के बाद कन्नौज हर्ष के पास आया। हर्षचरित दरबारी कवि बाणभट्ट की रचना है।",
+   "optionNotes": [
+    "III छोड़ देता है, जो भी सत्य है (ग्रहवर्मन मौखरी राज्यश्री का पति था)।",
+    "सही: I, II और III सत्य हैं; IV असत्य है क्योंकि हर्षचरित बाणभट्ट ने लिखा।",
+    "IV शामिल करता है, जो हर्षचरित का श्रेय गलती से कालिदास (गुप्तकालीन कवि) को देता है।",
+    "IV शामिल करता है और II छोड़ देता है, जो प्रयाग सभा के बारे में सत्य कथन है।"
+   ],
+   "trap": "हर्ष के दरबारी कवि बाणभट्ट थे, कालिदास नहीं।"
+  }
+ },
+ {
+  "id": "GS-UP-0004",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "In the Battle of Chandawar (1194), fought near present-day Firozabad–Etawah, Muhammad Ghori defeated:",
+  "options": [
+   "Prithviraj Chauhan",
+   "Paramardi, the Chandela ruler",
+   "Jaichand, the Gahadavala ruler of Kannauj",
+   "Bhima II, the Chaulukya ruler"
+  ],
+  "answer": 2,
+  "source": "Satish Chandra, History of Medieval India, Ch 'The Turkish Conquest of North India'; NCERT Class 11 (old) Medieval India",
+  "solution": {
+   "concept": "After defeating Prithviraj Chauhan at Tarain (1192), Ghori defeated and killed Jaichand of the Gahadavala dynasty (Kannauj–Varanasi) at Chandawar on the Yamuna in 1194.",
+   "optionNotes": [
+    "Prithviraj Chauhan was defeated in the Second Battle of Tarain (1192), not at Chandawar.",
+    "Paramardi the Chandela lost Kalinjar to Qutbuddin Aibak in 1202–03.",
+    "Correct: Jaichand Gahadavala was defeated and killed at Chandawar in 1194.",
+    "Bhima II (Gujarat) actually defeated Ghori in 1178; he was not the loser at Chandawar."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Battle of Chandawar / Jaichand not found in any downloaded NCERT text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वर्तमान फ़िरोज़ाबाद–इटावा के निकट लड़े गए चंदावर के युद्ध (1194) में मुहम्मद ग़ोरी ने किसे पराजित किया?",
+   "options": [
+    "पृथ्वीराज चौहान",
+    "परमर्दी, चंदेल शासक",
+    "जयचंद, कन्नौज का गहड़वाल शासक",
+    "भीम द्वितीय, चौलुक्य शासक"
+   ],
+   "concept": "तराइन (1192) में पृथ्वीराज चौहान को हराने के बाद ग़ोरी ने 1194 में यमुना तट पर चंदावर में गहड़वाल वंश (कन्नौज–वाराणसी) के जयचंद को हराकर मार डाला।",
+   "optionNotes": [
+    "पृथ्वीराज चौहान तराइन के द्वितीय युद्ध (1192) में पराजित हुआ, चंदावर में नहीं।",
+    "चंदेल परमर्दी ने 1202–03 में कालिंजर कुतुबुद्दीन ऐबक के हाथों खोया।",
+    "सही: गहड़वाल जयचंद 1194 में चंदावर में पराजित होकर मारा गया।",
+    "भीम द्वितीय (गुजरात) ने वस्तुतः 1178 में ग़ोरी को हराया था; वह चंदावर में पराजित नहीं हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0005",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Sher Shah Suri died in 1545 from a gunpowder explosion while besieging a fort that now lies in Banda district of Uttar Pradesh. The fort is:",
+  "options": [
+   "Chunar",
+   "Rohtas",
+   "Raisen",
+   "Kalinjar"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 7 History 'Our Pasts II', Ch 4 (The Mughal Empire / Sher Shah); Satish Chandra, History of Medieval India, Ch on the Sur empire",
+  "solution": {
+   "concept": "Kalinjar, the old Chandela stronghold in Banda district, was being besieged by Sher Shah in 1545 when an accidental explosion of a rocket/gunpowder wounded him fatally.",
+   "optionNotes": [
+    "Chunar (Mirzapur) was an earlier stronghold Sher Shah held, but he did not die there.",
+    "Rohtas (Bihar) was another Sher Shah fort; he did not die there.",
+    "Raisen (MP) was captured by Sher Shah in 1543, two years earlier.",
+    "Correct: Sher Shah died at the siege of Kalinjar in 1545."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Sher Shah death at Kalinjar not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "शेरशाह सूरी की मृत्यु 1545 में एक ऐसे किले की घेराबंदी के दौरान बारूद विस्फोट से हुई जो अब उत्तर प्रदेश के बाँदा जनपद में स्थित है। वह किला है:",
+   "options": [
+    "चुनार",
+    "रोहतास",
+    "रायसेन",
+    "कालिंजर"
+   ],
+   "concept": "कालिंजर, बाँदा जनपद का प्राचीन चंदेल दुर्ग, 1545 में शेरशाह द्वारा घेरा जा रहा था जब एक रॉकेट/बारूद के आकस्मिक विस्फोट से वह प्राणघातक घायल हुआ।",
+   "optionNotes": [
+    "चुनार (मिर्ज़ापुर) शेरशाह का पहले का गढ़ था, पर वह वहाँ नहीं मरा।",
+    "रोहतास (बिहार) शेरशाह का एक अन्य किला था; वह वहाँ नहीं मरा।",
+    "रायसेन (म.प्र.) शेरशाह ने 1543 में, दो वर्ष पहले, जीता था।",
+    "सही: शेरशाह की मृत्यु 1545 में कालिंजर की घेराबंदी में हुई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0006",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Humayun lost his empire to Sher Shah after a decisive defeat in 1540 at the battle fought near:",
+  "options": [
+   "Chausa",
+   "Kannauj (Bilgram)",
+   "Khanwa",
+   "Ghaghra"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 7 History 'Our Pasts II', Ch 4; Satish Chandra, History of Medieval India, Ch on Humayun and Sher Shah",
+  "solution": {
+   "concept": "Sher Shah first defeated Humayun at Chausa (1539) and then routed him at Kannauj, also called the Battle of Bilgram, in 1540, after which Humayun fled India.",
+   "optionNotes": [
+    "Chausa (1539, Bihar) was the first defeat, not the final one.",
+    "Correct: the Battle of Kannauj/Bilgram (1540) ended Humayun's first reign.",
+    "Khanwa (1527) was Babur's victory over Rana Sanga.",
+    "Ghaghra (1529) was Babur's victory over the Afghans."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT says only that Humayun lost to Sher Shah (lehs2/lehs205.txt); battle of Kannauj/Bilgram not named.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हुमायूँ ने 1540 में किस स्थान के निकट लड़े गए निर्णायक युद्ध में पराजित होकर शेरशाह के हाथों अपना साम्राज्य खो दिया?",
+   "options": [
+    "चौसा",
+    "कन्नौज (बिलग्राम)",
+    "खानवा",
+    "घाघरा"
+   ],
+   "concept": "शेरशाह ने पहले हुमायूँ को चौसा (1539) में हराया और फिर 1540 में कन्नौज में, जिसे बिलग्राम का युद्ध भी कहते हैं, उसे बुरी तरह परास्त किया, जिसके बाद हुमायूँ भारत से भाग गया।",
+   "optionNotes": [
+    "चौसा (1539, बिहार) पहली पराजय थी, अंतिम नहीं।",
+    "सही: कन्नौज/बिलग्राम का युद्ध (1540) हुमायूँ के प्रथम शासनकाल का अंत था।",
+    "खानवा (1527) राणा साँगा पर बाबर की विजय थी।",
+    "घाघरा (1529) अफ़गानों पर बाबर की विजय थी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0007",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Sharqi dynasty of Jaunpur was founded in 1394, during the decline of the Tughluqs, by:",
+  "options": [
+   "Malik Sarwar (Khwaja-i-Jahan)",
+   "Mubarak Shah",
+   "Ibrahim Shah",
+   "Hussain Shah"
+  ],
+  "answer": 0,
+  "source": "Satish Chandra, History of Medieval India, Ch 'Rise of Regional Kingdoms' (Jaunpur)",
+  "solution": {
+   "concept": "Malik Sarwar, a Tughluq noble titled Khwaja-i-Jahan and Malik-ush-Sharq ('lord of the east'), made himself independent at Jaunpur; the dynasty is named Sharqi after this title.",
+   "optionNotes": [
+    "Correct: Malik Sarwar founded the Sharqi kingdom.",
+    "Mubarak Shah, his adopted son, was the first to assume full royal titles, but he was the successor, not the founder.",
+    "Ibrahim Shah was the greatest Sharqi ruler, under whom Jaunpur's mosques were completed.",
+    "Hussain Shah was the last Sharqi ruler, defeated by Bahlul Lodi."
+   ]
+  },
+  "hi": {
+   "question": "जौनपुर के शर्की राजवंश की स्थापना 1394 में, तुगलकों के पतन के समय, किसने की?",
+   "options": [
+    "मलिक सरवर (ख़्वाजा-ए-जहाँ)",
+    "मुबारक शाह",
+    "इब्राहीम शाह",
+    "हुसैन शाह"
+   ],
+   "concept": "मलिक सरवर, एक तुगलक सरदार जिसकी उपाधि ख़्वाजा-ए-जहाँ और मलिक-उश-शर्क (‘पूर्व का स्वामी’) थी, ने जौनपुर में स्वयं को स्वतंत्र किया; इसी उपाधि से वंश का नाम शर्की पड़ा।",
+   "optionNotes": [
+    "सही: मलिक सरवर ने शर्की राज्य की स्थापना की।",
+    "मुबारक शाह, उसका दत्तक पुत्र, पूर्ण शाही उपाधियाँ धारण करने वाला पहला था, पर वह उत्तराधिकारी था, संस्थापक नहीं।",
+    "इब्राहीम शाह सबसे महान शर्की शासक था, जिसके समय जौनपुर की मस्जिदें पूरी हुईं।",
+    "हुसैन शाह अंतिम शर्की शासक था, जिसे बहलोल लोदी ने पराजित किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0008",
+  "subtopic": "up-history",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Sharqi kingdom of Jaunpur:\nI. Because of its patronage of learning, Jaunpur came to be called the 'Shiraz of India' (Shiraz-i-Hind).\nII. The Atala Masjid of Jaunpur was completed in 1408 under Ibrahim Shah Sharqi.\nIII. The kingdom was annexed to the Delhi Sultanate by Bahlul Lodi.\nIV. The Sharqi kingdom was finally conquered by Akbar.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and IV only",
+   "II and III only",
+   "III and IV only",
+   "I, II and III only"
+  ],
+  "answer": 3,
+  "source": "Satish Chandra, History of Medieval India, Ch 'Rise of Regional Kingdoms'; ASI, Atala Masjid, Jaunpur (protected monument note)",
+  "solution": {
+   "concept": "Jaunpur under the Sharqis was a centre of Islamic learning (Shiraz-i-Hind) with a distinct architecture (Atala, Jhanjhri, Lal Darwaza and Jama mosques). Bahlul Lodi defeated Hussain Shah Sharqi and annexed Jaunpur, long before Akbar.",
+   "optionNotes": [
+    "Includes IV, which is false: the Lodis, not Akbar, ended the Sharqi kingdom.",
+    "Leaves out I, which is true.",
+    "Includes IV, which is false.",
+    "Correct: I, II and III are true."
+   ],
+   "trap": "Jaunpur was absorbed by the Lodis in the late 15th century; Akbar came about 80 years later."
+  },
+  "hi": {
+   "question": "जौनपुर के शर्की राज्य के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. विद्या के संरक्षण के कारण जौनपुर को ‘भारत का शीराज़’ (शीराज़-ए-हिंद) कहा जाने लगा।\nII. जौनपुर की अटाला मस्जिद इब्राहीम शाह शर्की के काल में 1408 में पूरी हुई।\nIII. इस राज्य को बहलोल लोदी ने दिल्ली सल्तनत में मिला लिया।\nIV. शर्की राज्य को अंततः अकबर ने जीता।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और IV",
+    "केवल II और III",
+    "केवल III और IV",
+    "केवल I, II और III"
+   ],
+   "concept": "शर्कियों के अधीन जौनपुर इस्लामी विद्या का केंद्र (शीराज़-ए-हिंद) था, जिसकी विशिष्ट स्थापत्य शैली थी (अटाला, झंझरी, लाल दरवाज़ा और जामा मस्जिदें)। बहलोल लोदी ने हुसैन शाह शर्की को हराकर जौनपुर को मिला लिया, अकबर से बहुत पहले।",
+   "optionNotes": [
+    "IV शामिल करता है, जो असत्य है: शर्की राज्य का अंत लोदियों ने किया, अकबर ने नहीं।",
+    "I छोड़ देता है, जो सत्य है।",
+    "IV शामिल करता है, जो असत्य है।",
+    "सही: I, II और III सत्य हैं।"
+   ],
+   "trap": "जौनपुर 15वीं शताब्दी के उत्तरार्ध में लोदियों में मिला; अकबर लगभग 80 वर्ष बाद आया।"
+  }
+ },
+ {
+  "id": "GS-UP-0009",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Prayag Prashasti, a eulogy of Samudragupta inscribed on the Ashokan pillar now at Allahabad (Prayagraj), was composed by:",
+  "options": [
+   "Banabhatta",
+   "Ravikirti",
+   "Harisena",
+   "Kalidasa"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 History, Themes in Indian History I, Kings, Farmers and Towns",
+  "solution": {
+   "concept": "Harisena, a poet and minister at Samudragupta's court, composed the Prayag (Allahabad pillar) Prashasti in Sanskrit.",
+   "optionNotes": [
+    "Banabhatta was Harsha's court poet (Harshacharita).",
+    "Ravikirti composed the Aihole inscription of Pulakeshin II.",
+    "Correct: Harisena composed the Prayag Prashasti.",
+    "Kalidasa was a poet of the Gupta age but did not write this inscription."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs102.txt",
+   "quote": "Prayaga Prashasti (also known as the Allahabad Pillar Inscription) composed in Sanskrit by Harishena, the court poet of Samudragupta",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "प्रयाग प्रशस्ति, समुद्रगुप्त की प्रशंसा में अशोक के उस स्तंभ पर उत्कीर्ण लेख जो अब इलाहाबाद (प्रयागराज) में है, किसने रचा?",
+   "options": [
+    "बाणभट्ट",
+    "रविकीर्ति",
+    "हरिषेण",
+    "कालिदास"
+   ],
+   "concept": "हरिषेण, समुद्रगुप्त के दरबार के कवि और मंत्री, ने संस्कृत में प्रयाग (इलाहाबाद स्तंभ) प्रशस्ति की रचना की।",
+   "optionNotes": [
+    "बाणभट्ट हर्ष के दरबारी कवि थे (हर्षचरित)।",
+    "रविकीर्ति ने पुलकेशिन द्वितीय का ऐहोल अभिलेख रचा।",
+    "सही: हरिषेण ने प्रयाग प्रशस्ति की रचना की।",
+    "कालिदास गुप्तकाल के कवि थे, पर उन्होंने यह अभिलेख नहीं लिखा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0010",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Bhitari pillar inscription in Ghazipur district, which records victory over the Hunas, belongs to which Gupta ruler?",
+  "options": [
+   "Samudragupta",
+   "Skandagupta",
+   "Chandragupta II",
+   "Kumaragupta I"
+  ],
+  "answer": 1,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Gupta empire; ASI, Bhitari pillar (Ghazipur)",
+  "solution": {
+   "concept": "Skandagupta's Bhitari pillar inscription records how he restored the Gupta fortunes and repulsed the Hunas.",
+   "optionNotes": [
+    "Samudragupta's record is the Prayag Prashasti, not the Bhitari inscription.",
+    "Correct: Bhitari is an inscription of Skandagupta.",
+    "Chandragupta II is linked with the Mehrauli iron pillar and Udayagiri records.",
+    "Kumaragupta I preceded Skandagupta; the Huna threat is recorded under his son."
+   ]
+  },
+  "hi": {
+   "question": "गाज़ीपुर जनपद का भितरी स्तंभ-लेख, जो हूणों पर विजय का उल्लेख करता है, किस गुप्त शासक का है?",
+   "options": [
+    "समुद्रगुप्त",
+    "स्कंदगुप्त",
+    "चंद्रगुप्त द्वितीय",
+    "कुमारगुप्त प्रथम"
+   ],
+   "concept": "स्कंदगुप्त का भितरी स्तंभ-लेख बताता है कि उसने गुप्त वंश की डगमगाती स्थिति को सँभाला और हूणों को पीछे धकेला।",
+   "optionNotes": [
+    "समुद्रगुप्त का अभिलेख प्रयाग प्रशस्ति है, भितरी लेख नहीं।",
+    "सही: भितरी स्कंदगुप्त का अभिलेख है।",
+    "चंद्रगुप्त द्वितीय का संबंध मेहरौली लौह स्तंभ और उदयगिरि अभिलेखों से है।",
+    "कुमारगुप्त प्रथम स्कंदगुप्त से पहले हुआ; हूण-संकट का उल्लेख उसके पुत्र के काल में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0011",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Piprahwa, where an inscribed relic casket of the Buddha was found and which many scholars identify with ancient Kapilavastu, lies in which district of Uttar Pradesh?",
+  "options": [
+   "Siddharthnagar",
+   "Maharajganj",
+   "Shravasti",
+   "Kushinagar"
+  ],
+  "answer": 0,
+  "source": "ASI, Piprahwa excavations (1971–77); UP Tourism, Buddhist circuit (Kapilavastu, Siddharthnagar)",
+  "solution": {
+   "concept": "Piprahwa (with Ganwaria) in Siddharthnagar district yielded the relic casket and sealings that led the ASI to identify it with Kapilavastu, the Shakya capital.",
+   "optionNotes": [
+    "Correct: Piprahwa is in Siddharthnagar district (the district is named after Siddhartha).",
+    "Maharajganj is a neighbouring Nepal-border district, not the site.",
+    "Shravasti is the site of the Jetavana monastery.",
+    "Kushinagar is where the Buddha attained mahaparinirvana."
+   ]
+  },
+  "hi": {
+   "question": "पिपरहवा, जहाँ बुद्ध का अभिलिखित अस्थि-कलश मिला और जिसे अनेक विद्वान प्राचीन कपिलवस्तु से जोड़ते हैं, उत्तर प्रदेश के किस जनपद में है?",
+   "options": [
+    "सिद्धार्थनगर",
+    "महराजगंज",
+    "श्रावस्ती",
+    "कुशीनगर"
+   ],
+   "concept": "सिद्धार्थनगर जनपद में पिपरहवा (गनवारिया सहित) से अस्थि-कलश और मुहरें मिलीं, जिनके आधार पर ASI ने इसे शाक्यों की राजधानी कपिलवस्तु से जोड़ा।",
+   "optionNotes": [
+    "सही: पिपरहवा सिद्धार्थनगर जनपद में है (जनपद का नाम सिद्धार्थ पर है)।",
+    "महराजगंज नेपाल सीमा का पड़ोसी जनपद है, स्थल नहीं।",
+    "श्रावस्ती जेतवन विहार का स्थल है।",
+    "कुशीनगर वह स्थान है जहाँ बुद्ध ने महापरिनिर्वाण प्राप्त किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0012",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Sankisa, where, according to Buddhist tradition, the Buddha descended from the Trayastrimsha heaven, and which has an Ashokan elephant capital, is in which district?",
+  "options": [
+   "Etah",
+   "Mainpuri",
+   "Kannauj",
+   "Farrukhabad"
+  ],
+  "answer": 3,
+  "source": "ASI, Sankisa (Farrukhabad) protected site; UP Tourism, Buddhist circuit",
+  "solution": {
+   "concept": "Sankisa (ancient Sankassa) in Farrukhabad district is one of the eight great Buddhist pilgrimage places, linked to the Buddha's descent from heaven.",
+   "optionNotes": [
+    "Etah is a neighbouring district; Sankisa is not in it.",
+    "Mainpuri is a neighbouring district; Sankisa is not in it.",
+    "Kannauj is nearby but Sankisa lies in Farrukhabad district.",
+    "Correct: Sankisa is in Farrukhabad district."
+   ]
+  },
+  "hi": {
+   "question": "संकिसा, जहाँ बौद्ध परंपरा के अनुसार बुद्ध त्रयस्त्रिंश स्वर्ग से उतरे थे और जहाँ अशोक का हस्ति-शीर्ष है, किस जनपद में है?",
+   "options": [
+    "एटा",
+    "मैनपुरी",
+    "कन्नौज",
+    "फ़र्रुख़ाबाद"
+   ],
+   "concept": "संकिसा (प्राचीन संकस्स) फ़र्रुख़ाबाद जनपद में है और आठ महान बौद्ध तीर्थस्थलों में से एक है, जो बुद्ध के स्वर्ग से अवतरण से जुड़ा है।",
+   "optionNotes": [
+    "एटा पड़ोसी जनपद है; संकिसा उसमें नहीं है।",
+    "मैनपुरी पड़ोसी जनपद है; संकिसा उसमें नहीं है।",
+    "कन्नौज निकट है पर संकिसा फ़र्रुख़ाबाद जनपद में है।",
+    "सही: संकिसा फ़र्रुख़ाबाद जनपद में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0013",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "According to Jain tradition, Parshvanatha, the 23rd tirthankara, was born at:",
+  "options": [
+   "Varanasi",
+   "Vaishali",
+   "Shravasti",
+   "Ayodhya"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 'Themes in Indian History I', Ch 4 (Jainism); R.S. Sharma, India's Ancient Past, Ch on Jainism",
+  "solution": {
+   "concept": "Parshvanatha is described as a prince of Varanasi (Kashi), son of King Ashvasena.",
+   "optionNotes": [
+    "Correct: Parshvanatha was born in Varanasi.",
+    "Vaishali (Kundagrama, Bihar) is the birthplace of Mahavira, the 24th tirthankara.",
+    "Shravasti is the traditional birthplace of Sambhavanatha, the 3rd tirthankara.",
+    "Ayodhya is the traditional birthplace of Rishabhanatha, the 1st tirthankara."
+   ],
+   "trap": "Mahavira (Vaishali) and Parshvanatha (Varanasi) are often swapped."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Tirthankaras are mentioned (lehs1/lehs104.txt) but Parshvanatha and Varanasi birth are not.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जैन परंपरा के अनुसार, 23वें तीर्थंकर पार्श्वनाथ का जन्म कहाँ हुआ?",
+   "options": [
+    "वाराणसी",
+    "वैशाली",
+    "श्रावस्ती",
+    "अयोध्या"
+   ],
+   "concept": "पार्श्वनाथ को वाराणसी (काशी) का राजकुमार बताया गया है, राजा अश्वसेन का पुत्र।",
+   "optionNotes": [
+    "सही: पार्श्वनाथ का जन्म वाराणसी में हुआ।",
+    "वैशाली (कुंडग्राम, बिहार) 24वें तीर्थंकर महावीर की जन्मभूमि है।",
+    "श्रावस्ती तीसरे तीर्थंकर संभवनाथ की परंपरागत जन्मभूमि है।",
+    "अयोध्या पहले तीर्थंकर ऋषभनाथ की परंपरागत जन्मभूमि है।"
+   ],
+   "trap": "महावीर (वैशाली) और पार्श्वनाथ (वाराणसी) प्रायः आपस में बदल दिए जाते हैं।"
+  }
+ },
+ {
+  "id": "GS-UP-0014",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Alamgirpur, a Harappan site on the Hindon and often cited as the easternmost Harappan settlement, is in which district?",
+  "options": [
+   "Meerut",
+   "Baghpat",
+   "Saharanpur",
+   "Bulandshahr"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 'Themes in Indian History I', Ch 1 (map of Harappan sites); ASI excavations at Alamgirpur (1958–59)",
+  "solution": {
+   "concept": "Alamgirpur in Meerut district was excavated by Y.D. Sharma and marks the eastern limit of the mature Harappan culture.",
+   "optionNotes": [
+    "Correct: Alamgirpur is in Meerut district.",
+    "Baghpat has Sinauli (Sanauli), a different Bronze Age burial site.",
+    "Saharanpur has late Harappan sites such as Hulas, but not Alamgirpur.",
+    "Bulandshahr is not the location of Alamgirpur."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Alamgirpur appears only on a map (kefa1/kefa101.txt); district not given.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "आलमगीरपुर, हिंडन नदी पर स्थित हड़प्पाई स्थल जिसे प्रायः सबसे पूर्वी हड़प्पाई बस्ती बताया जाता है, किस जनपद में है?",
+   "options": [
+    "मेरठ",
+    "बागपत",
+    "सहारनपुर",
+    "बुलंदशहर"
+   ],
+   "concept": "मेरठ जनपद के आलमगीरपुर की खुदाई वाई.डी. शर्मा ने की थी और यह परिपक्व हड़प्पा संस्कृति की पूर्वी सीमा को चिह्नित करता है।",
+   "optionNotes": [
+    "सही: आलमगीरपुर मेरठ जनपद में है।",
+    "बागपत में सिनौली (सनौली) है, जो कांस्य युग का भिन्न शवाधान स्थल है।",
+    "सहारनपुर में हुलास जैसे उत्तर-हड़प्पाई स्थल हैं, आलमगीरपुर नहीं।",
+    "आलमगीरपुर बुलंदशहर में नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0015",
+  "subtopic": "up-history",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The excavations at Sinauli (Sanauli) in Baghpat district drew national attention in 2018 because they revealed:",
+  "options": [
+   "A hoard of Gupta gold coins",
+   "An Ashokan rock edict",
+   "Bronze Age burials containing chariots",
+   "A Mughal-period caravan sarai"
+  ],
+  "answer": 2,
+  "source": "Archaeological Survey of India, Sanauli excavations 2018 (press release and Indian Archaeology reports)",
+  "solution": {
+   "concept": "The ASI found burials with coffins, copper swords and solid-wheeled chariots at Sinauli, dated to the early 2nd millennium BCE, the first such chariot finds in the subcontinent.",
+   "optionNotes": [
+    "Gupta gold coin hoards are known from elsewhere (e.g. Bayana), not from these excavations.",
+    "No Ashokan edict comes from Sinauli.",
+    "Correct: the 2018 season revealed chariot burials of the Bronze Age.",
+    "The finds are about 3,500–4,000 years old, not Mughal."
+   ]
+  },
+  "hi": {
+   "question": "बागपत जनपद के सिनौली (सनौली) की खुदाइयों ने 2018 में राष्ट्रीय ध्यान इसलिए आकर्षित किया क्योंकि उनसे प्रकट हुए:",
+   "options": [
+    "गुप्तकालीन स्वर्ण सिक्कों का भंडार",
+    "अशोक का एक शिलालेख",
+    "रथों वाले कांस्य युगीन शवाधान",
+    "मुग़लकालीन कारवाँ सराय"
+   ],
+   "concept": "ASI को सिनौली में ताबूतों, ताम्र तलवारों और ठोस पहियों वाले रथों सहित शवाधान मिले, जो दूसरी सहस्राब्दी ईसा पूर्व के आरंभ के हैं और उपमहाद्वीप में ऐसे रथों की पहली प्राप्ति हैं।",
+   "optionNotes": [
+    "गुप्तकालीन स्वर्ण सिक्कों के भंडार अन्यत्र (जैसे बयाना) से ज्ञात हैं, इन खुदाइयों से नहीं।",
+    "सिनौली से कोई अशोक शिलालेख नहीं मिला।",
+    "सही: 2018 की खुदाई में कांस्य युग के रथ शवाधान मिले।",
+    "ये प्राप्तियाँ लगभग 3,500–4,000 वर्ष पुरानी हैं, मुग़लकालीन नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0016",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Sarai Nahar Rai, Mahadaha and Damdama in Pratapgarh district of Uttar Pradesh are important sites of which period?",
+  "options": [
+   "Palaeolithic",
+   "Chalcolithic",
+   "Mesolithic",
+   "Iron Age (Painted Grey Ware)"
+  ],
+  "answer": 2,
+  "source": "Upinder Singh, A History of Ancient and Early Medieval India, Ch 3 (Mesolithic sites of the Ganga plain)",
+  "solution": {
+   "concept": "These lake-side sites of the Ganga plain yielded microliths, human burials and hearths typical of Mesolithic hunter-gatherers.",
+   "optionNotes": [
+    "Palaeolithic sites use large core tools; these sites are microlithic.",
+    "Chalcolithic means copper-using farming cultures, not these hunter-gatherer camps.",
+    "Correct: they are classic Mesolithic sites of the Ganga plain.",
+    "Painted Grey Ware sites (e.g. Hastinapur, Ahichchhatra) belong to the Iron Age."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश के प्रतापगढ़ जनपद के सराय नाहर राय, महदहा और दमदमा किस काल के महत्त्वपूर्ण स्थल हैं?",
+   "options": [
+    "पुरापाषाण",
+    "ताम्रपाषाण",
+    "मध्यपाषाण",
+    "लौह युग (चित्रित धूसर मृदभांड)"
+   ],
+   "concept": "गंगा मैदान के इन झील-तटीय स्थलों से मध्यपाषाणकालीन शिकारी-संग्राहकों के विशिष्ट सूक्ष्म पाषाण उपकरण, मानव शवाधान और चूल्हे मिले।",
+   "optionNotes": [
+    "पुरापाषाण स्थलों में बड़े क्रोड उपकरण होते हैं; ये स्थल सूक्ष्मपाषाणिक हैं।",
+    "ताम्रपाषाण का अर्थ ताँबे का प्रयोग करने वाली कृषक संस्कृतियाँ हैं, ये शिकारी-संग्राहक पड़ाव नहीं।",
+    "सही: ये गंगा मैदान के आदर्श मध्यपाषाणिक स्थल हैं।",
+    "चित्रित धूसर मृदभांड स्थल (जैसे हस्तिनापुर, अहिच्छत्र) लौह युग के हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0017",
+  "subtopic": "up-history",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following events in the history of Uttar Pradesh in chronological order:\nI. Battle of Kannauj (Bilgram)\nII. Founding of the Sharqi kingdom of Jaunpur\nIII. Treaty of Allahabad\nIV. Battle of Chandawar",
+  "options": [
+   "IV, II, I, III",
+   "II, IV, I, III",
+   "IV, I, II, III",
+   "II, IV, III, I"
+  ],
+  "answer": 0,
+  "source": "Satish Chandra, History of Medieval India; Bipan Chandra, History of Modern India (Treaty of Allahabad, 1765)",
+  "solution": {
+   "concept": "Chandawar 1194 → Sharqi kingdom 1394 → Battle of Kannauj 1540 → Treaty of Allahabad 1765.",
+   "steps": [
+    "Chandawar: 1194",
+    "Sharqi kingdom: 1394",
+    "Kannauj/Bilgram: 1540",
+    "Treaty of Allahabad: 1765"
+   ],
+   "optionNotes": [
+    "Correct: 1194, 1394, 1540, 1765.",
+    "Puts the Sharqi kingdom (1394) before Chandawar (1194).",
+    "Puts the 1540 battle before the 1394 Sharqi kingdom.",
+    "Wrong start and puts 1765 before 1540."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश के इतिहास की निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:\nI. कन्नौज (बिलग्राम) का युद्ध\nII. जौनपुर के शर्की राज्य की स्थापना\nIII. इलाहाबाद की संधि\nIV. चंदावर का युद्ध",
+   "options": [
+    "IV, II, I, III",
+    "II, IV, I, III",
+    "IV, I, II, III",
+    "II, IV, III, I"
+   ],
+   "concept": "चंदावर 1194 → शर्की राज्य 1394 → कन्नौज का युद्ध 1540 → इलाहाबाद की संधि 1765।",
+   "optionNotes": [
+    "सही: 1194, 1394, 1540, 1765।",
+    "शर्की राज्य (1394) को चंदावर (1194) से पहले रखता है।",
+    "1540 का युद्ध 1394 के शर्की राज्य से पहले रखता है।",
+    "शुरुआत गलत है और 1765 को 1540 से पहले रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0018",
+  "subtopic": "up-history",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following events in the history of Awadh in chronological order:\nI. Battle of Buxar, in which the Nawab of Awadh fought the English East India Company\nII. Annexation of Awadh by Lord Dalhousie\nIII. Appointment of Saadat Khan Burhan-ul-Mulk as governor of Awadh\nIV. Treaty by which Saadat Ali Khan ceded Rohilkhand and the lower Doab to the Company",
+  "options": [
+   "I, III, IV, II",
+   "III, I, IV, II",
+   "III, IV, I, II",
+   "I, IV, III, II"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 7 History 'Our Pasts II', Ch 10 (Eighteenth-Century Political Formations: Awadh); Bipan Chandra, History of Modern India",
+  "solution": {
+   "concept": "Saadat Khan became governor in 1722; Shuja-ud-Daula fought at Buxar in 1764; Saadat Ali Khan's subsidiary treaty with Wellesley ceded half of Awadh in 1801; Dalhousie annexed Awadh in 1856.",
+   "steps": [
+    "III: 1722",
+    "I: 1764",
+    "IV: 1801",
+    "II: 1856"
+   ],
+   "optionNotes": [
+    "Puts Buxar (1764) before Saadat Khan's appointment (1722).",
+    "Correct: 1722, 1764, 1801, 1856.",
+    "Puts the 1801 cession before Buxar (1764).",
+    "Puts Buxar first and the 1722 appointment after the 1801 treaty."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Buxar 1764 (hess2/hess202.txt), Subsidiary Alliance 1801 and annexation 1856 (lehs3/lehs302.txt) found, but Saadat Khan appointment and Rohilkhand/Doab cession details are not.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अवध के इतिहास की निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:\nI. बक्सर का युद्ध, जिसमें अवध के नवाब ने अंग्रेज़ ईस्ट इंडिया कंपनी से युद्ध किया\nII. लॉर्ड डलहौज़ी द्वारा अवध का विलय\nIII. सआदत ख़ाँ बुरहान-उल-मुल्क की अवध के गवर्नर के रूप में नियुक्ति\nIV. वह संधि जिसके द्वारा सआदत अली ख़ाँ ने रुहेलखंड और निचला दोआब कंपनी को सौंपा",
+   "options": [
+    "I, III, IV, II",
+    "III, I, IV, II",
+    "III, IV, I, II",
+    "I, IV, III, II"
+   ],
+   "concept": "सआदत ख़ाँ 1722 में गवर्नर बना; शुजा-उद-दौला 1764 में बक्सर में लड़ा; सआदत अली ख़ाँ की वेलेज़ली के साथ सहायक संधि ने 1801 में अवध का आधा भाग सौंप दिया; डलहौज़ी ने 1856 में अवध का विलय किया।",
+   "optionNotes": [
+    "बक्सर (1764) को सआदत ख़ाँ की नियुक्ति (1722) से पहले रखता है।",
+    "सही: 1722, 1764, 1801, 1856।",
+    "1801 की सुपुर्दगी को बक्सर (1764) से पहले रखता है।",
+    "बक्सर को पहले और 1722 की नियुक्ति को 1801 की संधि के बाद रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0019",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who was the founder of the autonomous Nawabi of Awadh in the early 18th century?",
+  "options": [
+   "Safdar Jang",
+   "Shuja-ud-Daula",
+   "Asaf-ud-Daula",
+   "Saadat Khan Burhan-ul-Mulk"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 7 History 'Our Pasts II', Ch 10 (Awadh)",
+  "solution": {
+   "concept": "Burhan-ul-Mulk Saadat Khan, appointed subadar of Awadh in 1722, founded the dynasty of the Nawabs of Awadh.",
+   "optionNotes": [
+    "Safdar Jang was Saadat Khan's nephew and successor, the second Nawab.",
+    "Shuja-ud-Daula, the third Nawab, fought at Buxar.",
+    "Asaf-ud-Daula, the fourth Nawab, moved the capital to Lucknow.",
+    "Correct: Saadat Khan Burhan-ul-Mulk founded the Awadh Nawabi."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Saadat Khan Burhan-ul-Mulk not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "18वीं शताब्दी के आरंभ में अवध की स्वायत्त नवाबी का संस्थापक कौन था?",
+   "options": [
+    "सफ़दरजंग",
+    "शुजा-उद-दौला",
+    "आसफ़-उद-दौला",
+    "सआदत ख़ाँ बुरहान-उल-मुल्क"
+   ],
+   "concept": "बुरहान-उल-मुल्क सआदत ख़ाँ, जिसे 1722 में अवध का सूबेदार नियुक्त किया गया, ने अवध के नवाबों के वंश की स्थापना की।",
+   "optionNotes": [
+    "सफ़दरजंग सआदत ख़ाँ का भतीजा और उत्तराधिकारी, दूसरा नवाब था।",
+    "शुजा-उद-दौला, तीसरा नवाब, बक्सर में लड़ा।",
+    "आसफ़-उद-दौला, चौथे नवाब, ने राजधानी लखनऊ स्थानांतरित की।",
+    "सही: सआदत ख़ाँ बुरहान-उल-मुल्क ने अवध की नवाबी की स्थापना की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0020",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The last Nawab of Awadh, who was deposed when Awadh was annexed in 1856 and spent the rest of his life at Metiabruz near Calcutta, was:",
+  "options": [
+   "Wajid Ali Shah",
+   "Amjad Ali Shah",
+   "Nasir-ud-din Haidar",
+   "Birjis Qadr"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 History, Themes in Indian History III, Rebels and the Raj",
+  "solution": {
+   "concept": "Wajid Ali Shah was dethroned and exiled to Calcutta in 1856; his deposition fed the anger that erupted in Awadh in 1857.",
+   "optionNotes": [
+    "Correct: Wajid Ali Shah was the last Nawab, exiled to Metiabruz.",
+    "Amjad Ali Shah was his father and predecessor.",
+    "Nasir-ud-din Haidar ruled earlier (1827–37).",
+    "Birjis Qadr, his young son, was proclaimed ruler by the rebels in 1857 under Begum Hazrat Mahal, not by the British."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs3/lehs302.txt",
+   "quote": "Nawab Wajid Ali Shah was dethroned and exiled to Calcutta",
+   "note": "Metiabruz not named.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अवध का अंतिम नवाब, जिसे 1856 में अवध के विलय पर पदच्युत किया गया और जिसने शेष जीवन कलकत्ता के निकट मेटियाबुर्ज में बिताया, कौन था?",
+   "options": [
+    "वाजिद अली शाह",
+    "अमजद अली शाह",
+    "नसीर-उद-दीन हैदर",
+    "बिरजिस क़द्र"
+   ],
+   "concept": "वाजिद अली शाह को 1856 में पदच्युत कर कलकत्ता निर्वासित कर दिया गया; उसकी पदच्युति ने उस क्रोध को हवा दी जो 1857 में अवध में फूट पड़ा।",
+   "optionNotes": [
+    "सही: वाजिद अली शाह अंतिम नवाब था, मेटियाबुर्ज निर्वासित।",
+    "अमजद अली शाह उसका पिता और पूर्ववर्ती था।",
+    "नसीर-उद-दीन हैदर ने पहले (1827–37) शासन किया।",
+    "बिरजिस क़द्र, उसके युवा पुत्र, को 1857 में विद्रोहियों ने बेगम हज़रत महल के अधीन शासक घोषित किया, अंग्रेज़ों ने नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0021",
+  "subtopic": "up-history",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (leader in the Revolt of 1857) with List-II (centre of revolt in present-day Uttar Pradesh):\nList-I\nA. Khan Bahadur Khan\nB. Maulvi Liaqat Ali\nC. Maulvi Ahmadullah Shah\nD. Shah Mal\nList-II\n1. Allahabad\n2. Bareilly\n3. Baraut pargana (Baghpat)\n4. Faizabad",
+  "options": [
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-3, D-4",
+   "A-2, B-1, C-4, D-3",
+   "A-4, B-1, C-2, D-3"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 'Themes in Indian History III', Ch 'Rebels and the Raj'; Bipan Chandra et al., India's Struggle for Independence, Ch 1",
+  "solution": {
+   "concept": "Khan Bahadur Khan ruled rebel Bareilly; Liaqat Ali led at Allahabad; the Maulvi of Faizabad, Ahmadullah Shah, fought in Awadh; Shah Mal mobilised the villages of Baraut pargana near Meerut.",
+   "optionNotes": [
+    "Swaps Bareilly and Allahabad between A and B.",
+    "Swaps Faizabad and Baraut between C and D.",
+    "Correct: A-2, B-1, C-4, D-3.",
+    "Puts Ahmadullah Shah at Bareilly and Khan Bahadur Khan at Faizabad."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Only Shah Mal of Barout pargana (lehs3/lehs302.txt) found; Khan Bahadur Khan, Liaqat Ali, Ahmadullah Shah not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (1857 के विद्रोह के नेता) का सूची-II (वर्तमान उत्तर प्रदेश में विद्रोह का केंद्र) से मिलान कीजिए:\nसूची-I\nA. ख़ान बहादुर ख़ान\nB. मौलवी लियाक़त अली\nC. मौलवी अहमदुल्लाह शाह\nD. शाह मल\nसूची-II\n1. इलाहाबाद\n2. बरेली\n3. बड़ौत परगना (बागपत)\n4. फ़ैज़ाबाद",
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "concept": "ख़ान बहादुर ख़ान ने विद्रोही बरेली पर शासन किया; लियाक़त अली ने इलाहाबाद में नेतृत्व किया; फ़ैज़ाबाद के मौलवी अहमदुल्लाह शाह अवध में लड़े; शाह मल ने मेरठ के निकट बड़ौत परगना के गाँवों को संगठित किया।",
+   "optionNotes": [
+    "A और B के बीच बरेली और इलाहाबाद को आपस में बदल देता है।",
+    "C और D के बीच फ़ैज़ाबाद और बड़ौत को आपस में बदल देता है।",
+    "सही: A-2, B-1, C-4, D-3।",
+    "अहमदुल्लाह शाह को बरेली और ख़ान बहादुर ख़ान को फ़ैज़ाबाद में रख देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0022",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Queen Victoria's Proclamation of 1858, announcing the end of Company rule, was read out by Lord Canning at a durbar held at:",
+  "options": [
+   "Calcutta",
+   "Delhi",
+   "Lucknow",
+   "Allahabad"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra, History of Modern India, Ch on the Government of India Act 1858; Spectrum, A Brief History of Modern India",
+  "solution": {
+   "concept": "On 1 November 1858 Canning, now the first Viceroy, read the Queen's Proclamation at Allahabad, which also became the seat of the North-Western Provinces government that year.",
+   "optionNotes": [
+    "Calcutta was the capital of British India, but the proclamation durbar was not held there.",
+    "Delhi hosted the later imperial durbars (1877, 1903, 1911).",
+    "Lucknow had just been recaptured and was not the venue.",
+    "Correct: the proclamation was read at Allahabad."
+   ]
+  },
+  "hi": {
+   "question": "महारानी विक्टोरिया की 1858 की उद्घोषणा, जिसने कंपनी शासन के अंत की घोषणा की, लॉर्ड कैनिंग ने किस स्थान पर आयोजित दरबार में पढ़कर सुनाई?",
+   "options": [
+    "कलकत्ता",
+    "दिल्ली",
+    "लखनऊ",
+    "इलाहाबाद"
+   ],
+   "concept": "1 नवंबर 1858 को कैनिंग ने, जो अब पहले वायसराय थे, महारानी की उद्घोषणा इलाहाबाद में पढ़ी, जो उसी वर्ष उत्तर-पश्चिमी प्रांतों की सरकार का मुख्यालय भी बना।",
+   "optionNotes": [
+    "कलकत्ता ब्रिटिश भारत की राजधानी था, पर उद्घोषणा दरबार वहाँ नहीं हुआ।",
+    "दिल्ली ने बाद के शाही दरबारों (1877, 1903, 1911) की मेज़बानी की।",
+    "लखनऊ पुनः जीता ही गया था और स्थल नहीं था।",
+    "सही: उद्घोषणा इलाहाबाद में पढ़ी गई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0023",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "During the Quit India Movement of 1942, a short-lived parallel national government was set up in Ballia under the leadership of:",
+  "options": [
+   "Nana Patil",
+   "Chittu Pandey",
+   "Satish Samanta",
+   "Jayaprakash Narayan"
+  ],
+  "answer": 1,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch 'The Quit India Movement'; NCERT Class 12 'Themes III', Ch on Gandhi and the national movement",
+  "solution": {
+   "concept": "In August 1942 Chittu Pandey proclaimed a parallel government in Ballia, which earned the district the name 'Baghi (rebel) Ballia'.",
+   "optionNotes": [
+    "Nana Patil led the Prati Sarkar at Satara (Maharashtra).",
+    "Correct: Chittu Pandey headed the parallel government in Ballia.",
+    "Satish Samanta led the Tamluk (Midnapore) Jatiya Sarkar in Bengal.",
+    "Jayaprakash Narayan escaped from Hazaribagh jail and organised underground activity; he did not head the Ballia government."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Ballia parallel government under Chittu Pandey not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1942 के भारत छोड़ो आंदोलन के दौरान बलिया में किसके नेतृत्व में एक अल्पकालिक समानांतर राष्ट्रीय सरकार स्थापित हुई?",
+   "options": [
+    "नाना पाटिल",
+    "चित्तू पांडेय",
+    "सतीश सामंत",
+    "जयप्रकाश नारायण"
+   ],
+   "concept": "अगस्त 1942 में चित्तू पांडेय ने बलिया में समानांतर सरकार की घोषणा की, जिससे जनपद को ‘बाग़ी बलिया’ का नाम मिला।",
+   "optionNotes": [
+    "नाना पाटिल ने सतारा (महाराष्ट्र) में प्रति-सरकार का नेतृत्व किया।",
+    "सही: चित्तू पांडेय ने बलिया में समानांतर सरकार का नेतृत्व किया।",
+    "सतीश सामंत ने बंगाल में तामलुक (मिदनापुर) की जातीय सरकार का नेतृत्व किया।",
+    "जयप्रकाश नारायण हज़ारीबाग़ जेल से भाग निकले और भूमिगत गतिविधियाँ संगठित कीं; उन्होंने बलिया सरकार का नेतृत्व नहीं किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0024",
+  "subtopic": "up-history",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following revolutionaries was NOT among those executed in the Kakori case?",
+  "options": [
+   "Ram Prasad Bismil",
+   "Ashfaqulla Khan",
+   "Rajendra Nath Lahiri",
+   "Chandra Shekhar Azad"
+  ],
+  "answer": 3,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch 'Bhagat Singh, Surya Sen and the Revolutionary Terrorists'",
+  "solution": {
+   "concept": "Ram Prasad Bismil, Ashfaqulla Khan, Rajendra Lahiri and Roshan Singh were hanged in December 1927. Chandra Shekhar Azad escaped arrest and later led the HSRA.",
+   "optionNotes": [
+    "Bismil was hanged at Gorakhpur jail.",
+    "Ashfaqulla Khan was hanged at Faizabad jail.",
+    "Rajendra Lahiri was hanged at Gonda jail.",
+    "Correct: Azad evaded capture; he died in an encounter at Alfred Park, Allahabad, in 1931."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा क्रांतिकारी काकोरी कांड में फाँसी पर चढ़ाए गए लोगों में नहीं था?",
+   "options": [
+    "राम प्रसाद बिस्मिल",
+    "अशफ़ाक़उल्ला ख़ाँ",
+    "राजेंद्र नाथ लाहिड़ी",
+    "चंद्रशेखर आज़ाद"
+   ],
+   "concept": "राम प्रसाद बिस्मिल, अशफ़ाक़उल्ला ख़ाँ, राजेंद्र लाहिड़ी और रोशन सिंह को दिसंबर 1927 में फाँसी दी गई। चंद्रशेखर आज़ाद गिरफ़्तारी से बच निकले और बाद में HSRA का नेतृत्व किया।",
+   "optionNotes": [
+    "बिस्मिल को गोरखपुर जेल में फाँसी दी गई।",
+    "अशफ़ाक़उल्ला ख़ाँ को फ़ैज़ाबाद जेल में फाँसी दी गई।",
+    "राजेंद्र लाहिड़ी को गोंडा जेल में फाँसी दी गई।",
+    "सही: आज़ाद पकड़ से बचे रहे; उनकी मृत्यु 1931 में इलाहाबाद के अल्फ्रेड पार्क में मुठभेड़ में हुई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0025",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Baba Ramchandra, a former indentured labourer from Fiji, is best remembered as a leader of:",
+  "options": [
+   "The Tebhaga movement in Bengal",
+   "The peasant movement in Awadh (Pratapgarh–Rae Bareli region), 1920–21",
+   "The Bardoli Satyagraha",
+   "The Champaran Satyagraha"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 History, India and the Contemporary World II, Nationalism in India",
+  "solution": {
+   "concept": "Baba Ramchandra led the Awadh peasants against talukdars and landlords; the Oudh Kisan Sabha was set up in 1920 with Jawaharlal Nehru among its organisers.",
+   "optionNotes": [
+    "Tebhaga (1946) was a Bengal sharecroppers' movement led by the Kisan Sabha.",
+    "Correct: he led the Awadh kisan movement.",
+    "Bardoli (1928) was led by Vallabhbhai Patel.",
+    "Champaran (1917) was Gandhi's first satyagraha in India."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess3/jess302.txt",
+   "quote": "In Awadh, peasants were led by Baba Ramchandra - a sanyasi who had earlier been to Fiji as an indentured labourer.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "फ़िजी के पूर्व गिरमिटिया मज़दूर बाबा रामचंद्र किस आंदोलन के नेता के रूप में सबसे अधिक स्मरण किए जाते हैं?",
+   "options": [
+    "बंगाल का तेभागा आंदोलन",
+    "अवध (प्रतापगढ़–रायबरेली क्षेत्र) का किसान आंदोलन, 1920–21",
+    "बारदोली सत्याग्रह",
+    "चंपारण सत्याग्रह"
+   ],
+   "concept": "बाबा रामचंद्र ने तालुकदारों और ज़मींदारों के विरुद्ध अवध के किसानों का नेतृत्व किया; अवध किसान सभा की स्थापना 1920 में हुई, जिसके संगठनकर्ताओं में जवाहरलाल नेहरू भी थे।",
+   "optionNotes": [
+    "तेभागा (1946) बंगाल के बटाईदारों का आंदोलन था जिसका नेतृत्व किसान सभा ने किया।",
+    "सही: उन्होंने अवध के किसान आंदोलन का नेतृत्व किया।",
+    "बारदोली (1928) का नेतृत्व वल्लभभाई पटेल ने किया।",
+    "चंपारण (1917) भारत में गांधीजी का पहला सत्याग्रह था।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0026",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Eka (unity) movement of 1921–22 among peasants of Hardoi, Bahraich and Sitapur was led by:",
+  "options": [
+   "Baba Ramchandra",
+   "Swami Sahajanand Saraswati",
+   "Madari Pasi",
+   "Gauri Shankar Mishra"
+  ],
+  "answer": 2,
+  "source": "Bipan Chandra et al., India's Struggle for Independence, Ch on peasant movements (Eka movement)",
+  "solution": {
+   "concept": "The Eka movement, against high rents and illegal levies, began with Congress support but came under the grassroots leadership of Madari Pasi.",
+   "optionNotes": [
+    "Baba Ramchandra led the earlier Awadh Kisan Sabha agitation in Pratapgarh–Rae Bareli.",
+    "Swami Sahajanand Saraswati led the Bihar Kisan Sabha and the All India Kisan Sabha.",
+    "Correct: Madari Pasi led the Eka movement.",
+    "Gauri Shankar Mishra was a founder of the UP Kisan Sabha (1918)."
+   ]
+  },
+  "hi": {
+   "question": "हरदोई, बहराइच और सीतापुर के किसानों में 1921–22 का एका (एकता) आंदोलन किसके नेतृत्व में चला?",
+   "options": [
+    "बाबा रामचंद्र",
+    "स्वामी सहजानंद सरस्वती",
+    "मदारी पासी",
+    "गौरी शंकर मिश्र"
+   ],
+   "concept": "एका आंदोलन, जो ऊँचे लगान और अवैध वसूलियों के विरुद्ध था, कांग्रेस के समर्थन से आरंभ हुआ पर मदारी पासी के जमीनी नेतृत्व में आ गया।",
+   "optionNotes": [
+    "बाबा रामचंद्र ने प्रतापगढ़–रायबरेली में पहले के अवध किसान सभा आंदोलन का नेतृत्व किया।",
+    "स्वामी सहजानंद सरस्वती ने बिहार किसान सभा और अखिल भारतीय किसान सभा का नेतृत्व किया।",
+    "सही: मदारी पासी ने एका आंदोलन का नेतृत्व किया।",
+    "गौरी शंकर मिश्र उत्तर प्रदेश किसान सभा (1918) के संस्थापकों में थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0027",
+  "subtopic": "up-history",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The 1916 Lucknow session of the Indian National Congress, which reunited the Moderates and the Extremists, was presided over by:",
+  "options": [
+   "Ambika Charan Mazumdar",
+   "Annie Besant",
+   "Madan Mohan Malaviya",
+   "Bal Gangadhar Tilak"
+  ],
+  "answer": 0,
+  "source": "Bipan Chandra, History of Modern India, Ch 'Nationalist Movement 1905–1918'; INC list of presidents",
+  "solution": {
+   "concept": "Ambika Charan Mazumdar presided at Lucknow (1916), where the Moderates and Extremists came together again and the Congress–League pact was signed.",
+   "optionNotes": [
+    "Correct: A.C. Mazumdar presided over the Lucknow session.",
+    "Annie Besant presided over the next session, Calcutta 1917.",
+    "Malaviya presided in 1909 (Lahore) and 1918 (Delhi), not 1916.",
+    "Tilak was a leading figure at Lucknow but never presided over a Congress session."
+   ]
+  },
+  "hi": {
+   "question": "भारतीय राष्ट्रीय कांग्रेस का 1916 का लखनऊ अधिवेशन, जिसने नरमपंथियों और उग्रपंथियों को पुनः एक किया, किसकी अध्यक्षता में हुआ?",
+   "options": [
+    "अंबिका चरण मजूमदार",
+    "ऐनी बेसेंट",
+    "मदन मोहन मालवीय",
+    "बाल गंगाधर तिलक"
+   ],
+   "concept": "अंबिका चरण मजूमदार ने लखनऊ (1916) में अध्यक्षता की, जहाँ नरमपंथी और उग्रपंथी फिर साथ आए और कांग्रेस–लीग समझौता हुआ।",
+   "optionNotes": [
+    "सही: ए.सी. मजूमदार ने लखनऊ अधिवेशन की अध्यक्षता की।",
+    "ऐनी बेसेंट ने अगले अधिवेशन, कलकत्ता 1917, की अध्यक्षता की।",
+    "मालवीय ने 1909 (लाहौर) और 1918 (दिल्ली) में अध्यक्षता की, 1916 में नहीं।",
+    "तिलक लखनऊ में प्रमुख व्यक्ति थे, पर उन्होंने कभी कांग्रेस अधिवेशन की अध्यक्षता नहीं की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0028",
+  "subtopic": "up-history",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about educational institutions founded in Uttar Pradesh:\nI. Banaras Hindu University was established in 1916 through the efforts of Madan Mohan Malaviya.\nII. The Muhammadan Anglo-Oriental College at Aligarh, founded by Sir Syed Ahmad Khan in 1875, became Aligarh Muslim University in 1920.\nIII. The Darul Uloom seminary at Deoband is in Saharanpur district.\nIV. The Nadwatul Ulama of Lucknow was founded by Sir Syed Ahmad Khan.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 1,
+  "source": "BHU Act 1915; AMU Act 1920; Bipan Chandra, History of Modern India, Ch on socio-religious reform (Aligarh and Deoband movements)",
+  "solution": {
+   "concept": "BHU (1916), MAO College (1875) → AMU (1920) and Deoband (1866, Saharanpur) are correct. Nadwatul Ulama (1894) was founded by a group of ulama led by Maulana Muhammad Ali Mungeri, not by Sir Syed.",
+   "optionNotes": [
+    "Leaves out III, which is true: Deoband is in Saharanpur district.",
+    "Correct: I, II and III are true; IV is false.",
+    "Includes IV and leaves out I.",
+    "Includes IV, which wrongly credits Sir Syed with the Nadwa."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश में स्थापित शैक्षिक संस्थाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. काशी हिंदू विश्वविद्यालय की स्थापना 1916 में मदन मोहन मालवीय के प्रयासों से हुई।\nII. अलीगढ़ का मुहम्मडन एंग्लो-ओरिएंटल कॉलेज, जिसे सर सैयद अहमद ख़ाँ ने 1875 में स्थापित किया, 1920 में अलीगढ़ मुस्लिम विश्वविद्यालय बना।\nIII. देवबंद का दारुल उलूम मदरसा सहारनपुर जनपद में है।\nIV. लखनऊ के नदवतुल उलमा की स्थापना सर सैयद अहमद ख़ाँ ने की।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, II और III",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "BHU (1916), MAO कॉलेज (1875) → AMU (1920) और देवबंद (1866, सहारनपुर) सही हैं। नदवतुल उलमा (1894) की स्थापना मौलाना मुहम्मद अली मुंगेरी के नेतृत्व में उलेमा के एक समूह ने की, सर सैयद ने नहीं।",
+   "optionNotes": [
+    "III छोड़ देता है, जो सत्य है: देवबंद सहारनपुर जनपद में है।",
+    "सही: I, II और III सत्य हैं; IV असत्य है।",
+    "IV शामिल करता है और I छोड़ देता है।",
+    "IV शामिल करता है, जो नदवा का श्रेय गलती से सर सैयद को देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0029",
+  "subtopic": "up-history",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Nawab Asaf-ud-Daula began building the Bara Imambara of Lucknow in 1784, a year of severe famine.\nReason (R): The construction was undertaken to give employment and wages to famine-hit people.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "ASI, Bara Imambara (Asafi Imambara), Lucknow; UP Tourism, Lucknow monuments",
+  "solution": {
+   "concept": "The Bara Imambara was a famine-relief project: building it in a famine year provided work and food to thousands in Lucknow.",
+   "optionNotes": [
+    "Correct: the famine-relief purpose is exactly why the building was started in 1784.",
+    "R does explain why construction began in the famine year.",
+    "R is true: the Imambara is the classic example of famine-relief building.",
+    "A is true: Asaf-ud-Daula built it in 1784."
+   ]
+  },
+  "hi": {
+   "question": "अभिकथन (A): नवाब आसफ़-उद-दौला ने 1784 में, जो भीषण अकाल का वर्ष था, लखनऊ के बड़ा इमामबाड़ा का निर्माण आरंभ किया।\nकारण (R): निर्माण अकालग्रस्त लोगों को रोज़गार और मज़दूरी देने के लिए किया गया था।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "बड़ा इमामबाड़ा एक अकाल-राहत परियोजना थी: अकाल के वर्ष में इसके निर्माण से लखनऊ में हज़ारों लोगों को काम और भोजन मिला।",
+   "optionNotes": [
+    "सही: अकाल-राहत का उद्देश्य ही कारण है कि भवन 1784 में आरंभ हुआ।",
+    "R बताता है कि निर्माण अकाल के वर्ष में क्यों आरंभ हुआ।",
+    "R सत्य है: इमामबाड़ा अकाल-राहत निर्माण का आदर्श उदाहरण है।",
+    "A सत्य है: आसफ़-उद-दौला ने इसे 1784 में बनवाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0030",
+  "subtopic": "up-history",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Mahalwari land-revenue system:\nI. It was devised for the North-Western Provinces (largely present-day Uttar Pradesh) on the proposal of Holt Mackenzie (1822).\nII. The revenue was settled with the village community or 'mahal' as a whole.\nIII. It was revised under Lord William Bentinck by Regulation IX of 1833.\nIV. Under it, the revenue demand was fixed permanently.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III only",
+   "I and IV only",
+   "II and III only",
+   "I, II, III and IV"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 History 'Our Pasts III', Ch 3 (Ruling the Countryside: the Mahalwari settlement); Bipan Chandra, History of Modern India",
+  "solution": {
+   "concept": "Mahalwari (Holt Mackenzie, 1822; revised 1833 by R.M. Bird and James Thomason) settled revenue with the village/mahal and was revised periodically, unlike the Permanent Settlement.",
+   "optionNotes": [
+    "Correct: I, II and III are true; IV describes the Permanent Settlement.",
+    "IV is false, and II and III are true but left out.",
+    "Leaves out I, which is true.",
+    "Includes IV; Mahalwari revenue was revised from time to time, not fixed forever."
+   ],
+   "trap": "'Fixed permanently' is the Permanent Settlement of Bengal (1793), not Mahalwari."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Mahalwari system only named in a list in keec1/keec110.txt; Holt Mackenzie, 1833 revision and settlement details not found (Our Pasts III ch 3 is not downloaded).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "महालवाड़ी भू-राजस्व व्यवस्था के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसे होल्ट मैकेंज़ी के प्रस्ताव (1822) पर उत्तर-पश्चिमी प्रांतों (मुख्यतः वर्तमान उत्तर प्रदेश) के लिए बनाया गया।\nII. राजस्व का निर्धारण पूरे ग्राम-समुदाय या ‘महाल’ के साथ किया गया।\nIII. लॉर्ड विलियम बेंटिंक के अधीन 1833 के रेगुलेशन IX द्वारा इसमें संशोधन किया गया।\nIV. इसके अंतर्गत राजस्व माँग स्थायी रूप से निश्चित कर दी गई।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I, II और III",
+    "केवल I और IV",
+    "केवल II और III",
+    "I, II, III और IV"
+   ],
+   "concept": "महालवाड़ी (होल्ट मैकेंज़ी, 1822; 1833 में आर.एम. बर्ड और जेम्स थॉमसन द्वारा संशोधित) में राजस्व गाँव/महाल के साथ तय हुआ और स्थायी बंदोबस्त के विपरीत समय-समय पर पुनरीक्षित होता रहा।",
+   "optionNotes": [
+    "सही: I, II और III सत्य हैं; IV स्थायी बंदोबस्त का वर्णन है।",
+    "IV असत्य है, और II तथा III सत्य होकर छूट गए हैं।",
+    "I छोड़ देता है, जो सत्य है।",
+    "IV शामिल करता है; महालवाड़ी राजस्व समय-समय पर संशोधित होता था, सदा के लिए निश्चित नहीं।"
+   ],
+   "trap": "‘स्थायी रूप से निश्चित’ बंगाल का स्थायी बंदोबस्त (1793) है, महालवाड़ी नहीं।"
+  }
+ },
+ {
+  "id": "GS-UP-0031",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "How many seats does Uttar Pradesh have in the Lok Sabha?",
+  "options": [
+   "85",
+   "71",
+   "80",
+   "78"
+  ],
+  "answer": 2,
+  "calc": "80",
+  "source": "Delimitation of Parliamentary and Assembly Constituencies Order, 2008; Election Commission of India",
+  "solution": {
+   "concept": "Uttar Pradesh sends 80 members to the Lok Sabha, the most of any state.",
+   "optionNotes": [
+    "85 was undivided UP's figure before Uttarakhand was carved out in 2000.",
+    "71 is not UP's figure.",
+    "Correct: UP has 80 Lok Sabha seats.",
+    "78 is not UP's figure."
+   ],
+   "trap": "85 is the pre-2000 number; 5 seats went to Uttarakhand."
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश के पास लोकसभा में कितनी सीटें हैं?",
+   "options": [
+    "85",
+    "71",
+    "80",
+    "78"
+   ],
+   "concept": "उत्तर प्रदेश लोकसभा में 80 सदस्य भेजता है, जो किसी भी राज्य में सर्वाधिक है।",
+   "optionNotes": [
+    "85 अविभाजित उत्तर प्रदेश का आँकड़ा था, 2000 में उत्तराखण्ड के अलग होने से पहले।",
+    "71 उत्तर प्रदेश का आँकड़ा नहीं है।",
+    "सही: उत्तर प्रदेश की लोकसभा में 80 सीटें हैं।",
+    "78 उत्तर प्रदेश का आँकड़ा नहीं है।"
+   ],
+   "trap": "85 सन् 2000 से पहले की संख्या है; 5 सीटें उत्तराखण्ड को चली गईं।"
+  }
+ },
+ {
+  "id": "GS-UP-0032",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "What is the total membership of the Uttar Pradesh Legislative Council (Vidhan Parishad)?",
+  "options": [
+   "108",
+   "134",
+   "90",
+   "100"
+  ],
+  "answer": 3,
+  "calc": "100",
+  "source": "Uttar Pradesh Reorganisation Act, 2000; Uttar Pradesh Vidhan Parishad official website; Constitution of India, Art. 171",
+  "solution": {
+   "concept": "After the creation of Uttarakhand, the UP Legislative Council has 100 members, within the Art. 171 limit of one-third of the Assembly (403).",
+   "optionNotes": [
+    "108 was the strength of undivided UP's Council before 2000.",
+    "134 is one-third of 403, the maximum allowed by Art. 171, not the actual strength.",
+    "90 is not the figure.",
+    "Correct: the Council has 100 members."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश विधान परिषद की कुल सदस्य संख्या कितनी है?",
+   "options": [
+    "108",
+    "134",
+    "90",
+    "100"
+   ],
+   "concept": "उत्तराखण्ड के गठन के बाद उत्तर प्रदेश विधान परिषद में 100 सदस्य हैं, जो अनुच्छेद 171 की विधानसभा (403) के एक-तिहाई की सीमा के भीतर है।",
+   "optionNotes": [
+    "108 सन् 2000 से पहले अविभाजित उत्तर प्रदेश की परिषद की संख्या थी।",
+    "134, 403 का एक-तिहाई है, जो अनुच्छेद 171 द्वारा अनुमत अधिकतम है, वास्तविक संख्या नहीं।",
+    "90 आँकड़ा नहीं है।",
+    "सही: परिषद में 100 सदस्य हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0033",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Article 171 of the Constitution provides that one-twelfth of the members of a Legislative Council are elected by teachers. How many of the 100 members of the Uttar Pradesh Vidhan Parishad are elected from teachers' constituencies?",
+  "options": [
+   "10",
+   "8",
+   "12",
+   "38"
+  ],
+  "answer": 1,
+  "calc": "floor(100/12)",
+  "source": "Constitution of India, Art. 171(3); Uttar Pradesh Vidhan Parishad official website (composition)",
+  "solution": {
+   "concept": "UP's 100 seats are split as 38 elected by MLAs, 36 by local authorities, 8 by graduates, 8 by teachers and 10 nominated by the Governor.",
+   "steps": [
+    "One-twelfth of 100 ≈ 8.3, taken as 8.",
+    "38 + 36 + 8 + 8 + 10 = 100."
+   ],
+   "optionNotes": [
+    "10 is the number nominated by the Governor.",
+    "Correct: 8 members come from teachers' constituencies (and another 8 from graduates').",
+    "12 confuses the fraction 1/12 with the number of seats.",
+    "38 is the number elected by members of the Vidhan Sabha."
+   ]
+  },
+  "hi": {
+   "question": "संविधान का अनुच्छेद 171 उपबंध करता है कि विधान परिषद के सदस्यों का बारहवाँ भाग शिक्षकों द्वारा निर्वाचित होता है। उत्तर प्रदेश विधान परिषद के 100 सदस्यों में से कितने शिक्षक निर्वाचन क्षेत्रों से चुने जाते हैं?",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "38"
+   ],
+   "concept": "उत्तर प्रदेश की 100 सीटें इस प्रकार बँटी हैं: 38 विधायकों द्वारा निर्वाचित, 36 स्थानीय प्राधिकरणों द्वारा, 8 स्नातकों द्वारा, 8 शिक्षकों द्वारा और 10 राज्यपाल द्वारा मनोनीत।",
+   "optionNotes": [
+    "10 राज्यपाल द्वारा मनोनीत सदस्यों की संख्या है।",
+    "सही: 8 सदस्य शिक्षक निर्वाचन क्षेत्रों से आते हैं (और 8 अन्य स्नातकों के)।",
+    "12 भिन्न 1/12 को सीटों की संख्या समझ लेने की भूल है।",
+    "38 विधानसभा सदस्यों द्वारा निर्वाचित संख्या है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0034",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The High Court of Judicature for the North-Western Provinces, forerunner of the Allahabad High Court, was first established in 1866 at:",
+  "options": [
+   "Agra",
+   "Allahabad",
+   "Lucknow",
+   "Meerut"
+  ],
+  "answer": 0,
+  "source": "Allahabad High Court official website (history of the court)",
+  "solution": {
+   "concept": "The court was set up at Agra in 1866 under the Indian High Courts Act 1861 and moved to Allahabad in 1869.",
+   "optionNotes": [
+    "Correct: it started at Agra in 1866.",
+    "It shifted to Allahabad only in 1869.",
+    "Lucknow had the separate Chief Court of Oudh; it now hosts a bench.",
+    "Meerut has never been the seat of the High Court."
+   ],
+   "trap": "Its name suggests it always sat at Allahabad, but it began at Agra."
+  },
+  "hi": {
+   "question": "उत्तर-पश्चिमी प्रांतों के लिए उच्च न्यायालय (हाईकोर्ट ऑफ़ ज्यूडिकेचर), जो इलाहाबाद उच्च न्यायालय का पूर्ववर्ती था, पहली बार 1866 में कहाँ स्थापित हुआ?",
+   "options": [
+    "आगरा",
+    "इलाहाबाद",
+    "लखनऊ",
+    "मेरठ"
+   ],
+   "concept": "न्यायालय की स्थापना भारतीय उच्च न्यायालय अधिनियम 1861 के अंतर्गत 1866 में आगरा में हुई और 1869 में इलाहाबाद स्थानांतरित हुआ।",
+   "optionNotes": [
+    "सही: यह 1866 में आगरा में आरंभ हुआ।",
+    "यह केवल 1869 में इलाहाबाद गया।",
+    "लखनऊ में अलग अवध चीफ़ कोर्ट था; वहाँ अब एक पीठ है।",
+    "मेरठ कभी उच्च न्यायालय का स्थान नहीं रहा।"
+   ],
+   "trap": "इसके नाम से लगता है कि यह सदा इलाहाबाद में बैठा, पर इसका आरंभ आगरा से हुआ।"
+  }
+ },
+ {
+  "id": "GS-UP-0035",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Lucknow Bench of the Allahabad High Court came into being in 1948 when the Allahabad High Court was amalgamated with the:",
+  "options": [
+   "Federal Court of India",
+   "Board of Revenue, Allahabad",
+   "Chief Court of Oudh at Lucknow",
+   "Sadar Diwani Adalat at Agra"
+  ],
+  "answer": 2,
+  "source": "United Provinces High Courts (Amalgamation) Order, 1948; Allahabad High Court official website",
+  "solution": {
+   "concept": "Awadh had its own Chief Court at Lucknow (from 1925). The 1948 Amalgamation Order merged it with the Allahabad High Court, and Lucknow became a permanent bench.",
+   "optionNotes": [
+    "The Federal Court was an all-India court at Delhi, replaced by the Supreme Court in 1950.",
+    "The Board of Revenue is a revenue authority, not a court that was amalgamated.",
+    "Correct: the Chief Court of Oudh was merged in 1948.",
+    "The Sadar Diwani Adalat at Agra was replaced in 1866 by the High Court itself."
+   ]
+  },
+  "hi": {
+   "question": "इलाहाबाद उच्च न्यायालय की लखनऊ पीठ 1948 में तब अस्तित्व में आई जब इलाहाबाद उच्च न्यायालय का किसमें विलय हुआ?",
+   "options": [
+    "भारत का संघीय न्यायालय",
+    "बोर्ड ऑफ़ रेवेन्यू, इलाहाबाद",
+    "लखनऊ का अवध चीफ़ कोर्ट",
+    "आगरा का सदर दीवानी अदालत"
+   ],
+   "concept": "अवध का अपना चीफ़ कोर्ट लखनऊ में था (1925 से)। 1948 के विलय आदेश ने उसे इलाहाबाद उच्च न्यायालय में मिला दिया और लखनऊ स्थायी पीठ बन गया।",
+   "optionNotes": [
+    "संघीय न्यायालय दिल्ली में अखिल भारतीय न्यायालय था, जिसका स्थान 1950 में उच्चतम न्यायालय ने लिया।",
+    "बोर्ड ऑफ़ रेवेन्यू राजस्व प्राधिकरण है, कोई न्यायालय नहीं जिसका विलय हुआ हो।",
+    "सही: अवध चीफ़ कोर्ट का 1948 में विलय हुआ।",
+    "आगरा की सदर दीवानी अदालत का स्थान 1866 में स्वयं उच्च न्यायालय ने ले लिया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0036",
+  "subtopic": "up-administration",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (first holder of an office in Uttar Pradesh) with List-II (person):\nList-I\nA. First Governor of the state after Independence\nB. First Chief Minister of the state after the Constitution came into force (1950)\nC. First woman Chief Minister of the state, and of any Indian state\nD. Speaker of the United Provinces Legislative Assembly, 1937–1950\nList-II\n1. Purushottam Das Tandon\n2. Sucheta Kripalani\n3. Sarojini Naidu\n4. Govind Ballabh Pant",
+  "options": [
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-2, B-4, C-3, D-1",
+   "A-3, B-4, C-2, D-1"
+  ],
+  "answer": 3,
+  "source": "Uttar Pradesh government portal (up.gov.in) and UP Vidhan Sabha website: lists of Governors, Chief Ministers and Speakers",
+  "solution": {
+   "concept": "Sarojini Naidu (1947) was India's first woman Governor; G.B. Pant led UP from 1946 to 1954; Sucheta Kripalani became CM in 1963; P.D. Tandon was Speaker from 1937 to 1950.",
+   "optionNotes": [
+    "Swaps Naidu (Governor) and Pant (Chief Minister).",
+    "Swaps Kripalani and Tandon between C and D.",
+    "Makes Kripalani the first Governor and Naidu the first woman CM.",
+    "Correct: A-3, B-4, C-2, D-1."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश में किसी पद का प्रथम धारक) का सूची-II (व्यक्ति) से मिलान कीजिए:\nसूची-I\nA. स्वतंत्रता के बाद राज्य की प्रथम राज्यपाल\nB. संविधान लागू होने (1950) के बाद राज्य के प्रथम मुख्यमंत्री\nC. राज्य की, और किसी भी भारतीय राज्य की, प्रथम महिला मुख्यमंत्री\nD. संयुक्त प्रांत विधानसभा के अध्यक्ष, 1937–1950\nसूची-II\n1. पुरुषोत्तम दास टंडन\n2. सुचेता कृपलानी\n3. सरोजिनी नायडू\n4. गोविंद बल्लभ पंत",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "concept": "सरोजिनी नायडू (1947) भारत की प्रथम महिला राज्यपाल थीं; जी.बी. पंत ने 1946 से 1954 तक उत्तर प्रदेश का नेतृत्व किया; सुचेता कृपलानी 1963 में मुख्यमंत्री बनीं; पी.डी. टंडन 1937 से 1950 तक अध्यक्ष रहे।",
+   "optionNotes": [
+    "नायडू (राज्यपाल) और पंत (मुख्यमंत्री) को आपस में बदल देता है।",
+    "C और D के बीच कृपलानी और टंडन को आपस में बदल देता है।",
+    "कृपलानी को प्रथम राज्यपाल और नायडू को प्रथम महिला मुख्यमंत्री बना देता है।",
+    "सही: A-3, B-4, C-2, D-1।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0037",
+  "subtopic": "up-administration",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about reserved seats in Uttar Pradesh (as at the 2022 Assembly and 2024 Lok Sabha elections):\nI. 17 of the state's 80 Lok Sabha seats are reserved for Scheduled Castes.\nII. 84 seats of the Vidhan Sabha are reserved for Scheduled Castes.\nIII. No Vidhan Sabha seat is reserved for Scheduled Tribes.\nWhich of the statements given above are correct?",
+  "options": [
+   "I only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 1,
+  "source": "Delimitation of Parliamentary and Assembly Constituencies Order, 2008 (Uttar Pradesh); Election Commission of India",
+  "solution": {
+   "concept": "UP has 17 SC-reserved Lok Sabha seats and 84 SC-reserved Assembly seats. Two Assembly seats (Duddhi and Obra, both in Sonbhadra) are reserved for STs.",
+   "optionNotes": [
+    "Leaves out II, which is true (84 SC seats).",
+    "Correct: I and II are true; III is false because two ST seats exist.",
+    "Includes III, which is false, and leaves out I.",
+    "Includes III; Duddhi and Obra are ST-reserved."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश में आरक्षित सीटों (2022 विधानसभा और 2024 लोकसभा चुनावों के अनुसार) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. राज्य की 80 लोकसभा सीटों में से 17 अनुसूचित जातियों के लिए आरक्षित हैं।\nII. विधानसभा की 84 सीटें अनुसूचित जातियों के लिए आरक्षित हैं।\nIII. विधानसभा की कोई सीट अनुसूचित जनजातियों के लिए आरक्षित नहीं है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I",
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "उत्तर प्रदेश में 17 अनुसूचित जाति आरक्षित लोकसभा सीटें और 84 अनुसूचित जाति आरक्षित विधानसभा सीटें हैं। दो विधानसभा सीटें (दुद्धी और ओबरा, दोनों सोनभद्र में) अनुसूचित जनजातियों के लिए आरक्षित हैं।",
+   "optionNotes": [
+    "II छोड़ देता है, जो सत्य है (84 अनुसूचित जाति सीटें)।",
+    "सही: I और II सत्य हैं; III असत्य है क्योंकि दो अनुसूचित जनजाति सीटें हैं।",
+    "III शामिल करता है, जो असत्य है, और I छोड़ देता है।",
+    "III शामिल करता है; दुद्धी और ओबरा अनुसूचित जनजाति के लिए आरक्षित हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0038",
+  "subtopic": "up-administration",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT headquartered at Prayagraj?",
+  "options": [
+   "Uttar Pradesh Public Service Commission",
+   "Board of Revenue, Uttar Pradesh",
+   "Uttar Pradesh Secretariat (Sachivalaya)",
+   "Board of High School and Intermediate Education, UP"
+  ],
+  "answer": 2,
+  "source": "Official websites of UPPSC (uppsc.up.nic.in), Board of Revenue UP and UP Madhyamik Shiksha Parishad (upmsp.edu.in)",
+  "solution": {
+   "concept": "Prayagraj is the seat of several state bodies (UPPSC, Board of Revenue, UP Board, the High Court), while the Secretariat sits in the capital, Lucknow.",
+   "optionNotes": [
+    "UPPSC is based at Prayagraj.",
+    "The Board of Revenue is based at Prayagraj.",
+    "Correct: the Secretariat is in Lucknow, the state capital.",
+    "The UP Board (Madhyamik Shiksha Parishad) is based at Prayagraj."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित में से किसका मुख्यालय प्रयागराज में नहीं है?",
+   "options": [
+    "उत्तर प्रदेश लोक सेवा आयोग",
+    "राजस्व परिषद, उत्तर प्रदेश",
+    "उत्तर प्रदेश सचिवालय",
+    "उत्तर प्रदेश माध्यमिक शिक्षा परिषद (हाई स्कूल और इंटरमीडिएट बोर्ड)"
+   ],
+   "concept": "प्रयागराज अनेक राज्य निकायों (UPPSC, राजस्व परिषद, UP बोर्ड, उच्च न्यायालय) का स्थान है, जबकि सचिवालय राजधानी लखनऊ में है।",
+   "optionNotes": [
+    "UPPSC का मुख्यालय प्रयागराज में है।",
+    "राजस्व परिषद का मुख्यालय प्रयागराज में है।",
+    "सही: सचिवालय राज्य की राजधानी लखनऊ में है।",
+    "UP बोर्ड (माध्यमिक शिक्षा परिषद) का मुख्यालय प्रयागराज में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0039",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Uttaranchal (now Uttarakhand) was carved out of Uttar Pradesh on 9 November 2000 under the:",
+  "options": [
+   "States Reorganisation Act, 1956",
+   "Uttar Pradesh Reorganisation Act, 2000",
+   "Constitution (Seventy-third Amendment) Act, 1992",
+   "Bihar Reorganisation Act, 2000"
+  ],
+  "answer": 1,
+  "source": "Uttar Pradesh Reorganisation Act, 2000 (Act 29 of 2000)",
+  "solution": {
+   "concept": "Parliament creates new states by ordinary law under Arts. 2–4; Uttarakhand was created by the Uttar Pradesh Reorganisation Act, 2000.",
+   "optionNotes": [
+    "The 1956 Act reorganised states on linguistic lines; it did not create Uttarakhand.",
+    "Correct: the UP Reorganisation Act, 2000.",
+    "The 73rd Amendment concerns Panchayati Raj, not new states.",
+    "The Bihar Reorganisation Act, 2000 created Jharkhand."
+   ]
+  },
+  "hi": {
+   "question": "उत्तरांचल (अब उत्तराखण्ड) 9 नवंबर 2000 को किस अधिनियम के अंतर्गत उत्तर प्रदेश से अलग किया गया?",
+   "options": [
+    "राज्य पुनर्गठन अधिनियम, 1956",
+    "उत्तर प्रदेश पुनर्गठन अधिनियम, 2000",
+    "संविधान (तिहत्तरवाँ संशोधन) अधिनियम, 1992",
+    "बिहार पुनर्गठन अधिनियम, 2000"
+   ],
+   "concept": "संसद अनुच्छेद 2–4 के अंतर्गत साधारण कानून द्वारा नए राज्य बनाती है; उत्तराखण्ड उत्तर प्रदेश पुनर्गठन अधिनियम, 2000 द्वारा बना।",
+   "optionNotes": [
+    "1956 के अधिनियम ने राज्यों का भाषाई आधार पर पुनर्गठन किया; उसने उत्तराखण्ड नहीं बनाया।",
+    "सही: उत्तर प्रदेश पुनर्गठन अधिनियम, 2000।",
+    "73वाँ संशोधन पंचायती राज से संबंधित है, नए राज्यों से नहीं।",
+    "बिहार पुनर्गठन अधिनियम, 2000 ने झारखण्ड बनाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0040",
+  "subtopic": "up-administration",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about Panchayati Raj in Uttar Pradesh:\nI. Gram Panchayats are governed by the Uttar Pradesh Panchayat Raj Act, 1947.\nII. The intermediate (block) tier is the Kshetra Panchayat, headed by a Pramukh.\nIII. The district tier is the Zila Panchayat, headed by an Adhyaksh.\nIV. The Kshetra and Zila Panchayats are governed by the UP Kshetra Panchayats and Zila Panchayats Adhiniyam, 1961.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answer": 3,
+  "source": "Uttar Pradesh Panchayat Raj Act, 1947; UP Kshetra Panchayats and Zila Panchayats Adhiniyam, 1961; Panchayati Raj Department, UP",
+  "solution": {
+   "concept": "UP has a three-tier system: Gram Panchayat (Pradhan) under the 1947 Act, and Kshetra Panchayat (Pramukh) and Zila Panchayat (Adhyaksh) under the 1961 Adhiniyam.",
+   "optionNotes": [
+    "Leaves out III and IV, which are also true.",
+    "Leaves out I and IV, which are also true.",
+    "Leaves out IV, which is true.",
+    "Correct: all four statements are true."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश में पंचायती राज के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. ग्राम पंचायतें उत्तर प्रदेश पंचायत राज अधिनियम, 1947 द्वारा शासित हैं।\nII. मध्यवर्ती (खंड) स्तर क्षेत्र पंचायत है, जिसका प्रमुख ‘प्रमुख’ कहलाता है।\nIII. जनपद स्तर जिला पंचायत है, जिसका प्रमुख ‘अध्यक्ष’ कहलाता है।\nIV. क्षेत्र और जिला पंचायतें उत्तर प्रदेश क्षेत्र पंचायत तथा जिला पंचायत अधिनियम, 1961 द्वारा शासित हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I, II और III",
+    "I, II, III और IV"
+   ],
+   "concept": "उत्तर प्रदेश में त्रिस्तरीय व्यवस्था है: 1947 के अधिनियम के अंतर्गत ग्राम पंचायत (प्रधान), और 1961 के अधिनियम के अंतर्गत क्षेत्र पंचायत (प्रमुख) तथा जिला पंचायत (अध्यक्ष)।",
+   "optionNotes": [
+    "III और IV छोड़ देता है, जो भी सत्य हैं।",
+    "I और IV छोड़ देता है, जो भी सत्य हैं।",
+    "IV छोड़ देता है, जो सत्य है।",
+    "सही: चारों कथन सत्य हैं।"
+   ]
+  }
+ }
+]

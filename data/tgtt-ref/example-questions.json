@@ -1,0 +1,89 @@
+[
+  {
+    "id": "PHY-ROT-0001",
+    "subtopic": "axis-theorems",
+    "type": "concept",
+    "difficulty": 2,
+    "question": "The moment of inertia of a uniform disc (mass M, radius R) about a tangent lying in its own plane is:",
+    "options": ["MR²/4", "5MR²/4", "3MR²/2", "MR²/2"],
+    "answer": 1,
+    "solution": {
+      "concept": "Use the perpendicular axis theorem to get the MI about a diameter, then the parallel axis theorem to shift to the tangent.",
+      "steps": [
+        "About the central axis ⟂ to the disc: I_z = MR²/2.",
+        "Perpendicular axis theorem: I_x + I_y = I_z and I_x = I_y, so I_diameter = MR²/4.",
+        "Parallel axis theorem (shift by R): I_tangent = MR²/4 + MR² = 5MR²/4."
+      ],
+      "optionNotes": [
+        "MR²/4 is the MI about a diameter, not about the tangent.",
+        "Correct: diameter MI shifted by distance R gives 5MR²/4.",
+        "3MR²/2 is about a tangent PERPENDICULAR to the plane of the disc (MR²/2 + MR²).",
+        "MR²/2 is about the central axis perpendicular to the disc."
+      ],
+      "trap": "A disc has two different 'tangents': one in its plane (5MR²/4) and one perpendicular to its plane (3MR²/2)."
+    }
+  },
+  {
+    "id": "PHY-ROT-0002",
+    "subtopic": "moment-of-inertia",
+    "type": "numerical",
+    "difficulty": 1,
+    "question": "A solid sphere of mass 2 kg and radius 0.1 m rotates about a diameter. Its moment of inertia is:",
+    "options": ["0.004 kg m²", "0.008 kg m²", "0.02 kg m²", "0.0133 kg m²"],
+    "answer": 1,
+    "calc": "2/5 * 2 * 0.1**2",
+    "solution": {
+      "concept": "For a solid sphere about a diameter, I = (2/5)MR².",
+      "steps": ["I = (2/5) × 2 × (0.1)²", "I = 0.4 × 2 × 0.01 = 0.008 kg m²"],
+      "optionNotes": [
+        "0.004 would need a factor of 1/5 — no standard body gives this.",
+        "Correct: (2/5)MR² = 0.008 kg m².",
+        "0.02 = MR², the ring/hollow-cylinder formula.",
+        "0.0133 = (2/3)MR², the hollow (thin spherical shell) formula."
+      ],
+      "trap": "Solid sphere 2/5, hollow sphere 2/3 — the most common mix-up."
+    }
+  },
+  {
+    "id": "PHY-ROT-0003",
+    "subtopic": "torque-angular-momentum",
+    "type": "assertion-reason",
+    "difficulty": 2,
+    "question": "Assertion (A): A diver spins faster when she pulls her arms and legs in.\nReason (R): When no external torque acts, angular momentum of a body is conserved.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "solution": {
+      "concept": "L = Iω is constant when external torque is zero. Tucking in reduces I, so ω increases.",
+      "optionNotes": [
+        "Correct: conservation of L (with smaller I) is exactly why ω increases.",
+        "R does explain A directly, so this is wrong.",
+        "R is a true statement (law of conservation of angular momentum).",
+        "A is a true, well-known observation."
+      ]
+    }
+  },
+  {
+    "id": "GS-POL-0001",
+    "subtopic": "rights-dpsp-duties",
+    "type": "factual",
+    "difficulty": 1,
+    "question": "Which Article of the Indian Constitution guarantees protection of life and personal liberty?",
+    "options": ["Article 19", "Article 21", "Article 14", "Article 32"],
+    "answer": 1,
+    "source": "Constitution of India, Part III, Art. 14, 19, 21, 32",
+    "solution": {
+      "concept": "Article 21: 'No person shall be deprived of his life or personal liberty except according to procedure established by law.'",
+      "optionNotes": [
+        "Article 19 guarantees six freedoms (speech, assembly, association, movement, residence, profession).",
+        "Correct: Article 21 — protection of life and personal liberty.",
+        "Article 14 — equality before law and equal protection of laws.",
+        "Article 32 — right to constitutional remedies (move the Supreme Court)."
+      ]
+    }
+  }
+]

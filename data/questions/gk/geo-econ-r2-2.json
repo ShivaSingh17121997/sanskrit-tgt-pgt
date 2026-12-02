@@ -1,0 +1,1870 @@
+[
+ {
+  "id": "GS-GE-0041",
+  "subtopic": "rivers-climate-soils",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (drainage pattern) with List-II (description):\nList-I\nA. Dendritic\nB. Radial\nC. Trellis\nD. Centripetal\nList-II\n1. Main tributaries flow parallel, and secondary streams join them at right angles\n2. Branches like a tree, on fairly uniform rock\n3. Streams flow outward in all directions from a central peak or dome\n4. Streams flow inward from all sides into a lake or depression",
+  "options": [
+   "A-1, B-3, C-2, D-4",
+   "A-2, B-3, C-1, D-4",
+   "A-2, B-4, C-1, D-3",
+   "A-3, B-2, C-1, D-4"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Drainage System'",
+  "solution": {
+   "concept": "Dendritic: tree-like. Radial: outward from a high centre (e.g. the Amarkantak range). Trellis: parallel streams with right-angled joins (folded rocks). Centripetal: inward into a basin (e.g. Loktak lake).",
+   "optionNotes": [
+    "Swaps dendritic and trellis.",
+    "Correct: Each pattern matched correctly.",
+    "Swaps radial (outward) and centripetal (inward).",
+    "Calls the radial pattern dendritic."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy103.txt",
+   "quote": "dendritic... branches of a tree; radial... flow in all directions; trellis... primary tributaries parallel, secondary join at right angles; centripetal... into a lake or depression",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अपवाह प्रतिरूप) का सूची-II (विवरण) से मिलान कीजिए:\nसूची-I\nA. वृक्षाकार\nB. अरीय\nC. जालीनुमा\nD. अभिकेंद्री\nसूची-II\n1. मुख्य सहायक नदियाँ समानांतर बहती हैं और गौण धाराएँ उनसे समकोण पर मिलती हैं\n2. लगभग एकसमान चट्टान पर वृक्ष की शाखाओं की तरह फैला\n3. धाराएँ किसी केंद्रीय शिखर या गुंबद से सभी दिशाओं में बाहर की ओर बहती हैं\n4. धाराएँ सभी ओर से भीतर की ओर किसी झील या गर्त में गिरती हैं",
+   "options": [
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "concept": "वृक्षाकार: पेड़ जैसा। अरीय: ऊँचे केंद्र से बाहर की ओर (जैसे अमरकंटक श्रेणी)। जालीनुमा: समानांतर धाराएँ जिनके मिलन समकोण पर होते हैं (वलित चट्टानें)। अभिकेंद्री: बेसिन के भीतर की ओर (जैसे लोकटक झील)।",
+   "optionNotes": [
+    "वृक्षाकार और जालीनुमा की अदला-बदली है।",
+    "सही: प्रत्येक प्रतिरूप का मिलान सही है।",
+    "अरीय (बाहर की ओर) और अभिकेंद्री (भीतर की ओर) की अदला-बदली है।",
+    "अरीय प्रतिरूप को वृक्षाकार कहा गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0042",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Sambhar Lake, whose water is used for producing salt, is located in:",
+  "options": [
+   "Gujarat",
+   "Odisha",
+   "Jammu and Kashmir",
+   "Rajasthan"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "Sambhar Lake is an inland salt lake in Rajasthan.",
+   "optionNotes": [
+    "Gujarat makes sea salt along its coast; Sambhar is not there.",
+    "Odisha has Chilika, a coastal lagoon.",
+    "The Kashmir lakes, such as Dal and Wular, are freshwater lakes.",
+    "Correct: NCERT: Sambhar is a salt-water lake in Rajasthan used for salt making."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "Sambhar lake in Rajasthan, which is a salt water lake. Its water is used for producing salt.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सांभर झील, जिसके जल से नमक बनाया जाता है, कहाँ स्थित है?",
+   "options": [
+    "गुजरात",
+    "ओडिशा",
+    "जम्मू और कश्मीर",
+    "राजस्थान"
+   ],
+   "concept": "सांभर झील राजस्थान में एक अंतर्देशीय खारे पानी की झील है।",
+   "optionNotes": [
+    "गुजरात अपने तट पर समुद्री नमक बनाता है; सांभर वहाँ नहीं है।",
+    "ओडिशा में चिल्का है, जो तटीय लैगून है।",
+    "डल और वूलर जैसी कश्मीर की झीलें मीठे पानी की झीलें हैं।",
+    "सही: NCERT: सांभर राजस्थान की खारे पानी की झील है, जिसका उपयोग नमक बनाने में होता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0043",
+  "subtopic": "rivers-climate-soils",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements:\nI. Most Himalayan rivers are perennial because they are fed by both rain and melting snow.\nII. Most Peninsular rivers are seasonal, as their flow depends on rainfall.\nIII. Most major Peninsular rivers flow westward into the Arabian Sea.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III",
+   "II and III only",
+   "I and II only",
+   "I only"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Drainage'",
+  "solution": {
+   "concept": "Himalayan rivers are perennial (rain + snow), long, and form big deltas or meanders. Peninsular rivers are seasonal; the main ones (Mahanadi, Godavari, Krishna, Kaveri) flow east into the Bay of Bengal.",
+   "optionNotes": [
+    "III is false; only the Narmada and Tapi are major west-flowing rivers.",
+    "I is true and III is false.",
+    "Correct: I and II are true; III is false because most major Peninsular rivers flow east.",
+    "II is also true."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess103.txt",
+   "quote": "Most of the Himalayan rivers are perennial... Peninsular rivers are seasonal... Mahanadi, Godavari, Krishna and Kaveri flow eastwards",
+   "note": "Statement III is false: most major Peninsular rivers flow east.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित कथनों पर विचार कीजिए:\nI. अधिकांश हिमालयी नदियाँ बारहमासी हैं क्योंकि उन्हें वर्षा और पिघलती बर्फ़ दोनों से जल मिलता है।\nII. अधिकांश प्रायद्वीपीय नदियाँ मौसमी हैं, क्योंकि उनका प्रवाह वर्षा पर निर्भर है।\nIII. अधिकांश प्रमुख प्रायद्वीपीय नदियाँ पश्चिम की ओर अरब सागर में बहती हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "I, II और III",
+    "केवल II और III",
+    "केवल I और II",
+    "केवल I"
+   ],
+   "concept": "हिमालयी नदियाँ बारहमासी (वर्षा + बर्फ़), लंबी हैं और बड़े डेल्टा या विसर्प बनाती हैं। प्रायद्वीपीय नदियाँ मौसमी हैं; मुख्य नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) पूर्व की ओर बंगाल की खाड़ी में बहती हैं।",
+   "optionNotes": [
+    "III असत्य है; केवल नर्मदा और ताप्ती ही प्रमुख पश्चिम-वाहिनी नदियाँ हैं।",
+    "I सत्य है और III असत्य है।",
+    "सही: I और II सत्य हैं; III असत्य है क्योंकि अधिकांश प्रमुख प्रायद्वीपीय नदियाँ पूर्व की ओर बहती हैं।",
+    "II भी सत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0044",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The 'October heat' experienced in many parts of India refers to:",
+  "options": [
+   "hot, dry loo winds blowing across the northern plains",
+   "heat waves caused by western disturbances",
+   "oppressive weather from high temperature and humidity after the monsoon retreats",
+   "the burst of the monsoon in Kerala"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Climate'",
+  "solution": {
+   "concept": "During the retreating monsoon (October–November), clear skies, high day temperatures and moist ground make the weather oppressive. This is called 'October heat'.",
+   "optionNotes": [
+    "The loo blows in May–June, before the monsoon.",
+    "Western disturbances bring winter rain, not heat.",
+    "Correct: NCERT: as the monsoon withdraws, high temperature and humidity make the day oppressive.",
+    "The onset is in early June, not October."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess104.txt",
+   "quote": "This is commonly known as 'October heat'.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के अनेक भागों में अनुभव की जाने वाली 'अक्तूबर की गर्मी' से तात्पर्य है:",
+   "options": [
+    "उत्तरी मैदानों में चलने वाली गर्म, शुष्क लू",
+    "पश्चिमी विक्षोभ से उत्पन्न ताप तरंगें",
+    "मानसून के लौटने के बाद उच्च तापमान और आर्द्रता से उत्पन्न उमस भरा मौसम",
+    "केरल में मानसून का फटना"
+   ],
+   "concept": "लौटते मानसून (अक्तूबर–नवंबर) के दौरान साफ़ आकाश, ऊँचे दिन के तापमान और नम भूमि के कारण मौसम उमस भरा हो जाता है। इसे 'अक्तूबर की गर्मी' कहते हैं।",
+   "optionNotes": [
+    "लू मानसून से पहले मई–जून में चलती है।",
+    "पश्चिमी विक्षोभ शीतकालीन वर्षा लाते हैं, गर्मी नहीं।",
+    "सही: NCERT: मानसून के लौटने पर उच्च तापमान और आर्द्रता दिन को उमस भरा बना देते हैं।",
+    "आगमन जून के आरंभ में होता है, अक्तूबर में नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0045",
+  "subtopic": "rivers-climate-soils",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following places in the order in which the south-west monsoon normally arrives at them (earliest first):\nI. Delhi\nII. Thiruvananthapuram\nIII. Mumbai\nIV. Western Rajasthan",
+  "options": [
+   "III, II, I, IV",
+   "II, III, I, IV",
+   "II, I, III, IV",
+   "II, III, IV, I"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Contemporary India I, Ch 4 (Climate)",
+  "solution": {
+   "concept": "The monsoon sets in over Kerala around 1 June, reaches Mumbai around 10 June and Delhi in late June. West Rajasthan is the last part of India to receive it, in early to mid-July.",
+   "optionNotes": [
+    "The monsoon reaches Kerala before Mumbai.",
+    "Correct: Kerala (about 1 June) → Mumbai (about 10 June) → Delhi (late June) → western Rajasthan (early–mid July).",
+    "Mumbai gets the monsoon well before Delhi.",
+    "Western Rajasthan is the last part of India to get the monsoon."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Kerala (1 June) and Mumbai (10-13 June) are in kegy1/kegy104.txt, but arrival dates for Delhi and western Rajasthan are not stated (only 'extreme north-west' last).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित स्थानों को उस क्रम में व्यवस्थित कीजिए जिसमें दक्षिण-पश्चिम मानसून सामान्यतः वहाँ पहुँचता है (सबसे पहले वाला पहले):\nI. दिल्ली\nII. तिरुवनंतपुरम\nIII. मुंबई\nIV. पश्चिमी राजस्थान",
+   "options": [
+    "III, II, I, IV",
+    "II, III, I, IV",
+    "II, I, III, IV",
+    "II, III, IV, I"
+   ],
+   "concept": "मानसून केरल में लगभग 1 जून को आता है, मुंबई में लगभग 10 जून को और दिल्ली में जून के अंत में। पश्चिमी राजस्थान भारत का अंतिम भाग है जहाँ यह जुलाई के आरंभ से मध्य में पहुँचता है।",
+   "optionNotes": [
+    "मानसून मुंबई से पहले केरल पहुँचता है।",
+    "सही: केरल (लगभग 1 जून) → मुंबई (लगभग 10 जून) → दिल्ली (जून के अंत) → पश्चिमी राजस्थान (जुलाई के आरंभ–मध्य)।",
+    "मुंबई में मानसून दिल्ली से काफ़ी पहले आता है।",
+    "पश्चिमी राजस्थान भारत का वह अंतिम भाग है जहाँ मानसून पहुँचता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0046",
+  "subtopic": "rivers-climate-soils",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (local weather phenomenon) with List-II (description):\nList-I\nA. Loo\nB. Kalbaisakhi\nC. Blossom showers\nD. Bardoisila (Bardoli Chheerha)\nList-II\n1. Name of the nor'westers (evening thunderstorms) in Assam\n2. Hot, dry afternoon winds over the northern plains in May–June\n3. Pre-monsoon showers that make coffee flowers blossom in Kerala and nearby areas\n4. Dreaded evening thunderstorms of West Bengal, the 'calamity of the month of Baisakh'",
+  "options": [
+   "A-2, B-1, C-3, D-4",
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-4, C-3, D-1"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Climate'",
+  "solution": {
+   "concept": "Hot weather season: loo (northern plains), Kalbaisakhi (West Bengal nor'westers), Bardoisila (Bardoli Chheerha) (Assam nor'westers, good for tea), blossom showers (coffee in Kerala), mango showers (Kerala–Karnataka).",
+   "optionNotes": [
+    "Swaps the Bengal and Assam names for the nor'westers.",
+    "Calls the loo a thunderstorm; the loo is a hot, dry wind.",
+    "Swaps blossom showers with Bardoisila (Bardoli Chheerha).",
+    "Correct: Each local phenomenon matched correctly."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy104.txt",
+   "quote": "Mango Shower... Blossom Shower: coffee flowers blossom in Kerala... Nor Westers... Kalbaisakhi... In Assam... 'Bardoisila'... Loo: hot, dry and oppressing winds",
+   "note": "NCERT spells the Assam name 'Bardoisila' (key says Bardoli Chheerha); Class 9 places Kaal Baisakhi in West Bengal.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (स्थानीय मौसमी परिघटना) का सूची-II (विवरण) से मिलान कीजिए:\nसूची-I\nA. लू\nB. काल बैसाखी\nC. फूलों की बौछार\nD. बारदोईसिला (बारदोली छीड़ा)\nसूची-II\n1. असम में उत्तर-पश्चिमी (सायंकालीन आँधी-तूफ़ान) का नाम\n2. मई–जून में उत्तरी मैदानों में चलने वाली गर्म, शुष्क दोपहरी हवाएँ\n3. मानसून-पूर्व बौछारें जो केरल और आसपास के क्षेत्रों में कॉफ़ी के फूल खिला देती हैं\n4. पश्चिम बंगाल के भयंकर सायंकालीन आँधी-तूफ़ान, 'बैसाख मास की विपदा'",
+   "options": [
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "concept": "ग्रीष्म ऋतु: लू (उत्तरी मैदान), काल बैसाखी (पश्चिम बंगाल के उत्तर-पश्चिमी तूफ़ान), बारदोईसिला (बारदोली छीड़ा) (असम के उत्तर-पश्चिमी तूफ़ान, चाय के लिए अच्छे), फूलों की बौछार (केरल में कॉफ़ी), आम की बौछार (केरल–कर्नाटक)।",
+   "optionNotes": [
+    "उत्तर-पश्चिमी तूफ़ानों के बंगाल और असम के नामों की अदला-बदली है।",
+    "लू को आँधी-तूफ़ान कहा गया है; लू गर्म, शुष्क पवन है।",
+    "फूलों की बौछार और बारदोईसिला (बारदोली छीड़ा) की अदला-बदली है।",
+    "सही: प्रत्येक स्थानीय परिघटना का मिलान सही है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0047",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The western cyclonic disturbances that bring winter rain to north-western India originate over the:",
+  "options": [
+   "Bay of Bengal",
+   "Arabian Sea",
+   "Mediterranean Sea",
+   "Tibetan Plateau"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Climate'",
+  "solution": {
+   "concept": "Western disturbances come from the Mediterranean, travel with the westerlies and give winter rain/snow to Punjab, Haryana, Delhi and the western Himalaya. This rain helps rabi crops.",
+   "optionNotes": [
+    "Bay of Bengal cyclones affect the east coast.",
+    "Arabian Sea depressions affect the west coast, mostly in summer and autumn.",
+    "Correct: They form over the Mediterranean and are carried east by the westerly jet stream.",
+    "The plateau is a source of high/low pressure cells, not of these disturbances."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess104.txt",
+   "quote": "originate over the Mediterranean Sea and travelling eastwards",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "उत्तर-पश्चिमी भारत में शीतकालीन वर्षा लाने वाले पश्चिमी चक्रवाती विक्षोभों की उत्पत्ति कहाँ होती है?",
+   "options": [
+    "बंगाल की खाड़ी",
+    "अरब सागर",
+    "भूमध्य सागर",
+    "तिब्बत का पठार"
+   ],
+   "concept": "पश्चिमी विक्षोभ भूमध्य सागर से आते हैं, पछुआ पवनों के साथ चलते हैं और पंजाब, हरियाणा, दिल्ली तथा पश्चिमी हिमालय में शीतकालीन वर्षा/हिमपात कराते हैं। यह वर्षा रबी फसलों के लिए लाभकारी है।",
+   "optionNotes": [
+    "बंगाल की खाड़ी के चक्रवात पूर्वी तट को प्रभावित करते हैं।",
+    "अरब सागर के अवदाब पश्चिमी तट को प्रभावित करते हैं, अधिकतर ग्रीष्म और शरद में।",
+    "सही: ये भूमध्य सागर पर बनते हैं और पछुआ जेट स्ट्रीम द्वारा पूर्व की ओर ले जाए जाते हैं।",
+    "पठार उच्च/निम्न दाब कोशिकाओं का स्रोत है, इन विक्षोभों का नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0048",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "During the summer months, which jet stream blows over peninsular India and is linked to the onset of the monsoon?",
+  "options": [
+   "Subtropical westerly jet stream",
+   "Polar front jet stream",
+   "North-east trade winds",
+   "Tropical easterly jet stream"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Climate'",
+  "solution": {
+   "concept": "In winter the subtropical westerly jet sits over north India, south of the Himalaya. In summer it shifts north of the Himalaya and the tropical easterly jet appears over the southern Peninsula.",
+   "optionNotes": [
+    "It blows south of the Himalaya in winter and moves north of them in summer.",
+    "Lies over middle–high latitudes, far from India.",
+    "Surface planetary winds that dominate India in winter; they are not a summer jet stream.",
+    "Correct: NCERT: an easterly jet blows over the Peninsula in summer."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy104.txt",
+   "quote": "The easterly jet stream sets in along 15N latitude... held responsible for the burst of the monsoon in India.",
+   "note": "NCERT says 'easterly jet stream' without 'tropical'.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "ग्रीष्म ऋतु में प्रायद्वीपीय भारत के ऊपर कौन-सी जेट स्ट्रीम बहती है, जो मानसून के आगमन से जुड़ी है?",
+   "options": [
+    "उपोष्ण कटिबंधीय पछुआ जेट स्ट्रीम",
+    "ध्रुवीय वाताग्र जेट स्ट्रीम",
+    "उत्तर-पूर्वी व्यापारिक पवनें",
+    "उष्णकटिबंधीय पूर्वी जेट स्ट्रीम"
+   ],
+   "concept": "शीत ऋतु में उपोष्ण पछुआ जेट स्ट्रीम हिमालय के दक्षिण में उत्तर भारत के ऊपर रहती है। ग्रीष्म में यह हिमालय के उत्तर में खिसक जाती है और दक्षिणी प्रायद्वीप के ऊपर उष्णकटिबंधीय पूर्वी जेट स्ट्रीम प्रकट होती है।",
+   "optionNotes": [
+    "यह शीत ऋतु में हिमालय के दक्षिण में बहती है और ग्रीष्म में उनके उत्तर में चली जाती है।",
+    "मध्य–उच्च अक्षांशों पर स्थित है, भारत से बहुत दूर।",
+    "धरातलीय ग्रहीय पवनें जो शीत ऋतु में भारत पर हावी रहती हैं; ये ग्रीष्मकालीन जेट स्ट्रीम नहीं हैं।",
+    "सही: NCERT: ग्रीष्म में प्रायद्वीप के ऊपर एक पूर्वी जेट स्ट्रीम बहती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0049",
+  "subtopic": "rivers-climate-soils",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Western Rajasthan receives very little rainfall from the Arabian Sea branch of the south-west monsoon.\nReason (R): The Aravali hills lie almost parallel to the direction of these monsoon winds and do not block them.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 4 (Climate)",
+  "solution": {
+   "concept": "Orographic rain needs a barrier across the wind. The monsoon passes west Rajasthan and moves along the Aravalis, which are parallel to it, giving only scanty rain.",
+   "optionNotes": [
+    "Correct: Both are true; the winds pass along the Aravalis without being forced to rise, so they give scanty rain.",
+    "R is the standard explanation for A, so 'not the correct explanation' is wrong.",
+    "R is true; the Aravalis run SW–NE, the same direction as the winds.",
+    "A is true; west Rajasthan is the driest part of India."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Class 11 says the Arabian Sea branch passes over west Rajasthan and along the Aravalis causing scanty rainfall (kegy1/kegy104.txt), but the Reason that the Aravalis lie parallel to the winds and do not block them is not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): पश्चिमी राजस्थान को दक्षिण-पश्चिम मानसून की अरब सागर शाखा से बहुत कम वर्षा मिलती है।\nकारण (R): अरावली पहाड़ियाँ इन मानसूनी पवनों की दिशा के लगभग समानांतर हैं और उन्हें रोकती नहीं।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "पर्वतीय वर्षा के लिए पवन के आर-पार अवरोध चाहिए। मानसून पश्चिमी राजस्थान के ऊपर से गुज़रकर अरावली के समानांतर आगे बढ़ता है, इसलिए बहुत कम वर्षा होती है।",
+   "optionNotes": [
+    "सही: दोनों सत्य हैं; पवनें अरावली के साथ-साथ बिना ऊपर उठने को बाध्य हुए निकल जाती हैं, इसलिए अल्प वर्षा होती है।",
+    "R, A की मानक व्याख्या है, अतः 'सही व्याख्या नहीं' कहना गलत है।",
+    "R सत्य है; अरावली द.प.–उ.पू. दिशा में है, जो पवनों की ही दिशा है।",
+    "A सत्य है; पश्चिमी राजस्थान भारत का सबसे शुष्क भाग है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0050",
+  "subtopic": "rivers-climate-soils",
+  "type": "application",
+  "difficulty": 2,
+  "question": "Mumbai, on the windward side of the Western Ghats, receives far more monsoon rain than Pune, which is close by on the leeward side. This difference is best explained by:",
+  "options": [
+   "Pune being farther from the equator",
+   "the rain-shadow effect of the Western Ghats",
+   "western disturbances affecting only Mumbai",
+   "the retreating monsoon from the Bay of Bengal"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Climate'",
+  "solution": {
+   "concept": "Moist south-west winds rise over the Western Ghats, cool and give heavy rain on the windward side. On the leeward side they descend, warm up and give little rain (rain shadow).",
+   "optionNotes": [
+    "The two cities are at almost the same latitude.",
+    "Correct: The winds rise and shed rain on the windward slope and descend dry on the leeward side.",
+    "Western disturbances bring winter rain to the north-west, not monsoon rain to Mumbai.",
+    "That brings rain mainly to the Tamil Nadu coast in October–November."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy104.txt",
+   "quote": "windward side of the Sahyadris... receive very heavy rainfall... these winds cause little rainfall east of the Western Ghats. This region of low rainfall is known as the rain-shadow area.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पश्चिमी घाट के पवनमुखी ओर स्थित मुंबई में निकट ही पवनविमुखी ओर स्थित पुणे की अपेक्षा कहीं अधिक मानसूनी वर्षा होती है। इस अंतर की सर्वोत्तम व्याख्या है:",
+   "options": [
+    "पुणे का भूमध्य रेखा से अधिक दूर होना",
+    "पश्चिमी घाट का वृष्टि-छाया प्रभाव",
+    "पश्चिमी विक्षोभों का केवल मुंबई को प्रभावित करना",
+    "बंगाल की खाड़ी से लौटता मानसून"
+   ],
+   "concept": "नम दक्षिण-पश्चिमी पवनें पश्चिमी घाट पर ऊपर उठती हैं, ठंडी होती हैं और पवनमुखी ओर भारी वर्षा करती हैं। पवनविमुखी ओर वे उतरती हैं, गर्म हो जाती हैं और कम वर्षा करती हैं (वृष्टि-छाया)।",
+   "optionNotes": [
+    "दोनों नगर लगभग एक ही अक्षांश पर हैं।",
+    "सही: पवनें पवनमुखी ढाल पर चढ़कर वर्षा करती हैं और पवनविमुखी ओर शुष्क उतरती हैं।",
+    "पश्चिमी विक्षोभ उत्तर-पश्चिम में शीतकालीन वर्षा लाते हैं, मुंबई में मानसूनी वर्षा नहीं।",
+    "यह मुख्यतः अक्तूबर–नवंबर में तमिलनाडु तट पर वर्षा लाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0051",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "In July, the Inter-Tropical Convergence Zone (ITCZ), also called the monsoon trough, lies over the Indian subcontinent at about:",
+  "options": [
+   "20°N–25°N, over the Gangetic plain",
+   "5°S, over the Indian Ocean",
+   "the equator, throughout the year",
+   "35°N, over the Tibetan Plateau"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Climate'",
+  "solution": {
+   "concept": "The ITCZ is a low-pressure belt where the trade winds meet. It shifts north in summer. In July it lies over the Gangetic plain (20°N–25°N), drawing in the south-west monsoon.",
+   "optionNotes": [
+    "Correct: NCERT: in July the ITCZ is located around 20°N–25°N over the Gangetic plain.",
+    "The ITCZ lies south of the equator in the southern summer (January).",
+    "The ITCZ moves north and south with the apparent movement of the Sun.",
+    "This is too far north; the trough stays over the plains."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy104.txt",
+   "quote": "the ITCZ moves northwards occupying a position centred at 25N in July... monsoon trough extends over the Thar desert",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जुलाई में अंतर-उष्णकटिबंधीय अभिसरण क्षेत्र (ITCZ), जिसे मानसून द्रोणी भी कहते हैं, भारतीय उपमहाद्वीप पर लगभग कहाँ स्थित होता है?",
+   "options": [
+    "20°N–25°N, गंगा के मैदान पर",
+    "5°S, हिंद महासागर पर",
+    "पूरे वर्ष भूमध्य रेखा पर",
+    "35°N, तिब्बत के पठार पर"
+   ],
+   "concept": "ITCZ एक निम्न दाब पट्टी है जहाँ व्यापारिक पवनें मिलती हैं। यह ग्रीष्म में उत्तर की ओर खिसकती है। जुलाई में यह गंगा के मैदान (20°N–25°N) पर स्थित होती है और दक्षिण-पश्चिम मानसून को खींचती है।",
+   "optionNotes": [
+    "सही: NCERT: जुलाई में ITCZ गंगा के मैदान पर लगभग 20°N–25°N पर स्थित होता है।",
+    "दक्षिणी गोलार्ध की ग्रीष्म (जनवरी) में ITCZ भूमध्य रेखा के दक्षिण में होता है।",
+    "ITCZ सूर्य की आभासी गति के साथ उत्तर और दक्षिण खिसकता है।",
+    "यह बहुत अधिक उत्तर है; द्रोणी मैदानों पर ही रहती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0052",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "El Niño, often linked with a weak Indian monsoon, refers to:",
+  "options": [
+   "a cold current flowing along the coast of Somalia",
+   "a jet stream over the Tibetan Plateau",
+   "the periodic warming of the ocean off the coast of Peru in the eastern Pacific",
+   "cyclones that form in the Bay of Bengal in October"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 'Climate' (box El-Nino and the Indian Monsoon)",
+  "solution": {
+   "concept": "El Niño is the warming of surface waters in the eastern tropical Pacific (off Peru). It shifts pressure and wind patterns and is often linked with below-normal Indian monsoon rainfall.",
+   "optionNotes": [
+    "The Somali current changes with the monsoon but is not El Niño.",
+    "El Niño is an ocean–atmosphere event, not a jet stream.",
+    "Correct: NCERT: El Niño is a warm current that appears off Peru every few years.",
+    "These are post-monsoon cyclones, unrelated to the name."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy1/kegy104.txt",
+   "quote": "appearance of warm currents off the coast of Peru in the Eastern Pacific and affects weather in many places including India",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अल नीनो, जो प्रायः कमज़ोर भारतीय मानसून से जोड़ा जाता है, से तात्पर्य है:",
+   "options": [
+    "सोमालिया के तट के साथ बहने वाली ठंडी धारा",
+    "तिब्बत के पठार के ऊपर जेट स्ट्रीम",
+    "पूर्वी प्रशांत में पेरू के तट के निकट महासागर का आवर्ती गर्म होना",
+    "अक्तूबर में बंगाल की खाड़ी में बनने वाले चक्रवात"
+   ],
+   "concept": "अल नीनो पूर्वी उष्णकटिबंधीय प्रशांत (पेरू के तट के निकट) में सतही जल का गर्म होना है। यह दाब और पवन-प्रतिरूपों को बदल देता है और प्रायः भारत में सामान्य से कम मानसूनी वर्षा से जुड़ा होता है।",
+   "optionNotes": [
+    "सोमाली धारा मानसून के साथ बदलती है, परंतु वह अल नीनो नहीं है।",
+    "अल नीनो महासागर–वायुमंडल परिघटना है, जेट स्ट्रीम नहीं।",
+    "सही: NCERT: अल नीनो एक गर्म धारा है जो कुछ वर्षों में पेरू के तट पर प्रकट होती है।",
+    "ये मानसून-पश्चात चक्रवात हैं, इस नाम से असंबद्ध।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0053",
+  "subtopic": "rivers-climate-soils",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Black (regur) soil is rich in many nutrients. In which of the following is it generally POOR?",
+  "options": [
+   "Calcium carbonate",
+   "Phosphorus",
+   "Potash",
+   "Magnesium"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Resources and Development'",
+  "solution": {
+   "concept": "Black soil (from Deccan Trap basalt) is rich in calcium carbonate, magnesium, potash and lime but poor in phosphorus. It holds moisture well and is ideal for cotton.",
+   "optionNotes": [
+    "Black soil is rich in calcium carbonate.",
+    "Correct: NCERT: black soils are generally poor in phosphoric content.",
+    "Black soil is rich in potash.",
+    "Black soil is rich in magnesium."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess101.txt",
+   "quote": "soils are generally poor in phosphoric contents.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "काली (रेगुर) मिट्टी अनेक पोषक तत्वों से समृद्ध होती है। निम्नलिखित में से किसमें यह सामान्यतः निर्धन होती है?",
+   "options": [
+    "कैल्शियम कार्बोनेट",
+    "फॉस्फोरस",
+    "पोटाश",
+    "मैग्नीशियम"
+   ],
+   "concept": "काली मिट्टी (दक्कन ट्रैप के बेसाल्ट से बनी) कैल्शियम कार्बोनेट, मैग्नीशियम, पोटाश और चूने में समृद्ध, किंतु फॉस्फोरस में निर्धन होती है। यह नमी भली-भाँति धारण करती है और कपास के लिए आदर्श है।",
+   "optionNotes": [
+    "काली मिट्टी कैल्शियम कार्बोनेट में समृद्ध होती है।",
+    "सही: NCERT: काली मिट्टियाँ सामान्यतः फॉस्फोरस-तत्व में निर्धन होती हैं।",
+    "काली मिट्टी पोटाश में समृद्ध होती है।",
+    "काली मिट्टी मैग्नीशियम में समृद्ध होती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0054",
+  "subtopic": "rivers-climate-soils",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about red soil:\nI. It gets its reddish colour from the diffusion of iron in crystalline and metamorphic rocks.\nII. It looks yellow when it occurs in a hydrated form.\nIII. It is another name for regur soil.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III",
+   "II and III only",
+   "I only",
+   "I and II only"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Resources and Development'",
+  "solution": {
+   "concept": "Red and yellow soils develop on crystalline igneous rocks in areas of low rainfall (eastern and southern Deccan). Iron gives the red colour; when hydrated, they look yellow.",
+   "optionNotes": [
+    "III is false.",
+    "I is true and III is false.",
+    "II is also true; hydrated red soil looks yellow.",
+    "Correct: I and II are NCERT facts; III is false because regur is black soil."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess101.txt",
+   "quote": "reddish colour due to diffusion of iron in crystalline and metamorphic rocks. It looks yellow when it occurs in a hydrated form.",
+   "note": "Statement III is false: red soil is not regur (black soil).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "लाल मिट्टी के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसका लालिमा-युक्त रंग क्रिस्टलीय और रूपांतरित चट्टानों में लोहे के विसरण से आता है।\nII. जलयोजित रूप में पाए जाने पर यह पीली दिखती है।\nIII. यह रेगुर मिट्टी का ही दूसरा नाम है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "I, II और III",
+    "केवल II और III",
+    "केवल I",
+    "केवल I और II"
+   ],
+   "concept": "लाल और पीली मिट्टियाँ कम वर्षा वाले क्षेत्रों (पूर्वी और दक्षिणी दक्कन) में क्रिस्टलीय आग्नेय चट्टानों पर विकसित होती हैं। लोहे से लाल रंग आता है; जलयोजित होने पर वे पीली दिखती हैं।",
+   "optionNotes": [
+    "III असत्य है।",
+    "I सत्य है और III असत्य है।",
+    "II भी सत्य है; जलयोजित लाल मिट्टी पीली दिखती है।",
+    "सही: I और II NCERT के तथ्य हैं; III असत्य है क्योंकि रेगुर काली मिट्टी है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0055",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The word 'laterite' comes from the Latin word 'later', which means:",
+  "options": [
+   "brick",
+   "red",
+   "leaching",
+   "rain"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Resources and Development'",
+  "solution": {
+   "concept": "Laterite soil forms under high temperature and heavy rain, where intense leaching removes soluble nutrients. Its name comes from Latin 'later' (brick).",
+   "optionNotes": [
+    "Correct: NCERT: 'later' means brick; laterite hardens like brick when dry.",
+    "The colour is from iron, but 'later' does not mean red.",
+    "Leaching forms laterite, but that is not the word's meaning.",
+    "Laterite needs heavy rain, but the root word means brick."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess101.txt",
+   "quote": "Laterite has been derived from the Latin word 'later' which means brick.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'लैटेराइट' शब्द लैटिन शब्द 'later' से बना है, जिसका अर्थ है:",
+   "options": [
+    "ईंट",
+    "लाल",
+    "निक्षालन",
+    "वर्षा"
+   ],
+   "concept": "लैटेराइट मिट्टी उच्च तापमान और भारी वर्षा में बनती है, जहाँ तीव्र निक्षालन घुलनशील पोषक तत्वों को बहा ले जाता है। इसका नाम लैटिन 'later' (ईंट) से पड़ा है।",
+   "optionNotes": [
+    "सही: NCERT: 'later' का अर्थ ईंट है; लैटेराइट सूखने पर ईंट की तरह कठोर हो जाती है।",
+    "रंग लोहे से आता है, परंतु 'later' का अर्थ लाल नहीं है।",
+    "निक्षालन से लैटेराइट बनती है, परंतु यह शब्द का अर्थ नहीं है।",
+    "लैटेराइट के लिए भारी वर्षा चाहिए, परंतु मूल शब्द का अर्थ ईंट है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0056",
+  "subtopic": "rivers-climate-soils",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Running water cuts deep channels in clayey soils and makes the land unfit for farming. In the Chambal basin, such land is called ravines. This type of soil erosion is:",
+  "options": [
+   "sheet erosion",
+   "wind erosion",
+   "gully erosion",
+   "leaching"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Resources and Development'",
+  "solution": {
+   "concept": "Gully erosion cuts deep channels into clayey soil and creates bad lands (ravines in the Chambal basin). Sheet erosion removes topsoil evenly over a wide area.",
+   "optionNotes": [
+    "Sheet erosion removes a thin top layer over a large area without deep channels.",
+    "Wind (deflation) mainly affects dry, sandy areas, not clayey ravines.",
+    "Correct: Deep channels (gullies) create 'bad land', called ravines in the Chambal basin.",
+    "Leaching removes soluble nutrients downward; it does not cut channels."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess101.txt",
+   "quote": "running water cuts through the clayey soils and makes deep channels as gullies... In the Chambal basin such lands are called ravines.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बहता जल चिकनी मिट्टियों में गहरी नालियाँ काट देता है और भूमि को खेती के अयोग्य बना देता है। चंबल बेसिन में ऐसी भूमि को बीहड़ (खड्ड) कहते हैं। मृदा अपरदन का यह प्रकार है:",
+   "options": [
+    "चादर अपरदन",
+    "पवन अपरदन",
+    "अवनालिका अपरदन",
+    "निक्षालन"
+   ],
+   "concept": "अवनालिका अपरदन चिकनी मिट्टी में गहरी नालियाँ काटकर उत्खात भूमि (चंबल बेसिन में बीहड़) बना देता है। चादर अपरदन ऊपरी मिट्टी को विस्तृत क्षेत्र में समान रूप से हटा देता है।",
+   "optionNotes": [
+    "चादर अपरदन बिना गहरी नालियों के बड़े क्षेत्र की पतली ऊपरी परत हटा देता है।",
+    "पवन (अपवाहन) मुख्यतः शुष्क, रेतीले क्षेत्रों को प्रभावित करता है, चिकनी मिट्टी के बीहड़ों को नहीं।",
+    "सही: गहरी नालियाँ (अवनालिकाएँ) 'उत्खात भूमि' बनाती हैं, जो चंबल बेसिन में बीहड़ कहलाती है।",
+    "निक्षालन घुलनशील पोषक तत्वों को नीचे बहा ले जाता है; यह नालियाँ नहीं काटता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0057",
+  "subtopic": "rivers-climate-soils",
+  "type": "application",
+  "difficulty": 1,
+  "question": "Rows of trees planted to break the force of the wind have helped stabilise sand dunes and the desert in western India. These are called:",
+  "options": [
+   "contour ploughing",
+   "shelter belts",
+   "terrace farming",
+   "strip cropping"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Resources and Development'",
+  "solution": {
+   "concept": "Shelter belts (rows of trees) reduce wind speed and have helped stabilise dunes in western India. Contour ploughing and terracing control water erosion on slopes.",
+   "optionNotes": [
+    "Ploughing along contour lines slows water flowing down slopes.",
+    "Correct: NCERT: rows of trees that break the wind are shelter belts.",
+    "Steps cut into hill slopes to check erosion by water.",
+    "Strips of grass between crops, to break wind on fields."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess101.txt",
+   "quote": "Rows of such trees are called shelter belts. These shelter belts have contributed significantly to the stabilisation of sand dunes... in western India.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पवन के वेग को तोड़ने के लिए लगाई गई वृक्षों की पंक्तियों ने पश्चिमी भारत में बालू के टीलों और मरुस्थल को स्थिर करने में सहायता की है। इन्हें कहते हैं:",
+   "options": [
+    "समोच्च रेखीय जुताई",
+    "रक्षक मेखलाएँ (शेल्टर बेल्ट)",
+    "सोपानी (सीढ़ीदार) खेती",
+    "पट्टीदार खेती"
+   ],
+   "concept": "रक्षक मेखलाएँ (वृक्षों की पंक्तियाँ) पवन की गति घटाती हैं और पश्चिमी भारत में टीलों को स्थिर करने में सहायक हुई हैं। समोच्च जुताई और सोपानी खेती ढालों पर जल-अपरदन को रोकती हैं।",
+   "optionNotes": [
+    "समोच्च रेखाओं के साथ जुताई ढालों से बहते जल को धीमा करती है।",
+    "सही: NCERT: पवन को तोड़ने वाली वृक्षों की पंक्तियाँ रक्षक मेखलाएँ हैं।",
+    "पहाड़ी ढालों में काटी गई सीढ़ियाँ जो जल द्वारा अपरदन रोकती हैं।",
+    "फसलों के बीच घास की पट्टियाँ, खेतों में पवन को तोड़ने के लिए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0058",
+  "subtopic": "rivers-climate-soils",
+  "type": "application",
+  "difficulty": 3,
+  "question": "Excessive canal irrigation in Punjab and Haryana has made some fertile alluvial soils saline. NCERT says farmers there are advised to add which substance to deal with the salinity?",
+  "options": [
+   "Urea",
+   "Common salt",
+   "Lime (calcium oxide) to raise pH further",
+   "Gypsum"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 India: Physical Environment, Ch 6 (Soils)",
+  "solution": {
+   "concept": "Over-irrigation in a dry climate raises salts to the surface by capillary action. Gypsum (calcium sulphate) helps reclaim such saline/alkaline soils.",
+   "optionNotes": [
+    "A nitrogen fertiliser; it does not remove salinity.",
+    "Would make the salinity worse.",
+    "Saline–alkaline soils are already high in pH; liming would worsen it.",
+    "Correct: NCERT: farmers in Punjab and Haryana are advised to add gypsum to fight soil salinity."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "No downloaded NCERT text says Punjab/Haryana farmers are advised to add gypsum for salinity (the Class 11 Soils chapter is not among the downloaded files; Class 10 only mentions salinisation).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पंजाब और हरियाणा में अत्यधिक नहर सिंचाई से कुछ उपजाऊ जलोढ़ मिट्टियाँ लवणीय हो गई हैं। NCERT के अनुसार वहाँ के किसानों को लवणता से निपटने के लिए कौन-सा पदार्थ मिलाने की सलाह दी जाती है?",
+   "options": [
+    "यूरिया",
+    "सामान्य नमक",
+    "चूना (कैल्शियम ऑक्साइड), pH और बढ़ाने के लिए",
+    "जिप्सम"
+   ],
+   "concept": "शुष्क जलवायु में अति-सिंचाई से केशिका क्रिया द्वारा लवण सतह पर आ जाते हैं। जिप्सम (कैल्शियम सल्फेट) ऐसी लवणीय/क्षारीय मिट्टियों के सुधार में सहायक है।",
+   "optionNotes": [
+    "नाइट्रोजन उर्वरक; यह लवणता को दूर नहीं करता।",
+    "लवणता को और बढ़ा देगा।",
+    "लवणीय–क्षारीय मिट्टियों का pH पहले से अधिक होता है; चूना डालने से स्थिति और बिगड़ेगी।",
+    "सही: NCERT: पंजाब और हरियाणा के किसानों को मृदा लवणता से लड़ने के लिए जिप्सम डालने की सलाह दी जाती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0059",
+  "subtopic": "rivers-climate-soils",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which type of natural vegetation is the most widespread in India?",
+  "options": [
+   "Tropical deciduous (monsoon) forests",
+   "Tropical evergreen forests",
+   "Mangrove forests",
+   "Montane forests"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Natural Vegetation and Wildlife'",
+  "solution": {
+   "concept": "Tropical deciduous (monsoon) forests, found where rainfall is 70–200 cm, are the most widespread. They shed their leaves for about six to eight weeks in the dry summer.",
+   "optionNotes": [
+    "Correct: NCERT: these are the most widespread forests of India.",
+    "Limited to heavy-rain areas such as the Western Ghats, the north-east and the islands.",
+    "Limited to deltas and coasts.",
+    "Limited to the Himalaya and high southern hills."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess105.txt",
+   "quote": "These are the most widespread forests of India.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत में किस प्रकार की प्राकृतिक वनस्पति सबसे अधिक विस्तृत है?",
+   "options": [
+    "उष्णकटिबंधीय पर्णपाती (मानसूनी) वन",
+    "उष्णकटिबंधीय सदाबहार वन",
+    "मैंग्रोव वन",
+    "पर्वतीय वन"
+   ],
+   "concept": "70–200 सेमी वर्षा वाले क्षेत्रों में पाए जाने वाले उष्णकटिबंधीय पर्णपाती (मानसूनी) वन सर्वाधिक विस्तृत हैं। ये शुष्क ग्रीष्म में लगभग छह से आठ सप्ताह तक पत्तियाँ गिरा देते हैं।",
+   "optionNotes": [
+    "सही: NCERT: ये भारत के सबसे अधिक विस्तृत वन हैं।",
+    "पश्चिमी घाट, उत्तर-पूर्व और द्वीपों जैसे भारी वर्षा वाले क्षेत्रों तक सीमित।",
+    "डेल्टाओं और तटों तक सीमित।",
+    "हिमालय और दक्षिणी ऊँची पहाड़ियों तक सीमित।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0060",
+  "subtopic": "rivers-climate-soils",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (forest type) with List-II (typical trees):\nList-I\nA. Tropical evergreen\nB. Tropical deciduous\nC. Tropical thorn\nD. Montane (temperate)\nList-II\n1. Teak, sal, shisham\n2. Deodar, silver fir, spruce\n3. Acacia, euphorbia, cactus\n4. Ebony, mahogany, rosewood",
+  "options": [
+   "A-1, B-4, C-3, D-2",
+   "A-4, B-1, C-2, D-3",
+   "A-4, B-1, C-3, D-2",
+   "A-4, B-3, C-1, D-2"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 9 Contemporary India I, Ch 'Natural Vegetation and Wildlife'",
+  "solution": {
+   "concept": "Evergreen (>200 cm rain): ebony, mahogany, rosewood. Deciduous: teak, sal, shisham. Thorn (<70 cm): acacia, euphorbia, cactus. Temperate montane: deodar, silver fir, spruce.",
+   "optionNotes": [
+    "Swaps evergreen and deciduous trees; teak and sal are deciduous.",
+    "Swaps thorn and montane trees.",
+    "Correct: Each forest type matched with its trees.",
+    "Puts acacias in the monsoon forests and teak in thorn scrub."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess1/iess105.txt",
+   "quote": "ebony, mahogany, rosewood (evergreen); teak, sal, shisham (deciduous); Acacias, palms, euphorbias and cacti (thorn); pine, deodar, silver fir, spruce (montane)",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (वन प्रकार) का सूची-II (प्रारूपिक वृक्ष) से मिलान कीजिए:\nसूची-I\nA. उष्णकटिबंधीय सदाबहार\nB. उष्णकटिबंधीय पर्णपाती\nC. उष्णकटिबंधीय कंटीले\nD. पर्वतीय (शीतोष्ण)\nसूची-II\n1. सागौन, साल, शीशम\n2. देवदार, सिल्वर फ़र, स्प्रूस\n3. बबूल, यूफ़ोर्बिया, नागफनी\n4. आबनूस, महोगनी, रोज़वुड",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "concept": "सदाबहार (>200 सेमी वर्षा): आबनूस, महोगनी, रोज़वुड। पर्णपाती: सागौन, साल, शीशम। कंटीले (<70 सेमी): बबूल, यूफ़ोर्बिया, नागफनी। शीतोष्ण पर्वतीय: देवदार, सिल्वर फ़र, स्प्रूस।",
+   "optionNotes": [
+    "सदाबहार और पर्णपाती वृक्षों की अदला-बदली है; सागौन और साल पर्णपाती हैं।",
+    "कंटीले और पर्वतीय वृक्षों की अदला-बदली है।",
+    "सही: प्रत्येक वन प्रकार का मिलान उसके वृक्षों से सही है।",
+    "बबूल को मानसूनी वनों में और सागौन को कंटीली झाड़ियों में रख दिया गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0061",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "As per Census 2011, the sex ratio of India (females per 1000 males) was:",
+  "options": [
+   "933",
+   "943",
+   "927",
+   "1084"
+  ],
+  "answer": 1,
+  "source": "Census of India 2011, Primary Census Abstract",
+  "solution": {
+   "concept": "Census 2011: India's sex ratio was 943 females per 1000 males (up from 933 in 2001). Kerala had the highest (1084).",
+   "optionNotes": [
+    "This was the Census 2001 figure.",
+    "Correct: The final Census 2011 figure.",
+    "This was the Census 1991 figure.",
+    "This is Kerala's sex ratio in 2011, the highest among states."
+   ],
+   "trap": "Each Census has its own figure: 927 (1991), 933 (2001), 943 (2011)."
+  },
+  "hi": {
+   "question": "2011 की जनगणना के अनुसार भारत का लिंगानुपात (प्रति 1000 पुरुषों पर महिलाएँ) था:",
+   "options": [
+    "933",
+    "943",
+    "927",
+    "1084"
+   ],
+   "concept": "2011 की जनगणना: भारत का लिंगानुपात प्रति 1000 पुरुषों पर 943 महिलाएँ था (2001 में 933 से अधिक)। केरल में यह सर्वाधिक (1084) था।",
+   "optionNotes": [
+    "यह 2001 की जनगणना का आँकड़ा था।",
+    "सही: 2011 की जनगणना का अंतिम आँकड़ा।",
+    "यह 1991 की जनगणना का आँकड़ा था।",
+    "यह 2011 में केरल का लिंगानुपात है, जो राज्यों में सर्वाधिक है।"
+   ],
+   "trap": "प्रत्येक जनगणना का अपना आँकड़ा है: 927 (1991), 933 (2001), 943 (2011)।"
+  }
+ },
+ {
+  "id": "GS-GE-0062",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "As per Census 2011, the population density of India was about:",
+  "options": [
+   "325 persons per sq km",
+   "1,106 persons per sq km",
+   "17 persons per sq km",
+   "382 persons per sq km"
+  ],
+  "answer": 3,
+  "source": "Census of India 2011, Primary Census Abstract",
+  "solution": {
+   "concept": "Census 2011: India's density was 382 persons per sq km. Bihar was the most densely populated state (1,106) and Arunachal Pradesh the least (17).",
+   "optionNotes": [
+    "This was the Census 2001 figure.",
+    "This is Bihar's density in 2011, the highest among major states.",
+    "This is Arunachal Pradesh's density, the lowest.",
+    "Correct: The Census 2011 figure."
+   ]
+  },
+  "hi": {
+   "question": "2011 की जनगणना के अनुसार भारत का जनसंख्या घनत्व लगभग था:",
+   "options": [
+    "325 व्यक्ति प्रति वर्ग किमी",
+    "1,106 व्यक्ति प्रति वर्ग किमी",
+    "17 व्यक्ति प्रति वर्ग किमी",
+    "382 व्यक्ति प्रति वर्ग किमी"
+   ],
+   "concept": "2011 की जनगणना: भारत का घनत्व 382 व्यक्ति प्रति वर्ग किमी था। बिहार सर्वाधिक घना राज्य (1,106) और अरुणाचल प्रदेश सबसे कम (17) था।",
+   "optionNotes": [
+    "यह 2001 की जनगणना का आँकड़ा था।",
+    "यह 2011 में बिहार का घनत्व है, जो प्रमुख राज्यों में सर्वाधिक है।",
+    "यह अरुणाचल प्रदेश का घनत्व है, जो सबसे कम है।",
+    "सही: 2011 की जनगणना का आँकड़ा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0063",
+  "subtopic": "economic-geography",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Which of the following is a typical zaid crop, grown in the short season between rabi and kharif?",
+  "options": [
+   "Watermelon",
+   "Paddy",
+   "Mustard",
+   "Cotton"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Agriculture'",
+  "solution": {
+   "concept": "India has three crop seasons: rabi (winter sowing, e.g. wheat, mustard), kharif (monsoon sowing, e.g. paddy, cotton) and zaid (a short summer season, e.g. watermelon, cucumber).",
+   "optionNotes": [
+    "Correct: NCERT lists watermelon, muskmelon, cucumber, vegetables and fodder crops as zaid crops.",
+    "A kharif crop sown with the monsoon.",
+    "A rabi crop sown in winter.",
+    "A kharif crop."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess104.txt",
+   "quote": "short season during the summer months known as the Zaid season. Some of the crops produced during 'zaid' are watermelon, muskmelon, cucumber",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी विशिष्ट जायद फसल है, जो रबी और खरीफ के बीच की छोटी अवधि में उगाई जाती है?",
+   "options": [
+    "तरबूज़",
+    "धान",
+    "सरसों",
+    "कपास"
+   ],
+   "concept": "भारत में तीन फसल ऋतुएँ हैं: रबी (शीत ऋतु में बुआई, जैसे गेहूँ, सरसों), खरीफ (मानसून में बुआई, जैसे धान, कपास) और जायद (छोटी ग्रीष्म ऋतु, जैसे तरबूज़, खीरा)।",
+   "optionNotes": [
+    "सही: NCERT तरबूज़, खरबूज़ा, खीरा, सब्ज़ियों और चारा फसलों को जायद फसलें बताती है।",
+    "मानसून के साथ बोई जाने वाली खरीफ फसल।",
+    "शीत ऋतु में बोई जाने वाली रबी फसल।",
+    "एक खरीफ फसल।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0064",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which fibre crop is known as the 'golden fibre'?",
+  "options": [
+   "Cotton",
+   "Hemp",
+   "Jute",
+   "Natural silk"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Agriculture'",
+  "solution": {
+   "concept": "Jute grows on well-drained fertile flood-plain soils (West Bengal, Bihar, Assam, Odisha, Meghalaya). It is used for gunny bags, mats, ropes and carpets.",
+   "optionNotes": [
+    "Sometimes called 'white gold', not the golden fibre.",
+    "A minor fibre crop.",
+    "Correct: Called the golden fibre for its colour and value; grown mainly in the Ganga–Brahmaputra delta.",
+    "An animal fibre (sericulture), not a fibre crop."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess104.txt",
+   "quote": "Jute: It is known as the golden fibre.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किस रेशेदार फसल को 'स्वर्णिम रेशा' कहा जाता है?",
+   "options": [
+    "कपास",
+    "सन",
+    "जूट",
+    "प्राकृतिक रेशम"
+   ],
+   "concept": "जूट अच्छे जल-निकास वाली उपजाऊ बाढ़ के मैदानी मिट्टियों (पश्चिम बंगाल, बिहार, असम, ओडिशा, मेघालय) में उगता है। इसका उपयोग बोरे, चटाई, रस्सियाँ और कालीन बनाने में होता है।",
+   "optionNotes": [
+    "कभी-कभी इसे 'श्वेत स्वर्ण' कहते हैं, स्वर्णिम रेशा नहीं।",
+    "एक गौण रेशेदार फसल।",
+    "सही: रंग और मूल्य के कारण इसे स्वर्णिम रेशा कहा जाता है; मुख्यतः गंगा–ब्रह्मपुत्र डेल्टा में उगाया जाता है।",
+    "एक जंतु रेशा (रेशम उत्पादन), रेशेदार फसल नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0065",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which iron ore is the finest, with up to about 70% iron content and excellent magnetic qualities, making it valuable to the electrical industry?",
+  "options": [
+   "Haematite",
+   "Magnetite",
+   "Bauxite",
+   "Limonite"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Minerals and Energy Resources'",
+  "solution": {
+   "concept": "Magnetite is the finest iron ore (up to 70% iron). Haematite (50–60% iron) is the most widely used.",
+   "optionNotes": [
+    "The most important industrial iron ore by quantity, with 50–60% iron.",
+    "Correct: NCERT: magnetite has up to 70% iron and excellent magnetic qualities.",
+    "The ore of aluminium, not iron.",
+    "A lower-grade iron ore."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess105.txt",
+   "quote": "Magnetite... iron up to 70 per cent. It has excellent magnetic qualities, especially valuable in the electrical industry.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा लौह अयस्क सर्वोत्तम है, जिसमें लगभग 70% तक लोहा होता है और उत्कृष्ट चुंबकीय गुण होते हैं, जिससे यह विद्युत उद्योग के लिए मूल्यवान है?",
+   "options": [
+    "हेमेटाइट",
+    "मैग्नेटाइट",
+    "बॉक्साइट",
+    "लिमोनाइट"
+   ],
+   "concept": "मैग्नेटाइट सर्वोत्तम लौह अयस्क है (70% तक लोहा)। हेमेटाइट (50–60% लोहा) सर्वाधिक उपयोग में आता है।",
+   "optionNotes": [
+    "मात्रा की दृष्टि से सबसे महत्वपूर्ण औद्योगिक लौह अयस्क, जिसमें 50–60% लोहा होता है।",
+    "सही: NCERT: मैग्नेटाइट में 70% तक लोहा और उत्कृष्ट चुंबकीय गुण होते हैं।",
+    "एल्युमिनियम का अयस्क, लोहे का नहीं।",
+    "निम्न कोटि का लौह अयस्क।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0066",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "India's leading mica-producing belt is the:",
+  "options": [
+   "Bellary–Chitradurga belt of Karnataka",
+   "Balaghat region of Madhya Pradesh",
+   "Khetri belt of Rajasthan",
+   "Koderma–Gaya–Hazaribagh belt of Jharkhand"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Minerals and Energy Resources'",
+  "solution": {
+   "concept": "Mica splits into thin sheets and has excellent dielectric strength, so it is used in the electrical and electronic industries. The main belt is Koderma–Gaya–Hazaribagh in Jharkhand.",
+   "optionNotes": [
+    "Known for iron ore.",
+    "Known for manganese and copper.",
+    "Known for copper.",
+    "Correct: NCERT names this as the leading mica-producing belt."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess105.txt",
+   "quote": "Koderma Gaya - Hazaribagh belt of Jharkhand is the leading producer",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत की अग्रणी अभ्रक (माइका) उत्पादक पट्टी कौन-सी है?",
+   "options": [
+    "कर्नाटक की बेल्लारी–चित्रदुर्ग पट्टी",
+    "मध्य प्रदेश का बालाघाट क्षेत्र",
+    "राजस्थान की खेतड़ी पट्टी",
+    "झारखंड की कोडरमा–गया–हज़ारीबाग पट्टी"
+   ],
+   "concept": "अभ्रक पतली परतों में विभाजित हो जाता है और इसकी परावैद्युत सामर्थ्य उत्कृष्ट होती है, इसलिए यह विद्युत और इलेक्ट्रॉनिक उद्योगों में प्रयुक्त होता है। मुख्य पट्टी झारखंड की कोडरमा–गया–हज़ारीबाग है।",
+   "optionNotes": [
+    "लौह अयस्क के लिए प्रसिद्ध।",
+    "मैंगनीज़ और ताँबे के लिए प्रसिद्ध।",
+    "ताँबे के लिए प्रसिद्ध।",
+    "सही: NCERT इसे अग्रणी अभ्रक-उत्पादक पट्टी बताती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0067",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Neyveli in Tamil Nadu is known for reserves of which type of coal, used to generate electricity?",
+  "options": [
+   "Lignite",
+   "Anthracite",
+   "Bituminous coal of Gondwana age",
+   "Peat"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Minerals and Energy Resources'",
+  "solution": {
+   "concept": "Lignite is a low-grade brown coal with high moisture content. Its main reserves are at Neyveli (Tamil Nadu), where it is used for power generation.",
+   "optionNotes": [
+    "Correct: Neyveli has India's main lignite reserves.",
+    "The highest-quality hard coal, not found at Neyveli.",
+    "The Gondwana coalfields (Damodar valley) are bituminous, unlike Neyveli.",
+    "The earliest stage of coal formation, not mined at Neyveli."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess105.txt",
+   "quote": "Lignite is a low grade brown coal... principal lignite reserves are in Neyveli in Tamil Nadu",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "तमिलनाडु का नेवेली किस प्रकार के कोयले के भंडारों के लिए प्रसिद्ध है, जिसका उपयोग बिजली उत्पादन में होता है?",
+   "options": [
+    "लिग्नाइट",
+    "एन्थ्रेसाइट",
+    "गोंडवाना युग का बिटुमिनस कोयला",
+    "पीट"
+   ],
+   "concept": "लिग्नाइट निम्न कोटि का भूरा कोयला है जिसमें नमी अधिक होती है। इसके मुख्य भंडार नेवेली (तमिलनाडु) में हैं, जहाँ इसका उपयोग विद्युत उत्पादन में होता है।",
+   "optionNotes": [
+    "सही: नेवेली में भारत के मुख्य लिग्नाइट भंडार हैं।",
+    "सर्वोत्तम गुणवत्ता का कठोर कोयला, नेवेली में नहीं मिलता।",
+    "गोंडवाना कोयला क्षेत्र (दामोदर घाटी) बिटुमिनस हैं, नेवेली से भिन्न।",
+    "कोयला-निर्माण की प्रारंभिक अवस्था, नेवेली में खनन नहीं होता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0068",
+  "subtopic": "economic-geography",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following in chronological order:\nI. First jute mill set up at Rishra, near Kolkata\nII. First successful cotton textile mill set up in Mumbai\nIII. Bhilai steel plant built with Soviet help\nIV. TISCO set up at Jamshedpur",
+  "options": [
+   "I, II, IV, III",
+   "II, IV, I, III",
+   "II, I, IV, III",
+   "II, I, III, IV"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Manufacturing Industries'; Class 11 Indian Economic Development, Ch 1 (TISCO 1907)",
+  "solution": {
+   "concept": "NCERT: first successful cotton mill in Mumbai (1854), first jute mill at Rishra (1855), TISCO in Jamshedpur (1907). Bhilai was a public-sector plant of the 1950s, built with USSR help.",
+   "optionNotes": [
+    "The Mumbai cotton mill (1854) came a year before the Rishra jute mill (1855).",
+    "TISCO (1907) came half a century after the first jute mill.",
+    "Correct: Mumbai cotton mill (1854) → Rishra jute mill (1855) → TISCO (1907) → Bhilai (1950s).",
+    "Bhilai (after Independence) came long after TISCO (1907)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "jess1/jess106.txt",
+   "quote": "first successful textile mill was established in Mumbai in 1854; first jute mill set up near Kolkata in 1855 at Rishra; TISCO was incorporated in 1907",
+   "note": "1854 and 1855 are in jess106; TISCO 1907 is in keec1/keec101.txt; Bhilai/Soviet help is not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:\nI. कोलकाता के निकट रिशरा में पहली जूट मिल की स्थापना\nII. मुंबई में पहली सफल सूती वस्त्र मिल की स्थापना\nIII. सोवियत सहायता से भिलाई इस्पात संयंत्र का निर्माण\nIV. जमशेदपुर में TISCO की स्थापना",
+   "options": [
+    "I, II, IV, III",
+    "II, IV, I, III",
+    "II, I, IV, III",
+    "II, I, III, IV"
+   ],
+   "concept": "NCERT: मुंबई में पहली सफल सूती मिल (1854), रिशरा में पहली जूट मिल (1855), जमशेदपुर में TISCO (1907)। भिलाई 1950 के दशक का सार्वजनिक क्षेत्र का संयंत्र था, जो USSR की सहायता से बना।",
+   "optionNotes": [
+    "मुंबई की सूती मिल (1854) रिशरा की जूट मिल (1855) से एक वर्ष पहले की है।",
+    "TISCO (1907) पहली जूट मिल के आधी सदी बाद की है।",
+    "सही: मुंबई सूती मिल (1854) → रिशरा जूट मिल (1855) → TISCO (1907) → भिलाई (1950 का दशक)।",
+    "भिलाई (स्वतंत्रता के बाद) TISCO (1907) से बहुत बाद का है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0069",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The East–West Corridor of India's highway network connects:",
+  "options": [
+   "Srinagar and Kanyakumari",
+   "Silchar and Porbandar",
+   "Delhi and Kolkata only",
+   "Mumbai and Chennai"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Lifelines of National Economy'",
+  "solution": {
+   "concept": "North–South Corridor: Srinagar–Kanyakumari. East–West Corridor: Silchar–Porbandar. The Golden Quadrilateral links Delhi, Kolkata, Chennai and Mumbai.",
+   "optionNotes": [
+    "This is the North–South Corridor.",
+    "Correct: Silchar (Assam) to Porbandar (Gujarat).",
+    "This is one arm of the Golden Quadrilateral.",
+    "Another arm of the Golden Quadrilateral."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess107.txt",
+   "quote": "East-West Corridor connecting Silchar (Assam) and Porbandar (Gujarat)",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के राजमार्ग नेटवर्क का पूर्व–पश्चिम गलियारा किन्हें जोड़ता है?",
+   "options": [
+    "श्रीनगर और कन्याकुमारी",
+    "सिलचर और पोरबंदर",
+    "केवल दिल्ली और कोलकाता",
+    "मुंबई और चेन्नई"
+   ],
+   "concept": "उत्तर–दक्षिण गलियारा: श्रीनगर–कन्याकुमारी। पूर्व–पश्चिम गलियारा: सिलचर–पोरबंदर। स्वर्णिम चतुर्भुज दिल्ली, कोलकाता, चेन्नई और मुंबई को जोड़ता है।",
+   "optionNotes": [
+    "यह उत्तर–दक्षिण गलियारा है।",
+    "सही: सिलचर (असम) से पोरबंदर (गुजरात) तक।",
+    "यह स्वर्णिम चतुर्भुज की एक भुजा है।",
+    "स्वर्णिम चतुर्भुज की एक अन्य भुजा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0070",
+  "subtopic": "economic-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "National Waterway No. 1 runs along the Ganga between:",
+  "options": [
+   "Sadiya and Dhubri",
+   "Kollam and Kottapuram",
+   "Varanasi and Patna only",
+   "Prayagraj (Allahabad) and Haldia"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Lifelines of National Economy'",
+  "solution": {
+   "concept": "NW-1: Ganga, Allahabad–Haldia (1620 km). NW-2: Brahmaputra, Sadiya–Dhubri (891 km). NW-3: West Coast Canal, Kottapuram–Kollam.",
+   "optionNotes": [
+    "This is NW-2 on the Brahmaputra.",
+    "This is NW-3 on the West Coast Canal in Kerala.",
+    "Only part of NW-1.",
+    "Correct: NW-1, about 1620 km, runs from Allahabad to Haldia."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess107.txt",
+   "quote": "The Ganga river between Prayagraj and Haldia (1620 km)-N.W. No.1",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राष्ट्रीय जलमार्ग संख्या 1 गंगा नदी पर किनके बीच है?",
+   "options": [
+    "सदिया और धुबरी",
+    "कोल्लम और कोट्टापुरम",
+    "केवल वाराणसी और पटना",
+    "प्रयागराज (इलाहाबाद) और हल्दिया"
+   ],
+   "concept": "NW-1: गंगा, इलाहाबाद–हल्दिया (1620 किमी)। NW-2: ब्रह्मपुत्र, सदिया–धुबरी (891 किमी)। NW-3: पश्चिमी तट नहर, कोट्टापुरम–कोल्लम।",
+   "optionNotes": [
+    "यह ब्रह्मपुत्र पर NW-2 है।",
+    "यह केरल में पश्चिमी तट नहर पर NW-3 है।",
+    "NW-1 का केवल एक भाग।",
+    "सही: NW-1, लगभग 1620 किमी, इलाहाबाद से हल्दिया तक है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0071",
+  "subtopic": "economic-geography",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (port) with List-II (feature):\nList-I\nA. Kandla (Deendayal Port)\nB. Marmagao\nC. Haldia\nD. Visakhapatnam\nList-II\n1. Tidal port, the first port developed after Independence after Karachi went to Pakistan\n2. Subsidiary port built to relieve pressure on the Kolkata port\n3. Deepest land-locked and well-protected port\n4. Premier iron-ore exporting port",
+  "options": [
+   "A-1, B-4, C-2, D-3",
+   "A-1, B-2, C-4, D-3",
+   "A-4, B-1, C-2, D-3",
+   "A-1, B-4, C-3, D-2"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Lifelines of National Economy'",
+  "solution": {
+   "concept": "Kandla (Kachchh): tidal port built after Partition. Marmagao (Goa): premier iron-ore exporter. Haldia: subsidiary of Kolkata. Visakhapatnam: deepest land-locked, well-protected port.",
+   "optionNotes": [
+    "Correct: Each port matched with its NCERT feature.",
+    "Swaps Marmagao and Haldia; Marmagao (Goa) exports iron ore.",
+    "Swaps Kandla and Marmagao.",
+    "Swaps Haldia and Visakhapatnam."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess107.txt",
+   "quote": "Deendayal Port (Kandla)... first port developed soon after Independence... Haldia port was developed as a subsidiary port... Vishakhapatnam is the deepest landlocked and well-protected port",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (बंदरगाह) का सूची-II (विशेषता) से मिलान कीजिए:\nसूची-I\nA. कांडला (दीनदयाल पत्तन)\nB. मार्मुगाओ\nC. हल्दिया\nD. विशाखापत्तनम\nसूची-II\n1. ज्वारीय पत्तन, कराची के पाकिस्तान में जाने के बाद स्वतंत्रता पश्चात विकसित पहला पत्तन\n2. कोलकाता पत्तन का दबाव कम करने के लिए बना सहायक पत्तन\n3. सबसे गहरा स्थल-रुद्ध और सुरक्षित पत्तन\n4. प्रमुख लौह-अयस्क निर्यातक पत्तन",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "concept": "कांडला (कच्छ): विभाजन के बाद बना ज्वारीय पत्तन। मार्मुगाओ (गोवा): प्रमुख लौह-अयस्क निर्यातक। हल्दिया: कोलकाता का सहायक। विशाखापत्तनम: सबसे गहरा स्थल-रुद्ध, सुरक्षित पत्तन।",
+   "optionNotes": [
+    "सही: प्रत्येक पत्तन का मिलान उसकी NCERT-वर्णित विशेषता से सही है।",
+    "मार्मुगाओ और हल्दिया की अदला-बदली है; मार्मुगाओ (गोवा) लौह अयस्क निर्यात करता है।",
+    "कांडला और मार्मुगाओ की अदला-बदली है।",
+    "हल्दिया और विशाखापत्तनम की अदला-बदली है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0072",
+  "subtopic": "economic-geography",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Chotanagpur plateau region has the maximum concentration of iron and steel industries in India.\nReason (R): The region has low-cost iron ore, high-grade raw materials close by, cheap labour and a large home market.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Manufacturing Industries'",
+  "solution": {
+   "concept": "Iron and steel plants are tied to heavy, weight-losing raw materials. Chotanagpur has iron ore, coal and other inputs close together, which is why the industry is concentrated there.",
+   "optionNotes": [
+    "Correct: Both are true; NCERT gives exactly these advantages as the reason for the concentration.",
+    "R is the direct explanation NCERT gives, so this is wrong.",
+    "R is true; it lists NCERT's stated advantages of the region.",
+    "A is true; Jamshedpur, Bokaro, Durgapur, Burnpur and Rourkela are in or near this region."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess106.txt",
+   "quote": "Chhotanagpur plateau region has the maximum concentration of iron and steel industries... low cost of iron ore, high grade raw materials in proximity, cheap labour",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): छोटानागपुर पठार क्षेत्र में भारत के लौह-इस्पात उद्योगों का सर्वाधिक संकेंद्रण है।\nकारण (R): इस क्षेत्र में सस्ता लौह अयस्क, निकट ही उच्च कोटि के कच्चे माल, सस्ता श्रम और विशाल घरेलू बाज़ार है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "लौह-इस्पात संयंत्र भारी, वज़न-ह्रासी कच्चे माल से बँधे होते हैं। छोटानागपुर में लौह अयस्क, कोयला और अन्य निवेश पास-पास हैं, इसीलिए उद्योग वहाँ संकेंद्रित है।",
+   "optionNotes": [
+    "सही: दोनों सत्य हैं; NCERT संकेंद्रण के कारण के रूप में ठीक यही लाभ बताती है।",
+    "R वही प्रत्यक्ष व्याख्या है जो NCERT देती है, अतः यह गलत है।",
+    "R सत्य है; यह इस क्षेत्र के NCERT-वर्णित लाभों को सूचीबद्ध करता है।",
+    "A सत्य है; जमशेदपुर, बोकारो, दुर्गापुर, बर्नपुर और राउरकेला इस क्षेत्र में या इसके निकट हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0073",
+  "subtopic": "economic-geography",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about 'jhumming':\nI. It is the name for slash-and-burn agriculture in the north-eastern states.\nII. Farmers clear a patch of forest, grow crops, and move to a new patch when the soil loses fertility.\nIII. It is a form of intensive farming that uses large amounts of chemical fertilisers.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I only"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Contemporary India II, Ch 'Agriculture'",
+  "solution": {
+   "concept": "Slash-and-burn (shifting) cultivation is primitive subsistence farming. It is called jhumming in the north-east, and has other local names such as Bewar/Dahiya in Madhya Pradesh and Podu/Penda in Andhra Pradesh.",
+   "optionNotes": [
+    "III is false; jhum depends on natural fertility, not chemical inputs.",
+    "Correct: I and II describe jhumming; III is false, as it is primitive subsistence farming.",
+    "III is false and I is true.",
+    "II is also true; shifting fields is the core of jhumming."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess1/jess104.txt",
+   "quote": "It is jhumming in north-eastern states... 'slash and burn' agriculture. Farmers clear a patch of land... When the soil fertility decreases, the farmers shift",
+   "note": "Statement III is false: jhumming is subsistence slash-and-burn, not chemical-intensive.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'झूमिंग' के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह उत्तर-पूर्वी राज्यों में स्थानांतरी (कटाई-और-जलाई) कृषि का नाम है।\nII. किसान वन का एक टुकड़ा साफ़ करते हैं, फसलें उगाते हैं, और मिट्टी की उर्वरता घटने पर नए टुकड़े पर चले जाते हैं।\nIII. यह गहन खेती का एक रूप है जिसमें बड़ी मात्रा में रासायनिक उर्वरकों का उपयोग होता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "I, II और III",
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I"
+   ],
+   "concept": "कटाई-और-जलाई (स्थानांतरी) कृषि आदिम निर्वाह कृषि है। उत्तर-पूर्व में इसे झूमिंग कहते हैं, और इसके अन्य स्थानीय नाम हैं, जैसे मध्य प्रदेश में बेवर/दहिया और आंध्र प्रदेश में पोडू/पेंडा।",
+   "optionNotes": [
+    "III असत्य है; झूम प्राकृतिक उर्वरता पर निर्भर है, रासायनिक निवेशों पर नहीं।",
+    "सही: I और II झूमिंग का वर्णन करते हैं; III असत्य है, क्योंकि यह आदिम निर्वाह कृषि है।",
+    "III असत्य है और I सत्य है।",
+    "II भी सत्य है; खेत बदलना ही झूमिंग का मूल है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0074",
+  "subtopic": "world-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "After nitrogen and oxygen, which is the third most abundant gas in dry air near the Earth's surface?",
+  "options": [
+   "Carbon dioxide",
+   "Hydrogen",
+   "Water vapour",
+   "Argon"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 8 (Composition and Structure of Atmosphere)",
+  "solution": {
+   "concept": "Dry air: nitrogen ≈78%, oxygen ≈21%, argon ≈0.93%, carbon dioxide ≈0.04%.",
+   "optionNotes": [
+    "Only about 0.04% by volume, much less than argon.",
+    "Present only in traces near the surface.",
+    "It varies (0–4%) and is excluded from the composition of dry air.",
+    "Correct: About 0.93% by volume."
+   ],
+   "trap": "CO₂ matters a lot for climate but is far less abundant than argon."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "The composition table (nitrogen, oxygen, argon...) is not in the extracted text of kegy2/kegy207.txt; Class 8 lists argon only as present in very small quantities without ranking.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "नाइट्रोजन और ऑक्सीजन के बाद पृथ्वी की सतह के निकट शुष्क वायु में तीसरी सर्वाधिक प्रचुर गैस कौन-सी है?",
+   "options": [
+    "कार्बन डाइऑक्साइड",
+    "हाइड्रोजन",
+    "जलवाष्प",
+    "आर्गन"
+   ],
+   "concept": "शुष्क वायु: नाइट्रोजन ≈78%, ऑक्सीजन ≈21%, आर्गन ≈0.93%, कार्बन डाइऑक्साइड ≈0.04%।",
+   "optionNotes": [
+    "आयतन में केवल लगभग 0.04%, आर्गन से बहुत कम।",
+    "सतह के निकट केवल अल्प मात्रा में उपस्थित।",
+    "यह परिवर्तनशील (0–4%) है और शुष्क वायु की संरचना में सम्मिलित नहीं है।",
+    "सही: आयतन में लगभग 0.93%।"
+   ],
+   "trap": "CO₂ जलवायु के लिए बहुत महत्वपूर्ण है, परंतु आर्गन से कहीं कम प्रचुर है।"
+  }
+ },
+ {
+  "id": "GS-GE-0075",
+  "subtopic": "world-geography",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "The air temperature at sea level is 30 °C. Using the normal lapse rate of 6.5 °C per 1000 m, the temperature at a height of 3000 m will be about:",
+  "options": [
+   "19.5 °C",
+   "12 °C",
+   "10.5 °C",
+   "15 °C"
+  ],
+  "answer": 2,
+  "calc": "30-6.5*3",
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Solar Radiation, Heat Balance and Temperature'",
+  "solution": {
+   "concept": "In the troposphere, temperature falls with height at the normal lapse rate of about 6.5 °C per 1000 m.",
+   "steps": [
+    "Height = 3000 m = 3 × 1000 m.",
+    "Fall in temperature = 6.5 × 3 = 19.5 °C.",
+    "Temperature = 30 − 19.5 = 10.5 °C."
+   ],
+   "optionNotes": [
+    "This is the drop in temperature, not the final temperature.",
+    "Uses 6 °C per 1000 m.",
+    "Correct: 30 − 6.5 × 3 = 10.5 °C.",
+    "Uses 5 °C per 1000 m."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy208.txt",
+   "quote": "normal lapse rate. It is 6.5C per 1,000 m.",
+   "note": "Fact is in the heat-balance chapter, not the atmosphere-structure chapter cited.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "समुद्र तल पर वायु का तापमान 30 °C है। 6.5 °C प्रति 1000 मीटर की सामान्य ह्रास दर लेने पर 3000 मीटर की ऊँचाई पर तापमान लगभग होगा:",
+   "options": [
+    "19.5 °C",
+    "12 °C",
+    "10.5 °C",
+    "15 °C"
+   ],
+   "concept": "क्षोभमंडल में तापमान ऊँचाई के साथ लगभग 6.5 °C प्रति 1000 मीटर की सामान्य ह्रास दर से घटता है।",
+   "optionNotes": [
+    "यह तापमान में गिरावट है, अंतिम तापमान नहीं।",
+    "6 °C प्रति 1000 मीटर लिया गया है।",
+    "सही: 30 − 6.5 × 3 = 10.5 °C।",
+    "5 °C प्रति 1000 मीटर लिया गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0076",
+  "subtopic": "world-geography",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Which layer of the atmosphere, lying roughly between 80 km and 400 km, contains charged particles that reflect radio waves back to the Earth?",
+  "options": [
+   "Stratosphere",
+   "Troposphere",
+   "Ionosphere",
+   "Mesosphere"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Composition and Structure of Atmosphere'",
+  "solution": {
+   "concept": "Electrically charged ions in the ionosphere reflect radio waves, which allows long-distance radio communication.",
+   "optionNotes": [
+    "Contains the ozone layer, which absorbs UV radiation.",
+    "The lowest layer, where weather occurs.",
+    "Correct: NCERT: the ionosphere (80–400 km) reflects radio waves.",
+    "Lies about 50–80 km up; temperature falls with height there."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy207.txt",
+   "quote": "The ionosphere is located between 80 and 400 km above the mesopause... Radio waves transmitted from the earth are reflected back to the earth by this layer.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वायुमंडल की कौन-सी परत, जो लगभग 80 किमी से 400 किमी के बीच है, आवेशित कणों से युक्त है जो रेडियो तरंगों को पृथ्वी की ओर परावर्तित कर देते हैं?",
+   "options": [
+    "समताप मंडल",
+    "क्षोभ मंडल",
+    "आयनमंडल",
+    "मध्य मंडल"
+   ],
+   "concept": "आयनमंडल में विद्युत-आवेशित आयन रेडियो तरंगों को परावर्तित करते हैं, जिससे लंबी दूरी का रेडियो संचार संभव होता है।",
+   "optionNotes": [
+    "इसमें ओज़ोन परत है, जो पराबैंगनी विकिरण को अवशोषित करती है।",
+    "सबसे निचली परत, जहाँ मौसमी घटनाएँ होती हैं।",
+    "सही: NCERT: आयनमंडल (80–400 किमी) रेडियो तरंगों को परावर्तित करता है।",
+    "लगभग 50–80 किमी की ऊँचाई पर स्थित; वहाँ ऊँचाई के साथ तापमान घटता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0077",
+  "subtopic": "world-geography",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I with List-II about the interior of the Earth:\nList-I\nA. Mohorovičić (Moho) discontinuity\nB. Gutenberg discontinuity\nC. Asthenosphere\nD. Lithosphere\nList-II\n1. Boundary between the mantle and the core\n2. Weak upper part of the mantle, the main source of magma\n3. Boundary between the crust and the mantle\n4. The crust together with the uppermost solid part of the mantle",
+  "options": [
+   "A-1, B-3, C-2, D-4",
+   "A-3, B-1, C-2, D-4",
+   "A-3, B-1, C-4, D-2",
+   "A-3, B-2, C-1, D-4"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Interior of the Earth'",
+  "solution": {
+   "concept": "Moho: crust–mantle boundary. Gutenberg: mantle–core boundary (about 2900 km). Asthenosphere: weak upper mantle, source of magma. Lithosphere: crust + uppermost solid mantle.",
+   "optionNotes": [
+    "Swaps Moho and Gutenberg; Moho is the shallower crust–mantle boundary.",
+    "Correct: Each term matched correctly.",
+    "Swaps asthenosphere and lithosphere.",
+    "Calls the Gutenberg discontinuity a magma layer."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy203.txt",
+   "quote": "mantle extends from Moho's discontinuity to a depth of 2,900 km... upper portion of the mantle is called asthenosphere... main source of magma... crust and the uppermost part of the mantle are called lithosphere",
+   "note": "The name 'Gutenberg discontinuity' is not used; the 2,900 km mantle-core boundary is.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पृथ्वी के आंतरिक भाग के संबंध में सूची-I का सूची-II से मिलान कीजिए:\nसूची-I\nA. मोहोरोविचिच (मोहो) असांतत्य\nB. गुटेनबर्ग असांतत्य\nC. दुर्बलमंडल (एस्थेनोस्फ़ीयर)\nD. स्थलमंडल (लिथोस्फ़ीयर)\nसूची-II\n1. मैंटल और क्रोड के बीच की सीमा\n2. मैंटल का दुर्बल ऊपरी भाग, मैग्मा का मुख्य स्रोत\n3. भू-पर्पटी और मैंटल के बीच की सीमा\n4. भू-पर्पटी और मैंटल का सबसे ऊपरी ठोस भाग",
+   "options": [
+    "A-1, B-3, C-2, D-4",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "concept": "मोहो: पर्पटी–मैंटल सीमा। गुटेनबर्ग: मैंटल–क्रोड सीमा (लगभग 2900 किमी)। दुर्बलमंडल: दुर्बल ऊपरी मैंटल, मैग्मा का स्रोत। स्थलमंडल: पर्पटी + सबसे ऊपरी ठोस मैंटल।",
+   "optionNotes": [
+    "मोहो और गुटेनबर्ग की अदला-बदली है; मोहो अपेक्षाकृत उथली पर्पटी–मैंटल सीमा है।",
+    "सही: प्रत्येक पद का मिलान सही है।",
+    "दुर्बलमंडल और स्थलमंडल की अदला-बदली है।",
+    "गुटेनबर्ग असांतत्य को मैग्मा परत कहा गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0078",
+  "subtopic": "world-geography",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): S-waves from an earthquake are not recorded at stations beyond about 105° from the epicentre.\nReason (R): S-waves cannot travel through liquids, and the outer core of the Earth is liquid.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Interior of the Earth'",
+  "solution": {
+   "concept": "The absence of S-waves beyond about 105° shows that the outer core is liquid. P-waves have a narrower shadow zone (105°–145°) because they are refracted at the core.",
+   "optionNotes": [
+    "Correct: Both are true; the liquid outer core blocks S-waves, which creates their large shadow zone.",
+    "R is the very reason for the S-wave shadow zone.",
+    "R is true; shear (S) waves cannot pass through liquids.",
+    "A is true; the whole area beyond about 105° gets no S-waves."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy203.txt",
+   "quote": "beyond 105 from epicentre... entire zone beyond 105 does not receive S-waves... S-waves can travel only through solid materials... outer core is in liquid state",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): भूकंप की S-तरंगें अधिकेंद्र से लगभग 105° से आगे के केंद्रों पर अंकित नहीं होतीं।\nकारण (R): S-तरंगें द्रवों से होकर नहीं गुज़र सकतीं, और पृथ्वी का बाह्य क्रोड द्रव है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "लगभग 105° से आगे S-तरंगों की अनुपस्थिति दर्शाती है कि बाह्य क्रोड द्रव है। P-तरंगों का छाया क्षेत्र (105°–145°) संकरा होता है क्योंकि वे क्रोड पर अपवर्तित हो जाती हैं।",
+   "optionNotes": [
+    "सही: दोनों सत्य हैं; द्रव बाह्य क्रोड S-तरंगों को रोक देता है, जिससे उनका बड़ा छाया क्षेत्र बनता है।",
+    "R ही S-तरंग छाया क्षेत्र का कारण है।",
+    "R सत्य है; अपरूपण (S) तरंगें द्रवों से होकर नहीं गुज़र सकतीं।",
+    "A सत्य है; लगभग 105° से परे पूरे क्षेत्र में S-तरंगें नहीं पहुँचतीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0079",
+  "subtopic": "world-geography",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements:\nI. Alfred Wegener proposed the continental drift theory, with all continents once joined as Pangaea, surrounded by the ocean Panthalassa.\nII. The concept of sea-floor spreading was put forward by Harry Hess.\nIII. The rocks of the ocean floor are much older than the oldest rocks of the continents.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Distribution of Oceans and Continents'",
+  "solution": {
+   "concept": "Wegener (1912) proposed continental drift. Hess (1961) proposed sea-floor spreading. Ocean-floor rocks are young (no older than about 200 million years), while some continental rocks are about 3,200 million years old.",
+   "optionNotes": [
+    "Correct: I and II are true; III is false because ocean-floor rocks are no older than about 200 million years.",
+    "III is false.",
+    "I is true and III is false.",
+    "II is true and III is false."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy204.txt",
+   "quote": "supercontinent was called PANGAEA... mega-ocean PANTHALASSA... Hess (1961)... sea floor spreading... ocean crust rocks are much younger than the continental rocks",
+   "note": "Statement III is false: ocean crust is much younger than continental rocks.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित कथनों पर विचार कीजिए:\nI. अल्फ्रेड वेगनर ने महाद्वीपीय विस्थापन सिद्धांत प्रस्तुत किया, जिसमें सभी महाद्वीप कभी पैंजिया के रूप में जुड़े थे, जो पैन्थालासा महासागर से घिरा था।\nII. सागर-नितल प्रसरण की संकल्पना हैरी हेस ने प्रस्तुत की।\nIII. महासागरीय नितल की चट्टानें महाद्वीपों की सबसे प्राचीन चट्टानों से कहीं अधिक पुरानी हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "I, II और III",
+    "केवल II और III",
+    "केवल I और III"
+   ],
+   "concept": "वेगनर (1912) ने महाद्वीपीय विस्थापन प्रस्तुत किया। हेस (1961) ने सागर-नितल प्रसरण प्रस्तुत किया। महासागरीय नितल की चट्टानें नवीन हैं (लगभग 20 करोड़ वर्ष से अधिक पुरानी नहीं), जबकि कुछ महाद्वीपीय चट्टानें लगभग 320 करोड़ वर्ष पुरानी हैं।",
+   "optionNotes": [
+    "सही: I और II सत्य हैं; III असत्य है क्योंकि महासागरीय नितल की चट्टानें लगभग 20 करोड़ वर्ष से अधिक पुरानी नहीं हैं।",
+    "III असत्य है।",
+    "I सत्य है और III असत्य है।",
+    "II सत्य है और III असत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0080",
+  "subtopic": "world-geography",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following ocean currents is NOT a warm current?",
+  "options": [
+   "Gulf Stream",
+   "Kuroshio Current",
+   "Brazil Current",
+   "Labrador Current"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Water (Oceans)'",
+  "solution": {
+   "concept": "In general, warm currents flow from low to high latitudes on the eastern coasts of continents, and cold currents flow towards the equator on western coasts. The Labrador current is a cold current from the Arctic.",
+   "optionNotes": [
+    "A warm current of the North Atlantic.",
+    "A warm current off the east coast of Japan.",
+    "A warm current along the east coast of South America.",
+    "Correct: A cold current flowing south from the Arctic along north-east North America."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "kegy2/kegy212.txt",
+   "quote": "Gulf stream (warm current)... while the Labrador current (cold current) lowers the temperature near the north-east coast of North America.",
+   "note": "Kuroshio and Brazil Current are not named as warm currents in the text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी महासागरीय धारा गर्म धारा नहीं है?",
+   "options": [
+    "खाड़ी की धारा (गल्फ स्ट्रीम)",
+    "क्यूरोशियो धारा",
+    "ब्राज़ील धारा",
+    "लैब्राडोर धारा"
+   ],
+   "concept": "सामान्यतः गर्म धाराएँ महाद्वीपों के पूर्वी तटों पर निम्न से उच्च अक्षांशों की ओर बहती हैं, और ठंडी धाराएँ पश्चिमी तटों पर भूमध्य रेखा की ओर बहती हैं। लैब्राडोर धारा आर्कटिक से आने वाली ठंडी धारा है।",
+   "optionNotes": [
+    "उत्तरी अटलांटिक की गर्म धारा।",
+    "जापान के पूर्वी तट के निकट की गर्म धारा।",
+    "दक्षिण अमेरिका के पूर्वी तट के साथ बहने वाली गर्म धारा।",
+    "सही: उत्तर-पूर्वी उत्तरी अमेरिका के साथ आर्कटिक से दक्षिण की ओर बहने वाली ठंडी धारा।"
+   ]
+  }
+ }
+]

@@ -1,0 +1,1596 @@
+[
+ {
+  "id": "GS-SC-0001",
+  "subtopic": "human-body",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The smallest bone in the human body is the:",
+  "options": [
+   "Malleus",
+   "Hyoid",
+   "Stapes",
+   "Femur"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Biology, chapter 'Locomotion and Movement' (skeletal system; ear ossicles)",
+  "solution": {
+   "concept": "The stapes (stirrup), one of the three ear ossicles in the middle ear, is the smallest bone of the body. The femur (thigh bone) is the longest.",
+   "optionNotes": [
+    "The malleus is also an ear ossicle, but it is larger than the stapes.",
+    "The hyoid is a small U-shaped bone in the neck, but it is much larger than the stapes.",
+    "Correct: the stapes of the middle ear is the smallest bone.",
+    "The femur is the longest and strongest bone, the opposite extreme."
+   ],
+   "trap": "All three ossicles are tiny; the stapes, the innermost one, is the smallest."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Ear ossicles are called tiny bones (kebo1/kebo117.txt) but NCERT never says the stapes is the smallest bone.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव शरीर की सबसे छोटी अस्थि कौन-सी है?",
+   "options": [
+    "मैलियस (हथौड़ी)",
+    "हायॉइड",
+    "स्टेपीज़ (रकाब)",
+    "फीमर"
+   ],
+   "concept": "स्टेपीज़ (रकाब), मध्य कर्ण की तीन कर्ण-अस्थिकाओं में से एक, शरीर की सबसे छोटी अस्थि है। फीमर (जाँघ की अस्थि) सबसे लंबी है।",
+   "optionNotes": [
+    "मैलियस भी एक कर्ण-अस्थिका है, किंतु वह स्टेपीज़ से बड़ी है।",
+    "हायॉइड गर्दन में एक छोटी U-आकार की अस्थि है, पर वह स्टेपीज़ से बहुत बड़ी है।",
+    "सही: मध्य कर्ण की स्टेपीज़ सबसे छोटी अस्थि है।",
+    "फीमर सबसे लंबी और सबसे मज़बूत अस्थि है, यानी विपरीत छोर।"
+   ],
+   "trap": "तीनों कर्ण-अस्थिकाएँ बहुत छोटी हैं; सबसे भीतर वाली स्टेपीज़ सबसे छोटी है।"
+  }
+ },
+ {
+  "id": "GS-SC-0002",
+  "subtopic": "human-body",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (type of synovial joint) with List-II (example in the human body):\nList-I\nA. Ball and socket joint\nB. Hinge joint\nC. Pivot joint\nD. Gliding joint\nList-II\n1. Knee joint\n2. Shoulder joint (humerus and pectoral girdle)\n3. Joints between the carpals\n4. Joint between the atlas and the axis vertebrae",
+  "options": [
+   "A-2, B-1, C-4, D-3",
+   "A-1, B-2, C-3, D-4",
+   "A-2, B-1, C-3, D-4",
+   "A-4, B-1, C-2, D-3"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Biology, Locomotion and Movement",
+  "solution": {
+   "concept": "Ball and socket: shoulder and hip (movement in all planes). Hinge: knee and elbow (one plane). Pivot: atlas–axis (rotation of the head). Gliding: between carpals (bones slide on each other).",
+   "optionNotes": [
+    "Correct: A-2, B-1, C-4, D-3.",
+    "Puts the hinge at the shoulder and the ball and socket at the knee; the knee only bends in one plane.",
+    "Swaps the pivot and gliding examples; the atlas–axis joint rotates, it does not glide.",
+    "The atlas–axis joint is a pivot joint, not a ball and socket joint."
+   ],
+   "trap": "The atlas–axis joint lets the head turn side to side, which is rotation about a pivot."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo117.txt",
+   "quote": "Ball and socket joint (between humerus and pectoral girdle), hinge joint (knee joint), pivot joint (between atlas and axis), gliding joint (between the carpals)",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (सायनोवियल संधि का प्रकार) का सूची-II (मानव शरीर में उदाहरण) से मिलान कीजिए:\nसूची-I\nA. गेंद-खल्लिका संधि\nB. कब्ज़ा संधि\nC. धुराग्र (पिवट) संधि\nD. विसर्पी (ग्लाइडिंग) संधि\nसूची-II\n1. घुटने की संधि\n2. कंधे की संधि (ह्यूमरस और अंस मेखला)\n3. कार्पल अस्थियों के बीच की संधियाँ\n4. एटलस और ऐक्सिस कशेरुकाओं के बीच की संधि",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-2, C-3, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "concept": "गेंद-खल्लिका: कंधा और कूल्हा (सभी तलों में गति)। कब्ज़ा: घुटना और कोहनी (एक तल में)। धुराग्र: एटलस–ऐक्सिस (सिर का घूमना)। विसर्पी: कार्पल अस्थियों के बीच (अस्थियाँ एक-दूसरे पर फिसलती हैं)।",
+   "optionNotes": [
+    "सही: A-2, B-1, C-4, D-3।",
+    "कब्ज़ा संधि को कंधे पर और गेंद-खल्लिका को घुटने पर रख देता है; घुटना केवल एक तल में मुड़ता है।",
+    "धुराग्र और विसर्पी के उदाहरण आपस में बदल देता है; एटलस–ऐक्सिस संधि घूमती है, फिसलती नहीं।",
+    "एटलस–ऐक्सिस संधि धुराग्र संधि है, गेंद-खल्लिका नहीं।"
+   ],
+   "trap": "एटलस–ऐक्सिस संधि सिर को दाएँ-बाएँ घुमाने देती है, जो धुरी पर घूर्णन है।"
+  }
+ },
+ {
+  "id": "GS-SC-0003",
+  "subtopic": "human-body",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about human muscles:\nI. Skeletal muscles are striated and under voluntary control.\nII. Smooth (visceral) muscles are non-striated and involuntary.\nIII. Cardiac muscle is non-striated and under voluntary control.\nWhich of the statements given above are correct?",
+  "options": [
+   "I only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Biology, Locomotion and Movement",
+  "solution": {
+   "concept": "Skeletal muscle: striated, voluntary. Smooth muscle (gut wall, blood vessels): non-striated, involuntary. Cardiac muscle: striated but involuntary.",
+   "optionNotes": [
+    "Leaves out statement II, which is also true.",
+    "Correct: I and II are true; III is false.",
+    "Statement III is false: cardiac muscle is striated and involuntary.",
+    "Statement III is false, so all three cannot be correct."
+   ],
+   "trap": "Cardiac muscle looks like skeletal muscle (striated) but works like smooth muscle (involuntary)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo117.txt",
+   "quote": "Cardiac muscles are striated. They are involuntary in nature as the nervous system does not control their activities",
+   "note": "Skeletal striated/voluntary and smooth non-striated/involuntary also stated; statement III is false per NCERT.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव पेशियों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. कंकाल पेशियाँ रेखित होती हैं और ऐच्छिक नियंत्रण में रहती हैं।\nII. चिकनी (आंतरांग) पेशियाँ अरेखित और अनैच्छिक होती हैं।\nIII. हृदय पेशी अरेखित और ऐच्छिक नियंत्रण में होती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I",
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "कंकाल पेशी: रेखित, ऐच्छिक। चिकनी पेशी (आँत की भित्ति, रक्त वाहिकाएँ): अरेखित, अनैच्छिक। हृदय पेशी: रेखित किंतु अनैच्छिक।",
+   "optionNotes": [
+    "कथन II छोड़ देता है, जो भी सत्य है।",
+    "सही: I और II सत्य हैं; III असत्य है।",
+    "कथन III असत्य है: हृदय पेशी रेखित और अनैच्छिक होती है।",
+    "कथन III असत्य है, इसलिए तीनों सही नहीं हो सकते।"
+   ],
+   "trap": "हृदय पेशी दिखने में कंकाल पेशी (रेखित) जैसी है पर कार्य में चिकनी पेशी (अनैच्छिक) जैसी।"
+  }
+ },
+ {
+  "id": "GS-SC-0004",
+  "subtopic": "human-body",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The hardest substance in the human body is:",
+  "options": [
+   "Bone",
+   "Dentine",
+   "Enamel",
+   "Cartilage"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Science, Acids, Bases and Salts (pH change as cause of tooth decay)",
+  "solution": {
+   "concept": "Tooth enamel, made mostly of calcium phosphate (hydroxyapatite) with very little organic matter, is the hardest substance in the body.",
+   "optionNotes": [
+    "Bone is hard but contains much more organic matter (collagen) than enamel.",
+    "Dentine lies under the enamel and is softer than it.",
+    "Correct: enamel, the outer covering of the tooth crown.",
+    "Cartilage is flexible connective tissue, much softer than bone."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc102.txt",
+   "quote": "Tooth enamel, made up of calcium hydroxyapatite ... is the hardest substance in the body.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव शरीर का सबसे कठोर पदार्थ कौन-सा है?",
+   "options": [
+    "अस्थि",
+    "डेंटीन",
+    "इनेमल",
+    "उपास्थि"
+   ],
+   "concept": "दाँत का इनेमल, जो मुख्यतः कैल्सियम फॉस्फेट (हाइड्रॉक्सीएपेटाइट) से बना होता है और जिसमें कार्बनिक पदार्थ बहुत कम होता है, शरीर का सबसे कठोर पदार्थ है।",
+   "optionNotes": [
+    "अस्थि कठोर है, पर उसमें इनेमल की तुलना में कार्बनिक पदार्थ (कोलेजन) बहुत अधिक होता है।",
+    "डेंटीन इनेमल के नीचे होता है और उससे नरम होता है।",
+    "सही: इनेमल, दाँत के शीर्ष का बाहरी आवरण।",
+    "उपास्थि लचीला संयोजी ऊतक है, अस्थि से कहीं नरम।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0005",
+  "subtopic": "human-body",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (digestive enzyme) with List-II (where it is secreted):\nList-I\nA. Salivary amylase (ptyalin)\nB. Pepsin\nC. Trypsin\nD. Enterokinase\nList-II\n1. Pancreas\n2. Intestinal mucosa\n3. Salivary glands\n4. Gastric glands of the stomach",
+  "options": [
+   "A-4, B-3, C-1, D-2",
+   "A-3, B-4, C-2, D-1",
+   "A-3, B-1, C-4, D-2",
+   "A-3, B-4, C-1, D-2"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, chapter 'Digestion and Absorption' (digestion of food)",
+  "solution": {
+   "concept": "Ptyalin from salivary glands starts starch digestion in the mouth. Pepsin (as pepsinogen) comes from the gastric glands. Trypsin (as trypsinogen) comes from the pancreas. Enterokinase from the intestinal mucosa activates trypsinogen into trypsin.",
+   "optionNotes": [
+    "Swaps saliva and stomach: ptyalin is salivary, pepsin is gastric.",
+    "Swaps trypsin and enterokinase: trypsin is pancreatic; enterokinase is made by the intestinal wall.",
+    "Puts pepsin in the pancreas and trypsin in the stomach, the reverse of the truth.",
+    "Correct: A-3, B-4, C-1, D-2."
+   ],
+   "trap": "Enterokinase is not pancreatic; it comes from the intestinal mucosa and switches on the pancreatic trypsinogen."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Salivary glands/saliva, pepsin in gastric glands and trypsin from pancreas are in jesc1/jesc105.txt, but enterokinase and intestinal mucosa are not mentioned. Class 11 Digestion chapter is not in the downloaded set.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (पाचक एंज़ाइम) का सूची-II (स्रावित होने का स्थान) से मिलान कीजिए:\nसूची-I\nA. लार एमाइलेज़ (टायलिन)\nB. पेप्सिन\nC. ट्रिप्सिन\nD. एंटेरोकाइनेज़\nसूची-II\n1. अग्न्याशय\n2. आंत्र श्लेष्मा\n3. लार ग्रंथियाँ\n4. आमाशय की जठर ग्रंथियाँ",
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "concept": "लार ग्रंथियों का टायलिन मुँह में स्टार्च का पाचन आरंभ करता है। पेप्सिन (पेप्सिनोजन के रूप में) जठर ग्रंथियों से आता है। ट्रिप्सिन (ट्रिप्सिनोजन के रूप में) अग्न्याशय से आता है। आंत्र श्लेष्मा का एंटेरोकाइनेज़ ट्रिप्सिनोजन को ट्रिप्सिन में सक्रिय करता है।",
+   "optionNotes": [
+    "लार और आमाशय को आपस में बदल देता है: टायलिन लार का है, पेप्सिन जठर का।",
+    "ट्रिप्सिन और एंटेरोकाइनेज़ को आपस में बदल देता है: ट्रिप्सिन अग्न्याशयी है; एंटेरोकाइनेज़ आंत्र भित्ति बनाती है।",
+    "पेप्सिन को अग्न्याशय में और ट्रिप्सिन को आमाशय में रख देता है, जो सत्य के विपरीत है।",
+    "सही: A-3, B-4, C-1, D-2।"
+   ],
+   "trap": "एंटेरोकाइनेज़ अग्न्याशयी नहीं है; यह आंत्र श्लेष्मा से आता है और अग्न्याशयी ट्रिप्सिनोजन को सक्रिय करता है।"
+  }
+ },
+ {
+  "id": "GS-SC-0006",
+  "subtopic": "human-body",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Bile helps in the digestion of fats even though it contains no digestive enzyme.\nReason (R): Bile salts emulsify fats, breaking them into very small droplets on which lipase can act more easily.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Science, Life Processes (nutrition in human beings)",
+  "solution": {
+   "concept": "Bile is made in the liver and stored in the gall bladder. It has no enzymes, but its salts emulsify fat, which greatly increases the surface area for pancreatic lipase.",
+   "optionNotes": [
+    "Correct: emulsification is exactly how bile helps fat digestion without an enzyme.",
+    "R is the direct reason for A, so 'not the correct explanation' is wrong.",
+    "R is true: emulsification by bile salts is standard textbook fact.",
+    "A is true: bile has no digestive enzymes yet aids fat digestion."
+   ],
+   "trap": "Bile is produced by the liver, not the gall bladder, which only stores and concentrates it."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc105.txt",
+   "quote": "Bile salts break them down into smaller globules increasing the efficiency of enzyme action.",
+   "note": "Bile as enzyme-free is implied (pancreatic and intestinal juices carry the enzymes).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): पित्त वसाओं के पाचन में सहायता करता है, यद्यपि उसमें कोई पाचक एंज़ाइम नहीं होता।\nकारण (R): पित्त लवण वसाओं का पायसीकरण करते हैं और उन्हें बहुत छोटी बूँदों में तोड़ देते हैं, जिन पर लाइपेज़ अधिक आसानी से क्रिया कर सकता है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "पित्त यकृत में बनता है और पित्ताशय में संचित रहता है। उसमें एंज़ाइम नहीं होते, किंतु उसके लवण वसा का पायसीकरण करते हैं, जिससे अग्न्याशयी लाइपेज़ के लिए सतही क्षेत्रफल बहुत बढ़ जाता है।",
+   "optionNotes": [
+    "सही: पायसीकरण ही वह तरीका है जिससे पित्त बिना एंज़ाइम के वसा पाचन में सहायक होता है।",
+    "R, A का सीधा कारण है, इसलिए ‘सही व्याख्या नहीं’ कहना गलत है।",
+    "R सत्य है: पित्त लवणों द्वारा पायसीकरण मानक पाठ्यपुस्तकीय तथ्य है।",
+    "A सत्य है: पित्त में पाचक एंज़ाइम नहीं होते फिर भी वह वसा पाचन में सहायता करता है।"
+   ],
+   "trap": "पित्त का निर्माण यकृत करता है, पित्ताशय नहीं; पित्ताशय केवल उसे संचित और सांद्रित करता है।"
+  }
+ },
+ {
+  "id": "GS-SC-0007",
+  "subtopic": "human-body",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT a role of the hydrochloric acid secreted in the human stomach?",
+  "options": [
+   "Killing many of the microbes swallowed with food",
+   "Converting inactive pepsinogen into active pepsin",
+   "Providing the acidic pH at which pepsin works",
+   "Breaking down starch into maltose"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 Science, Life Processes",
+  "solution": {
+   "concept": "Gastric HCl kills microbes, activates pepsinogen to pepsin and keeps the pH (about 1.8) that pepsin needs. It does not digest starch; starch is broken down by amylases from saliva and the pancreas.",
+   "optionNotes": [
+    "This IS a role of HCl: its strong acidity kills many bacteria.",
+    "This IS a role of HCl: it converts pepsinogen to pepsin.",
+    "This IS a role of HCl: pepsin is active only in an acidic medium.",
+    "Correct: starch is digested by amylase, not by HCl; the acid in fact stops salivary amylase."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "jesc1/jesc105.txt",
+   "quote": "The hydrochloric acid creates an acidic medium which facilitates the action of the enzyme pepsin.",
+   "note": "Starch is digested by salivary amylase, not HCl; killing microbes and pepsinogen activation not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव आमाशय में स्रावित हाइड्रोक्लोरिक अम्ल की निम्नलिखित में से कौन-सी भूमिका नहीं है?",
+   "options": [
+    "भोजन के साथ निगले गए अनेक सूक्ष्मजीवों को मारना",
+    "निष्क्रिय पेप्सिनोजन को सक्रिय पेप्सिन में बदलना",
+    "वह अम्लीय pH प्रदान करना जिस पर पेप्सिन कार्य करता है",
+    "स्टार्च को माल्टोज़ में तोड़ना"
+   ],
+   "concept": "जठर HCl सूक्ष्मजीवों को मारता है, पेप्सिनोजन को पेप्सिन में सक्रिय करता है और वह pH (लगभग 1.8) बनाए रखता है जिसकी पेप्सिन को आवश्यकता है। वह स्टार्च का पाचन नहीं करता; स्टार्च लार और अग्न्याशय के एमाइलेज़ द्वारा तोड़ा जाता है।",
+   "optionNotes": [
+    "यह HCl की भूमिका है: उसकी तीव्र अम्लीयता अनेक जीवाणुओं को मारती है।",
+    "यह HCl की भूमिका है: वह पेप्सिनोजन को पेप्सिन में बदलता है।",
+    "यह HCl की भूमिका है: पेप्सिन केवल अम्लीय माध्यम में सक्रिय होता है।",
+    "सही: स्टार्च का पाचन एमाइलेज़ करता है, HCl नहीं; वस्तुतः अम्ल लार एमाइलेज़ को रोक देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0008",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Finger-like projections that greatly increase the absorbing surface of the inner wall of the small intestine are called:",
+  "options": [
+   "Villi",
+   "Rugae",
+   "Alveoli",
+   "Nephrons"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Science, Life Processes (nutrition in human beings)",
+  "solution": {
+   "concept": "The inner lining of the small intestine has millions of villi, each richly supplied with blood vessels and a lacteal, which increase the surface area for absorption of digested food.",
+   "optionNotes": [
+    "Correct: villi increase the absorptive surface of the small intestine.",
+    "Rugae are folds of the stomach wall, not absorptive projections of the intestine.",
+    "Alveoli are air sacs in the lungs where gases are exchanged.",
+    "Nephrons are the filtering units of the kidney."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc105.txt",
+   "quote": "villi which increase the surface area for absorption",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "छोटी आँत की भीतरी भित्ति की अवशोषण सतह को बहुत बढ़ाने वाले अँगुली-जैसे उभार क्या कहलाते हैं?",
+   "options": [
+    "अंकुर (विलाई)",
+    "रूगी",
+    "कूपिकाएँ (एल्वियोलाई)",
+    "नेफ्रॉन"
+   ],
+   "concept": "छोटी आँत की भीतरी अस्तर में लाखों अंकुर होते हैं, जिनमें से प्रत्येक में रक्त वाहिकाओं का घना जाल और एक लैक्टियल होता है; ये पचे हुए भोजन के अवशोषण के लिए सतही क्षेत्रफल बढ़ाते हैं।",
+   "optionNotes": [
+    "सही: अंकुर छोटी आँत की अवशोषण सतह बढ़ाते हैं।",
+    "रूगी आमाशय भित्ति की सिलवटें हैं, आँत के अवशोषी उभार नहीं।",
+    "कूपिकाएँ फेफड़ों की वायु थैलियाँ हैं जहाँ गैसों का विनिमय होता है।",
+    "नेफ्रॉन वृक्क की निस्यंदन इकाइयाँ हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0009",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "In the human body, urea is mainly produced in the:",
+  "options": [
+   "kidneys",
+   "urinary bladder",
+   "pancreas",
+   "liver"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, Excretory Products and their Elimination",
+  "solution": {
+   "concept": "Ammonia from the breakdown of amino acids is converted into the less toxic urea in the liver (ornithine or urea cycle). The kidneys only filter it out of the blood and excrete it.",
+   "optionNotes": [
+    "The kidneys remove urea from blood; they do not make most of it.",
+    "The bladder only stores urine before it is passed out.",
+    "The pancreas makes digestive enzymes and insulin/glucagon, not urea.",
+    "Correct: the liver forms urea from ammonia."
+   ],
+   "trap": "Excretion (kidney) and formation (liver) of urea happen in different organs."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo116.txt",
+   "quote": "Ammonia produced by metabolism is converted into urea in the liver of these animals and released into the blood",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव शरीर में यूरिया मुख्यतः कहाँ बनता है?",
+   "options": [
+    "वृक्क",
+    "मूत्राशय",
+    "अग्न्याशय",
+    "यकृत"
+   ],
+   "concept": "अमीनो अम्लों के विघटन से बनी अमोनिया यकृत में कम विषैले यूरिया में बदल जाती है (ऑर्निथीन या यूरिया चक्र)। वृक्क उसे केवल रक्त से छानकर उत्सर्जित करते हैं।",
+   "optionNotes": [
+    "वृक्क रक्त से यूरिया हटाते हैं; अधिकांश यूरिया वे नहीं बनाते।",
+    "मूत्राशय केवल मूत्र को बाहर निकलने से पहले संचित करता है।",
+    "अग्न्याशय पाचक एंज़ाइम और इंसुलिन/ग्लूकागॉन बनाता है, यूरिया नहीं।",
+    "सही: यकृत अमोनिया से यूरिया बनाता है।"
+   ],
+   "trap": "यूरिया का उत्सर्जन (वृक्क) और निर्माण (यकृत) अलग-अलग अंगों में होते हैं।"
+  }
+ },
+ {
+  "id": "GS-SC-0010",
+  "subtopic": "human-body",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about human breathing:\nI. Exchange of O₂ and CO₂ between air and blood takes place in the alveoli.\nII. During inspiration the diaphragm contracts and flattens, increasing the volume of the chest cavity.\nIII. The trachea is kept from collapsing by rings of bone.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Science, Life Processes; Class 11 Biology, Breathing and Exchange of Gases",
+  "solution": {
+   "concept": "Gas exchange occurs across the thin walls of the alveoli. Inspiration is active: the diaphragm contracts and flattens, the chest volume rises and air flows in. The trachea is supported by C-shaped rings of cartilage, not bone.",
+   "optionNotes": [
+    "Correct: I and II are true; III is false because the rings are cartilage.",
+    "Includes III, which is wrong (cartilage, not bone), and drops I, which is true.",
+    "Includes III, which is wrong, and drops II, which is true.",
+    "III is false, so not all three are correct."
+   ],
+   "trap": "The supporting rings of the trachea are incomplete (C-shaped) cartilage rings."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc105.txt",
+   "quote": "when we breathe in, we lift our ribs and flatten our diaphragm, and the chest cavity becomes larger",
+   "note": "Alveoli exchange gases; airway supported by rings of cartilage (not bone), so III is false per NCERT.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव श्वसन के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. वायु और रक्त के बीच O₂ और CO₂ का विनिमय कूपिकाओं (एल्वियोलाई) में होता है।\nII. अंतःश्वसन के समय डायाफ्राम संकुचित होकर चपटा हो जाता है, जिससे वक्ष गुहा का आयतन बढ़ता है।\nIII. श्वासनली को अस्थि के छल्ले ढहने से रोकते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III"
+   ],
+   "concept": "गैस विनिमय कूपिकाओं की पतली भित्तियों के आर-पार होता है। अंतःश्वसन सक्रिय क्रिया है: डायाफ्राम संकुचित होकर चपटा होता है, वक्ष का आयतन बढ़ता है और वायु भीतर आती है। श्वासनली को उपास्थि के C-आकार के छल्ले सहारा देते हैं, अस्थि के नहीं।",
+   "optionNotes": [
+    "सही: I और II सत्य हैं; III असत्य है क्योंकि छल्ले उपास्थि के हैं।",
+    "III को शामिल करता है, जो गलत है (उपास्थि, अस्थि नहीं), और I को छोड़ देता है, जो सत्य है।",
+    "III को शामिल करता है, जो गलत है, और II को छोड़ देता है, जो सत्य है।",
+    "III असत्य है, इसलिए तीनों सही नहीं हैं।"
+   ],
+   "trap": "श्वासनली के सहारा देने वाले छल्ले अपूर्ण (C-आकार के) उपास्थि के छल्ले होते हैं।"
+  }
+ },
+ {
+  "id": "GS-SC-0011",
+  "subtopic": "human-body",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "An adult at rest has a tidal volume of 500 mL and breathes 15 times per minute. The volume of air breathed in per minute (minute ventilation) is:",
+  "options": [
+   "0.75 L",
+   "3.3 L",
+   "7.5 L",
+   "75 L"
+  ],
+  "answer": 2,
+  "calc": "500*15/1000",
+  "source": "NCERT Class 11 Biology, Breathing and Exchange of Gases",
+  "solution": {
+   "concept": "Tidal volume is the air inspired or expired in one normal breath. Air moved per minute = tidal volume × breathing rate.",
+   "steps": [
+    "Minute ventilation = 500 mL × 15 per min = 7500 mL per min",
+    "7500 mL = 7.5 L per minute"
+   ],
+   "optionNotes": [
+    "0.75 L is ten times too small: a decimal slip when converting mL to L.",
+    "3.3 L comes from dividing instead of multiplying (500/15 ≈ 33 mL, then mis-scaled).",
+    "Correct: 500 × 15 = 7500 mL = 7.5 L.",
+    "75 L is ten times too large: a mL-to-L conversion error."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo114.txt",
+   "quote": "It is approx. 500 mL ... a healthy man can inspire or expire approximately 6000 to 8000 mL of air per minute.",
+   "note": "Breathing rate 12-16/min stated; 500 x 15 = 7.5 L consistent.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "विश्राम की अवस्था में एक वयस्क का ज्वारीय आयतन 500 mL है और वह प्रति मिनट 15 बार साँस लेता है। प्रति मिनट भीतर ली गई वायु का आयतन (मिनट वातायन) है:",
+   "options": [
+    "0.75 L",
+    "3.3 L",
+    "7.5 L",
+    "75 L"
+   ],
+   "concept": "ज्वारीय आयतन एक सामान्य श्वास में अंदर ली या बाहर छोड़ी गई वायु है। प्रति मिनट वायु = ज्वारीय आयतन × श्वसन दर।",
+   "optionNotes": [
+    "0.75 L दस गुना कम है: mL को L में बदलने में दशमलव की चूक।",
+    "3.3 L गुणा के बजाय भाग देने से आता है (500/15 ≈ 33 mL, फिर गलत मापन)।",
+    "सही: 500 × 15 = 7500 mL = 7.5 L।",
+    "75 L दस गुना अधिक है: mL से L में बदलने की त्रुटि।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0012",
+  "subtopic": "human-body",
+  "type": "application",
+  "difficulty": 2,
+  "question": "Burning charcoal in a closed room can be fatal. The main reason is that the carbon monoxide produced:",
+  "options": [
+   "dissolves in plasma to form carbonic acid, making the blood acidic",
+   "binds to haemoglobin far more strongly than oxygen does, so the blood carries much less oxygen",
+   "bursts red blood cells directly",
+   "causes the trachea to swell and block the airway"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Biology, Human Health and Disease",
+  "solution": {
+   "concept": "CO combines with haemoglobin to form carboxyhaemoglobin, binding roughly 200 times more strongly than O₂. Haemoglobin is then unavailable for oxygen, and the tissues are starved of oxygen.",
+   "optionNotes": [
+    "Carbonic acid forms from CO₂, not CO.",
+    "Correct: CO forms stable carboxyhaemoglobin and blocks oxygen transport.",
+    "CO does not lyse red cells; they stay intact but cannot carry oxygen.",
+    "CO is not an irritant that blocks the airway; it is colourless and odourless, which makes it dangerous."
+   ],
+   "trap": "CO (carbon monoxide) and CO₂ (carbon dioxide) act very differently; only CO blocks haemoglobin this way."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo107.txt",
+   "quote": "Smoking increases carbon monoxide (CO) content in blood and reduces the concentration of haembound oxygen.",
+   "note": "NCERT does not state that CO binds haemoglobin more strongly than O2, only that it lowers haem-bound oxygen.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बंद कमरे में कोयला जलाना घातक हो सकता है। इसका मुख्य कारण यह है कि उत्पन्न कार्बन मोनोऑक्साइड:",
+   "options": [
+    "प्लाज़्मा में घुलकर कार्बोनिक अम्ल बनाती है, जिससे रक्त अम्लीय हो जाता है",
+    "हीमोग्लोबिन से ऑक्सीजन की तुलना में कहीं अधिक मज़बूती से जुड़ जाती है, जिससे रक्त बहुत कम ऑक्सीजन ले जा पाता है",
+    "लाल रक्त कोशिकाओं को सीधे फोड़ देती है",
+    "श्वासनली में सूजन लाकर वायुमार्ग अवरुद्ध कर देती है"
+   ],
+   "concept": "CO हीमोग्लोबिन से मिलकर कार्बोक्सीहीमोग्लोबिन बनाती है और O₂ की तुलना में लगभग 200 गुना अधिक मज़बूती से जुड़ती है। तब हीमोग्लोबिन ऑक्सीजन के लिए उपलब्ध नहीं रहता और ऊतक ऑक्सीजन के अभाव में रह जाते हैं।",
+   "optionNotes": [
+    "कार्बोनिक अम्ल CO₂ से बनता है, CO से नहीं।",
+    "सही: CO स्थायी कार्बोक्सीहीमोग्लोबिन बनाती है और ऑक्सीजन परिवहन को रोक देती है।",
+    "CO लाल कोशिकाओं को नहीं फोड़ती; वे अक्षत रहती हैं पर ऑक्सीजन ले नहीं जा पातीं।",
+    "CO कोई उत्तेजक नहीं है जो वायुमार्ग रोके; वह रंगहीन और गंधहीन है, यही उसे खतरनाक बनाता है।"
+   ],
+   "trap": "CO (कार्बन मोनोऑक्साइड) और CO₂ (कार्बन डाइऑक्साइड) बहुत भिन्न ढंग से कार्य करती हैं; हीमोग्लोबिन को केवल CO इस प्रकार अवरुद्ध करती है।"
+  }
+ },
+ {
+  "id": "GS-SC-0013",
+  "subtopic": "human-body",
+  "type": "numerical",
+  "difficulty": 1,
+  "question": "If a person's heart beats 75 times per minute, the duration of one cardiac cycle is:",
+  "options": [
+   "1.25 s",
+   "0.8 s",
+   "0.75 s",
+   "0.08 s"
+  ],
+  "answer": 1,
+  "calc": "60/75",
+  "source": "NCERT Class 11 Biology, Body Fluids and Circulation",
+  "solution": {
+   "concept": "One cardiac cycle is one complete heartbeat (systole + diastole). Its duration = 60 s ÷ heart rate per minute.",
+   "steps": [
+    "Duration = 60 s ÷ 75",
+    "= 0.8 s"
+   ],
+   "optionNotes": [
+    "1.25 s is 75 ÷ 60, the ratio inverted.",
+    "Correct: 60/75 = 0.8 s.",
+    "0.75 s confuses the heart rate (75) with the time.",
+    "0.08 s is a decimal slip, ten times too small."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "the duration of a cardiac cycle is 0.8 seconds",
+   "note": "NCERT uses 72 beats/min.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "यदि किसी व्यक्ति का हृदय प्रति मिनट 75 बार धड़कता है, तो एक हृदय चक्र की अवधि है:",
+   "options": [
+    "1.25 s",
+    "0.8 s",
+    "0.75 s",
+    "0.08 s"
+   ],
+   "concept": "एक हृदय चक्र एक पूर्ण धड़कन (संकुचन + शिथिलन) है। उसकी अवधि = 60 s ÷ प्रति मिनट हृदय गति।",
+   "optionNotes": [
+    "1.25 s, 75 ÷ 60 है, अनुपात उलटा हुआ।",
+    "सही: 60/75 = 0.8 s।",
+    "0.75 s हृदय गति (75) को समय समझ लेने की भूल है।",
+    "0.08 s दशमलव की चूक है, दस गुना कम।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0014",
+  "subtopic": "human-body",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "A healthy adult's heart pumps 70 mL of blood per beat (stroke volume) and beats 72 times a minute. The cardiac output is:",
+  "options": [
+   "50.4 L/min",
+   "0.97 L/min",
+   "1.03 L/min",
+   "5.04 L/min"
+  ],
+  "answer": 3,
+  "calc": "70*72/1000",
+  "source": "NCERT Class 11 Biology, Body Fluids and Circulation",
+  "solution": {
+   "concept": "Cardiac output = stroke volume × heart rate, the volume of blood pumped out by each ventricle per minute (about 5 L in a healthy adult).",
+   "steps": [
+    "Cardiac output = 70 mL × 72 per min = 5040 mL per min",
+    "5040 mL = 5.04 L per minute"
+   ],
+   "optionNotes": [
+    "50.4 L/min is ten times too large: a mL-to-L slip.",
+    "0.97 comes from dividing 70 by 72 instead of multiplying.",
+    "1.03 comes from dividing 72 by 70 instead of multiplying.",
+    "Correct: 70 × 72 = 5040 mL ≈ 5 L per minute."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "each ventricle pumps out approximately 70 mL of blood which is called the stroke volume ... averages 5000 mL or 5 litres",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "एक स्वस्थ वयस्क का हृदय प्रति धड़कन 70 mL रक्त पंप करता है (स्ट्रोक आयतन) और प्रति मिनट 72 बार धड़कता है। हृदय निकास (कार्डियक आउटपुट) है:",
+   "options": [
+    "50.4 L/min",
+    "0.97 L/min",
+    "1.03 L/min",
+    "5.04 L/min"
+   ],
+   "concept": "हृदय निकास = स्ट्रोक आयतन × हृदय गति, अर्थात् प्रत्येक निलय द्वारा प्रति मिनट पंप किए गए रक्त का आयतन (स्वस्थ वयस्क में लगभग 5 L)।",
+   "optionNotes": [
+    "50.4 L/min दस गुना अधिक है: mL से L की चूक।",
+    "0.97, 70 को 72 से गुणा करने के बजाय भाग देने से आता है।",
+    "1.03, 72 को 70 से गुणा करने के बजाय भाग देने से आता है।",
+    "सही: 70 × 72 = 5040 mL ≈ 5 L प्रति मिनट।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0015",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The valve that guards the opening between the left atrium and the left ventricle of the human heart is the:",
+  "options": [
+   "tricuspid valve",
+   "pulmonary semilunar valve",
+   "aortic semilunar valve",
+   "bicuspid (mitral) valve"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, Body Fluids and Circulation",
+  "solution": {
+   "concept": "The atrio-ventricular valves are the tricuspid (right side, three flaps) and the bicuspid or mitral (left side, two flaps). Semilunar valves guard the exits of the ventricles into the pulmonary artery and aorta.",
+   "optionNotes": [
+    "The tricuspid valve is on the right side, between the right atrium and right ventricle.",
+    "The pulmonary semilunar valve is at the opening of the right ventricle into the pulmonary artery.",
+    "The aortic semilunar valve is at the opening of the left ventricle into the aorta.",
+    "Correct: the bicuspid (mitral) valve lies between the left atrium and left ventricle."
+   ],
+   "trap": "Tricuspid = right, bicuspid = left. Mixing up the sides is the usual error."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "a bicuspid or mitral valve guards the opening between the left atrium and the left ventricle",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव हृदय के बाएँ अलिंद और बाएँ निलय के बीच के छिद्र की रक्षा करने वाला कपाट कौन-सा है?",
+   "options": [
+    "त्रिवलन कपाट (ट्राइकस्पिड)",
+    "फुफ्फुसीय अर्धचंद्राकार कपाट",
+    "महाधमनी अर्धचंद्राकार कपाट",
+    "द्विवलन (मिट्रल) कपाट"
+   ],
+   "concept": "अलिंद-निलय कपाट हैं: त्रिवलन (दाईं ओर, तीन पल्ले) और द्विवलन या मिट्रल (बाईं ओर, दो पल्ले)। अर्धचंद्राकार कपाट निलयों से फुफ्फुसीय धमनी और महाधमनी में निकास की रक्षा करते हैं।",
+   "optionNotes": [
+    "त्रिवलन कपाट दाईं ओर है, दाएँ अलिंद और दाएँ निलय के बीच।",
+    "फुफ्फुसीय अर्धचंद्राकार कपाट दाएँ निलय के फुफ्फुसीय धमनी में खुलने पर होता है।",
+    "महाधमनी अर्धचंद्राकार कपाट बाएँ निलय के महाधमनी में खुलने पर होता है।",
+    "सही: द्विवलन (मिट्रल) कपाट बाएँ अलिंद और बाएँ निलय के बीच होता है।"
+   ],
+   "trap": "त्रिवलन = दायाँ, द्विवलन = बायाँ। पक्षों को आपस में मिला देना सामान्य भूल है।"
+  }
+ },
+ {
+  "id": "GS-SC-0016",
+  "subtopic": "human-body",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The normal blood pressure of a healthy adult (systolic/diastolic), measured with a sphygmomanometer, is about:",
+  "options": [
+   "120/80 mm Hg",
+   "80/120 mm Hg",
+   "140/90 mm Hg",
+   "200/120 mm Hg"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Biology, Body Fluids and Circulation",
+  "solution": {
+   "concept": "Systolic pressure (during ventricular contraction) is about 120 mm Hg and diastolic pressure (during relaxation) about 80 mm Hg. Systolic is always the larger figure and is written first.",
+   "optionNotes": [
+    "Correct: about 120 mm Hg systolic over 80 mm Hg diastolic.",
+    "Reverses the order: systolic is the higher value and is written first.",
+    "140/90 mm Hg is the commonly used threshold for high blood pressure (hypertension).",
+    "200/120 mm Hg is dangerously high, a hypertensive crisis."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "blood pressure that is higher than normal (120/80). In this measurement 120 mm Hg ... is the systolic",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "स्फिग्मोमैनोमीटर से मापा गया स्वस्थ वयस्क का सामान्य रक्तचाप (संकुचन/शिथिलन) लगभग कितना होता है?",
+   "options": [
+    "120/80 mm Hg",
+    "80/120 mm Hg",
+    "140/90 mm Hg",
+    "200/120 mm Hg"
+   ],
+   "concept": "संकुचन दाब (निलय संकुचन के समय) लगभग 120 mm Hg और शिथिलन दाब (शिथिलन के समय) लगभग 80 mm Hg होता है। संकुचन दाब सदैव बड़ा मान होता है और पहले लिखा जाता है।",
+   "optionNotes": [
+    "सही: लगभग 120 mm Hg संकुचन दाब और 80 mm Hg शिथिलन दाब।",
+    "क्रम उलट देता है: संकुचन दाब अधिक मान है और पहले लिखा जाता है।",
+    "140/90 mm Hg उच्च रक्तचाप (हाइपरटेंशन) की सामान्यतः प्रयुक्त सीमा है।",
+    "200/120 mm Hg खतरनाक रूप से अधिक है, उच्च रक्तचाप का संकट।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0017",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "During blood clotting, the enzyme thrombin converts which soluble plasma protein into insoluble threads that trap blood cells?",
+  "options": [
+   "Albumin",
+   "Globulin",
+   "Fibrinogen",
+   "Prothrombin"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Biology, Body Fluids and Circulation",
+  "solution": {
+   "concept": "Injury triggers a cascade that converts prothrombin into thrombin. Thrombin then converts soluble fibrinogen into insoluble fibrin threads, forming the clot. Calcium ions are needed, and vitamin K is needed to make several clotting factors.",
+   "optionNotes": [
+    "Albumin keeps the osmotic balance of plasma; it is not converted into fibrin.",
+    "Globulins mainly act in the body's defence (antibodies).",
+    "Correct: fibrinogen → fibrin under the action of thrombin.",
+    "Prothrombin is converted INTO thrombin; it is not the protein that becomes fibrin."
+   ],
+   "trap": "Prothrombin → thrombin, and fibrinogen → fibrin: two different conversions."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "Fibrins are formed by the conversion of inactive fibrinogens in the plasma by the enzyme thrombin.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "रक्त के थक्का बनने के दौरान, थ्रॉम्बिन एंज़ाइम किस घुलनशील प्लाज़्मा प्रोटीन को अघुलनशील तंतुओं में बदल देता है जो रक्त कोशिकाओं को फँसा लेते हैं?",
+   "options": [
+    "एल्बुमिन",
+    "ग्लोब्यूलिन",
+    "फ़ाइब्रिनोजन",
+    "प्रोथ्रॉम्बिन"
+   ],
+   "concept": "चोट एक शृंखला-अभिक्रिया आरंभ करती है जो प्रोथ्रॉम्बिन को थ्रॉम्बिन में बदलती है। फिर थ्रॉम्बिन घुलनशील फ़ाइब्रिनोजन को अघुलनशील फ़ाइब्रिन तंतुओं में बदल देता है, जिससे थक्का बनता है। कैल्सियम आयन आवश्यक हैं, और अनेक स्कंदन कारकों के निर्माण के लिए विटामिन K आवश्यक है।",
+   "optionNotes": [
+    "एल्बुमिन प्लाज़्मा का परासरणी संतुलन बनाए रखता है; वह फ़ाइब्रिन में नहीं बदलता।",
+    "ग्लोब्यूलिन मुख्यतः शरीर की रक्षा (प्रतिरक्षी) में कार्य करते हैं।",
+    "सही: थ्रॉम्बिन की क्रिया से फ़ाइब्रिनोजन → फ़ाइब्रिन।",
+    "प्रोथ्रॉम्बिन थ्रॉम्बिन में बदलता है; यह वह प्रोटीन नहीं है जो फ़ाइब्रिन बनता है।"
+   ],
+   "trap": "प्रोथ्रॉम्बिन → थ्रॉम्बिन, और फ़ाइब्रिनोजन → फ़ाइब्रिन: दो अलग रूपांतरण।"
+  }
+ },
+ {
+  "id": "GS-SC-0018",
+  "subtopic": "human-body",
+  "type": "application",
+  "difficulty": 3,
+  "question": "An Rh-negative woman is pregnant for the second time, and both her children are Rh-positive. Without preventive treatment, the second foetus is at risk because:",
+  "options": [
+   "the foetus makes antibodies against the Rh antigen that destroy the mother's red blood cells",
+   "the ABO blood groups of mother and child are always incompatible in such cases",
+   "anti-Rh antibodies formed in the mother after the first delivery can cross the placenta and destroy the foetal red blood cells",
+   "the mother's Rh-positive blood enters the foetus during the pregnancy"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Biology, Body Fluids and Circulation",
+  "solution": {
+   "concept": "In the first pregnancy the bloods are kept apart, but at delivery some Rh-positive foetal blood can reach the mother, who then makes anti-Rh antibodies. In the next Rh-positive pregnancy these antibodies cross the placenta and destroy foetal RBCs (erythroblastosis foetalis). An anti-Rh injection after the first delivery prevents it.",
+   "optionNotes": [
+    "The direction is reversed: it is the mother who forms the antibodies.",
+    "The problem is due to the Rh factor, not ABO incompatibility.",
+    "Correct: maternal anti-Rh antibodies attack the second Rh-positive foetus.",
+    "The mother is Rh-negative, so she has no Rh-positive blood to pass on."
+   ],
+   "trap": "The first Rh-positive child is usually safe; the danger is to later Rh-positive children."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "In case of her subsequent pregnancies, the Rh antibodies from the mother (Rh-ve) can leak into the blood of the foetus (Rh+ve) and destroy the foetal RBCs.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "एक Rh-ऋणात्मक महिला दूसरी बार गर्भवती है, और उसके दोनों बच्चे Rh-धनात्मक हैं। निवारक उपचार के बिना दूसरे भ्रूण को जोखिम क्यों है?",
+   "options": [
+    "भ्रूण Rh प्रतिजन के विरुद्ध प्रतिरक्षी बनाता है जो माँ की लाल रक्त कोशिकाओं को नष्ट करते हैं",
+    "ऐसे मामलों में माँ और शिशु के ABO रक्त समूह सदैव असंगत होते हैं",
+    "पहले प्रसव के बाद माँ में बने anti-Rh प्रतिरक्षी अपरा को पार करके भ्रूण की लाल रक्त कोशिकाओं को नष्ट कर सकते हैं",
+    "माँ का Rh-धनात्मक रक्त गर्भावस्था के दौरान भ्रूण में प्रवेश करता है"
+   ],
+   "concept": "पहली गर्भावस्था में दोनों के रक्त अलग रहते हैं, पर प्रसव के समय भ्रूण का कुछ Rh-धनात्मक रक्त माँ तक पहुँच सकता है, तब माँ anti-Rh प्रतिरक्षी बनाती है। अगली Rh-धनात्मक गर्भावस्था में ये प्रतिरक्षी अपरा पार करके भ्रूण की लाल रक्त कोशिकाओं को नष्ट करते हैं (एरिथ्रोब्लास्टोसिस फीटैलिस)। पहले प्रसव के बाद anti-Rh इंजेक्शन इसे रोकता है।",
+   "optionNotes": [
+    "दिशा उलटी है: प्रतिरक्षी माँ बनाती है।",
+    "समस्या Rh कारक के कारण है, ABO असंगति के कारण नहीं।",
+    "सही: माँ के anti-Rh प्रतिरक्षी दूसरे Rh-धनात्मक भ्रूण पर आक्रमण करते हैं।",
+    "माँ Rh-ऋणात्मक है, इसलिए उसके पास आगे देने के लिए Rh-धनात्मक रक्त नहीं है।"
+   ],
+   "trap": "पहला Rh-धनात्मक शिशु सामान्यतः सुरक्षित रहता है; खतरा बाद के Rh-धनात्मक शिशुओं को होता है।"
+  }
+ },
+ {
+  "id": "GS-SC-0019",
+  "subtopic": "human-body",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The average lifespan of a human red blood cell, after which it is destroyed mainly in the spleen, is about:",
+  "options": [
+   "12 days",
+   "30 days",
+   "120 days",
+   "365 days"
+  ],
+  "answer": 2,
+  "calc": "120",
+  "source": "NCERT Class 11 Biology, Body Fluids and Circulation",
+  "solution": {
+   "concept": "Red blood cells live for about 120 days. Worn-out RBCs are destroyed mainly in the spleen, often called the 'graveyard of RBCs'.",
+   "optionNotes": [
+    "12 days is far too short; it is ten times smaller than the real figure.",
+    "30 days is too short for RBCs.",
+    "Correct: about 120 days.",
+    "RBCs do not survive a full year; they have no nucleus to repair themselves."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo115.txt",
+   "quote": "RBCs have an average life span of 120 days after which they are destroyed in the spleen",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव लाल रक्त कोशिका का औसत जीवनकाल, जिसके बाद वह मुख्यतः प्लीहा में नष्ट होती है, लगभग कितना है?",
+   "options": [
+    "12 दिन",
+    "30 दिन",
+    "120 दिन",
+    "365 दिन"
+   ],
+   "concept": "लाल रक्त कोशिकाएँ लगभग 120 दिन जीवित रहती हैं। घिसी हुई RBC मुख्यतः प्लीहा में नष्ट होती हैं, जिसे प्रायः ‘RBC का कब्रिस्तान’ कहा जाता है।",
+   "optionNotes": [
+    "12 दिन बहुत कम है; यह वास्तविक संख्या से दस गुना छोटा है।",
+    "30 दिन RBC के लिए बहुत कम है।",
+    "सही: लगभग 120 दिन।",
+    "RBC पूरे एक वर्ष जीवित नहीं रहतीं; उनमें स्वयं की मरम्मत के लिए केंद्रक नहीं होता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0020",
+  "subtopic": "human-body",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (part of the brain) with List-II (main function):\nList-I\nA. Cerebellum\nB. Medulla oblongata\nC. Cerebrum\nD. Hypothalamus\nList-II\n1. Thinking, memory and voluntary actions\n2. Balance, posture and coordination of movements\n3. Regulation of body temperature, hunger and thirst\n4. Control of involuntary actions such as breathing and heartbeat",
+  "options": [
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-1, B-4, C-2, D-3"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Biology, Neural Control and Coordination",
+  "solution": {
+   "concept": "Cerebellum: balance and coordination. Medulla: centres for breathing, heartbeat and blood pressure. Cerebrum: thinking, memory, sensation and voluntary movement. Hypothalamus: body temperature, hunger, thirst and control of the pituitary.",
+   "optionNotes": [
+    "Swaps cerebellum and medulla: the medulla controls breathing, the cerebellum controls balance.",
+    "Correct: A-2, B-4, C-1, D-3.",
+    "Swaps cerebrum and hypothalamus: thinking is the cerebrum's job.",
+    "Swaps cerebellum and cerebrum."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo121.txt",
+   "quote": "The medulla contains centres which control respiration, cardiovascular reflexes and gastric secretions.",
+   "note": "Hypothalamus (temperature, eating, drinking) and cerebrum (memory) stated; cerebellum balance/posture is not explicit (only integrates semicircular canal input).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (मस्तिष्क का भाग) का सूची-II (मुख्य कार्य) से मिलान कीजिए:\nसूची-I\nA. अनुमस्तिष्क (सेरिबेलम)\nB. मेडुला ऑब्लॉन्गेटा (मेरुशीर्ष)\nC. प्रमस्तिष्क (सेरेब्रम)\nD. हाइपोथैलेमस (अधश्चेतक)\nसूची-II\n1. चिंतन, स्मृति और ऐच्छिक क्रियाएँ\n2. संतुलन, मुद्रा और गतियों का समन्वय\n3. शरीर के ताप, भूख और प्यास का नियमन\n4. श्वसन और हृदय-धड़कन जैसी अनैच्छिक क्रियाओं का नियंत्रण",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "concept": "अनुमस्तिष्क: संतुलन और समन्वय। मेडुला: श्वसन, हृदय-धड़कन और रक्तचाप के केंद्र। प्रमस्तिष्क: चिंतन, स्मृति, संवेदना और ऐच्छिक गति। हाइपोथैलेमस: शरीर का ताप, भूख, प्यास और पीयूष ग्रंथि का नियंत्रण।",
+   "optionNotes": [
+    "अनुमस्तिष्क और मेडुला को आपस में बदल देता है: मेडुला श्वसन नियंत्रित करता है, अनुमस्तिष्क संतुलन।",
+    "सही: A-2, B-4, C-1, D-3।",
+    "प्रमस्तिष्क और हाइपोथैलेमस को आपस में बदल देता है: चिंतन प्रमस्तिष्क का कार्य है।",
+    "अनुमस्तिष्क और प्रमस्तिष्क को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0021",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Pulling the hand away suddenly on touching a hot object is a reflex action. It is controlled mainly by the:",
+  "options": [
+   "spinal cord",
+   "cerebrum",
+   "cerebellum",
+   "pituitary gland"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Biology, Neural Control and Coordination",
+  "solution": {
+   "concept": "In a reflex arc the sensory nerve carries the signal to the spinal cord, which sends a quick response along the motor nerve to the muscle, before the brain consciously registers the pain.",
+   "optionNotes": [
+    "Correct: the reflex arc is completed in the spinal cord.",
+    "The cerebrum handles conscious, voluntary decisions, which would be too slow here.",
+    "The cerebellum coordinates movement and balance; it does not run this reflex.",
+    "The pituitary is an endocrine gland, not part of the reflex arc."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "kebo1/kebo121.txt",
+   "quote": "receives the input signal via a dorsal nerve root into the CNS (at the level of spinal cord)",
+   "note": "Reflex arc passes through the spinal cord; hot-object example not given.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "गर्म वस्तु को छूने पर हाथ को अचानक खींच लेना एक प्रतिवर्ती क्रिया है। इसका नियंत्रण मुख्यतः किसके द्वारा होता है?",
+   "options": [
+    "मेरुरज्जु",
+    "प्रमस्तिष्क",
+    "अनुमस्तिष्क",
+    "पीयूष ग्रंथि"
+   ],
+   "concept": "प्रतिवर्ती चाप में संवेदी तंत्रिका संकेत को मेरुरज्जु तक ले जाती है, जो मस्तिष्क द्वारा पीड़ा का सचेत बोध होने से पहले ही चालक तंत्रिका के माध्यम से पेशी को त्वरित प्रतिक्रिया भेज देती है।",
+   "optionNotes": [
+    "सही: प्रतिवर्ती चाप मेरुरज्जु में पूर्ण होता है।",
+    "प्रमस्तिष्क सचेत, ऐच्छिक निर्णय संभालता है, जो यहाँ बहुत धीमा होता।",
+    "अनुमस्तिष्क गति और संतुलन का समन्वय करता है; वह इस प्रतिवर्त को नहीं चलाता।",
+    "पीयूष एक अंतःस्रावी ग्रंथि है, प्रतिवर्ती चाप का भाग नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0022",
+  "subtopic": "human-body",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The pituitary is often called the 'master gland', yet its own secretion is regulated by the hypothalamus.\nReason (R): The hypothalamus secretes releasing and inhibiting hormones that control the release of pituitary hormones.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Biology, Chemical Coordination and Integration",
+  "solution": {
+   "concept": "The pituitary controls several other endocrine glands, hence 'master gland'. But the hypothalamus regulates the pituitary through releasing hormones (e.g. GnRH) and inhibiting hormones (e.g. somatostatin), linking the nervous and endocrine systems.",
+   "optionNotes": [
+    "Correct: the hypothalamic releasing and inhibiting hormones are why the pituitary is itself under control.",
+    "R directly explains the 'yet' part of A, so this is wrong.",
+    "R is a true statement from NCERT.",
+    "A is true: the pituitary is called the master gland and is regulated by the hypothalamus."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo119.txt",
+   "quote": "the releasing hormones (which stimulate secretion of pituitary hormones) and the inhibiting hormones (which inhibit secretions of pituitary hormones)",
+   "note": "Phrase master gland not found; hypothalamic control of pituitary is.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): पीयूष ग्रंथि को प्रायः ‘मास्टर ग्रंथि’ कहा जाता है, फिर भी उसका अपना स्राव हाइपोथैलेमस द्वारा नियंत्रित होता है।\nकारण (R): हाइपोथैलेमस मोचक और संदमक हार्मोन स्रावित करता है जो पीयूष हार्मोनों के मोचन को नियंत्रित करते हैं।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "पीयूष ग्रंथि कई अन्य अंतःस्रावी ग्रंथियों को नियंत्रित करती है, इसीलिए ‘मास्टर ग्रंथि’। किंतु हाइपोथैलेमस पीयूष का नियमन मोचक हार्मोनों (जैसे GnRH) और संदमक हार्मोनों (जैसे सोमैटोस्टैटिन) द्वारा करता है, जो तंत्रिका और अंतःस्रावी तंत्रों को जोड़ता है।",
+   "optionNotes": [
+    "सही: हाइपोथैलेमस के मोचक और संदमक हार्मोन ही कारण हैं कि पीयूष स्वयं नियंत्रण में है।",
+    "R, A के ‘फिर भी’ वाले भाग की सीधी व्याख्या करता है, अतः यह गलत है।",
+    "R NCERT का एक सत्य कथन है।",
+    "A सत्य है: पीयूष को मास्टर ग्रंथि कहा जाता है और वह हाइपोथैलेमस द्वारा नियंत्रित होती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0023",
+  "subtopic": "human-body",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the human eye:\nI. Rods work in dim light; cones work in bright light and give colour vision.\nII. The light-sensitive pigment of rods (rhodopsin) is made from a derivative of vitamin A.\nIII. The blind spot has the highest density of cones.\nWhich of the statements given above are correct?",
+  "options": [
+   "I only",
+   "II and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, Neural Control and Coordination",
+  "solution": {
+   "concept": "Rods give twilight (scotopic) vision and contain rhodopsin, made from retinal, a vitamin A derivative. Cones give daylight and colour vision. The blind spot, where the optic nerve leaves, has no photoreceptors; the fovea has the most cones.",
+   "optionNotes": [
+    "Leaves out statement II, which is also true.",
+    "Statement III is false, and I is true but left out.",
+    "Statement III is false: the blind spot has no rods or cones.",
+    "Correct: I and II are true; III is false."
+   ],
+   "trap": "Fovea = most cones (sharpest vision); blind spot = no photoreceptors at all."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo121.txt",
+   "quote": "daylight (photopic) vision and colour vision are functions of cones and the twilight (scotopic) vision is the function of the rods",
+   "note": "Rhodopsin contains a derivative of vitamin A; blind spot has no photoreceptors, so III is false.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव नेत्र के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. छड़ (रॉड) कोशिकाएँ मंद प्रकाश में कार्य करती हैं; शंकु (कोन) कोशिकाएँ तीव्र प्रकाश में कार्य करती हैं और रंग-दृष्टि देती हैं।\nII. छड़ों का प्रकाश-संवेदी वर्णक (रोडॉप्सिन) विटामिन A के एक व्युत्पन्न से बनता है।\nIII. अंध बिंदु पर शंकुओं का घनत्व सर्वाधिक होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I",
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और II"
+   ],
+   "concept": "छड़ें गोधूलि (स्कोटॉपिक) दृष्टि देती हैं और उनमें रोडॉप्सिन होता है, जो विटामिन A के व्युत्पन्न रेटिनल से बनता है। शंकु दिन के प्रकाश और रंग की दृष्टि देते हैं। अंध बिंदु, जहाँ से दृक् तंत्रिका निकलती है, पर कोई प्रकाशग्राही नहीं होता; पीत बिंदु (फोवियो) में शंकु सबसे अधिक होते हैं।",
+   "optionNotes": [
+    "कथन II छोड़ देता है, जो भी सत्य है।",
+    "कथन III असत्य है, और I सत्य है पर छूट गया है।",
+    "कथन III असत्य है: अंध बिंदु पर न छड़ें होती हैं न शंकु।",
+    "सही: I और II सत्य हैं; III असत्य है।"
+   ],
+   "trap": "फोवियो = सबसे अधिक शंकु (सबसे तीक्ष्ण दृष्टि); अंध बिंदु = कोई प्रकाशग्राही नहीं।"
+  }
+ },
+ {
+  "id": "GS-SC-0024",
+  "subtopic": "human-body",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following in the order in which sound vibrations pass through them in the human ear:\n1. Incus\n2. Tympanic membrane (eardrum)\n3. Stapes\n4. Malleus\n5. Cochlea",
+  "options": [
+   "2, 1, 4, 3, 5",
+   "4, 2, 1, 3, 5",
+   "2, 4, 1, 3, 5",
+   "2, 4, 3, 1, 5"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Biology, Neural Control and Coordination",
+  "solution": {
+   "concept": "Sound vibrates the eardrum; the vibrations pass through the ossicles in the order malleus → incus → stapes, the stapes pushes on the oval window, and the fluid of the cochlea carries the waves to the hair cells of the organ of Corti.",
+   "steps": [
+    "Eardrum (2) → malleus (4) → incus (1) → stapes (3) → cochlea (5)"
+   ],
+   "optionNotes": [
+    "Puts the incus before the malleus; the malleus is attached to the eardrum.",
+    "The eardrum comes before any ossicle; the malleus cannot vibrate first.",
+    "Correct: 2, 4, 1, 3, 5.",
+    "Puts the stapes before the incus; the stapes is the last ossicle, touching the oval window."
+   ],
+   "trap": "Ossicles in order: malleus (hammer), incus (anvil), stapes (stirrup), 'M-I-S'."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo121.txt",
+   "quote": "The malleus is attached to the tympanic membrane and the stapes is attached to the oval window of the cochlea",
+   "note": "Chain-like order malleus, incus, stapes.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव कर्ण में ध्वनि-कंपन जिस क्रम में इनसे होकर गुज़रते हैं, उसके अनुसार निम्नलिखित को व्यवस्थित कीजिए:\n1. इन्कस (निहाई)\n2. कर्ण पटह (कान का परदा)\n3. स्टेपीज़ (रकाब)\n4. मैलियस (हथौड़ी)\n5. कर्णावर्त (कॉक्लिया)",
+   "options": [
+    "2, 1, 4, 3, 5",
+    "4, 2, 1, 3, 5",
+    "2, 4, 1, 3, 5",
+    "2, 4, 3, 1, 5"
+   ],
+   "concept": "ध्वनि कान के परदे को कंपित करती है; कंपन अस्थिकाओं से मैलियस → इन्कस → स्टेपीज़ के क्रम में गुज़रते हैं, स्टेपीज़ अंडाकार गवाक्ष को धकेलती है, और कॉक्लिया का द्रव तरंगों को कॉर्टाई अंग की रोम कोशिकाओं तक पहुँचाता है।",
+   "optionNotes": [
+    "इन्कस को मैलियस से पहले रखता है; मैलियस कान के परदे से जुड़ा होता है।",
+    "कान का परदा किसी भी अस्थिका से पहले आता है; मैलियस पहले कंपित नहीं हो सकती।",
+    "सही: 2, 4, 1, 3, 5।",
+    "स्टेपीज़ को इन्कस से पहले रखता है; स्टेपीज़ अंतिम अस्थिका है, जो अंडाकार गवाक्ष को छूती है।"
+   ],
+   "trap": "अस्थिकाओं का क्रम: मैलियस (हथौड़ी), इन्कस (निहाई), स्टेपीज़ (रकाब), ‘M-I-S’।"
+  }
+ },
+ {
+  "id": "GS-SC-0025",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "A defect in the synthesis or release of antidiuretic hormone (ADH, vasopressin) makes a person pass large volumes of dilute urine and lose water. The condition is called:",
+  "options": [
+   "diabetes mellitus",
+   "diabetes insipidus",
+   "glycosuria",
+   "uraemia"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Biology, Chemical Coordination and Integration",
+  "solution": {
+   "concept": "ADH from the posterior pituitary makes the distal tubule and collecting duct reabsorb water. Without enough ADH, water is not conserved, causing diabetes insipidus, with large volumes of dilute urine and dehydration.",
+   "optionNotes": [
+    "Diabetes mellitus is due to insulin deficiency or resistance, with high blood sugar.",
+    "Correct: ADH deficiency causes diabetes insipidus.",
+    "Glycosuria is glucose in the urine, a feature of diabetes mellitus.",
+    "Uraemia is accumulation of urea in the blood, typically from kidney failure."
+   ],
+   "trap": "Both are 'diabetes' (excess urine), but mellitus is about sugar and insipidus is about water (ADH)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo119.txt",
+   "quote": "An impairment affecting synthesis or release of ADH results in ... water loss and dehydration. This condition is known as Diabetes Insipidus.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "प्रति-मूत्रल हार्मोन (ADH, वैसोप्रेसिन) के संश्लेषण या मोचन में दोष के कारण व्यक्ति बड़ी मात्रा में तनु मूत्र त्यागता है और जल खो देता है। इस स्थिति को क्या कहते हैं?",
+   "options": [
+    "मधुमेह (डायबिटीज़ मेलिटस)",
+    "डायबिटीज़ इन्सिपिडस (बहुमूत्रता)",
+    "ग्लाइकोसूरिया",
+    "यूरीमिया"
+   ],
+   "concept": "पश्च पीयूष का ADH दूरस्थ नलिका और संग्राहक वाहिनी को जल का पुनरवशोषण कराता है। पर्याप्त ADH के बिना जल संरक्षित नहीं होता, जिससे डायबिटीज़ इन्सिपिडस होता है, जिसमें बड़ी मात्रा में तनु मूत्र और निर्जलीकरण होता है।",
+   "optionNotes": [
+    "डायबिटीज़ मेलिटस इंसुलिन की कमी या प्रतिरोध से होता है, जिसमें रक्त शर्करा अधिक होती है।",
+    "सही: ADH की कमी से डायबिटीज़ इन्सिपिडस होता है।",
+    "ग्लाइकोसूरिया मूत्र में ग्लूकोज़ का होना है, जो डायबिटीज़ मेलिटस की विशेषता है।",
+    "यूरीमिया रक्त में यूरिया का संचय है, जो प्रायः वृक्क विफलता से होता है।"
+   ],
+   "trap": "दोनों ‘डायबिटीज़’ (अधिक मूत्र) हैं, पर मेलिटस शर्करा से और इन्सिपिडस जल (ADH) से संबंधित है।"
+  }
+ },
+ {
+  "id": "GS-SC-0026",
+  "subtopic": "human-body",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (disorder) with List-II (hormonal cause):\nList-I\nA. Gigantism\nB. Acromegaly\nC. Cretinism\nD. Addison's disease\nList-II\n1. Excess growth hormone in adults\n2. Low secretion of hormones by the adrenal cortex\n3. Excess growth hormone in childhood\n4. Deficiency of thyroid hormone during foetal life or infancy",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-1, C-2, D-4",
+   "A-3, B-1, C-4, D-2"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, Chemical Coordination and Integration",
+  "solution": {
+   "concept": "Too much growth hormone before growth stops causes gigantism; in adults it causes acromegaly (enlarged face, hands, feet). Thyroid hormone deficiency in early life causes cretinism (stunted growth, mental retardation). Under-secretion of adrenal cortex hormones causes Addison's disease.",
+   "optionNotes": [
+    "Swaps gigantism and acromegaly: the age at which GH excess occurs decides which one develops.",
+    "Cretinism is a thyroid disorder; acromegaly is not caused by thyroid deficiency.",
+    "Swaps cretinism and Addison's disease.",
+    "Correct: A-3, B-1, C-4, D-2."
+   ],
+   "trap": "Gigantism = GH excess in children; acromegaly = GH excess in adults."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo119.txt",
+   "quote": "Excess secretion of growth hormone in adults ... Acromegaly",
+   "note": "Over-secretion of GH gives gigantism (childhood not explicit); cretinism from hypothyroidism in pregnancy; Addison from adrenal cortex underproduction.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (विकार) का सूची-II (हार्मोनल कारण) से मिलान कीजिए:\nसूची-I\nA. महाकायता (जाइगैंटिज़्म)\nB. अग्रातिकायता (एक्रोमेगैली)\nC. वामनता/जड़वामनता (क्रेटिनिज़्म)\nD. एडिसन रोग\nसूची-II\n1. वयस्कों में वृद्धि हार्मोन की अधिकता\n2. अधिवृक्क वल्कुट द्वारा हार्मोनों का कम स्रावण\n3. बाल्यावस्था में वृद्धि हार्मोन की अधिकता\n4. भ्रूण-काल या शैशवावस्था में थायरॉइड हार्मोन की कमी",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "concept": "वृद्धि रुकने से पहले वृद्धि हार्मोन की अधिकता से महाकायता होती है; वयस्कों में इससे अग्रातिकायता होती है (चेहरा, हाथ, पैर बढ़ जाना)। प्रारंभिक जीवन में थायरॉइड हार्मोन की कमी से क्रेटिनिज़्म होता है (अवरुद्ध वृद्धि, मानसिक मंदता)। अधिवृक्क वल्कुट हार्मोनों के कम स्रावण से एडिसन रोग होता है।",
+   "optionNotes": [
+    "महाकायता और अग्रातिकायता को आपस में बदल देता है: GH की अधिकता किस आयु में होती है, इससे तय होता है कि कौन-सा रोग होगा।",
+    "क्रेटिनिज़्म थायरॉइड विकार है; अग्रातिकायता थायरॉइड की कमी से नहीं होती।",
+    "क्रेटिनिज़्म और एडिसन रोग को आपस में बदल देता है।",
+    "सही: A-3, B-1, C-4, D-2।"
+   ],
+   "trap": "महाकायता = बच्चों में GH की अधिकता; अग्रातिकायता = वयस्कों में GH की अधिकता।"
+  }
+ },
+ {
+  "id": "GS-SC-0027",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Which hormone raises the blood glucose level by stimulating the breakdown of liver glycogen, and which cells of the islets of Langerhans secrete it?",
+  "options": [
+   "Insulin — β-cells",
+   "Glucagon — β-cells",
+   "Insulin — α-cells",
+   "Glucagon — α-cells"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Biology, Chemical Coordination and Integration",
+  "solution": {
+   "concept": "The islets of Langerhans have α-cells, which secrete glucagon (raises blood glucose: glycogenolysis, gluconeogenesis), and β-cells, which secrete insulin (lowers blood glucose). The two act antagonistically.",
+   "optionNotes": [
+    "Insulin lowers blood glucose; it does not raise it.",
+    "Glucagon is right, but it comes from α-cells; β-cells make insulin.",
+    "Both parts are wrong: insulin lowers glucose and comes from β-cells.",
+    "Correct: glucagon from the α-cells."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo119.txt",
+   "quote": "The alpha-cells secrete a hormone called glucagon ... acts mainly on the liver cells and stimulates glycogenolysis",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा हार्मोन यकृत ग्लाइकोजन के विघटन को प्रेरित करके रक्त ग्लूकोज़ स्तर बढ़ाता है, और इसे लैंगरहैंस की द्वीपिकाओं की कौन-सी कोशिकाएँ स्रावित करती हैं?",
+   "options": [
+    "इंसुलिन — β-कोशिकाएँ",
+    "ग्लूकागॉन — β-कोशिकाएँ",
+    "इंसुलिन — α-कोशिकाएँ",
+    "ग्लूकागॉन — α-कोशिकाएँ"
+   ],
+   "concept": "लैंगरहैंस की द्वीपिकाओं में α-कोशिकाएँ होती हैं, जो ग्लूकागॉन स्रावित करती हैं (रक्त ग्लूकोज़ बढ़ाता है: ग्लाइकोजेनोलिसिस, ग्लूकोनियोजेनेसिस), और β-कोशिकाएँ, जो इंसुलिन स्रावित करती हैं (रक्त ग्लूकोज़ घटाता है)। दोनों विरोधी रूप से कार्य करते हैं।",
+   "optionNotes": [
+    "इंसुलिन रक्त ग्लूकोज़ घटाता है; बढ़ाता नहीं।",
+    "ग्लूकागॉन सही है, पर वह α-कोशिकाओं से आता है; β-कोशिकाएँ इंसुलिन बनाती हैं।",
+    "दोनों भाग गलत हैं: इंसुलिन ग्लूकोज़ घटाता है और β-कोशिकाओं से आता है।",
+    "सही: α-कोशिकाओं से ग्लूकागॉन।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0028",
+  "subtopic": "human-body",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In humans, fertilisation of the ovum by a sperm normally takes place in the:",
+  "options": [
+   "uterus",
+   "ovary",
+   "fallopian tube (oviduct)",
+   "cervix"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Biology, Human Reproduction",
+  "solution": {
+   "concept": "Fertilisation occurs in the fallopian tube (at the ampullary–isthmic junction). The zygote divides as it moves down and the blastocyst implants in the wall of the uterus.",
+   "optionNotes": [
+    "The uterus is where the embryo implants and develops, not where fertilisation happens.",
+    "The ovary releases the ovum but fertilisation does not occur there.",
+    "Correct: the fallopian tube (oviduct).",
+    "The cervix is the passage that sperm pass through; it is not the site of fertilisation."
+   ],
+   "trap": "Fertilisation site (oviduct) and implantation site (uterus) are different."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo102.txt",
+   "quote": "reach the ampullary region of the fallopian tube",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मनुष्य में अंडाणु का शुक्राणु द्वारा निषेचन सामान्यतः कहाँ होता है?",
+   "options": [
+    "गर्भाशय",
+    "अंडाशय",
+    "अंडवाहिनी (फैलोपियन नलिका)",
+    "ग्रीवा (सर्विक्स)"
+   ],
+   "concept": "निषेचन अंडवाहिनी में (एम्पुला–इस्थमस संधि पर) होता है। युग्मनज नीचे जाते हुए विभाजित होता है और ब्लास्टोसिस्ट गर्भाशय की भित्ति में अंतर्रोपित होता है।",
+   "optionNotes": [
+    "गर्भाशय वह स्थान है जहाँ भ्रूण अंतर्रोपित होकर विकसित होता है, निषेचन का स्थान नहीं।",
+    "अंडाशय अंडाणु मुक्त करता है, पर निषेचन वहाँ नहीं होता।",
+    "सही: अंडवाहिनी (फैलोपियन नलिका)।",
+    "ग्रीवा वह मार्ग है जिससे शुक्राणु गुज़रते हैं; वह निषेचन का स्थान नहीं है।"
+   ],
+   "trap": "निषेचन का स्थान (अंडवाहिनी) और अंतर्रोपण का स्थान (गर्भाशय) अलग-अलग हैं।"
+  }
+ },
+ {
+  "id": "GS-SC-0029",
+  "subtopic": "human-body",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The sex of a human child is determined by:",
+  "options": [
+   "whether the sperm that fertilises the ovum carries an X or a Y chromosome",
+   "the X chromosome present in the ovum",
+   "the number of autosomes inherited from the mother",
+   "the temperature at which the embryo develops"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Biology, Human Reproduction",
+  "solution": {
+   "concept": "Every ovum carries an X chromosome. Sperm carry either X or Y. An X sperm gives a girl (XX) and a Y sperm gives a boy (XY), so the father's sperm decides the sex.",
+   "optionNotes": [
+    "Correct: the X or Y chromosome in the sperm decides the sex.",
+    "All ova carry X, so the ovum cannot make the difference.",
+    "Autosomes do not decide sex; both parents give 22 autosomes each.",
+    "Temperature decides sex in some reptiles, not in humans."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo102.txt",
+   "quote": "depending on whether the sperm carrying X or Y fertilised the ovum",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव शिशु का लिंग किसके द्वारा निर्धारित होता है?",
+   "options": [
+    "निषेचन करने वाले शुक्राणु में X या Y गुणसूत्र का होना",
+    "अंडाणु में उपस्थित X गुणसूत्र",
+    "माँ से प्राप्त अलिंगी गुणसूत्रों (ऑटोसोम) की संख्या",
+    "भ्रूण के विकास का तापमान"
+   ],
+   "concept": "प्रत्येक अंडाणु में X गुणसूत्र होता है। शुक्राणु में X या Y होता है। X शुक्राणु से लड़की (XX) और Y शुक्राणु से लड़का (XY) होता है, इसलिए पिता का शुक्राणु लिंग तय करता है।",
+   "optionNotes": [
+    "सही: शुक्राणु का X या Y गुणसूत्र लिंग तय करता है।",
+    "सभी अंडाणुओं में X होता है, इसलिए अंडाणु अंतर नहीं डाल सकता।",
+    "ऑटोसोम लिंग तय नहीं करते; दोनों माता-पिता 22-22 ऑटोसोम देते हैं।",
+    "कुछ सरीसृपों में तापमान लिंग तय करता है, मनुष्यों में नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0030",
+  "subtopic": "human-body",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which hormone stimulates contraction of the uterus during childbirth and ejection of milk from the mammary glands?",
+  "options": [
+   "Prolactin",
+   "Oxytocin",
+   "Progesterone",
+   "Relaxin"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Biology, Chemical Coordination and Integration",
+  "solution": {
+   "concept": "Oxytocin, made in the hypothalamus and released from the posterior pituitary, causes strong uterine contractions during parturition and the ejection (let-down) of milk.",
+   "optionNotes": [
+    "Prolactin stimulates milk PRODUCTION, not its ejection or uterine contraction.",
+    "Correct: oxytocin drives labour contractions and milk ejection.",
+    "Progesterone maintains pregnancy and relaxes the uterus; it does not cause contraction.",
+    "Relaxin, secreted late in pregnancy, loosens the pelvic ligaments; it does not cause contractions."
+   ],
+   "trap": "Prolactin makes milk; oxytocin lets it out."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo119.txt",
+   "quote": "In females, it stimulates a vigorous contraction of uterus at the time of child birth, and milk ejection",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सा हार्मोन प्रसव के दौरान गर्भाशय के संकुचन और स्तन ग्रंथियों से दूध के निष्कासन को प्रेरित करता है?",
+   "options": [
+    "प्रोलैक्टिन",
+    "ऑक्सीटोसिन",
+    "प्रोजेस्टेरोन",
+    "रिलैक्सिन"
+   ],
+   "concept": "ऑक्सीटोसिन, जो हाइपोथैलेमस में बनता है और पश्च पीयूष से मुक्त होता है, प्रसव (पार्चुरिशन) के समय गर्भाशय के तीव्र संकुचन और दूध के निष्कासन (लेट-डाउन) का कारण बनता है।",
+   "optionNotes": [
+    "प्रोलैक्टिन दूध के उत्पादन को प्रेरित करता है, उसके निष्कासन या गर्भाशय संकुचन को नहीं।",
+    "सही: ऑक्सीटोसिन प्रसव संकुचन और दूध निष्कासन करता है।",
+    "प्रोजेस्टेरोन गर्भावस्था बनाए रखता है और गर्भाशय को शिथिल करता है; संकुचन नहीं कराता।",
+    "रिलैक्सिन, जो गर्भावस्था के अंत में स्रावित होता है, श्रोणि स्नायुओं को ढीला करता है; संकुचन नहीं कराता।"
+   ],
+   "trap": "प्रोलैक्टिन दूध बनाता है; ऑक्सीटोसिन उसे बाहर निकालता है।"
+  }
+ },
+ {
+  "id": "GS-SC-0031",
+  "subtopic": "health-disease",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which one of the following is NOT a fat-soluble vitamin?",
+  "options": [
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin E",
+   "Vitamin K"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 6 Science, 'Components of Food'; ICMR-NIN Dietary Guidelines for Indians",
+  "solution": {
+   "concept": "Vitamins A, D, E and K are fat-soluble and can be stored in the body's fat and liver. The B-complex vitamins and vitamin C are water-soluble, so excess is lost in urine and they must be eaten regularly.",
+   "optionNotes": [
+    "Vitamin A is fat-soluble (stored in the liver).",
+    "Correct: vitamin C (ascorbic acid) is water-soluble.",
+    "Vitamin E is fat-soluble (an antioxidant in cell membranes).",
+    "Vitamin K is fat-soluble (needed for clotting factors)."
+   ],
+   "trap": "Memory aid for fat-soluble vitamins: 'ADEK'."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Fat-soluble vs water-soluble vitamin classification not found in any downloaded NCERT text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा वसा-विलेय विटामिन नहीं है?",
+   "options": [
+    "विटामिन A",
+    "विटामिन C",
+    "विटामिन E",
+    "विटामिन K"
+   ],
+   "concept": "विटामिन A, D, E और K वसा-विलेय हैं और शरीर की वसा तथा यकृत में संचित हो सकते हैं। B-समूह के विटामिन और विटामिन C जल-विलेय हैं, इसलिए अधिकता मूत्र के साथ निकल जाती है और उन्हें नियमित रूप से लेना पड़ता है।",
+   "optionNotes": [
+    "विटामिन A वसा-विलेय है (यकृत में संचित होता है)।",
+    "सही: विटामिन C (ऐस्कॉर्बिक अम्ल) जल-विलेय है।",
+    "विटामिन E वसा-विलेय है (कोशिका झिल्लियों में प्रति-ऑक्सीकारक)।",
+    "विटामिन K वसा-विलेय है (स्कंदन कारकों के लिए आवश्यक)।"
+   ],
+   "trap": "वसा-विलेय विटामिनों को याद रखने का सूत्र: ‘ADEK’।"
+  }
+ },
+ {
+  "id": "GS-SC-0032",
+  "subtopic": "health-disease",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The BCG vaccine given to newborns under India's Universal Immunisation Programme protects against:",
+  "options": [
+   "Polio",
+   "Measles",
+   "Tuberculosis",
+   "Tetanus"
+  ],
+  "answer": 2,
+  "source": "Ministry of Health and Family Welfare: National Immunisation Schedule (Universal Immunisation Programme)",
+  "solution": {
+   "concept": "BCG (Bacille Calmette–Guérin) is a live attenuated vaccine against tuberculosis, given at birth. TB is caused by the bacterium Mycobacterium tuberculosis.",
+   "optionNotes": [
+    "Polio is prevented by oral polio vaccine (OPV) and IPV.",
+    "Measles is prevented by the MR (measles–rubella) vaccine.",
+    "Correct: BCG protects against tuberculosis, especially its severe childhood forms.",
+    "Tetanus is prevented by tetanus toxoid (as in Td or the pentavalent vaccine)."
+   ]
+  },
+  "hi": {
+   "question": "भारत के सार्वभौमिक टीकाकरण कार्यक्रम के अंतर्गत नवजात शिशुओं को दिया जाने वाला BCG टीका किससे सुरक्षा देता है?",
+   "options": [
+    "पोलियो",
+    "खसरा",
+    "क्षय रोग (तपेदिक)",
+    "टेटनस"
+   ],
+   "concept": "BCG (बैसिलस कैलमेट–गेरिन) क्षय रोग के विरुद्ध एक जीवित क्षीण टीका है, जो जन्म के समय दिया जाता है। क्षय रोग जीवाणु माइकोबैक्टीरियम ट्यूबरकुलोसिस से होता है।",
+   "optionNotes": [
+    "पोलियो की रोकथाम मौखिक पोलियो टीके (OPV) और IPV से होती है।",
+    "खसरे की रोकथाम MR (खसरा–रूबेला) टीके से होती है।",
+    "सही: BCG क्षय रोग से, विशेषतः उसके गंभीर बाल्य रूपों से, सुरक्षा देता है।",
+    "टेटनस की रोकथाम टेटनस टॉक्सॉइड (जैसे Td या पेंटावेलेंट टीके में) से होती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0033",
+  "subtopic": "health-disease",
+  "type": "numerical",
+  "difficulty": 1,
+  "question": "A person has a mass of 72 kg and a height of 1.8 m. Their Body Mass Index (BMI) and WHO weight category are:",
+  "options": [
+   "40 kg/m² — obese",
+   "22.2 kg/m² — normal weight",
+   "2.22 kg/m² — underweight",
+   "26.7 kg/m² — overweight"
+  ],
+  "answer": 1,
+  "calc": "72/1.8**2",
+  "source": "World Health Organization: Body Mass Index classification for adults",
+  "solution": {
+   "concept": "BMI = mass (kg) ÷ height² (m²). WHO adult categories: below 18.5 underweight, 18.5–24.9 normal, 25–29.9 overweight, 30 and above obese.",
+   "steps": [
+    "Height² = 1.8 × 1.8 = 3.24 m²",
+    "BMI = 72 ÷ 3.24 ≈ 22.2 kg/m²",
+    "22.2 lies in 18.5–24.9, so normal weight"
+   ],
+   "optionNotes": [
+    "40 comes from dividing by the height (1.8) instead of its square.",
+    "Correct: 72/3.24 ≈ 22.2 kg/m², normal weight.",
+    "2.22 is a decimal slip, ten times too small.",
+    "26.7 would need a height of about 1.64 m; it does not fit these data."
+   ],
+   "trap": "Square the height in metres; dividing by the height alone gives a falsely 'obese' figure."
+  },
+  "hi": {
+   "question": "किसी व्यक्ति का द्रव्यमान 72 kg और ऊँचाई 1.8 m है। उसका बॉडी मास इंडेक्स (BMI) और WHO श्रेणी क्या है?",
+   "options": [
+    "40 kg/m² — मोटापा",
+    "22.2 kg/m² — सामान्य भार",
+    "2.22 kg/m² — कम भार",
+    "26.7 kg/m² — अधिक भार"
+   ],
+   "concept": "BMI = द्रव्यमान (kg) ÷ ऊँचाई² (m²)। WHO की वयस्क श्रेणियाँ: 18.5 से नीचे कम भार, 18.5–24.9 सामान्य, 25–29.9 अधिक भार, 30 और उससे ऊपर मोटापा।",
+   "optionNotes": [
+    "40 ऊँचाई के वर्ग के बजाय ऊँचाई (1.8) से भाग देने पर आता है।",
+    "सही: 72/3.24 ≈ 22.2 kg/m², सामान्य भार।",
+    "2.22 दशमलव की चूक है, दस गुना कम।",
+    "26.7 के लिए ऊँचाई लगभग 1.64 m होनी चाहिए; यह इन आँकड़ों से मेल नहीं खाता।"
+   ],
+   "trap": "ऊँचाई का मीटर में वर्ग कीजिए; केवल ऊँचाई से भाग देने पर झूठा ‘मोटापा’ मान आता है।"
+  }
+ }
+]

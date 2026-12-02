@@ -1,0 +1,1650 @@
+[
+ {
+  "id": "GS-UP-0041",
+  "subtopic": "up-culture",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (craft or product of Uttar Pradesh) with List-II (place it is best known for):\nList-I\nA. Terracotta (GI-tagged)\nB. Ceramic pottery (GI-tagged)\nC. Glass beads (GI-tagged)\nD. Sports goods (ODOP product)\nList-II\n1. Meerut\n2. Varanasi\n3. Gorakhpur\n4. Khurja",
+  "options": [
+   "A-3, B-4, C-1, D-2",
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-2, D-1",
+   "A-3, B-2, C-4, D-1"
+  ],
+  "answer": 2,
+  "source": "Geographical Indications Registry, Chennai (GI journal entries for Gorakhpur Terracotta, Khurja Pottery, Varanasi Glass Beads); ODOP portal odopup.in (Meerut)",
+  "solution": {
+   "concept": "Gorakhpur is known for terracotta horses and elephants, Khurja (Bulandshahr) for glazed ceramics, Varanasi for glass beads, and Meerut for cricket bats, balls and other sports goods.",
+   "optionNotes": [
+    "Swaps Varanasi and Meerut between C and D.",
+    "Swaps Gorakhpur and Khurja between A and B.",
+    "Correct: A-3, B-4, C-2, D-1.",
+    "Puts Khurja's pottery at Varanasi and the glass beads at Khurja."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश का शिल्प या उत्पाद) का सूची-II (वह स्थान जिसके लिए वह सर्वाधिक प्रसिद्ध है) से मिलान कीजिए:\nसूची-I\nA. टेराकोटा (GI-टैग प्राप्त)\nB. चीनी मिट्टी के बर्तन (GI-टैग प्राप्त)\nC. काँच के मनके (GI-टैग प्राप्त)\nD. खेल का सामान (ODOP उत्पाद)\nसूची-II\n1. मेरठ\n2. वाराणसी\n3. गोरखपुर\n4. खुर्जा",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "concept": "गोरखपुर टेराकोटा के घोड़ों और हाथियों के लिए, खुर्जा (बुलंदशहर) चमकदार चीनी मिट्टी के बर्तनों के लिए, वाराणसी काँच के मनकों के लिए और मेरठ क्रिकेट बैट, गेंद तथा अन्य खेल सामान के लिए प्रसिद्ध है।",
+   "optionNotes": [
+    "C और D के बीच वाराणसी और मेरठ को आपस में बदल देता है।",
+    "A और B के बीच गोरखपुर और खुर्जा को आपस में बदल देता है।",
+    "सही: A-3, B-4, C-2, D-1।",
+    "खुर्जा के बर्तनों को वाराणसी में और काँच के मनकों को खुर्जा में रख देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0042",
+  "subtopic": "up-culture",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (GI-tagged farm product of Uttar Pradesh) with List-II (place or region):\nList-I\nA. Kala Namak rice\nB. Dussehri mango\nC. Surkha guava\nD. Langda mango\nList-II\n1. Malihabad (Lucknow)\n2. Prayagraj (Allahabad)\n3. Varanasi\n4. Siddharthnagar and neighbouring Terai districts",
+  "options": [
+   "A-4, B-1, C-2, D-3",
+   "A-4, B-3, C-2, D-1",
+   "A-1, B-4, C-2, D-3",
+   "A-4, B-1, C-3, D-2"
+  ],
+  "answer": 0,
+  "source": "Geographical Indications Registry (Kalanamak Rice; Malihabadi Dussehri Aam; Allahabad Surkha; Banarasi Langda Aam); ODOP portal (Siddharthnagar: Kala Namak rice)",
+  "solution": {
+   "concept": "Kala Namak is an aromatic rice of the eastern Terai (ODOP product of Siddharthnagar); Dussehri is the Malihabadi mango; Surkha is the red-blushed Allahabad guava; Langda is the Banarasi mango.",
+   "optionNotes": [
+    "Correct: A-4, B-1, C-2, D-3.",
+    "Swaps the two mangoes (Dussehri belongs to Malihabad, Langda to Varanasi).",
+    "Swaps Kala Namak rice and Dussehri mango.",
+    "Swaps the Allahabad guava and the Banarasi mango."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश का GI-टैग प्राप्त कृषि उत्पाद) का सूची-II (स्थान या क्षेत्र) से मिलान कीजिए:\nसूची-I\nA. कालानमक चावल\nB. दशहरी आम\nC. सुर्ख़ा अमरूद\nD. लंगड़ा आम\nसूची-II\n1. मलिहाबाद (लखनऊ)\n2. प्रयागराज (इलाहाबाद)\n3. वाराणसी\n4. सिद्धार्थनगर और निकटवर्ती तराई जनपद",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-3, C-2, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "concept": "कालानमक पूर्वी तराई का सुगंधित चावल है (सिद्धार्थनगर का ODOP उत्पाद); दशहरी मलिहाबादी आम है; सुर्ख़ा लाल आभा वाला इलाहाबादी अमरूद है; लंगड़ा बनारसी आम है।",
+   "optionNotes": [
+    "सही: A-4, B-1, C-2, D-3।",
+    "दोनों आमों को आपस में बदल देता है (दशहरी मलिहाबाद का, लंगड़ा वाराणसी का)।",
+    "कालानमक चावल और दशहरी आम को आपस में बदल देता है।",
+    "इलाहाबादी अमरूद और बनारसी आम को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0043",
+  "subtopic": "up-culture",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Lucknow Zardozi, a GI-tagged craft, is:",
+  "options": [
+   "White-thread shadow-work embroidery on fine muslin",
+   "Embroidery with gold- and silver-coloured metallic thread",
+   "Resist-dyeing of cloth by tying it in knots",
+   "Printing of cloth with carved wooden blocks"
+  ],
+  "answer": 1,
+  "source": "Geographical Indications Registry (Lucknow Zardozi); Ministry of Textiles, Development Commissioner (Handicrafts)",
+  "solution": {
+   "concept": "Zardozi is heavy embroidery done with metallic (zari) threads, sequins and beads, usually on silk, velvet or satin.",
+   "optionNotes": [
+    "This describes chikankari, Lucknow's other famous embroidery.",
+    "Correct: zardozi uses gold/silver metallic thread.",
+    "This is bandhani/tie-dye, associated with Gujarat and Rajasthan.",
+    "This is block printing, done at places such as Farrukhabad and Sanganer."
+   ],
+   "trap": "Both chikankari and zardozi are Lucknow crafts; chikan is white thread work, zardozi is metallic thread work."
+  },
+  "hi": {
+   "question": "लखनऊ की ज़रदोज़ी, एक GI-टैग प्राप्त शिल्प, है:",
+   "options": [
+    "महीन मलमल पर सफ़ेद धागे की छायादार कढ़ाई",
+    "सोने और चाँदी के रंग के धात्विक धागे से कढ़ाई",
+    "कपड़े को गाँठें बाँधकर रोधी रंगाई",
+    "नक्काशीदार लकड़ी के ठप्पों से कपड़े की छपाई"
+   ],
+   "concept": "ज़रदोज़ी धात्विक (ज़री) धागों, सितारों और मनकों से की गई भारी कढ़ाई है, जो प्रायः रेशम, मखमल या साटन पर होती है।",
+   "optionNotes": [
+    "यह चिकनकारी का वर्णन है, लखनऊ की दूसरी प्रसिद्ध कढ़ाई।",
+    "सही: ज़रदोज़ी में सोने/चाँदी के धात्विक धागे का प्रयोग होता है।",
+    "यह बाँधनी/टाई-डाई है, जो गुजरात और राजस्थान से जुड़ी है।",
+    "यह ठप्पा छपाई है, जो फ़र्रुख़ाबाद और सांगानेर जैसे स्थानों पर होती है।"
+   ],
+   "trap": "चिकनकारी और ज़रदोज़ी दोनों लखनऊ के शिल्प हैं; चिकन सफ़ेद धागे का काम है, ज़रदोज़ी धात्विक धागे का।"
+  }
+ },
+ {
+  "id": "GS-UP-0044",
+  "subtopic": "up-culture",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (vocal gharana with roots in Uttar Pradesh) with List-II (associated musician):\nList-I\nA. Kirana gharana\nB. Agra gharana\nC. Rampur-Sahaswan gharana\nD. Banaras gharana (thumri)\nList-II\n1. Ustad Faiyaz Khan\n2. Girija Devi\n3. Ustad Abdul Karim Khan\n4. Ustad Inayat Hussain Khan",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-2, D-4",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-1, C-4, D-2"
+  ],
+  "answer": 3,
+  "source": "Sangeet Natak Akademi, profiles of Hindustani gharanas and artists; Kirana is named after Kairana (Shamli district)",
+  "solution": {
+   "concept": "Abdul Karim Khan founded the Kirana style (from Kairana, Shamli); Faiyaz Khan ('Aftab-e-Mausiqui') was the great Agra gharana singer; Inayat Hussain Khan founded the Rampur-Sahaswan gharana; Girija Devi was the 'queen of thumri' of Banaras.",
+   "optionNotes": [
+    "Swaps the Kirana and Agra masters.",
+    "Swaps Inayat Hussain Khan and Girija Devi.",
+    "Puts Inayat Hussain Khan in Agra and Faiyaz Khan in Rampur-Sahaswan.",
+    "Correct: A-3, B-1, C-4, D-2."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश में जड़ें रखने वाला गायन घराना) का सूची-II (संबद्ध संगीतकार) से मिलान कीजिए:\nसूची-I\nA. किराना घराना\nB. आगरा घराना\nC. रामपुर-सहसवान घराना\nD. बनारस घराना (ठुमरी)\nसूची-II\n1. उस्ताद फ़ैयाज़ ख़ाँ\n2. गिरिजा देवी\n3. उस्ताद अब्दुल करीम ख़ाँ\n4. उस्ताद इनायत हुसैन ख़ाँ",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "concept": "अब्दुल करीम ख़ाँ ने किराना शैली की स्थापना की (कैराना, शामली से); फ़ैयाज़ ख़ाँ (‘आफ़ताब-ए-मौसिक़ी’) आगरा घराने के महान गायक थे; इनायत हुसैन ख़ाँ ने रामपुर-सहसवान घराने की स्थापना की; गिरिजा देवी बनारस की ‘ठुमरी की रानी’ थीं।",
+   "optionNotes": [
+    "किराना और आगरा के उस्तादों को आपस में बदल देता है।",
+    "इनायत हुसैन ख़ाँ और गिरिजा देवी को आपस में बदल देता है।",
+    "इनायत हुसैन ख़ाँ को आगरा में और फ़ैयाज़ ख़ाँ को रामपुर-सहसवान में रख देता है।",
+    "सही: A-3, B-1, C-4, D-2।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0045",
+  "subtopic": "up-culture",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Of the six traditional tabla gharanas, which one did NOT originate in present-day Uttar Pradesh?",
+  "options": [
+   "Ajrada",
+   "Farrukhabad",
+   "Punjab",
+   "Banaras"
+  ],
+  "answer": 2,
+  "source": "Sangeet Natak Akademi, Hindustani percussion traditions (the six tabla gharanas: Delhi, Ajrada, Lucknow, Farrukhabad, Banaras, Punjab)",
+  "solution": {
+   "concept": "Four of the six tabla gharanas are from UP: Ajrada (village in Meerut district), Lucknow, Farrukhabad and Banaras. Delhi and Punjab are the others.",
+   "optionNotes": [
+    "Ajrada is a village in Meerut district, so this gharana is from UP.",
+    "Farrukhabad gharana (Haji Vilayat Ali Khan) is from UP.",
+    "Correct: the Punjab gharana grew up around Lahore (Ustad Allah Rakha, Zakir Hussain).",
+    "Banaras gharana (Pandit Ram Sahai, Kishan Maharaj) is from UP."
+   ],
+   "trap": "Ajrada sounds unfamiliar, but it is in Meerut district."
+  },
+  "hi": {
+   "question": "छह परंपरागत तबला घरानों में से कौन-सा वर्तमान उत्तर प्रदेश में उत्पन्न नहीं हुआ?",
+   "options": [
+    "अजराड़ा",
+    "फ़र्रुख़ाबाद",
+    "पंजाब",
+    "बनारस"
+   ],
+   "concept": "छह तबला घरानों में से चार उत्तर प्रदेश के हैं: अजराड़ा (मेरठ जनपद का गाँव), लखनऊ, फ़र्रुख़ाबाद और बनारस। दिल्ली और पंजाब अन्य हैं।",
+   "optionNotes": [
+    "अजराड़ा मेरठ जनपद का गाँव है, इसलिए यह घराना उत्तर प्रदेश का है।",
+    "फ़र्रुख़ाबाद घराना (हाजी विलायत अली ख़ाँ) उत्तर प्रदेश का है।",
+    "सही: पंजाब घराना लाहौर के आसपास विकसित हुआ (उस्ताद अल्ला रखा, ज़ाकिर हुसैन)।",
+    "बनारस घराना (पंडित राम सहाय, किशन महाराज) उत्तर प्रदेश का है।"
+   ],
+   "trap": "अजराड़ा अपरिचित लगता है, पर वह मेरठ जनपद में है।"
+  }
+ },
+ {
+  "id": "GS-UP-0046",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Shehnai maestro Ustad Bismillah Khan, awarded the Bharat Ratna in 2001, lived and performed for most of his life in:",
+  "options": [
+   "Lucknow",
+   "Varanasi",
+   "Agra",
+   "Prayagraj"
+  ],
+  "answer": 1,
+  "source": "Sangeet Natak Akademi, profile of Ustad Bismillah Khan; Government of India, list of Bharat Ratna awardees",
+  "solution": {
+   "concept": "Born at Dumraon (Bihar), Bismillah Khan grew up in Varanasi, played shehnai at its temples and ghats, and is buried there.",
+   "optionNotes": [
+    "Lucknow is known for Kathak and thumri, not for Bismillah Khan.",
+    "Correct: Varanasi was his home and karmabhoomi.",
+    "Agra is known for its vocal gharana, not for him.",
+    "Prayagraj was not his home."
+   ]
+  },
+  "hi": {
+   "question": "शहनाई वादक उस्ताद बिस्मिल्लाह ख़ाँ, जिन्हें 2001 में भारत रत्न मिला, ने अपने जीवन का अधिकांश समय कहाँ रहकर और कला-प्रदर्शन करते हुए बिताया?",
+   "options": [
+    "लखनऊ",
+    "वाराणसी",
+    "आगरा",
+    "प्रयागराज"
+   ],
+   "concept": "डुमरांव (बिहार) में जन्मे बिस्मिल्लाह ख़ाँ वाराणसी में पले-बढ़े, वहाँ के मंदिरों और घाटों पर शहनाई बजाई, और वहीं दफ़नाए गए।",
+   "optionNotes": [
+    "लखनऊ कथक और ठुमरी के लिए प्रसिद्ध है, बिस्मिल्लाह ख़ाँ के लिए नहीं।",
+    "सही: वाराणसी उनका घर और कर्मभूमि थी।",
+    "आगरा अपने गायन घराने के लिए प्रसिद्ध है, उनके लिए नहीं।",
+    "प्रयागराज उनका घर नहीं था।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0047",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The light classical form thumri received its greatest patronage at the court of which Nawab of Awadh, himself a composer under the pen name 'Akhtar Piya'?",
+  "options": [
+   "Asaf-ud-Daula",
+   "Saadat Ali Khan",
+   "Wajid Ali Shah",
+   "Shuja-ud-Daula"
+  ],
+  "answer": 2,
+  "source": "Sangeet Natak Akademi, note on thumri and the Lucknow court; NCERT Class 11 Fine Arts (An Introduction to Indian Art)",
+  "solution": {
+   "concept": "Thumri and Kathak flourished at Lucknow under Wajid Ali Shah, a poet-musician who wrote as 'Akhtar Piya'.",
+   "optionNotes": [
+    "Asaf-ud-Daula is remembered for buildings such as the Bara Imambara.",
+    "Saadat Ali Khan is remembered for the 1801 treaty with Wellesley.",
+    "Correct: Wajid Ali Shah was the great patron of thumri.",
+    "Shuja-ud-Daula fought at Buxar; he is not linked with thumri."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Thumri and Wajid Ali Shah as composer not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "उप-शास्त्रीय विधा ठुमरी को अवध के किस नवाब के दरबार में सर्वाधिक संरक्षण मिला, जो स्वयं ‘अख़्तर पिया’ उपनाम से रचनाएँ करते थे?",
+   "options": [
+    "आसफ़-उद-दौला",
+    "सआदत अली ख़ाँ",
+    "वाजिद अली शाह",
+    "शुजा-उद-दौला"
+   ],
+   "concept": "ठुमरी और कथक वाजिद अली शाह के अधीन लखनऊ में फले-फूले, जो कवि-संगीतकार थे और ‘अख़्तर पिया’ नाम से लिखते थे।",
+   "optionNotes": [
+    "आसफ़-उद-दौला बड़ा इमामबाड़ा जैसी इमारतों के लिए स्मरण किए जाते हैं।",
+    "सआदत अली ख़ाँ वेलेज़ली के साथ 1801 की संधि के लिए स्मरण किए जाते हैं।",
+    "सही: वाजिद अली शाह ठुमरी के महान संरक्षक थे।",
+    "शुजा-उद-दौला बक्सर में लड़े; उनका ठुमरी से कोई संबंध नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0048",
+  "subtopic": "up-culture",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (folk song genre of Uttar Pradesh) with List-II (description):\nList-I\nA. Chaiti\nB. Birha\nC. Rasiya\nD. Sohar\nList-II\n1. Songs of the spring month of Chaitra\n2. Songs sung on the birth of a child\n3. Folk song of the Ahir community of eastern Uttar Pradesh\n4. Songs of the Braj region, especially at Holi",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-4, D-2",
+   "A-1, B-4, C-3, D-2",
+   "A-1, B-3, C-2, D-4"
+  ],
+  "answer": 0,
+  "source": "Sangeet Natak Akademi / Indira Gandhi National Centre for the Arts, folk music of Uttar Pradesh; UP Sangeet Natak Akademi",
+  "solution": {
+   "concept": "Chaiti is named after Chaitra; Birha is the Ahir song tradition of Purvanchal; Rasiya is the Braj Holi song; Sohar celebrates childbirth.",
+   "optionNotes": [
+    "Correct: A-1, B-3, C-4, D-2.",
+    "Swaps Chaiti and Birha.",
+    "Swaps Birha and Rasiya.",
+    "Swaps Rasiya and Sohar."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश की लोकगीत विधा) का सूची-II (विवरण) से मिलान कीजिए:\nसूची-I\nA. चैती\nB. बिरहा\nC. रसिया\nD. सोहर\nसूची-II\n1. वसंत माह चैत्र के गीत\n2. शिशु-जन्म पर गाए जाने वाले गीत\n3. पूर्वी उत्तर प्रदेश के अहीर समुदाय का लोकगीत\n4. ब्रज क्षेत्र के गीत, विशेषकर होली पर",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "concept": "चैती का नाम चैत्र पर है; बिरहा पूर्वांचल की अहीर गीत-परंपरा है; रसिया ब्रज का होली गीत है; सोहर शिशु-जन्म का उत्सव गीत है।",
+   "optionNotes": [
+    "सही: A-1, B-3, C-4, D-2।",
+    "चैती और बिरहा को आपस में बदल देता है।",
+    "बिरहा और रसिया को आपस में बदल देता है।",
+    "रसिया और सोहर को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0049",
+  "subtopic": "up-culture",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Charkula, a folk dance of the Braj region of Uttar Pradesh, is best known for:",
+  "options": [
+   "A dancer balancing a large multi-tiered pyramid of lit lamps on her head",
+   "Dancers wearing demon masks to enact the Ramayana",
+   "Martial sword play by men in pairs",
+   "Drums tied to the waist and beaten while leaping"
+  ],
+  "answer": 0,
+  "source": "Ministry of Culture, North Central Zone Cultural Centre (Prayagraj), folk dances of Uttar Pradesh",
+  "solution": {
+   "concept": "In Charkula a veiled woman dances with a heavy circular wooden tower of oil lamps balanced on her head, a Braj tradition linked to Radha.",
+   "optionNotes": [
+    "Correct: Charkula is the lamp-pyramid dance of Braj.",
+    "Masked Ramayana performances describe forms such as Chhau or Ramlila, not Charkula.",
+    "Sword play is a martial dance, not Charkula.",
+    "Drum dances are found elsewhere; Charkula involves a lamp tower."
+   ]
+  },
+  "hi": {
+   "question": "चरकुला, उत्तर प्रदेश के ब्रज क्षेत्र का लोक नृत्य, किसके लिए सबसे प्रसिद्ध है?",
+   "options": [
+    "नर्तकी द्वारा सिर पर जलते दीपकों का विशाल बहुस्तरीय पिरामिड संतुलित करना",
+    "रामायण के मंचन के लिए राक्षस के मुखौटे पहने नर्तक",
+    "जोड़ियों में पुरुषों का तलवार का युद्ध-कौशल",
+    "कमर में बँधे ढोल बजाते हुए कूदना"
+   ],
+   "concept": "चरकुला में घूँघट वाली महिला सिर पर तेल के दीपकों की भारी वृत्ताकार लकड़ी की मीनार संतुलित करके नाचती है, जो राधा से जुड़ी ब्रज की परंपरा है।",
+   "optionNotes": [
+    "सही: चरकुला ब्रज का दीप-पिरामिड नृत्य है।",
+    "मुखौटे वाले रामायण प्रदर्शन छऊ या रामलीला जैसे रूपों का वर्णन हैं, चरकुला का नहीं।",
+    "तलवारबाज़ी एक युद्ध नृत्य है, चरकुला नहीं।",
+    "ढोल नृत्य अन्यत्र मिलते हैं; चरकुला में दीपकों की मीनार होती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0050",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Rai, a vigorous folk dance performed at festivals and weddings, is associated with which region of Uttar Pradesh?",
+  "options": [
+   "Braj",
+   "Rohilkhand",
+   "Bundelkhand",
+   "Awadh"
+  ],
+  "answer": 2,
+  "source": "Ministry of Culture, North Central Zone Cultural Centre, folk dances of Uttar Pradesh (Bundelkhand)",
+  "solution": {
+   "concept": "Rai is the signature folk dance of Bundelkhand (Jhansi, Lalitpur and the adjoining MP districts).",
+   "optionNotes": [
+    "Braj is known for Raslila and Charkula.",
+    "Rohilkhand is not the home of Rai.",
+    "Correct: Rai belongs to Bundelkhand.",
+    "Awadh is known for Kathak and Nautanki traditions, not Rai."
+   ]
+  },
+  "hi": {
+   "question": "राई, त्योहारों और विवाहों में किया जाने वाला ओजपूर्ण लोक नृत्य, उत्तर प्रदेश के किस क्षेत्र से संबद्ध है?",
+   "options": [
+    "ब्रज",
+    "रुहेलखंड",
+    "बुंदेलखंड",
+    "अवध"
+   ],
+   "concept": "राई बुंदेलखंड (झाँसी, ललितपुर और निकटवर्ती मध्य प्रदेश के जनपद) का प्रतिनिधि लोक नृत्य है।",
+   "optionNotes": [
+    "ब्रज रासलीला और चरकुला के लिए जाना जाता है।",
+    "रुहेलखंड राई का घर नहीं है।",
+    "सही: राई बुंदेलखंड का है।",
+    "अवध कथक और नौटंकी परंपराओं के लिए जाना जाता है, राई के लिए नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0051",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Nautanki, the folk musical theatre of Uttar Pradesh, developed two well-known schools (styles) centred on:",
+  "options": [
+   "Lucknow and Varanasi",
+   "Mathura and Agra",
+   "Meerut and Bareilly",
+   "Hathras and Kanpur"
+  ],
+  "answer": 3,
+  "source": "Sangeet Natak Akademi, note on Nautanki; Kathryn Hansen, Grounds for Play: The Nautanki Theatre of North India",
+  "solution": {
+   "concept": "In the early 20th century the Hathras and Kanpur akharas (troupes and their styles) became the two leading schools of Nautanki.",
+   "optionNotes": [
+    "Lucknow and Varanasi are classical music and Kathak centres, not the Nautanki schools.",
+    "Mathura and Agra form the Braj belt, known for Raslila.",
+    "Meerut and Bareilly are not the two Nautanki schools.",
+    "Correct: the Hathrasi and Kanpuri styles."
+   ]
+  },
+  "hi": {
+   "question": "नौटंकी, उत्तर प्रदेश का लोक संगीत-नाट्य, के दो सुप्रसिद्ध संप्रदाय (शैलियाँ) किन पर केंद्रित थे?",
+   "options": [
+    "लखनऊ और वाराणसी",
+    "मथुरा और आगरा",
+    "मेरठ और बरेली",
+    "हाथरस और कानपुर"
+   ],
+   "concept": "20वीं शताब्दी के आरंभ में हाथरस और कानपुर के अखाड़े (मंडलियाँ और उनकी शैलियाँ) नौटंकी के दो प्रमुख संप्रदाय बन गए।",
+   "optionNotes": [
+    "लखनऊ और वाराणसी शास्त्रीय संगीत और कथक के केंद्र हैं, नौटंकी के संप्रदाय नहीं।",
+    "मथुरा और आगरा ब्रज क्षेत्र बनाते हैं, जो रासलीला के लिए जाना जाता है।",
+    "मेरठ और बरेली नौटंकी के दो संप्रदाय नहीं हैं।",
+    "सही: हाथरसी और कानपुरी शैलियाँ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0052",
+  "subtopic": "up-culture",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (literary work) with List-II (author linked with Uttar Pradesh):\nList-I\nA. Padmavat\nB. Sursagar\nC. Kamayani\nD. Godan\nList-II\n1. Premchand\n2. Surdas\n3. Jaishankar Prasad\n4. Malik Muhammad Jayasi",
+  "options": [
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-3, D-1",
+   "A-3, B-2, C-4, D-1"
+  ],
+  "answer": 2,
+  "source": "NCERT Hindi (Antra/Aroh) author introductions; Sahitya Akademi, history of Hindi literature",
+  "solution": {
+   "concept": "Jayasi of Jais wrote Padmavat in Awadhi; Surdas wrote the Sursagar in Braj; Jaishankar Prasad of Varanasi wrote the epic Kamayani; Premchand wrote the novel Godan.",
+   "optionNotes": [
+    "Swaps Kamayani and Godan.",
+    "Swaps Padmavat and Sursagar.",
+    "Correct: A-4, B-2, C-3, D-1.",
+    "Swaps Padmavat and Kamayani."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Padmavat by Jayasi is in lehs2/lehs202.txt; Sursagar, Kamayani, Godan not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (साहित्यिक कृति) का सूची-II (उत्तर प्रदेश से जुड़े लेखक) से मिलान कीजिए:\nसूची-I\nA. पद्मावत\nB. सूरसागर\nC. कामायनी\nD. गोदान\nसूची-II\n1. प्रेमचंद\n2. सूरदास\n3. जयशंकर प्रसाद\n4. मलिक मुहम्मद जायसी",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "concept": "जायस के जायसी ने पद्मावत अवधी में लिखा; सूरदास ने सूरसागर ब्रज में लिखा; वाराणसी के जयशंकर प्रसाद ने महाकाव्य कामायनी लिखा; प्रेमचंद ने उपन्यास गोदान लिखा।",
+   "optionNotes": [
+    "कामायनी और गोदान को आपस में बदल देता है।",
+    "पद्मावत और सूरसागर को आपस में बदल देता है।",
+    "सही: A-4, B-2, C-3, D-1।",
+    "पद्मावत और कामायनी को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0053",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Sant Kabir spent the last days of his life, and has his samadhi and mazar, at:",
+  "options": [
+   "Kashi (Varanasi)",
+   "Kara",
+   "Jaunpur",
+   "Maghar"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 7 History 'Our Pasts II', Ch 8 (Devotional Paths: Kabir); UP Tourism, Maghar (Sant Kabir Nagar)",
+  "solution": {
+   "concept": "Kabir lived in Varanasi but went to Maghar (now in Sant Kabir Nagar district) to die, defying the belief that dying there brought a bad rebirth; both a samadhi and a mazar stand there.",
+   "optionNotes": [
+    "Kashi was where Kabir lived and worked, not where he died.",
+    "Kara (Kaushambi) is linked with the saint Malukdas, not Kabir's death.",
+    "Jaunpur was the Sharqi capital, not Kabir's resting place.",
+    "Correct: Kabir died at Maghar."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Kabir panth in Varanasi is mentioned (lehs2/lehs202.txt) but not Maghar.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संत कबीर ने अपने जीवन के अंतिम दिन कहाँ बिताए, और उनकी समाधि और मज़ार कहाँ हैं?",
+   "options": [
+    "काशी (वाराणसी)",
+    "कड़ा",
+    "जौनपुर",
+    "मगहर"
+   ],
+   "concept": "कबीर वाराणसी में रहे, किंतु वहाँ मरने से अगले जन्म के बुरे होने की मान्यता को चुनौती देने हेतु वे मरने के लिए मगहर (अब संत कबीर नगर जनपद में) गए; वहाँ समाधि और मज़ार दोनों हैं।",
+   "optionNotes": [
+    "काशी में कबीर रहे और कार्य किया, वहाँ उनकी मृत्यु नहीं हुई।",
+    "कड़ा (कौशांबी) संत मलूकदास से जुड़ा है, कबीर की मृत्यु से नहीं।",
+    "जौनपुर शर्की राजधानी था, कबीर का समाधि-स्थल नहीं।",
+    "सही: कबीर की मृत्यु मगहर में हुई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0054",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Munshi Premchand was born in 1880 at:",
+  "options": [
+   "Mubarakpur (Azamgarh)",
+   "Lamhi, near Varanasi",
+   "Jais",
+   "Sandila"
+  ],
+  "answer": 1,
+  "source": "Sahitya Akademi, Makers of Indian Literature: Premchand; NCERT Hindi textbook author note",
+  "solution": {
+   "concept": "Dhanpat Rai Srivastava ('Premchand') was born at Lamhi village near Varanasi, where a memorial now stands.",
+   "optionNotes": [
+    "Mubarakpur (Azamgarh) is known for silk weaving, not as Premchand's birthplace.",
+    "Correct: Premchand was born at Lamhi.",
+    "Jais is the home of Malik Muhammad Jayasi.",
+    "Sandila (Hardoi) is known for its laddoos."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Premchand birthplace not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मुंशी प्रेमचंद का जन्म 1880 में कहाँ हुआ था?",
+   "options": [
+    "मुबारकपुर (आज़मगढ़)",
+    "लमही, वाराणसी के निकट",
+    "जायस",
+    "सँडीला"
+   ],
+   "concept": "धनपत राय श्रीवास्तव (‘प्रेमचंद’) का जन्म वाराणसी के निकट लमही गाँव में हुआ था, जहाँ अब उनका स्मारक है।",
+   "optionNotes": [
+    "मुबारकपुर (आज़मगढ़) रेशम बुनाई के लिए जाना जाता है, प्रेमचंद की जन्मभूमि के रूप में नहीं।",
+    "सही: प्रेमचंद का जन्म लमही में हुआ।",
+    "जायस मलिक मुहम्मद जायसी का घर है।",
+    "सँडीला (हरदोई) अपने लड्डुओं के लिए जाना जाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0055",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which writer of Varanasi is regarded as the father of modern Hindi literature and Hindi theatre?",
+  "options": [
+   "Mahavir Prasad Dwivedi",
+   "Ramchandra Shukla",
+   "Bharatendu Harishchandra",
+   "Premchand"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 History, India and the Contemporary World II, Novels, Society and History",
+  "solution": {
+   "concept": "Bharatendu Harishchandra (1850–1885) of Varanasi wrote plays such as Andher Nagari and gave his name to the 'Bharatendu Yug' of modern Hindi.",
+   "optionNotes": [
+    "Dwivedi edited Saraswati and shaped Khari Boli prose in the next era (Dwivedi Yug).",
+    "Ramchandra Shukla was the great historian and critic of Hindi literature.",
+    "Correct: Bharatendu Harishchandra.",
+    "Premchand is the great novelist and story writer, not the 'father of modern Hindi'."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "jess3/jess308.txt",
+   "quote": "Bharatendu Harishchandra, the pioneer of modern Hindi literature",
+   "note": "Varanasi and theatre not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वाराणसी के किस लेखक को आधुनिक हिंदी साहित्य और हिंदी रंगमंच का जनक माना जाता है?",
+   "options": [
+    "महावीर प्रसाद द्विवेदी",
+    "रामचंद्र शुक्ल",
+    "भारतेंदु हरिश्चंद्र",
+    "प्रेमचंद"
+   ],
+   "concept": "वाराणसी के भारतेंदु हरिश्चंद्र (1850–1885) ने अंधेर नगरी जैसे नाटक लिखे और आधुनिक हिंदी के ‘भारतेंदु युग’ को अपना नाम दिया।",
+   "optionNotes": [
+    "द्विवेदी ने सरस्वती का संपादन किया और अगले युग (द्विवेदी युग) में खड़ी बोली गद्य को आकार दिया।",
+    "रामचंद्र शुक्ल हिंदी साहित्य के महान इतिहासकार और आलोचक थे।",
+    "सही: भारतेंदु हरिश्चंद्र।",
+    "प्रेमचंद महान उपन्यासकार और कहानीकार हैं, ‘आधुनिक हिंदी के जनक’ नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0056",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Nagari Pracharini Sabha, founded in 1893 to promote Hindi and the Devanagari script, was set up at:",
+  "options": [
+   "Varanasi",
+   "Prayagraj",
+   "Agra",
+   "Lucknow"
+  ],
+  "answer": 0,
+  "source": "Nagari Pracharini Sabha, Varanasi (institutional history); Ramchandra Shukla, Hindi Sahitya ka Itihas",
+  "solution": {
+   "concept": "Shyam Sundar Das and fellow students founded the Sabha at Varanasi in 1893; it later published the Hindi Shabdsagar dictionary.",
+   "optionNotes": [
+    "Correct: it was founded in Varanasi.",
+    "Prayagraj had the Hindi Sahitya Sammelan (1910), a different body.",
+    "Agra was not its base.",
+    "Lucknow was not its base."
+   ],
+   "trap": "Don't confuse the Nagari Pracharini Sabha (Varanasi, 1893) with the Hindi Sahitya Sammelan (Prayag, 1910)."
+  },
+  "hi": {
+   "question": "नागरी प्रचारिणी सभा, जिसकी स्थापना 1893 में हिंदी और देवनागरी लिपि के प्रचार के लिए हुई, कहाँ स्थापित हुई थी?",
+   "options": [
+    "वाराणसी",
+    "प्रयागराज",
+    "आगरा",
+    "लखनऊ"
+   ],
+   "concept": "श्यामसुंदर दास और उनके सहपाठियों ने 1893 में वाराणसी में सभा की स्थापना की; उसने बाद में हिंदी शब्दसागर कोश प्रकाशित किया।",
+   "optionNotes": [
+    "सही: इसकी स्थापना वाराणसी में हुई थी।",
+    "प्रयागराज में हिंदी साहित्य सम्मेलन (1910) था, जो एक भिन्न संस्था है।",
+    "आगरा इसका केंद्र नहीं था।",
+    "लखनऊ इसका केंद्र नहीं था।"
+   ],
+   "trap": "नागरी प्रचारिणी सभा (वाराणसी, 1893) को हिंदी साहित्य सम्मेलन (प्रयाग, 1910) से न मिलाएँ।"
+  }
+ },
+ {
+  "id": "GS-UP-0057",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The first Urdu writer to receive the Jnanpith Award (1969), for the collection Gul-e-Naghma, was:",
+  "options": [
+   "Qurratulain Hyder",
+   "Ali Sardar Jafri",
+   "Shahryar",
+   "Firaq Gorakhpuri"
+  ],
+  "answer": 3,
+  "source": "Bharatiya Jnanpith, list of Jnanpith laureates",
+  "solution": {
+   "concept": "Raghupati Sahay 'Firaq Gorakhpuri', born in Gorakhpur and long a teacher at Allahabad University, won the Jnanpith in 1969.",
+   "optionNotes": [
+    "Qurratulain Hyder received the Jnanpith in 1989.",
+    "Ali Sardar Jafri received it in 1997.",
+    "Shahryar (of Aligarh) received it in 2008.",
+    "Correct: Firaq Gorakhpuri (1969)."
+   ]
+  },
+  "hi": {
+   "question": "गुल-ए-नग़मा संग्रह के लिए ज्ञानपीठ पुरस्कार (1969) पाने वाले प्रथम उर्दू लेखक कौन थे?",
+   "options": [
+    "क़ुर्रतुलऐन हैदर",
+    "अली सरदार जाफ़री",
+    "शहरयार",
+    "फ़िराक़ गोरखपुरी"
+   ],
+   "concept": "रघुपति सहाय ‘फ़िराक़ गोरखपुरी’, जो गोरखपुर में जन्मे और इलाहाबाद विश्वविद्यालय में लंबे समय तक शिक्षक रहे, ने 1969 में ज्ञानपीठ पाया।",
+   "optionNotes": [
+    "क़ुर्रतुलऐन हैदर को ज्ञानपीठ 1989 में मिला।",
+    "अली सरदार जाफ़री को यह 1997 में मिला।",
+    "शहरयार (अलीगढ़ के) को यह 2008 में मिला।",
+    "सही: फ़िराक़ गोरखपुरी (1969)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0058",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Urdu and Persian poet Mirza Ghalib was born in 1797 at:",
+  "options": [
+   "Delhi",
+   "Agra",
+   "Lucknow",
+   "Rampur"
+  ],
+  "answer": 1,
+  "source": "Sahitya Akademi, Makers of Indian Literature: Ghalib",
+  "solution": {
+   "concept": "Mirza Asadullah Khan Ghalib was born in Agra (Akbarabad) and moved to Delhi as a young man.",
+   "optionNotes": [
+    "Delhi is where he lived and died, not where he was born.",
+    "Correct: Ghalib was born in Agra.",
+    "Lucknow was not his birthplace.",
+    "Rampur's Nawab was one of his patrons in later life."
+   ]
+  },
+  "hi": {
+   "question": "उर्दू और फ़ारसी कवि मिर्ज़ा ग़ालिब का जन्म 1797 में कहाँ हुआ था?",
+   "options": [
+    "दिल्ली",
+    "आगरा",
+    "लखनऊ",
+    "रामपुर"
+   ],
+   "concept": "मिर्ज़ा असदुल्लाह ख़ाँ ग़ालिब का जन्म आगरा (अकबराबाद) में हुआ और युवावस्था में वे दिल्ली चले गए।",
+   "optionNotes": [
+    "दिल्ली वह स्थान है जहाँ वे रहे और मरे, जहाँ जन्मे नहीं।",
+    "सही: ग़ालिब का जन्म आगरा में हुआ।",
+    "लखनऊ उनकी जन्मभूमि नहीं थी।",
+    "रामपुर के नवाब उनके बाद के जीवन में उनके संरक्षकों में थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0059",
+  "subtopic": "up-culture",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (fair) with List-II (district of Uttar Pradesh):\nList-I\nA. Nauchandi Mela\nB. Bateshwar fair (cattle fair on the Yamuna)\nC. Dadri Mela (Kartik Purnima cattle fair)\nD. Devi Patan fair (Tulsipur)\nList-II\n1. Agra\n2. Ballia\n3. Meerut\n4. Balrampur",
+  "options": [
+   "A-1, B-3, C-2, D-4",
+   "A-3, B-1, C-4, D-2",
+   "A-3, B-2, C-1, D-4",
+   "A-3, B-1, C-2, D-4"
+  ],
+  "answer": 3,
+  "source": "Uttar Pradesh Tourism and district administration websites (Meerut, Agra, Ballia, Balrampur): fairs and festivals",
+  "solution": {
+   "concept": "Nauchandi is Meerut's spring fair; Bateshwar (Agra) holds a large animal fair in Kartik; Ballia's Dadri Mela is a Kartik Purnima cattle fair; the Devi Patan shrine at Tulsipur (Balrampur) holds a Navratri fair.",
+   "optionNotes": [
+    "Swaps Meerut and Agra.",
+    "Swaps Ballia and Balrampur.",
+    "Swaps Agra and Ballia.",
+    "Correct: A-3, B-1, C-2, D-4."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (मेला) का सूची-II (उत्तर प्रदेश का जनपद) से मिलान कीजिए:\nसूची-I\nA. नौचंदी मेला\nB. बटेश्वर मेला (यमुना पर पशु मेला)\nC. ददरी मेला (कार्तिक पूर्णिमा का पशु मेला)\nD. देवीपाटन मेला (तुलसीपुर)\nसूची-II\n1. आगरा\n2. बलिया\n3. मेरठ\n4. बलरामपुर",
+   "options": [
+    "A-1, B-3, C-2, D-4",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-2, C-1, D-4",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "concept": "नौचंदी मेरठ का वसंतकालीन मेला है; बटेश्वर (आगरा) में कार्तिक में बड़ा पशु मेला लगता है; बलिया का ददरी मेला कार्तिक पूर्णिमा का पशु मेला है; तुलसीपुर (बलरामपुर) के देवीपाटन मंदिर में नवरात्र का मेला लगता है।",
+   "optionNotes": [
+    "मेरठ और आगरा को आपस में बदल देता है।",
+    "बलिया और बलरामपुर को आपस में बदल देता है।",
+    "आगरा और बलिया को आपस में बदल देता है।",
+    "सही: A-3, B-1, C-2, D-4।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0060",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "'Lathmar Holi', in which women playfully beat men with sticks, is famously celebrated at:",
+  "options": [
+   "Gokul",
+   "Barsana",
+   "Vrindavan",
+   "Govardhan"
+  ],
+  "answer": 1,
+  "source": "UP Tourism, Braj Holi (Barsana and Nandgaon)",
+  "solution": {
+   "concept": "Lathmar Holi is played at Barsana (Radha's village) and the next day at Nandgaon, in Mathura district.",
+   "optionNotes": [
+    "Gokul is known for its Chhadimar Holi, a different custom.",
+    "Correct: Barsana is the home of Lathmar Holi.",
+    "Vrindavan is known for its flower and colour Holi at the temples.",
+    "Govardhan is known for the parikrama, not Lathmar Holi."
+   ]
+  },
+  "hi": {
+   "question": "‘लट्ठमार होली’, जिसमें महिलाएँ पुरुषों को हँसी-खेल में लाठियों से मारती हैं, कहाँ प्रसिद्ध रूप से मनाई जाती है?",
+   "options": [
+    "गोकुल",
+    "बरसाना",
+    "वृंदावन",
+    "गोवर्धन"
+   ],
+   "concept": "लट्ठमार होली मथुरा जनपद में बरसाना (राधा के गाँव) में और अगले दिन नंदगाँव में खेली जाती है।",
+   "optionNotes": [
+    "गोकुल छड़ीमार होली के लिए जाना जाता है, जो भिन्न प्रथा है।",
+    "सही: बरसाना लट्ठमार होली का घर है।",
+    "वृंदावन मंदिरों की फूल और रंग वाली होली के लिए जाना जाता है।",
+    "गोवर्धन परिक्रमा के लिए जाना जाता है, लट्ठमार होली के लिए नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0061",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Dev Deepawali, when the river ghats are lit with lakhs of earthen lamps on Kartik Purnima, is a famous festival of:",
+  "options": [
+   "Ayodhya",
+   "Prayagraj",
+   "Mathura",
+   "Varanasi"
+  ],
+  "answer": 3,
+  "source": "UP Tourism, Dev Deepawali, Varanasi",
+  "solution": {
+   "concept": "Dev Deepawali, the 'Diwali of the gods', falls on Kartik Purnima, fifteen days after Diwali, on the ghats of Varanasi.",
+   "optionNotes": [
+    "Ayodhya's lamp festival is the Deepotsav held on the eve of Diwali.",
+    "Prayagraj is known for the Magh Mela and Kumbh.",
+    "Mathura is known for Janmashtami and Holi.",
+    "Correct: Dev Deepawali is celebrated at Varanasi."
+   ]
+  },
+  "hi": {
+   "question": "देव दीपावली, जब कार्तिक पूर्णिमा पर नदी के घाट लाखों मिट्टी के दीपों से जगमगा उठते हैं, किस नगर का प्रसिद्ध उत्सव है?",
+   "options": [
+    "अयोध्या",
+    "प्रयागराज",
+    "मथुरा",
+    "वाराणसी"
+   ],
+   "concept": "देव दीपावली, ‘देवताओं की दीवाली’, दीवाली के पंद्रह दिन बाद कार्तिक पूर्णिमा को वाराणसी के घाटों पर मनाई जाती है।",
+   "optionNotes": [
+    "अयोध्या का दीप उत्सव दीपोत्सव है जो दीवाली की पूर्व संध्या पर होता है।",
+    "प्रयागराज माघ मेले और कुंभ के लिए जाना जाता है।",
+    "मथुरा जन्माष्टमी और होली के लिए जाना जाता है।",
+    "सही: देव दीपावली वाराणसी में मनाई जाती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0062",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which performing tradition, with celebrated versions at Ayodhya, Ramnagar (Varanasi) and Vrindavan, was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2008?",
+  "options": [
+   "Raslila",
+   "Ramlila",
+   "Nautanki",
+   "Kathak"
+  ],
+  "answer": 1,
+  "source": "UNESCO Intangible Cultural Heritage list: 'Ramlila, the traditional performance of the Ramayana' (2008)",
+  "solution": {
+   "concept": "Ramlila, the staged Ramayana held around Dussehra, is on UNESCO's ICH list; the month-long Ramnagar Ramlila uses the whole town as its stage.",
+   "optionNotes": [
+    "Raslila (Krishna's dance-drama of Braj) is not on the UNESCO list.",
+    "Correct: Ramlila was inscribed in 2008.",
+    "Nautanki is not on the UNESCO list.",
+    "Kathak is a classical dance and is not on the UNESCO list."
+   ]
+  },
+  "hi": {
+   "question": "कौन-सी प्रदर्शन परंपरा, जिसके प्रसिद्ध रूप अयोध्या, रामनगर (वाराणसी) और वृंदावन में हैं, 2008 में यूनेस्को की मानवता की अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में अंकित की गई?",
+   "options": [
+    "रासलीला",
+    "रामलीला",
+    "नौटंकी",
+    "कथक"
+   ],
+   "concept": "रामलीला, दशहरे के आसपास होने वाला मंचित रामायण, यूनेस्को की ICH सूची में है; रामनगर की माह भर चलने वाली रामलीला पूरे नगर को अपना मंच बनाती है।",
+   "optionNotes": [
+    "रासलीला (ब्रज का कृष्ण नृत्य-नाट्य) यूनेस्को सूची में नहीं है।",
+    "सही: रामलीला 2008 में अंकित हुई।",
+    "नौटंकी यूनेस्को सूची में नहीं है।",
+    "कथक एक शास्त्रीय नृत्य है और यूनेस्को सूची में नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0063",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Chhota Imambara (Imambara Hussainabad Mubarak) of Lucknow was built in 1838 by:",
+  "options": [
+   "Muhammad Ali Shah",
+   "Asaf-ud-Daula",
+   "Wajid Ali Shah",
+   "Ghazi-ud-din Haidar"
+  ],
+  "answer": 0,
+  "source": "UP Tourism, Lucknow: Chhota Imambara; ASI/Hussainabad Trust notes",
+  "solution": {
+   "concept": "Nawab Muhammad Ali Shah built the Chhota Imambara as his own mausoleum; he and his mother are buried there.",
+   "optionNotes": [
+    "Correct: Muhammad Ali Shah built it in 1838.",
+    "Asaf-ud-Daula built the Bara Imambara and Rumi Darwaza (1784).",
+    "Wajid Ali Shah built the Qaiserbagh complex.",
+    "Ghazi-ud-din Haidar was the first King of Awadh; he did not build this Imambara."
+   ],
+   "trap": "Bara Imambara = Asaf-ud-Daula; Chhota Imambara = Muhammad Ali Shah."
+  },
+  "hi": {
+   "question": "लखनऊ का छोटा इमामबाड़ा (इमामबाड़ा हुसैनाबाद मुबारक) 1838 में किसने बनवाया?",
+   "options": [
+    "मुहम्मद अली शाह",
+    "आसफ़-उद-दौला",
+    "वाजिद अली शाह",
+    "ग़ाज़ी-उद-दीन हैदर"
+   ],
+   "concept": "नवाब मुहम्मद अली शाह ने छोटा इमामबाड़ा अपने मक़बरे के रूप में बनवाया; वे और उनकी माता वहीं दफ़न हैं।",
+   "optionNotes": [
+    "सही: मुहम्मद अली शाह ने इसे 1838 में बनवाया।",
+    "आसफ़-उद-दौला ने बड़ा इमामबाड़ा और रूमी दरवाज़ा (1784) बनवाए।",
+    "वाजिद अली शाह ने क़ैसरबाग़ परिसर बनवाया।",
+    "ग़ाज़ी-उद-दीन हैदर अवध के प्रथम बादशाह थे; उन्होंने यह इमामबाड़ा नहीं बनवाया।"
+   ],
+   "trap": "बड़ा इमामबाड़ा = आसफ़-उद-दौला; छोटा इमामबाड़ा = मुहम्मद अली शाह।"
+  }
+ },
+ {
+  "id": "GS-UP-0064",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The tomb of Itimad-ud-Daulah at Agra, often called the 'Baby Taj' and an early Mughal example of pietra dura inlay in white marble, was built by:",
+  "options": [
+   "Jahangir",
+   "Shah Jahan",
+   "Nur Jahan",
+   "Mumtaz Mahal"
+  ],
+  "answer": 2,
+  "source": "Archaeological Survey of India, Agra Circle: Tomb of Itimad-ud-Daulah",
+  "solution": {
+   "concept": "Nur Jahan built the tomb (1622–28) for her father Mirza Ghiyas Beg, who held the title Itimad-ud-Daulah.",
+   "optionNotes": [
+    "Jahangir was the emperor, but the tomb was commissioned by his queen.",
+    "Shah Jahan built the Taj Mahal, which it is said to anticipate.",
+    "Correct: Nur Jahan built it for her father.",
+    "Mumtaz Mahal is the one buried in the Taj Mahal; she did not build this tomb."
+   ]
+  },
+  "hi": {
+   "question": "आगरा में इतिमाद-उद-दौला का मक़बरा, जिसे प्रायः ‘बेबी ताज’ कहा जाता है और जो सफ़ेद संगमरमर में पिएत्रा ड्यूरा जड़ाई का प्रारंभिक मुग़ल उदाहरण है, किसने बनवाया?",
+   "options": [
+    "जहाँगीर",
+    "शाहजहाँ",
+    "नूरजहाँ",
+    "मुमताज़ महल"
+   ],
+   "concept": "नूरजहाँ ने अपने पिता मिर्ज़ा ग़ियास बेग, जिनकी उपाधि इतिमाद-उद-दौला थी, के लिए यह मक़बरा (1622–28) बनवाया।",
+   "optionNotes": [
+    "जहाँगीर बादशाह थे, पर मक़बरा उनकी बेगम ने बनवाया।",
+    "शाहजहाँ ने ताजमहल बनवाया, जिसकी यह पूर्वसूचना मानी जाती है।",
+    "सही: नूरजहाँ ने इसे अपने पिता के लिए बनवाया।",
+    "मुमताज़ महल ताजमहल में दफ़न हैं; उन्होंने यह मक़बरा नहीं बनवाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0065",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The tomb of the Mughal emperor Akbar, completed by Jahangir, is at:",
+  "options": [
+   "Sikandra (Agra)",
+   "Fatehpur Sikri",
+   "Delhi",
+   "Lahore"
+  ],
+  "answer": 0,
+  "source": "Archaeological Survey of India, Agra Circle: Akbar's Tomb, Sikandra",
+  "solution": {
+   "concept": "Akbar's tomb stands at Sikandra on the outskirts of Agra; it was begun in his lifetime and completed by Jahangir around 1613.",
+   "optionNotes": [
+    "Correct: Akbar is buried at Sikandra.",
+    "Fatehpur Sikri was Akbar's capital and has Salim Chishti's tomb, not Akbar's.",
+    "Delhi has Humayun's tomb.",
+    "Lahore (Shahdara) has Jahangir's tomb."
+   ]
+  },
+  "hi": {
+   "question": "मुग़ल बादशाह अकबर का मक़बरा, जिसे जहाँगीर ने पूरा किया, कहाँ है?",
+   "options": [
+    "सिकंदरा (आगरा)",
+    "फ़तेहपुर सीकरी",
+    "दिल्ली",
+    "लाहौर"
+   ],
+   "concept": "अकबर का मक़बरा आगरा के बाहरी इलाके सिकंदरा में है; इसे उनके जीवनकाल में आरंभ किया गया और जहाँगीर ने लगभग 1613 में पूरा किया।",
+   "optionNotes": [
+    "सही: अकबर सिकंदरा में दफ़न हैं।",
+    "फ़तेहपुर सीकरी अकबर की राजधानी थी और वहाँ सलीम चिश्ती का मक़बरा है, अकबर का नहीं।",
+    "दिल्ली में हुमायूँ का मक़बरा है।",
+    "लाहौर (शाहदरा) में जहाँगीर का मक़बरा है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0066",
+  "subtopic": "up-culture",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about Mughal heritage in Uttar Pradesh:\nI. The Taj Mahal and the Agra Fort were inscribed as UNESCO World Heritage Sites in 1983.\nII. Fatehpur Sikri was inscribed as a UNESCO World Heritage Site in 1986.\nIII. The Buland Darwaza at Fatehpur Sikri commemorates Akbar's conquest of Gujarat.\nIV. The Panch Mahal is a pavilion inside the Agra Fort.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 1,
+  "source": "UNESCO World Heritage List (Taj Mahal 1983, Agra Fort 1983, Fatehpur Sikri 1986); ASI, Fatehpur Sikri",
+  "solution": {
+   "concept": "The three Agra-area Mughal sites were inscribed in 1983 and 1986. The Buland Darwaza marks the Gujarat campaign (1573). The five-storeyed Panch Mahal is at Fatehpur Sikri, not in the Agra Fort.",
+   "optionNotes": [
+    "Leaves out III, which is true.",
+    "Correct: I, II and III are true; IV is false.",
+    "Includes IV and leaves out I.",
+    "Includes IV; the Panch Mahal is at Fatehpur Sikri."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश की मुग़ल विरासत के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. ताजमहल और आगरा का किला 1983 में यूनेस्को विश्व धरोहर स्थल के रूप में अंकित हुए।\nII. फ़तेहपुर सीकरी 1986 में यूनेस्को विश्व धरोहर स्थल के रूप में अंकित हुआ।\nIII. फ़तेहपुर सीकरी का बुलंद दरवाज़ा अकबर की गुजरात विजय का स्मारक है।\nIV. पंच महल आगरा के किले के भीतर एक मंडप है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, II और III",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "आगरा क्षेत्र के तीनों मुग़ल स्थल 1983 और 1986 में अंकित हुए। बुलंद दरवाज़ा गुजरात अभियान (1573) का स्मारक है। पाँच मंज़िला पंच महल फ़तेहपुर सीकरी में है, आगरा के किले में नहीं।",
+   "optionNotes": [
+    "III छोड़ देता है, जो सत्य है।",
+    "सही: I, II और III सत्य हैं; IV असत्य है।",
+    "IV शामिल करता है और I छोड़ देता है।",
+    "IV शामिल करता है; पंच महल फ़तेहपुर सीकरी में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0067",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Vindhyavasini Devi temple, which draws large crowds during Navratri, is at Vindhyachal in which district?",
+  "options": [
+   "Chitrakoot",
+   "Sonbhadra",
+   "Prayagraj",
+   "Mirzapur"
+  ],
+  "answer": 3,
+  "source": "UP Tourism, Vindhyachal (Mirzapur); Mirzapur district administration website",
+  "solution": {
+   "concept": "Vindhyachal, on the Ganga in Mirzapur district, is a major Shakti pilgrimage centre with the Vindhyavasini temple.",
+   "optionNotes": [
+    "Chitrakoot is linked with Lord Rama's exile.",
+    "Sonbhadra is a mineral and power district further south.",
+    "Prayagraj is the Kumbh city, not Vindhyachal.",
+    "Correct: Vindhyachal is in Mirzapur district."
+   ]
+  },
+  "hi": {
+   "question": "विंध्यवासिनी देवी का मंदिर, जो नवरात्र में भारी भीड़ खींचता है, विंध्याचल में किस जनपद में है?",
+   "options": [
+    "चित्रकूट",
+    "सोनभद्र",
+    "प्रयागराज",
+    "मिर्ज़ापुर"
+   ],
+   "concept": "विंध्याचल, गंगा तट पर मिर्ज़ापुर जनपद में, एक प्रमुख शक्ति तीर्थ है जहाँ विंध्यवासिनी मंदिर है।",
+   "optionNotes": [
+    "चित्रकूट भगवान राम के वनवास से जुड़ा है।",
+    "सोनभद्र खनिज और विद्युत वाला दक्षिण का जनपद है।",
+    "प्रयागराज कुंभ नगरी है, विंध्याचल नहीं।",
+    "सही: विंध्याचल मिर्ज़ापुर जनपद में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0068",
+  "subtopic": "up-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Goswami Tulsidas composed the Ramcharitmanas in:",
+  "options": [
+   "Braj Bhasha",
+   "Awadhi",
+   "Bhojpuri",
+   "Khari Boli"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Hindi (Aroh), Tulsidas author note",
+  "solution": {
+   "concept": "The Ramcharitmanas (begun in 1574) is written in Awadhi, the language of the Ayodhya–Lucknow region.",
+   "optionNotes": [
+    "Tulsidas wrote Kavitavali and Vinay Patrika in Braj, but not the Manas.",
+    "Correct: the Ramcharitmanas is in Awadhi.",
+    "Bhojpuri is the language of the eastern districts; it is not the Manas language.",
+    "Khari Boli became the literary standard only in the 19th century."
+   ],
+   "trap": "Tulsidas wrote in both Awadhi and Braj; the Manas specifically is Awadhi."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Tulsidas Ramcharitmanas appears (jess3/jess305.txt) but not its language Awadhi.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "गोस्वामी तुलसीदास ने रामचरितमानस की रचना किस भाषा में की?",
+   "options": [
+    "ब्रजभाषा",
+    "अवधी",
+    "भोजपुरी",
+    "खड़ी बोली"
+   ],
+   "concept": "रामचरितमानस (1574 में आरंभ) अवधी में लिखा गया है, जो अयोध्या–लखनऊ क्षेत्र की भाषा है।",
+   "optionNotes": [
+    "तुलसीदास ने कवितावली और विनय पत्रिका ब्रज में लिखीं, पर मानस नहीं।",
+    "सही: रामचरितमानस अवधी में है।",
+    "भोजपुरी पूर्वी जनपदों की भाषा है; वह मानस की भाषा नहीं है।",
+    "खड़ी बोली केवल 19वीं शताब्दी में साहित्यिक मानक बनी।"
+   ],
+   "trap": "तुलसीदास ने अवधी और ब्रज दोनों में लिखा; विशेषतः मानस अवधी में है।"
+  }
+ },
+ {
+  "id": "GS-UP-0069",
+  "subtopic": "up-culture",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following writers associated with Uttar Pradesh in chronological order (earliest first):\nI. Premchand\nII. Kabir\nIII. Bharatendu Harishchandra\nIV. Tulsidas",
+  "options": [
+   "II, IV, I, III",
+   "IV, II, III, I",
+   "II, IV, III, I",
+   "II, III, IV, I"
+  ],
+  "answer": 2,
+  "source": "Ramchandra Shukla, Hindi Sahitya ka Itihas (Bhakti era and modern era); Sahitya Akademi author profiles",
+  "solution": {
+   "concept": "Kabir (15th century) → Tulsidas (1532–1623) → Bharatendu Harishchandra (1850–1885) → Premchand (1880–1936).",
+   "optionNotes": [
+    "Puts Premchand before Bharatendu; Bharatendu was born 30 years earlier.",
+    "Puts Tulsidas before Kabir.",
+    "Correct: Kabir, Tulsidas, Bharatendu, Premchand.",
+    "Puts Bharatendu before Tulsidas."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश से जुड़े निम्नलिखित लेखकों को कालक्रमानुसार व्यवस्थित कीजिए (सबसे पहले वाले से आरंभ):\nI. प्रेमचंद\nII. कबीर\nIII. भारतेंदु हरिश्चंद्र\nIV. तुलसीदास",
+   "options": [
+    "II, IV, I, III",
+    "IV, II, III, I",
+    "II, IV, III, I",
+    "II, III, IV, I"
+   ],
+   "concept": "कबीर (15वीं शताब्दी) → तुलसीदास (1532–1623) → भारतेंदु हरिश्चंद्र (1850–1885) → प्रेमचंद (1880–1936)।",
+   "optionNotes": [
+    "प्रेमचंद को भारतेंदु से पहले रखता है; भारतेंदु 30 वर्ष पहले जन्मे थे।",
+    "तुलसीदास को कबीर से पहले रखता है।",
+    "सही: कबीर, तुलसीदास, भारतेंदु, प्रेमचंद।",
+    "भारतेंदु को तुलसीदास से पहले रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0070",
+  "subtopic": "up-culture",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following GI-tagged products is NOT from Uttar Pradesh?",
+  "options": [
+   "Banaras Brocades and Sarees",
+   "Kota Doria",
+   "Moradabad Metal Craft",
+   "Mirzapur Handmade Dari"
+  ],
+  "answer": 1,
+  "source": "Geographical Indications Registry, Chennai (registered GIs by state)",
+  "solution": {
+   "concept": "Banaras brocades, Moradabad metal craft and Mirzapur dari are UP GIs; Kota Doria is a light woven fabric of Kota, Rajasthan.",
+   "optionNotes": [
+    "Banaras Brocades and Sarees is a GI of Varanasi and nearby districts.",
+    "Correct: Kota Doria is from Rajasthan.",
+    "Moradabad Metal Craft is a UP GI.",
+    "Mirzapur Handmade Dari is a UP GI."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा GI-टैग प्राप्त उत्पाद उत्तर प्रदेश का नहीं है?",
+   "options": [
+    "बनारस ब्रोकेड और साड़ियाँ",
+    "कोटा डोरिया",
+    "मुरादाबाद धातु शिल्प",
+    "मिर्ज़ापुर हस्तनिर्मित दरी"
+   ],
+   "concept": "बनारस ब्रोकेड, मुरादाबाद धातु शिल्प और मिर्ज़ापुर दरी उत्तर प्रदेश के GI हैं; कोटा डोरिया राजस्थान के कोटा का हल्का बुना हुआ कपड़ा है।",
+   "optionNotes": [
+    "बनारस ब्रोकेड और साड़ियाँ वाराणसी और निकटवर्ती जनपदों का GI हैं।",
+    "सही: कोटा डोरिया राजस्थान का है।",
+    "मुरादाबाद धातु शिल्प उत्तर प्रदेश का GI है।",
+    "मिर्ज़ापुर हस्तनिर्मित दरी उत्तर प्रदेश का GI है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0071",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "In January 2020, Uttar Pradesh introduced the police commissionerate system for the first time in:",
+  "options": [
+   "Kanpur and Varanasi",
+   "Lucknow and Prayagraj",
+   "Agra and Ghaziabad",
+   "Lucknow and Gautam Buddh Nagar"
+  ],
+  "answer": 3,
+  "source": "Government of Uttar Pradesh, Home Department notification (January 2020) on the police commissioner system",
+  "solution": {
+   "concept": "Lucknow and Gautam Buddh Nagar (Noida) got police commissioners in January 2020; the system was later extended to other cities.",
+   "optionNotes": [
+    "Kanpur and Varanasi were added in 2021, after the first two.",
+    "Prayagraj was added later (2022), and Lucknow's partner in 2020 was Gautam Buddh Nagar.",
+    "Agra and Ghaziabad were added later (2022).",
+    "Correct: Lucknow and Gautam Buddh Nagar were the first."
+   ]
+  },
+  "hi": {
+   "question": "जनवरी 2020 में उत्तर प्रदेश ने पहली बार पुलिस कमिश्नरेट प्रणाली किन नगरों में लागू की?",
+   "options": [
+    "कानपुर और वाराणसी",
+    "लखनऊ और प्रयागराज",
+    "आगरा और ग़ाज़ियाबाद",
+    "लखनऊ और गौतम बुद्ध नगर"
+   ],
+   "concept": "जनवरी 2020 में लखनऊ और गौतम बुद्ध नगर (नोएडा) में पुलिस आयुक्त नियुक्त हुए; प्रणाली बाद में अन्य नगरों में विस्तारित हुई।",
+   "optionNotes": [
+    "कानपुर और वाराणसी पहले दो के बाद 2021 में जोड़े गए।",
+    "प्रयागराज बाद में (2022) जोड़ा गया, और 2020 में लखनऊ का साथी गौतम बुद्ध नगर था।",
+    "आगरा और ग़ाज़ियाबाद बाद में (2022) जोड़े गए।",
+    "सही: लखनऊ और गौतम बुद्ध नगर पहले थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0072",
+  "subtopic": "up-administration",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (district) with List-II (revenue division of Uttar Pradesh it belongs to):\nList-I\nA. Lalitpur\nB. Mahoba\nC. Sonbhadra\nD. Shravasti\nList-II\n1. Devipatan\n2. Jhansi\n3. Vindhyachal (Mirzapur)\n4. Chitrakoot",
+  "options": [
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-3, C-4, D-1"
+  ],
+  "answer": 0,
+  "source": "Board of Revenue, Uttar Pradesh / up.gov.in: divisions and districts",
+  "solution": {
+   "concept": "Jhansi division: Jhansi, Jalaun, Lalitpur. Chitrakoot division (HQ Banda): Banda, Chitrakoot, Hamirpur, Mahoba. Vindhyachal division: Mirzapur, Sonbhadra, Bhadohi. Devipatan division (HQ Gonda): Gonda, Bahraich, Balrampur, Shravasti.",
+   "optionNotes": [
+    "Correct: A-2, B-4, C-3, D-1.",
+    "Swaps Lalitpur and Mahoba between the two Bundelkhand divisions.",
+    "Swaps Sonbhadra and Shravasti.",
+    "Swaps Mahoba and Sonbhadra."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (जनपद) का सूची-II (उत्तर प्रदेश का वह राजस्व मण्डल जिसमें वह आता है) से मिलान कीजिए:\nसूची-I\nA. ललितपुर\nB. महोबा\nC. सोनभद्र\nD. श्रावस्ती\nसूची-II\n1. देवीपाटन\n2. झाँसी\n3. विंध्याचल (मिर्ज़ापुर)\n4. चित्रकूट",
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "concept": "झाँसी मण्डल: झाँसी, जालौन, ललितपुर। चित्रकूट मण्डल (मुख्यालय बाँदा): बाँदा, चित्रकूट, हमीरपुर, महोबा। विंध्याचल मण्डल: मिर्ज़ापुर, सोनभद्र, भदोही। देवीपाटन मण्डल (मुख्यालय गोंडा): गोंडा, बहराइच, बलरामपुर, श्रावस्ती।",
+   "optionNotes": [
+    "सही: A-2, B-4, C-3, D-1।",
+    "दोनों बुंदेलखंड मण्डलों के बीच ललितपुर और महोबा को आपस में बदल देता है।",
+    "सोनभद्र और श्रावस्ती को आपस में बदल देता है।",
+    "महोबा और सोनभद्र को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0073",
+  "subtopic": "up-administration",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "'Uttar Pradesh Diwas', observed on 24 January, marks the:",
+  "options": [
+   "Creation of the United Provinces of Agra and Oudh",
+   "Renaming of the United Provinces as Uttar Pradesh in 1950",
+   "Separation of Uttarakhand from the state",
+   "Shifting of the state capital from Allahabad to Lucknow"
+  ],
+  "answer": 1,
+  "source": "United Provinces (Alteration of Name) Order, 1950; Government of Uttar Pradesh, UP Diwas (observed since 2018)",
+  "solution": {
+   "concept": "On 24 January 1950 the United Provinces was renamed Uttar Pradesh; the state has marked the date as UP Diwas since 2018.",
+   "optionNotes": [
+    "The United Provinces of Agra and Oudh was created in 1902, not on this date.",
+    "Correct: the renaming took effect on 24 January 1950.",
+    "Uttarakhand was separated on 9 November 2000.",
+    "The capital shift is not what UP Diwas commemorates."
+   ]
+  },
+  "hi": {
+   "question": "24 जनवरी को मनाया जाने वाला ‘उत्तर प्रदेश दिवस’ किसका स्मरण कराता है?",
+   "options": [
+    "आगरा और अवध संयुक्त प्रांत का गठन",
+    "1950 में संयुक्त प्रांत का नाम बदलकर उत्तर प्रदेश करना",
+    "राज्य से उत्तराखण्ड का पृथक् होना",
+    "राज्य की राजधानी का इलाहाबाद से लखनऊ स्थानांतरित होना"
+   ],
+   "concept": "24 जनवरी 1950 को संयुक्त प्रांत का नाम बदलकर उत्तर प्रदेश किया गया; राज्य 2018 से इस तिथि को उत्तर प्रदेश दिवस के रूप में मनाता है।",
+   "optionNotes": [
+    "आगरा और अवध संयुक्त प्रांत का गठन 1902 में हुआ, इस तिथि को नहीं।",
+    "सही: नामकरण 24 जनवरी 1950 को प्रभावी हुआ।",
+    "उत्तराखण्ड 9 नवंबर 2000 को अलग हुआ।",
+    "राजधानी का स्थानांतरण उत्तर प्रदेश दिवस का स्मरण नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0074",
+  "subtopic": "up-economy-schemes",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "According to Census 2011, the sex ratio (females per 1000 males) of Uttar Pradesh was:",
+  "options": [
+   "912",
+   "940",
+   "1084",
+   "879"
+  ],
+  "answer": 0,
+  "calc": "912",
+  "source": "Census of India 2011, Primary Census Abstract, Uttar Pradesh",
+  "solution": {
+   "concept": "UP's sex ratio in 2011 was 912, below the national figure of 940.",
+   "optionNotes": [
+    "Correct: UP's sex ratio was 912.",
+    "940 is the all-India sex ratio.",
+    "1084 is Kerala's sex ratio, the highest among states.",
+    "879 is Haryana's, the lowest among states."
+   ]
+  },
+  "hi": {
+   "question": "जनगणना 2011 के अनुसार उत्तर प्रदेश का लिंगानुपात (प्रति 1000 पुरुषों पर महिलाएँ) कितना था?",
+   "options": [
+    "912",
+    "940",
+    "1084",
+    "879"
+   ],
+   "concept": "2011 में उत्तर प्रदेश का लिंगानुपात 912 था, जो राष्ट्रीय आँकड़े 940 से कम है।",
+   "optionNotes": [
+    "सही: उत्तर प्रदेश का लिंगानुपात 912 था।",
+    "940 अखिल भारतीय लिंगानुपात है।",
+    "1084 केरल का लिंगानुपात है, राज्यों में सर्वाधिक।",
+    "879 हरियाणा का है, राज्यों में न्यूनतम।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0075",
+  "subtopic": "up-economy-schemes",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Uttar Pradesh's 'Mission Shakti', launched in October 2020, is a campaign mainly for:",
+  "options": [
+   "The safety, dignity and empowerment of women and girls",
+   "Installing rooftop solar panels in villages",
+   "Foundational literacy in council schools",
+   "Recharging groundwater in Bundelkhand"
+  ],
+  "answer": 0,
+  "source": "Government of Uttar Pradesh, Mission Shakti portal (missionshakti.up.gov.in)",
+  "solution": {
+   "concept": "Mission Shakti brings together police, women's helplines, awareness drives and livelihood support for women's safety and self-reliance.",
+   "optionNotes": [
+    "Correct: Mission Shakti is about women's safety, dignity and empowerment.",
+    "Rooftop solar is promoted through separate energy schemes.",
+    "Foundational learning in council schools is the focus of Mission Prerna/NIPUN.",
+    "Groundwater recharge is handled under water-conservation programmes."
+   ]
+  },
+  "hi": {
+   "question": "उत्तर प्रदेश का ‘मिशन शक्ति’, जो अक्टूबर 2020 में आरंभ हुआ, मुख्यतः किस लिए अभियान है?",
+   "options": [
+    "महिलाओं और बालिकाओं की सुरक्षा, सम्मान और सशक्तीकरण",
+    "गाँवों में छत पर सौर पैनल लगाना",
+    "परिषदीय विद्यालयों में बुनियादी साक्षरता",
+    "बुंदेलखंड में भूजल पुनर्भरण"
+   ],
+   "concept": "मिशन शक्ति महिलाओं की सुरक्षा और आत्मनिर्भरता के लिए पुलिस, महिला हेल्पलाइन, जागरूकता अभियान और आजीविका सहायता को एक साथ लाता है।",
+   "optionNotes": [
+    "सही: मिशन शक्ति महिलाओं की सुरक्षा, सम्मान और सशक्तीकरण के बारे में है।",
+    "छत पर सौर ऊर्जा अलग ऊर्जा योजनाओं से बढ़ाई जाती है।",
+    "परिषदीय विद्यालयों में बुनियादी शिक्षा मिशन प्रेरणा/निपुण का केंद्र है।",
+    "भूजल पुनर्भरण जल-संरक्षण कार्यक्रमों के अंतर्गत होता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0076",
+  "subtopic": "up-economy-schemes",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following cities is NOT one of the six nodes of the Uttar Pradesh Defence Industrial Corridor?",
+  "options": [
+   "Jhansi",
+   "Chitrakoot",
+   "Meerut",
+   "Aligarh"
+  ],
+  "answer": 2,
+  "source": "UPEIDA, Uttar Pradesh Defence Industrial Corridor (nodes)",
+  "solution": {
+   "concept": "The UP Defence Industrial Corridor has six nodes: Agra, Aligarh, Chitrakoot, Jhansi, Kanpur and Lucknow.",
+   "optionNotes": [
+    "Jhansi is a node.",
+    "Chitrakoot is a node.",
+    "Correct: Meerut is not a node.",
+    "Aligarh is a node."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा नगर उत्तर प्रदेश रक्षा औद्योगिक गलियारे के छह नोड में से एक नहीं है?",
+   "options": [
+    "झाँसी",
+    "चित्रकूट",
+    "मेरठ",
+    "अलीगढ़"
+   ],
+   "concept": "उत्तर प्रदेश रक्षा औद्योगिक गलियारे के छह नोड हैं: आगरा, अलीगढ़, चित्रकूट, झाँसी, कानपुर और लखनऊ।",
+   "optionNotes": [
+    "झाँसी एक नोड है।",
+    "चित्रकूट एक नोड है।",
+    "सही: मेरठ नोड नहीं है।",
+    "अलीगढ़ एक नोड है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0077",
+  "subtopic": "up-economy-schemes",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (expressway in Uttar Pradesh) with List-II (end points):\nList-I\nA. Purvanchal Expressway\nB. Bundelkhand Expressway\nC. Yamuna Expressway\nD. Ganga Expressway\nList-II\n1. Greater Noida – Agra\n2. Lucknow – Ghazipur\n3. Meerut – Prayagraj\n4. Chitrakoot – Etawah",
+  "options": [
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-3, B-4, C-1, D-2"
+  ],
+  "answer": 0,
+  "source": "UPEIDA (Uttar Pradesh Expressways Industrial Development Authority) project pages; YEIDA (Yamuna Expressway)",
+  "solution": {
+   "concept": "Purvanchal: Lucknow to Ghazipur (opened 2021). Bundelkhand: Chitrakoot to Etawah, joining the Agra–Lucknow Expressway (opened 2022). Yamuna: Greater Noida to Agra (2012). Ganga: Meerut to Prayagraj.",
+   "optionNotes": [
+    "Correct: A-2, B-4, C-1, D-3.",
+    "Swaps Purvanchal and Bundelkhand.",
+    "Swaps Yamuna and Ganga.",
+    "Swaps Purvanchal and Ganga."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश का एक्सप्रेसवे) का सूची-II (अंतिम बिंदु) से मिलान कीजिए:\nसूची-I\nA. पूर्वांचल एक्सप्रेसवे\nB. बुंदेलखंड एक्सप्रेसवे\nC. यमुना एक्सप्रेसवे\nD. गंगा एक्सप्रेसवे\nसूची-II\n1. ग्रेटर नोएडा – आगरा\n2. लखनऊ – ग़ाज़ीपुर\n3. मेरठ – प्रयागराज\n4. चित्रकूट – इटावा",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "concept": "पूर्वांचल: लखनऊ से ग़ाज़ीपुर (2021 में खुला)। बुंदेलखंड: चित्रकूट से इटावा, आगरा–लखनऊ एक्सप्रेसवे से जुड़ता है (2022 में खुला)। यमुना: ग्रेटर नोएडा से आगरा (2012)। गंगा: मेरठ से प्रयागराज।",
+   "optionNotes": [
+    "सही: A-2, B-4, C-1, D-3।",
+    "पूर्वांचल और बुंदेलखंड को आपस में बदल देता है।",
+    "यमुना और गंगा को आपस में बदल देता है।",
+    "पूर्वांचल और गंगा को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0078",
+  "subtopic": "up-economy-schemes",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Uttar Pradesh government scheme) with List-II (main purpose):\nList-I\nA. Mukhyamantri Abhyudaya Yojana\nB. Mukhyamantri Kanya Sumangala Yojana\nC. Vishwakarma Shram Samman Yojana\nD. Operation Kayakalp\nList-II\n1. Free coaching for competitive examinations\n2. Training and toolkits for traditional artisans\n3. Staged financial help for girls from birth to graduation\n4. Basic facilities in council (basic) schools",
+  "options": [
+   "A-3, B-1, C-2, D-4",
+   "A-1, B-3, C-4, D-2",
+   "A-1, B-2, C-3, D-4",
+   "A-1, B-3, C-2, D-4"
+  ],
+  "answer": 3,
+  "source": "Government of Uttar Pradesh portals: Abhyudaya (abhyuday.up.gov.in), Kanya Sumangala (mksy.up.gov.in), Vishwakarma Shram Samman (diupmsme.upsdc.gov.in), Basic Shiksha Parishad (Operation Kayakalp)",
+  "solution": {
+   "concept": "Abhyudaya (2021) runs free coaching for UPSC/UPPSC/NEET/JEE; Kanya Sumangala (2019) pays girls in stages; Vishwakarma Shram Samman (2018) trains artisans and gives toolkits; Operation Kayakalp (2018) upgrades council schools' facilities.",
+   "optionNotes": [
+    "Swaps Abhyudaya and Kanya Sumangala.",
+    "Swaps the artisan scheme and Operation Kayakalp.",
+    "Swaps Kanya Sumangala and the artisan scheme.",
+    "Correct: A-1, B-3, C-2, D-4."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (उत्तर प्रदेश सरकार की योजना) का सूची-II (मुख्य उद्देश्य) से मिलान कीजिए:\nसूची-I\nA. मुख्यमंत्री अभ्युदय योजना\nB. मुख्यमंत्री कन्या सुमंगला योजना\nC. विश्वकर्मा श्रम सम्मान योजना\nD. ऑपरेशन कायाकल्प\nसूची-II\n1. प्रतियोगी परीक्षाओं के लिए निःशुल्क कोचिंग\n2. परंपरागत शिल्पकारों के लिए प्रशिक्षण और टूलकिट\n3. जन्म से स्नातक स्तर तक बालिकाओं को चरणबद्ध आर्थिक सहायता\n4. परिषदीय (बेसिक) विद्यालयों में बुनियादी सुविधाएँ",
+   "options": [
+    "A-3, B-1, C-2, D-4",
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "concept": "अभ्युदय (2021) UPSC/UPPSC/NEET/JEE के लिए निःशुल्क कोचिंग चलाती है; कन्या सुमंगला (2019) बालिकाओं को चरणों में भुगतान करती है; विश्वकर्मा श्रम सम्मान (2018) शिल्पकारों को प्रशिक्षण और टूलकिट देती है; ऑपरेशन कायाकल्प (2018) परिषदीय विद्यालयों की सुविधाएँ उन्नत करता है।",
+   "optionNotes": [
+    "अभ्युदय और कन्या सुमंगला को आपस में बदल देता है।",
+    "शिल्पकार योजना और ऑपरेशन कायाकल्प को आपस में बदल देता है।",
+    "कन्या सुमंगला और शिल्पकार योजना को आपस में बदल देता है।",
+    "सही: A-1, B-3, C-2, D-4।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0079",
+  "subtopic": "up-economy-schemes",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "According to Census 2011, the population density of Uttar Pradesh was about:",
+  "options": [
+   "1106 persons per km²",
+   "382 persons per km²",
+   "829 persons per km²",
+   "690 persons per km²"
+  ],
+  "answer": 2,
+  "calc": "199812341/240928",
+  "source": "Census of India 2011, Primary Census Abstract (population 19,98,12,341; area 2,40,928 km²)",
+  "solution": {
+   "concept": "Density = population ÷ area = 19,98,12,341 ÷ 2,40,928 km² ≈ 829 persons per km².",
+   "steps": [
+    "199,812,341 ÷ 240,928 ≈ 829.4",
+    "≈ 829 persons per km²"
+   ],
+   "optionNotes": [
+    "1106 is Bihar's density, the highest among large states.",
+    "382 is the all-India density.",
+    "Correct: UP's density was 829 per km².",
+    "690 is not UP's figure."
+   ]
+  },
+  "hi": {
+   "question": "जनगणना 2011 के अनुसार उत्तर प्रदेश का जनसंख्या घनत्व लगभग कितना था?",
+   "options": [
+    "1106 व्यक्ति प्रति km²",
+    "382 व्यक्ति प्रति km²",
+    "829 व्यक्ति प्रति km²",
+    "690 व्यक्ति प्रति km²"
+   ],
+   "concept": "घनत्व = जनसंख्या ÷ क्षेत्रफल = 19,98,12,341 ÷ 2,40,928 km² ≈ 829 व्यक्ति प्रति km²।",
+   "optionNotes": [
+    "1106 बिहार का घनत्व है, बड़े राज्यों में सर्वाधिक।",
+    "382 अखिल भारतीय घनत्व है।",
+    "सही: उत्तर प्रदेश का घनत्व 829 प्रति km² था।",
+    "690 उत्तर प्रदेश का आँकड़ा नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-UP-0080",
+  "subtopic": "up-economy-schemes",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about Uttar Pradesh based on Census 2011:\nI. Allahabad (now Prayagraj) was the most populous district of the state.\nII. Mahoba was the least populous district of the state.\nIII. The literacy rate of the state (about 67.7%) was below the national average.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answer": 3,
+  "source": "Census of India 2011, Primary Census Abstract, Uttar Pradesh (district tables)",
+  "solution": {
+   "concept": "Allahabad had about 59.5 lakh people, the most in UP; Mahoba about 8.8 lakh, the least; UP's literacy was 67.68% against the national 72.98%.",
+   "optionNotes": [
+    "Leaves out III, which is true.",
+    "Leaves out I, which is true.",
+    "Leaves out II, which is true.",
+    "Correct: all three are true."
+   ]
+  },
+  "hi": {
+   "question": "जनगणना 2011 पर आधारित उत्तर प्रदेश के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इलाहाबाद (अब प्रयागराज) राज्य का सर्वाधिक जनसंख्या वाला जनपद था।\nII. महोबा राज्य का सबसे कम जनसंख्या वाला जनपद था।\nIII. राज्य की साक्षरता दर (लगभग 67.7%) राष्ट्रीय औसत से कम थी।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III"
+   ],
+   "concept": "इलाहाबाद की जनसंख्या लगभग 59.5 लाख थी, जो उत्तर प्रदेश में सर्वाधिक है; महोबा की लगभग 8.8 लाख, सबसे कम; उत्तर प्रदेश की साक्षरता 67.68% थी जबकि राष्ट्रीय 72.98%।",
+   "optionNotes": [
+    "III छोड़ देता है, जो सत्य है।",
+    "I छोड़ देता है, जो सत्य है।",
+    "II छोड़ देता है, जो सत्य है।",
+    "सही: तीनों सत्य हैं।"
+   ]
+  }
+ }
+]

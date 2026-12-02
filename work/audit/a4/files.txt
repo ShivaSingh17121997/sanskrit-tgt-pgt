@@ -1,0 +1,1 @@
+a4: data/questions/sanskrit/gc-1.json data/questions/sanskrit/gc-2.json data/questions/sanskrit/gc-3.json  data/questions/sanskrit/kc-1.json data/questions/sanskrit/kc-2.json 

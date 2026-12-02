@@ -1,0 +1,1796 @@
+[
+ {
+  "id": "GS-HB-0041",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Who is honoured as 'Karnataka Sangeeta Pitamaha', the father of Carnatic music?",
+  "options": [
+   "Tyagaraja",
+   "Muthuswami Dikshitar",
+   "Shyama Shastri",
+   "Purandara Dasa"
+  ],
+  "answer": 3,
+  "source": "Sangeet Natak Akademi (Carnatic music); standard references on Indian music",
+  "solution": {
+   "concept": "Purandara Dasa (16th century, Vijayanagara period) systematised the teaching of Carnatic music, devising graded lessons such as the sarali varisai.",
+   "optionNotes": [
+    "Tyagaraja is one of the Trinity of Carnatic music (18th–19th c.), not its 'Pitamaha'.",
+    "Muthuswami Dikshitar is another member of the Trinity.",
+    "Shyama Shastri is the third member of the Trinity.",
+    "Correct: Purandara Dasa is called the Pitamaha of Carnatic music."
+   ]
+  },
+  "hi": {
+   "question": "'कर्नाटक संगीत पितामह', अर्थात् कर्नाटक संगीत के जनक, के रूप में किसे सम्मानित किया जाता है?",
+   "options": [
+    "त्यागराज",
+    "मुत्तुस्वामी दीक्षितार",
+    "श्यामा शास्त्री",
+    "पुरन्दर दास"
+   ],
+   "concept": "पुरन्दर दास (16वीं शताब्दी, विजयनगर काल) ने कर्नाटक संगीत की शिक्षा को व्यवस्थित किया और सरळी वरिसै जैसे क्रमिक पाठ बनाए।",
+   "optionNotes": [
+    "त्यागराज (18वीं–19वीं शताब्दी) कर्नाटक संगीत की त्रिमूर्ति में से एक हैं, उसके 'पितामह' नहीं।",
+    "मुत्तुस्वामी दीक्षितार त्रिमूर्ति के एक अन्य सदस्य हैं।",
+    "श्यामा शास्त्री त्रिमूर्ति के तीसरे सदस्य हैं।",
+    "सही: पुरन्दर दास को कर्नाटक संगीत का पितामह कहा जाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0042",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Charminar at Hyderabad (1591) was built by:",
+  "options": [
+   "Ibrahim Adil Shah II",
+   "Muhammad Adil Shah",
+   "Quli Qutb-ul-Mulk",
+   "Muhammad Quli Qutb Shah"
+  ],
+  "answer": 3,
+  "source": "Satish Chandra, History of Medieval India; Archaeological Survey of India (Charminar)",
+  "solution": {
+   "concept": "Muhammad Quli Qutb Shah, fifth ruler of the Qutb Shahi dynasty of Golconda, founded Hyderabad and built the Charminar in 1591.",
+   "optionNotes": [
+    "Ibrahim Adil Shah II ruled Bijapur and is linked with the Ibrahim Rauza.",
+    "Muhammad Adil Shah of Bijapur is buried in the Gol Gumbaz.",
+    "Quli Qutb-ul-Mulk founded the Qutb Shahi dynasty, decades before Hyderabad was built.",
+    "Correct: Muhammad Quli Qutb Shah built the Charminar."
+   ]
+  },
+  "hi": {
+   "question": "हैदराबाद की चारमीनार (1591) किसने बनवाई?",
+   "options": [
+    "इब्राहिम आदिल शाह द्वितीय",
+    "मुहम्मद आदिल शाह",
+    "क़ुली क़ुतुब-उल-मुल्क",
+    "मुहम्मद क़ुली क़ुतुब शाह"
+   ],
+   "concept": "गोलकुण्डा के क़ुतुबशाही वंश के पाँचवें शासक मुहम्मद क़ुली क़ुतुब शाह ने हैदराबाद की स्थापना की और 1591 में चारमीनार बनवाई।",
+   "optionNotes": [
+    "इब्राहिम आदिल शाह द्वितीय ने बीजापुर पर शासन किया और वे इब्राहिम रौज़ा से जुड़े हैं।",
+    "बीजापुर के मुहम्मद आदिल शाह गोल गुम्बज में दफ़न हैं।",
+    "क़ुली क़ुतुब-उल-मुल्क ने क़ुतुबशाही वंश की स्थापना की, हैदराबाद बसने से कई दशक पहले।",
+    "सही: मुहम्मद क़ुली क़ुतुब शाह ने चारमीनार बनवाई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0043",
+  "subtopic": "art-culture",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (folk painting) with List-II (state):\nList-I\nA. Madhubani\nB. Warli\nC. Pattachitra\nD. Kalamkari\nList-II\n1. Odisha\n2. Maharashtra\n3. Andhra Pradesh\n4. Bihar",
+  "options": [
+   "A-4, B-2, C-1, D-3",
+   "A-4, B-1, C-2, D-3",
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-3, D-1"
+  ],
+  "answer": 0,
+  "source": "Ministry of Textiles / GI Registry (Madhubani, Warli, Pattachitra, Kalamkari)",
+  "solution": {
+   "concept": "Madhubani — Mithila region of Bihar; Warli — tribal art of Maharashtra; Pattachitra — cloth scroll painting of Odisha; Kalamkari — hand-painted/block-printed textiles of Andhra Pradesh.",
+   "optionNotes": [
+    "Correct: Bihar, Maharashtra, Odisha, Andhra Pradesh.",
+    "Swaps Maharashtra and Odisha: Warli is from Maharashtra's Thane–Palghar region.",
+    "Swaps Bihar and Maharashtra: Madhubani is from Mithila in Bihar.",
+    "Swaps Odisha and Andhra Pradesh: Kalamkari is from Srikalahasti/Machilipatnam in Andhra Pradesh."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (लोक चित्रकला) का सूची-II (राज्य) से मिलान कीजिए:\nसूची-I\nA. मधुबनी\nB. वारली\nC. पट्टचित्र\nD. कलमकारी\nसूची-II\n1. ओडिशा\n2. महाराष्ट्र\n3. आन्ध्र प्रदेश\n4. बिहार",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "concept": "मधुबनी — बिहार का मिथिला क्षेत्र; वारली — महाराष्ट्र की जनजातीय कला; पट्टचित्र — ओडिशा की कपड़े पर बनी चित्र-पटी; कलमकारी — आन्ध्र प्रदेश के हाथ से चित्रित/ब्लॉक-मुद्रित वस्त्र।",
+   "optionNotes": [
+    "सही: बिहार, महाराष्ट्र, ओडिशा, आन्ध्र प्रदेश।",
+    "महाराष्ट्र और ओडिशा को आपस में बदल देता है: वारली महाराष्ट्र के ठाणे–पालघर क्षेत्र की है।",
+    "बिहार और महाराष्ट्र को आपस में बदल देता है: मधुबनी बिहार के मिथिला की है।",
+    "ओडिशा और आन्ध्र प्रदेश को आपस में बदल देता है: कलमकारी आन्ध्र प्रदेश के श्रीकालहस्ती/मछलीपट्टनम की है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0044",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Qutb Minar, begun by Qutbuddin Aibak, was completed by:",
+  "options": [
+   "Alauddin Khalji",
+   "Balban",
+   "Muhammad bin Tughluq",
+   "Iltutmish"
+  ],
+  "answer": 3,
+  "source": "Satish Chandra, History of Medieval India; NCERT Class 7, Our Pasts II; UNESCO World Heritage List (Qutb Minar)",
+  "solution": {
+   "concept": "Aibak laid the foundation and the first storey; his successor Iltutmish added further storeys and completed it. Firoz Shah Tughluq later repaired lightning damage to the top.",
+   "optionNotes": [
+    "Alauddin Khalji built the Alai Darwaza and began the unfinished Alai Minar.",
+    "Balban did not build the Qutb Minar.",
+    "Muhammad bin Tughluq built Jahanpanah; he did not complete the Minar.",
+    "Correct: Iltutmish completed the Qutb Minar."
+   ],
+   "trap": "Firoz Shah's later repairs are not 'completion'."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Qutb Minar/Iltutmish not found; cited Class 7 Our Pasts II is unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "क़ुतुब मीनार, जिसे क़ुतुबुद्दीन ऐबक ने आरम्भ किया था, किसने पूर्ण कराई?",
+   "options": [
+    "अलाउद्दीन ख़िलजी",
+    "बलबन",
+    "मुहम्मद बिन तुग़लक़",
+    "इल्तुतमिश"
+   ],
+   "concept": "ऐबक ने नींव और पहली मंज़िल बनवाई; उसके उत्तराधिकारी इल्तुतमिश ने और मंज़िलें जोड़कर इसे पूर्ण किया। फ़िरोज़ शाह तुग़लक़ ने बाद में शीर्ष पर बिजली गिरने से हुई क्षति की मरम्मत कराई।",
+   "optionNotes": [
+    "अलाउद्दीन ख़िलजी ने अलाई दरवाज़ा बनवाया और अधूरी अलाई मीनार आरम्भ की।",
+    "बलबन ने क़ुतुब मीनार नहीं बनवाई।",
+    "मुहम्मद बिन तुग़लक़ ने जहाँपनाह बसाया; उन्होंने मीनार पूर्ण नहीं की।",
+    "सही: इल्तुतमिश ने क़ुतुब मीनार पूर्ण की।"
+   ],
+   "trap": "फ़िरोज़ शाह की परवर्ती मरम्मत को 'पूर्ण करना' नहीं कहा जा सकता।"
+  }
+ },
+ {
+  "id": "GS-HB-0045",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who was the first and only woman to rule as Sultan of Delhi?",
+  "options": [
+   "Razia",
+   "Nur Jahan",
+   "Chand Bibi",
+   "Rani Durgavati"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 7, Our Pasts II, Ch 'The Delhi Sultans'",
+  "solution": {
+   "concept": "Raziyya (Razia), daughter of Iltutmish, became Sultan in 1236 and was removed from the throne in 1240.",
+   "optionNotes": [
+    "Correct: Razia ruled the Delhi Sultanate (1236–1240).",
+    "Nur Jahan was Jahangir's empress, not a ruler in her own name.",
+    "Chand Bibi defended Ahmadnagar against the Mughals.",
+    "Rani Durgavati was the Gond queen of Garha-Katanga."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Razia not found; cited Class 7 Our Pasts II ('The Delhi Sultans') is unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "दिल्ली की सुल्तान के रूप में शासन करने वाली प्रथम और एकमात्र महिला कौन थी?",
+   "options": [
+    "रज़िया",
+    "नूरजहाँ",
+    "चाँद बीबी",
+    "रानी दुर्गावती"
+   ],
+   "concept": "इल्तुतमिश की पुत्री रज़िया सुल्ताना 1236 में सुल्तान बनी और 1240 में गद्दी से हटा दी गई।",
+   "optionNotes": [
+    "सही: रज़िया ने दिल्ली सल्तनत पर शासन किया (1236–1240)।",
+    "नूरजहाँ जहाँगीर की बेगम थीं, स्वयं के नाम से शासक नहीं।",
+    "चाँद बीबी ने मुग़लों के विरुद्ध अहमदनगर की रक्षा की।",
+    "रानी दुर्गावती गढ़ा-कटंगा की गोंड रानी थीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0046",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The practices of sijda (prostration) and paibos (kissing the monarch's feet) were introduced at the Delhi court by:",
+  "options": [
+   "Iltutmish",
+   "Alauddin Khalji",
+   "Balban",
+   "Muhammad bin Tughluq"
+  ],
+  "answer": 2,
+  "source": "Satish Chandra, History of Medieval India, Ch on the Delhi Sultanate",
+  "solution": {
+   "concept": "Balban (1266–1287) raised the prestige of the crown with a strict court etiquette, claiming to be the 'shadow of God' (zill-i-ilahi) and introducing sijda and paibos.",
+   "optionNotes": [
+    "Iltutmish organised the 'Forty' (chahalgani) and the iqta system; he did not introduce these rituals.",
+    "Alauddin is known for market control and military reforms.",
+    "Correct: Balban introduced sijda and paibos.",
+    "Muhammad bin Tughluq is known for token currency and the move to Daulatabad."
+   ]
+  },
+  "hi": {
+   "question": "सिजदा (साष्टांग प्रणाम) और पाइबोस (शासक के पैर चूमना) की प्रथाएँ दिल्ली दरबार में किसने आरम्भ कीं?",
+   "options": [
+    "इल्तुतमिश",
+    "अलाउद्दीन ख़िलजी",
+    "बलबन",
+    "मुहम्मद बिन तुग़लक़"
+   ],
+   "concept": "बलबन (1266–1287) ने कठोर दरबारी शिष्टाचार से राजपद की प्रतिष्ठा बढ़ाई, स्वयं को 'ईश्वर की छाया' (ज़िल्ल-ए-इलाही) बताया और सिजदा तथा पाइबोस आरम्भ किए।",
+   "optionNotes": [
+    "इल्तुतमिश ने 'चालीस' (चहलगानी) और इक़्ता प्रणाली संगठित की; उन्होंने ये रस्में आरम्भ नहीं कीं।",
+    "अलाउद्दीन बाज़ार-नियन्त्रण और सैन्य सुधारों के लिए जाने जाते हैं।",
+    "सही: बलबन ने सिजदा और पाइबोस आरम्भ किए।",
+    "मुहम्मद बिन तुग़लक़ सांकेतिक मुद्रा और दौलताबाद स्थानान्तरण के लिए जाने जाते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0047",
+  "subtopic": "medieval-india",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about Alauddin Khalji:\nI. He fixed the prices of grain and other goods in the markets of Delhi.\nII. He introduced the branding of horses (dagh) and a descriptive roll of soldiers (huliya).\nIII. He issued token coins of copper/bronze to be accepted like silver coins.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "I only",
+   "II and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": 3,
+  "source": "Satish Chandra, History of Medieval India; NCERT Class 7, Our Pasts II, Ch 'The Delhi Sultans'",
+  "solution": {
+   "concept": "Alauddin's market regulations and military reforms (dagh, huliya, cash salaries) were meant to maintain a large army against the Mongols. Token currency was the experiment of Muhammad bin Tughluq.",
+   "optionNotes": [
+    "Leaves out II, but dagh and huliya were Alauddin's reforms.",
+    "III is wrong: token currency was introduced by Muhammad bin Tughluq.",
+    "III is wrong, so all three cannot be correct.",
+    "Correct: I and II are Alauddin's measures; III belongs to Muhammad bin Tughluq."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Alauddin Khalji's market/dagh/huliya measures not found; Class 7 Our Pasts II unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अलाउद्दीन ख़िलजी के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. उसने दिल्ली के बाज़ारों में अनाज और अन्य वस्तुओं के मूल्य निर्धारित किए।\nII. उसने घोड़ों को दागने (दाग़) और सैनिकों की विवरणात्मक सूची (हुलिया) की प्रथा आरम्भ की।\nIII. उसने ताँबे/काँसे के सांकेतिक सिक्के जारी किए, जो चाँदी के सिक्कों की तरह स्वीकार किए जाने थे।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और II"
+   ],
+   "concept": "अलाउद्दीन के बाज़ार-नियमन और सैन्य सुधार (दाग़, हुलिया, नकद वेतन) मंगोलों के विरुद्ध विशाल सेना बनाए रखने के लिए थे। सांकेतिक मुद्रा मुहम्मद बिन तुग़लक़ का प्रयोग था।",
+   "optionNotes": [
+    "II को छोड़ देता है, परन्तु दाग़ और हुलिया अलाउद्दीन के सुधार थे।",
+    "III गलत है: सांकेतिक मुद्रा मुहम्मद बिन तुग़लक़ ने चलाई।",
+    "III गलत है, अतः तीनों सही नहीं हो सकते।",
+    "सही: I और II अलाउद्दीन के उपाय हैं; III मुहम्मद बिन तुग़लक़ का है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0048",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which Sultan shifted the capital from Delhi to Daulatabad (Devagiri) in the Deccan?",
+  "options": [
+   "Alauddin Khalji",
+   "Muhammad bin Tughluq",
+   "Ghiyasuddin Tughluq",
+   "Firoz Shah Tughluq"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 7, Our Pasts II, Ch 'The Delhi Sultans'",
+  "solution": {
+   "concept": "Muhammad bin Tughluq moved the capital and much of Delhi's population to Daulatabad (c. 1327), then abandoned the plan and returned.",
+   "optionNotes": [
+    "Alauddin Khalji raided Devagiri but kept Delhi (Siri) as his capital.",
+    "Correct: Muhammad bin Tughluq ordered the move to Daulatabad.",
+    "Ghiyasuddin Tughluq built Tughlaqabad near Delhi.",
+    "Firoz Shah Tughluq founded Firozabad near Delhi."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Daulatabad is mentioned only as a city in Ibn Battuta's account; the capital shift is not stated; Class 7 book unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किस सुल्तान ने राजधानी दिल्ली से दक्कन के दौलताबाद (देवगिरि) स्थानान्तरित की?",
+   "options": [
+    "अलाउद्दीन ख़िलजी",
+    "मुहम्मद बिन तुग़लक़",
+    "ग़ियासुद्दीन तुग़लक़",
+    "फ़िरोज़ शाह तुग़लक़"
+   ],
+   "concept": "मुहम्मद बिन तुग़लक़ ने राजधानी और दिल्ली की अधिकांश आबादी को दौलताबाद (लगभग 1327) स्थानान्तरित किया, फिर योजना त्यागकर लौट आए।",
+   "optionNotes": [
+    "अलाउद्दीन ख़िलजी ने देवगिरि पर आक्रमण किया, परन्तु दिल्ली (सीरी) को राजधानी बनाए रखा।",
+    "सही: मुहम्मद बिन तुग़लक़ ने दौलताबाद जाने का आदेश दिया।",
+    "ग़ियासुद्दीन तुग़लक़ ने दिल्ली के निकट तुग़लक़ाबाद बनवाया।",
+    "फ़िरोज़ शाह तुग़लक़ ने दिल्ली के निकट फ़िरोज़ाबाद बसाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0049",
+  "subtopic": "medieval-india",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Ibn Battuta described with admiration the system of horse-posts and foot-posts used to carry news in India.\nReason (R): Ibn Battuta visited India during the reign of Akbar.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Through the Eyes of Travellers'",
+  "solution": {
+   "concept": "Ibn Battuta, a Moroccan traveller, reached India in 1333 and served Muhammad bin Tughluq as qazi of Delhi. In his Rihla he described the uluq (horse) and dawa (foot) post system.",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false; both cannot be true.",
+    "Correct: A is true (he praised the postal system); R is false (he came under Muhammad bin Tughluq, 14th century).",
+    "A is true, not false: the Rihla does describe the postal system."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs201.txt",
+   "quote": "In India the postal system is of two kinds. The horse-post, called uluq, is run by royal horses stationed at a distance of every four miles.",
+   "note": "Same chapter places Ibn Battuta in the 14th century, under Muhammad bin Tughlaq, so R (Akbar) is false.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): इब्न बतूता ने भारत में समाचार पहुँचाने की अश्व-डाक और पदाति-डाक व्यवस्था का प्रशंसा के साथ वर्णन किया।\nकारण (R): इब्न बतूता ने अकबर के शासनकाल में भारत की यात्रा की।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "मोरक्को का यात्री इब्न बतूता 1333 में भारत पहुँचा और मुहम्मद बिन तुग़लक़ के अधीन दिल्ली का क़ाज़ी रहा। अपनी रिहला में उसने उलूक (अश्व) और दावा (पदाति) डाक-प्रणाली का वर्णन किया।",
+   "optionNotes": [
+    "R गलत है, अतः यह A की व्याख्या नहीं कर सकता।",
+    "R गलत है; दोनों सही नहीं हो सकते।",
+    "सही: A सही है (उसने डाक-व्यवस्था की प्रशंसा की); R गलत है (वह 14वीं शताब्दी में मुहम्मद बिन तुग़लक़ के समय आया)।",
+    "A गलत नहीं, सही है: रिहला में डाक-व्यवस्था का वर्णन है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0050",
+  "subtopic": "medieval-india",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following battles in chronological order:\nI. Battle of Talikota\nII. Battle of Khanwa\nIII. Second Battle of Tarain\nIV. First Battle of Panipat",
+  "options": [
+   "III, II, IV, I",
+   "IV, III, II, I",
+   "III, IV, II, I",
+   "III, IV, I, II"
+  ],
+  "answer": 2,
+  "source": "Satish Chandra, History of Medieval India",
+  "solution": {
+   "concept": "Second Tarain: 1192. First Panipat: 1526. Khanwa: 1527. Talikota: 1565.",
+   "optionNotes": [
+    "Puts Khanwa (1527) before Panipat (1526).",
+    "Puts Panipat (1526) before Tarain (1192).",
+    "Correct: 1192 → 1526 → 1527 → 1565.",
+    "Puts Talikota (1565) before Khanwa (1527)."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित युद्धों को कालक्रमानुसार व्यवस्थित कीजिए:\nI. तालीकोटा का युद्ध\nII. खानवा का युद्ध\nIII. तराइन का द्वितीय युद्ध\nIV. पानीपत का प्रथम युद्ध",
+   "options": [
+    "III, II, IV, I",
+    "IV, III, II, I",
+    "III, IV, II, I",
+    "III, IV, I, II"
+   ],
+   "concept": "तराइन द्वितीय: 1192। पानीपत प्रथम: 1526। खानवा: 1527। तालीकोटा: 1565।",
+   "optionNotes": [
+    "खानवा (1527) को पानीपत (1526) से पहले रखता है।",
+    "पानीपत (1526) को तराइन (1192) से पहले रखता है।",
+    "सही: 1192 → 1526 → 1527 → 1565।",
+    "तालीकोटा (1565) को खानवा (1527) से पहले रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0051",
+  "subtopic": "medieval-india",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Babur's battle) with List-II (opponent):\nList-I\nA. Panipat (1526)\nB. Khanwa (1527)\nC. Chanderi (1528)\nD. Ghaghra (1529)\nList-II\n1. Rana Sanga\n2. Ibrahim Lodi\n3. Afghan chiefs of Bihar with the Sultan of Bengal\n4. Medini Rai",
+  "options": [
+   "A-2, B-4, C-1, D-3",
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-3, D-4",
+   "A-2, B-1, C-4, D-3"
+  ],
+  "answer": 3,
+  "source": "Satish Chandra, History of Medieval India, Ch on the Mughals",
+  "solution": {
+   "concept": "Panipat 1526 — Ibrahim Lodi; Khanwa 1527 — Rana Sanga of Mewar; Chanderi 1528 — Medini Rai; Ghaghra 1529 — Afghans under Mahmud Lodi with Nusrat Shah of Bengal.",
+   "optionNotes": [
+    "Swaps Rana Sanga and Medini Rai; Medini Rai held Chanderi.",
+    "Swaps Ibrahim Lodi and Rana Sanga; Panipat was fought against the Lodi Sultan.",
+    "Swaps Chanderi and Ghaghra opponents; the Afghan coalition was defeated on the Ghaghra.",
+    "Correct: Ibrahim Lodi, Rana Sanga, Medini Rai, the Afghans."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (बाबर का युद्ध) का सूची-II (प्रतिद्वन्द्वी) से मिलान कीजिए:\nसूची-I\nA. पानीपत (1526)\nB. खानवा (1527)\nC. चन्देरी (1528)\nD. घाघरा (1529)\nसूची-II\n1. राणा साँगा\n2. इब्राहिम लोदी\n3. बंगाल के सुल्तान के साथ बिहार के अफ़ग़ान सरदार\n4. मेदिनी राय",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "concept": "पानीपत 1526 — इब्राहिम लोदी; खानवा 1527 — मेवाड़ के राणा साँगा; चन्देरी 1528 — मेदिनी राय; घाघरा 1529 — बंगाल के नुसरत शाह के साथ महमूद लोदी के अधीन अफ़ग़ान।",
+   "optionNotes": [
+    "राणा साँगा और मेदिनी राय को आपस में बदल देता है; चन्देरी मेदिनी राय के पास थी।",
+    "इब्राहिम लोदी और राणा साँगा को आपस में बदल देता है; पानीपत लोदी सुल्तान के विरुद्ध लड़ा गया।",
+    "चन्देरी और घाघरा के प्रतिद्वन्द्वियों को आपस में बदल देता है; अफ़ग़ान गठबन्धन घाघरा पर पराजित हुआ।",
+    "सही: इब्राहिम लोदी, राणा साँगा, मेदिनी राय, अफ़ग़ान।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0052",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Humayun lost his empire to Sher Shah after being defeated at Chausa (1539) and then decisively at:",
+  "options": [
+   "Khanwa (1527)",
+   "Kannauj (1540)",
+   "Sirhind (1555)",
+   "Panipat (1556)"
+  ],
+  "answer": 1,
+  "source": "Satish Chandra, History of Medieval India, Ch on the Mughals and the Afghans",
+  "solution": {
+   "concept": "Sher Shah defeated Humayun at Chausa (1539) and at Kannauj/Bilgram (1540), after which Humayun went into exile in Persia.",
+   "optionNotes": [
+    "Khanwa (1527) was Babur's victory over Rana Sanga.",
+    "Correct: the Battle of Kannauj (Bilgram), 1540.",
+    "At Sirhind (1555) Humayun defeated the Suris and regained Delhi.",
+    "The Second Battle of Panipat (1556) was fought by Akbar's forces against Hemu."
+   ]
+  },
+  "hi": {
+   "question": "हुमायूँ चौसा (1539) में पराजित होने के बाद किस युद्ध में निर्णायक रूप से हारकर शेरशाह से अपना साम्राज्य खो बैठा?",
+   "options": [
+    "खानवा (1527)",
+    "कन्नौज (1540)",
+    "सरहिन्द (1555)",
+    "पानीपत (1556)"
+   ],
+   "concept": "शेरशाह ने हुमायूँ को चौसा (1539) और कन्नौज/बिलग्राम (1540) में पराजित किया, जिसके बाद हुमायूँ फ़ारस में निर्वासित हुआ।",
+   "optionNotes": [
+    "खानवा (1527) बाबर की राणा साँगा पर विजय थी।",
+    "सही: कन्नौज (बिलग्राम) का युद्ध, 1540।",
+    "सरहिन्द (1555) में हुमायूँ ने सूरों को हराकर दिल्ली पुनः प्राप्त की।",
+    "पानीपत का द्वितीय युद्ध (1556) अकबर की सेना और हेमू के बीच लड़ा गया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0053",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In the Second Battle of Panipat (1556), Akbar's forces under Bairam Khan defeated:",
+  "options": [
+   "Ibrahim Lodi",
+   "Rana Sanga",
+   "Hemu",
+   "Sikandar Shah Suri"
+  ],
+  "answer": 2,
+  "source": "Satish Chandra, History of Medieval India; NCERT Class 7, Our Pasts II, Ch 'The Mughal Empire'",
+  "solution": {
+   "concept": "Hemu, the general of Adil Shah Suri who had occupied Delhi and Agra, was defeated at Panipat in November 1556.",
+   "optionNotes": [
+    "Ibrahim Lodi lost the First Battle of Panipat (1526) to Babur.",
+    "Rana Sanga was defeated by Babur at Khanwa (1527).",
+    "Correct: Hemu was defeated in the Second Battle of Panipat.",
+    "Sikandar Shah Suri was defeated by Humayun at Sirhind (1555)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Second Battle of Panipat/Hemu not found; Class 7 Our Pasts II unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पानीपत के द्वितीय युद्ध (1556) में बैरम ख़ाँ के नेतृत्व में अकबर की सेना ने किसे पराजित किया?",
+   "options": [
+    "इब्राहिम लोदी",
+    "राणा साँगा",
+    "हेमू",
+    "सिकन्दर शाह सूरी"
+   ],
+   "concept": "आदिल शाह सूरी का सेनापति हेमू, जिसने दिल्ली और आगरा पर अधिकार कर लिया था, नवम्बर 1556 में पानीपत में पराजित हुआ।",
+   "optionNotes": [
+    "इब्राहिम लोदी बाबर से पानीपत का प्रथम युद्ध (1526) हारा था।",
+    "राणा साँगा खानवा (1527) में बाबर से पराजित हुए।",
+    "सही: हेमू पानीपत के द्वितीय युद्ध में पराजित हुआ।",
+    "सिकन्दर शाह सूरी सरहिन्द (1555) में हुमायूँ से पराजित हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0054",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "In the Battle of Haldighati (1576), the Mughal army that fought Maharana Pratap was led by:",
+  "options": [
+   "Raja Todar Mal",
+   "Bairam Khan",
+   "Raja Man Singh",
+   "Abdur Rahim Khan-i-Khanan"
+  ],
+  "answer": 2,
+  "source": "Satish Chandra, History of Medieval India, Ch on Akbar",
+  "solution": {
+   "concept": "Raja Man Singh of Amber commanded Akbar's army against Maharana Pratap of Mewar at Haldighati in 1576.",
+   "optionNotes": [
+    "Todar Mal was Akbar's revenue expert, not the commander at Haldighati.",
+    "Bairam Khan had died in 1561, years before Haldighati.",
+    "Correct: Man Singh led the Mughal forces.",
+    "Abdur Rahim Khan-i-Khanan is known for the Gujarat campaign and as a poet, not for Haldighati."
+   ]
+  },
+  "hi": {
+   "question": "हल्दीघाटी के युद्ध (1576) में महाराणा प्रताप से लड़ने वाली मुग़ल सेना का नेतृत्व किसने किया?",
+   "options": [
+    "राजा टोडरमल",
+    "बैरम ख़ाँ",
+    "राजा मान सिंह",
+    "अब्दुर्रहीम ख़ान-ए-ख़ानाँ"
+   ],
+   "concept": "आमेर के राजा मान सिंह ने 1576 में हल्दीघाटी में मेवाड़ के महाराणा प्रताप के विरुद्ध अकबर की सेना का नेतृत्व किया।",
+   "optionNotes": [
+    "टोडरमल अकबर के राजस्व-विशेषज्ञ थे, हल्दीघाटी के सेनानायक नहीं।",
+    "बैरम ख़ाँ की मृत्यु 1561 में हो चुकी थी, हल्दीघाटी से वर्षों पहले।",
+    "सही: मान सिंह ने मुग़ल सेना का नेतृत्व किया।",
+    "अब्दुर्रहीम ख़ान-ए-ख़ानाँ गुजरात अभियान और कवि के रूप में जाने जाते हैं, हल्दीघाटी के लिए नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0055",
+  "subtopic": "medieval-india",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The idea of sulh-i kul ('absolute peace'), which Abul Fazl describes as the cornerstone of Akbar's rule, refers to:",
+  "options": [
+   "freedom of expression for all religions and schools of thought, provided they did not undermine the state",
+   "a peace treaty with the Safavid rulers over Qandahar",
+   "a land revenue system based on measurement of land",
+   "a policy of avoiding war with the Rajput states"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Kings and Chronicles'",
+  "solution": {
+   "concept": "Under sulh-i kul all religions had freedom of expression on condition that they did not harm the authority of the state or fight among themselves; Akbar's discussions in the ibadat khana (Fatehpur Sikri) fed into this ideal.",
+   "optionNotes": [
+    "Correct: sulh-i kul was a policy of religious tolerance within the bounds of state authority.",
+    "It is not a diplomatic treaty; Qandahar changed hands between Mughals and Safavids several times.",
+    "Measurement-based revenue is the zabt system, linked with Todar Mal.",
+    "Akbar fought several Rajput states (e.g. Chittor, Mewar); sulh-i kul was not about avoiding war."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs205.txt",
+   "quote": "In sulh-i kul all religions and schools of thought had freedom of expression but on condition that they did not undermine the authority of the state",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सुलह-ए-कुल ('पूर्ण शान्ति') का विचार, जिसे अबुल फ़ज़ल अकबर के शासन की आधारशिला बताता है, किससे सम्बन्धित है?",
+   "options": [
+    "सभी धर्मों और विचारधाराओं को अभिव्यक्ति की स्वतन्त्रता, बशर्ते वे राज्य को कमज़ोर न करें",
+    "कन्दहार को लेकर सफ़वी शासकों के साथ शान्ति-सन्धि",
+    "भूमि की पैमाइश पर आधारित भू-राजस्व प्रणाली",
+    "राजपूत राज्यों से युद्ध टालने की नीति"
+   ],
+   "concept": "सुलह-ए-कुल के अन्तर्गत सभी धर्मों को अभिव्यक्ति की स्वतन्त्रता थी, इस शर्त पर कि वे राज्य की सत्ता को हानि न पहुँचाएँ या आपस में न लड़ें; इबादतखाने (फ़तेहपुर सीकरी) में अकबर की चर्चाओं ने इस आदर्श को पोषित किया।",
+   "optionNotes": [
+    "सही: सुलह-ए-कुल राज्य-सत्ता की सीमा में धार्मिक सहिष्णुता की नीति थी।",
+    "यह कोई कूटनीतिक सन्धि नहीं है; कन्दहार मुग़लों और सफ़वियों के बीच कई बार हाथ बदलता रहा।",
+    "पैमाइश-आधारित राजस्व ज़ब्त प्रणाली है, जो टोडरमल से जुड़ी है।",
+    "अकबर ने कई राजपूत राज्यों (जैसे चित्तौड़, मेवाड़) से युद्ध किए; सुलह-ए-कुल युद्ध टालने के बारे में नहीं था।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0056",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Ain-i Akbari, which forms the third volume of the Akbarnama, was written by:",
+  "options": [
+   "Abul Fazl",
+   "Abdul Qadir Badauni",
+   "Faizi",
+   "Abdul Hamid Lahori"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Peasants, Zamindars and the State'",
+  "solution": {
+   "concept": "Abul Fazl wrote the Akbarnama in three volumes; the third, the Ain-i Akbari, describes Akbar's administration, revenue, army and the provinces.",
+   "optionNotes": [
+    "Correct: Abul Fazl wrote the Ain-i Akbari.",
+    "Badauni wrote the Muntakhab-ut-Tawarikh, which criticised Akbar's religious policy.",
+    "Faizi, Abul Fazl's brother, was a poet who translated works such as the Lilavati.",
+    "Abdul Hamid Lahori wrote the Badshahnama for Shah Jahan."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs204.txt",
+   "quote": "The Ain-i Akbari, the third book, was organised as a compendium of imperial regulations and a gazetteer of the empire.",
+   "note": "Chapter attributes the Akbar Nama to Abu'l Fazl.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अकबरनामा का तीसरा खण्ड 'आइन-ए-अकबरी' किसने लिखा?",
+   "options": [
+    "अबुल फ़ज़ल",
+    "अब्दुल क़ादिर बदायूँनी",
+    "फ़ैज़ी",
+    "अब्दुल हमीद लाहौरी"
+   ],
+   "concept": "अबुल फ़ज़ल ने अकबरनामा तीन खण्डों में लिखा; तीसरा, आइन-ए-अकबरी, अकबर के प्रशासन, राजस्व, सेना और प्रान्तों का वर्णन करता है।",
+   "optionNotes": [
+    "सही: अबुल फ़ज़ल ने आइन-ए-अकबरी लिखी।",
+    "बदायूँनी ने 'मुन्तख़ब-उत-तवारीख़' लिखी, जिसमें अकबर की धार्मिक नीति की आलोचना है।",
+    "फ़ैज़ी, अबुल फ़ज़ल के भाई, कवि थे जिन्होंने लीलावती जैसी रचनाओं का अनुवाद किया।",
+    "अब्दुल हमीद लाहौरी ने शाहजहाँ के लिए बादशाहनामा लिखा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0057",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Babur's memoirs, the Baburnama, were originally written in:",
+  "options": [
+   "Persian",
+   "Arabic",
+   "Turki",
+   "Urdu"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Kings and Chronicles'",
+  "solution": {
+   "concept": "Babur wrote the Baburnama in Chaghatai Turki, his mother tongue. In Akbar's reign it was translated into Persian by Abdur Rahim Khan-i-Khanan.",
+   "optionNotes": [
+    "Persian is the language of the later translation (1589), and of most Mughal chronicles, not of Babur's original.",
+    "Arabic was not used by Babur for his memoirs.",
+    "Correct: Babur wrote in Turki (Chaghatai Turkish).",
+    "Urdu had not developed as a literary language in Babur's time."
+   ],
+   "trap": "Most Mughal chronicles are in Persian; Babur's own memoir is the exception."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs205.txt",
+   "quote": "Their first ruler Babur wrote poetry and his memoirs in this language.",
+   "note": "'This language' is Turkish (Chaghtai Turks); NCERT does not use the word 'Turki'.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बाबर के संस्मरण बाबरनामा मूलतः किस भाषा में लिखे गए थे?",
+   "options": [
+    "फ़ारसी",
+    "अरबी",
+    "तुर्की",
+    "उर्दू"
+   ],
+   "concept": "बाबर ने बाबरनामा अपनी मातृभाषा चग़ताई तुर्की में लिखा। अकबर के शासनकाल में अब्दुर्रहीम ख़ान-ए-ख़ानाँ ने इसका फ़ारसी में अनुवाद किया।",
+   "optionNotes": [
+    "फ़ारसी परवर्ती अनुवाद (1589) और अधिकांश मुग़ल इतिवृत्तों की भाषा है, बाबर के मूल की नहीं।",
+    "बाबर ने अपने संस्मरणों के लिए अरबी का प्रयोग नहीं किया।",
+    "सही: बाबर ने तुर्की (चग़ताई तुर्की) में लिखा।",
+    "बाबर के समय उर्दू साहित्यिक भाषा के रूप में विकसित नहीं हुई थी।"
+   ],
+   "trap": "अधिकांश मुग़ल इतिवृत्त फ़ारसी में हैं; बाबर के अपने संस्मरण अपवाद हैं।"
+  }
+ },
+ {
+  "id": "GS-HB-0058",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Razmnama, produced at Akbar's court, is a Persian translation of:",
+  "options": [
+   "the Ramayana",
+   "the Atharvaveda",
+   "the Panchatantra",
+   "the Mahabharata"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Kings and Chronicles'",
+  "solution": {
+   "concept": "Akbar's translation bureau rendered Sanskrit works into Persian; the illustrated translation of the Mahabharata was called the Razmnama ('Book of War').",
+   "optionNotes": [
+    "The Ramayana was also translated, but that work is not called the Razmnama.",
+    "The Atharvaveda was translated too, but it is not the Razmnama.",
+    "The Panchatantra's Persian versions were called Anvar-i Suhaili / Iyar-i Danish.",
+    "Correct: the Razmnama is the Persian Mahabharata."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs205.txt",
+   "quote": "Mahabharata was translated as the Razmnama",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अकबर के दरबार में तैयार रज़्मनामा किसका फ़ारसी अनुवाद है?",
+   "options": [
+    "रामायण",
+    "अथर्ववेद",
+    "पंचतन्त्र",
+    "महाभारत"
+   ],
+   "concept": "अकबर के अनुवाद विभाग ने संस्कृत ग्रन्थों का फ़ारसी में अनुवाद कराया; महाभारत के सचित्र अनुवाद को रज़्मनामा ('युद्ध की पुस्तक') कहा गया।",
+   "optionNotes": [
+    "रामायण का भी अनुवाद हुआ, परन्तु उस ग्रन्थ को रज़्मनामा नहीं कहा जाता।",
+    "अथर्ववेद का भी अनुवाद हुआ, पर वह रज़्मनामा नहीं है।",
+    "पंचतन्त्र के फ़ारसी रूपान्तर अनवार-ए-सुहैली / इयार-ए-दानिश कहलाए।",
+    "सही: रज़्मनामा फ़ारसी महाभारत है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0059",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "'Majma-ul-Bahrain' ('The Mingling of Two Oceans'), which compares Sufi and Vedantic ideas, was written by:",
+  "options": [
+   "Dara Shikoh",
+   "Abul Fazl",
+   "Gulbadan Begum",
+   "Jahanara"
+  ],
+  "answer": 0,
+  "source": "Satish Chandra, History of Medieval India, Ch on Shah Jahan and Aurangzeb",
+  "solution": {
+   "concept": "Dara Shikoh, Shah Jahan's eldest son, wrote Majma-ul-Bahrain and got about fifty Upanishads translated into Persian (Sirr-i-Akbar).",
+   "optionNotes": [
+    "Correct: Dara Shikoh wrote Majma-ul-Bahrain.",
+    "Abul Fazl wrote the Akbarnama and the Ain-i Akbari.",
+    "Gulbadan Begum wrote the Humayun-nama.",
+    "Jahanara, Dara's sister, wrote biographies of Sufi saints, not this work."
+   ]
+  },
+  "hi": {
+   "question": "'मज्मा-उल-बहरैन' ('दो समुद्रों का संगम'), जो सूफ़ी और वेदान्ती विचारों की तुलना करता है, किसने लिखा?",
+   "options": [
+    "दारा शिकोह",
+    "अबुल फ़ज़ल",
+    "गुलबदन बेगम",
+    "जहाँआरा"
+   ],
+   "concept": "शाहजहाँ के ज्येष्ठ पुत्र दारा शिकोह ने मज्मा-उल-बहरैन लिखा और लगभग पचास उपनिषदों का फ़ारसी में अनुवाद (सिर्र-ए-अकबर) कराया।",
+   "optionNotes": [
+    "सही: दारा शिकोह ने मज्मा-उल-बहरैन लिखा।",
+    "अबुल फ़ज़ल ने अकबरनामा और आइन-ए-अकबरी लिखी।",
+    "गुलबदन बेगम ने हुमायूँनामा लिखा।",
+    "जहाँआरा, दारा की बहन, ने सूफ़ी सन्तों की जीवनियाँ लिखीं, यह रचना नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0060",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which Sikh Guru was executed in Delhi in 1675 on the orders of Aurangzeb?",
+  "options": [
+   "Guru Arjan Dev",
+   "Guru Tegh Bahadur",
+   "Guru Gobind Singh",
+   "Guru Har Rai"
+  ],
+  "answer": 1,
+  "source": "Satish Chandra, History of Medieval India, Ch on Aurangzeb; NCERT Class 12, Themes in Indian History Part II ('Bhakti–Sufi Traditions')",
+  "solution": {
+   "concept": "Guru Tegh Bahadur, the ninth Guru, was executed in 1675; Gurdwara Sis Ganj in Chandni Chowk marks the site.",
+   "optionNotes": [
+    "Guru Arjan Dev was executed in 1606 under Jahangir.",
+    "Correct: Guru Tegh Bahadur was executed under Aurangzeb (1675).",
+    "Guru Gobind Singh, the tenth Guru, died in 1708 at Nanded.",
+    "Guru Har Rai, the seventh Guru, died a natural death in 1661."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Guru Tegh Bahadur appears only as the ninth guru; execution in 1675 not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "औरंगज़ेब के आदेश पर 1675 में दिल्ली में किस सिख गुरु को मृत्युदण्ड दिया गया?",
+   "options": [
+    "गुरु अर्जन देव",
+    "गुरु तेग़ बहादुर",
+    "गुरु गोविन्द सिंह",
+    "गुरु हर राय"
+   ],
+   "concept": "नवें गुरु तेग़ बहादुर को 1675 में मृत्युदण्ड दिया गया; चाँदनी चौक का गुरुद्वारा शीश गंज इस स्थान को चिह्नित करता है।",
+   "optionNotes": [
+    "गुरु अर्जन देव को 1606 में जहाँगीर के अधीन मृत्युदण्ड दिया गया।",
+    "सही: गुरु तेग़ बहादुर को औरंगज़ेब के अधीन (1675) मृत्युदण्ड दिया गया।",
+    "दसवें गुरु गोविन्द सिंह का 1708 में नान्देड़ में देहावसान हुआ।",
+    "सातवें गुरु हर राय की 1661 में स्वाभाविक मृत्यु हुई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0061",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Telugu work 'Amuktamalyada' on statecraft and devotion was composed by:",
+  "options": [
+   "Harihara II",
+   "Aliya Rama Raya",
+   "Deva Raya II",
+   "Krishnadeva Raya"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'An Imperial Capital: Vijayanagara'",
+  "solution": {
+   "concept": "Krishnadeva Raya (Tuluva dynasty, r. 1509–1529), the most famous Vijayanagara ruler, wrote Amuktamalyada in Telugu.",
+   "optionNotes": [
+    "Harihara II was a Sangama ruler, not a known Telugu author.",
+    "Rama Raya was the regent defeated at Talikota (1565).",
+    "Deva Raya II was a Sangama ruler visited by Abdur Razzaq.",
+    "Correct: Krishnadeva Raya wrote Amuktamalyada."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs203.txt",
+   "quote": "Krishnadeva Raya (ruled 1509-29) ... composed a work on statecraft in Telugu known as the Amuktamalyada.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "शासन-कला और भक्ति पर तेलुगु ग्रन्थ 'आमुक्तमाल्यद' की रचना किसने की?",
+   "options": [
+    "हरिहर द्वितीय",
+    "अलिय राम राय",
+    "देव राय द्वितीय",
+    "कृष्णदेव राय"
+   ],
+   "concept": "विजयनगर के सबसे प्रसिद्ध शासक कृष्णदेव राय (तुलुव वंश, शासनकाल 1509–1529) ने तेलुगु में आमुक्तमाल्यद की रचना की।",
+   "optionNotes": [
+    "हरिहर द्वितीय संगम वंश के शासक थे, ज्ञात तेलुगु लेखक नहीं।",
+    "राम राय वह प्रतिशासक था जो तालीकोटा (1565) में पराजित हुआ।",
+    "देव राय द्वितीय संगम वंश के शासक थे, जिनसे अब्दुर्रज़्ज़ाक़ मिला था।",
+    "सही: कृष्णदेव राय ने आमुक्तमाल्यद लिखा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0062",
+  "subtopic": "medieval-india",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The city of Vijayanagara was sacked and largely abandoned after the battle of 1565 (Rakshasi-Tangadi or Talikota).\nReason (R): In that battle the Vijayanagara army led by Rama Raya was routed by the combined forces of Bijapur, Ahmadnagar and Golconda.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'An Imperial Capital: Vijayanagara'",
+  "solution": {
+   "concept": "After Rama Raya's defeat in 1565 the victorious Deccan Sultanate armies sacked Vijayanagara; the city was abandoned within a few years and the empire's centre moved east.",
+   "optionNotes": [
+    "Correct: the defeat of 1565 is what led to the sack of the city.",
+    "R directly explains A, so 'not the correct explanation' is wrong.",
+    "R is true: Bijapur, Ahmadnagar and Golconda joined against Vijayanagara.",
+    "A is true: the city was sacked after the battle."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs203.txt",
+   "quote": "In 1565 Rama Raya ... forces were routed by the combined armies of Bijapur, Ahmadnagar and Golconda. The victorious armies sacked the city",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): 1565 के युद्ध (राक्षसी-तंगड़ी या तालीकोटा) के बाद विजयनगर नगर को लूटा गया और काफ़ी हद तक छोड़ दिया गया।\nकारण (R): उस युद्ध में राम राय के नेतृत्व वाली विजयनगर सेना बीजापुर, अहमदनगर और गोलकुण्डा की संयुक्त सेनाओं से परास्त हुई।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "1565 में राम राय की पराजय के बाद विजयी दक्कनी सल्तनतों की सेनाओं ने विजयनगर को लूटा; नगर कुछ ही वर्षों में छोड़ दिया गया और साम्राज्य का केन्द्र पूर्व की ओर चला गया।",
+   "optionNotes": [
+    "सही: 1565 की पराजय ही नगर के विध्वंस का कारण बनी।",
+    "R सीधे A की व्याख्या करता है, अतः 'सही व्याख्या नहीं' कहना गलत है।",
+    "R सही है: बीजापुर, अहमदनगर और गोलकुण्डा विजयनगर के विरुद्ध एकजुट हुए।",
+    "A सही है: युद्ध के बाद नगर को लूटा गया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0063",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The ruins at Hampi were brought to light in 1800 by an engineer and antiquarian who later became the first Surveyor General of India. Who was he?",
+  "options": [
+   "Alexander Cunningham",
+   "Colin Mackenzie",
+   "Robert Sewell",
+   "Domingo Paes"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'An Imperial Capital: Vijayanagara'",
+  "solution": {
+   "concept": "Colonel Colin Mackenzie, an East India Company employee, prepared the first survey map of Hampi in 1800 and became the first Surveyor General of India.",
+   "optionNotes": [
+    "Cunningham headed the Archaeological Survey from 1861; he did not bring Hampi to light.",
+    "Correct: Colin Mackenzie surveyed Hampi in 1800.",
+    "Robert Sewell wrote 'A Forgotten Empire' (1900), a century after Mackenzie's survey.",
+    "Domingo Paes was a 16th-century Portuguese visitor who saw the living city."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs2/lehs203.txt",
+   "quote": "The ruins at Hampi were brought to light in 1800 by an engineer and antiquarian named Colonel Colin Mackenzie.",
+   "note": "'First Surveyor General' is not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हम्पी के खण्डहरों को 1800 में एक इंजीनियर और पुरावेत्ता ने प्रकाश में लाया, जो आगे चलकर भारत के प्रथम सर्वेयर जनरल बने। वे कौन थे?",
+   "options": [
+    "अलेक्ज़ेंडर कनिंघम",
+    "कॉलिन मैकेंज़ी",
+    "रॉबर्ट सेवेल",
+    "डोमिंगो पेस"
+   ],
+   "concept": "ईस्ट इण्डिया कम्पनी के कर्मचारी कर्नल कॉलिन मैकेंज़ी ने 1800 में हम्पी का प्रथम सर्वेक्षण-मानचित्र तैयार किया और भारत के प्रथम सर्वेयर जनरल बने।",
+   "optionNotes": [
+    "कनिंघम ने 1861 से पुरातत्त्व सर्वेक्षण का नेतृत्व किया; उन्होंने हम्पी को प्रकाश में नहीं लाया।",
+    "सही: कॉलिन मैकेंज़ी ने 1800 में हम्पी का सर्वेक्षण किया।",
+    "रॉबर्ट सेवेल ने 'ए फ़ॉरगॉटन एम्पायर' (1900) लिखी, मैकेंज़ी के सर्वेक्षण के एक शताब्दी बाद।",
+    "डोमिंगो पेस 16वीं शताब्दी का पुर्तगाली यात्री था जिसने जीवन्त नगर देखा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0064",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "In the Vijayanagara empire, military commanders who were given territories to govern, and who maintained troops for the king, were called:",
+  "options": [
+   "mansabdars",
+   "amara-nayakas",
+   "iqtadars",
+   "jagirdars"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'An Imperial Capital: Vijayanagara'",
+  "solution": {
+   "concept": "The amara-nayaka system was a key Vijayanagara institution: nayakas collected revenue from their territories, kept a fixed force of horses and elephants, and sent tribute to the king.",
+   "optionNotes": [
+    "Mansabdars were ranked officers of the Mughal empire.",
+    "Correct: these were the amara-nayakas.",
+    "Iqtadars (muqtis) held revenue assignments in the Delhi Sultanate.",
+    "Jagirdars held revenue assignments (jagirs) under the Mughals."
+   ],
+   "trap": "The amara-nayaka system is said to have been influenced by the iqta, but the name is specific to Vijayanagara."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs203.txt",
+   "quote": "The amara-nayakas were military commanders",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "विजयनगर साम्राज्य में वे सैन्य सेनानायक, जिन्हें शासन के लिए क्षेत्र दिए जाते थे और जो राजा के लिए सेना रखते थे, क्या कहलाते थे?",
+   "options": [
+    "मनसबदार",
+    "अमर-नायक",
+    "इक़्तादार",
+    "जागीरदार"
+   ],
+   "concept": "अमर-नायक प्रणाली विजयनगर की प्रमुख संस्था थी: नायक अपने क्षेत्रों से राजस्व वसूलते थे, घोड़ों और हाथियों की निश्चित सेना रखते थे और राजा को कर भेजते थे।",
+   "optionNotes": [
+    "मनसबदार मुग़ल साम्राज्य के श्रेणीबद्ध अधिकारी थे।",
+    "सही: ये अमर-नायक थे।",
+    "इक़्तादार (मुक़्ती) दिल्ली सल्तनत में राजस्व-अनुदान धारण करते थे।",
+    "जागीरदार मुग़लों के अधीन राजस्व-अनुदान (जागीर) धारण करते थे।"
+   ],
+   "trap": "कहा जाता है कि अमर-नायक प्रणाली इक़्ता से प्रभावित थी, परन्तु यह नाम विजयनगर का विशिष्ट है।"
+  }
+ },
+ {
+  "id": "GS-HB-0065",
+  "subtopic": "medieval-india",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (foreign traveller) with List-II (country of origin):\nList-I\nA. François Bernier\nB. Afanasii Nikitin\nC. Domingo Paes\nD. Nicolò de Conti\nList-II\n1. Italy\n2. France\n3. Portugal\n4. Russia",
+  "options": [
+   "A-2, B-3, C-4, D-1",
+   "A-2, B-4, C-3, D-1",
+   "A-3, B-4, C-2, D-1",
+   "A-1, B-4, C-3, D-2"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'An Imperial Capital: Vijayanagara'",
+  "solution": {
+   "concept": "Bernier — French physician in Mughal India (17th c.); Nikitin — Russian merchant in the Bahmani kingdom (15th c.); Paes — Portuguese visitor to Vijayanagara (16th c.); de Conti — Italian merchant (15th c.).",
+   "optionNotes": [
+    "Swaps Russia and Portugal between Nikitin and Paes.",
+    "Correct: France, Russia, Portugal, Italy.",
+    "Swaps France and Portugal between Bernier and Paes.",
+    "Swaps France and Italy between Bernier and de Conti."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs203.txt",
+   "quote": "an Italian trader named Nicolo de Conti",
+   "note": "Same chapter: Nikitin from Russia, Paes from Portugal; Bernier is 'the Frenchman' in 'Through the Eyes of Travellers'.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (विदेशी यात्री) का सूची-II (मूल देश) से मिलान कीजिए:\nसूची-I\nA. फ़्रांस्वा बर्नियर\nB. अफ़नासी निकितिन\nC. डोमिंगो पेस\nD. निकोलो दे कोन्ती\nसूची-II\n1. इटली\n2. फ़्रांस\n3. पुर्तगाल\n4. रूस",
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "concept": "बर्नियर — मुग़ल भारत में फ़्रांसीसी चिकित्सक (17वीं शताब्दी); निकितिन — बहमनी राज्य में रूसी व्यापारी (15वीं शताब्दी); पेस — विजयनगर आया पुर्तगाली यात्री (16वीं शताब्दी); दे कोन्ती — इतालवी व्यापारी (15वीं शताब्दी)।",
+   "optionNotes": [
+    "निकितिन और पेस के बीच रूस और पुर्तगाल को आपस में बदल देता है।",
+    "सही: फ़्रांस, रूस, पुर्तगाल, इटली।",
+    "बर्नियर और पेस के बीच फ़्रांस और पुर्तगाल को आपस में बदल देता है।",
+    "बर्नियर और दे कोन्ती के बीच फ़्रांस और इटली को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0066",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The 'Bijak' is a collection of the verses of:",
+  "options": [
+   "Kabir",
+   "Guru Nanak",
+   "Raidas",
+   "Dadu Dayal"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "Kabir's verses survive in three traditions: the Bijak (preserved by the Kabirpanth in Varanasi and elsewhere), the Kabir Granthavali (Rajasthan, Dadupanth) and the Guru Granth Sahib.",
+   "optionNotes": [
+    "Correct: the Bijak is Kabir's collection.",
+    "Guru Nanak's compositions are in the Adi Granth (Guru Granth Sahib).",
+    "Raidas's verses are partly in the Guru Granth Sahib, not the Bijak.",
+    "Dadu Dayal's followers preserved the Kabir Granthavali, but the Bijak is not Dadu's work."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs202.txt",
+   "quote": "The Kabir Bijak is preserved by the Kabirpanth (the path or sect of Kabir) in Varanasi",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'बीजक' किसकी वाणियों का संग्रह है?",
+   "options": [
+    "कबीर",
+    "गुरु नानक",
+    "रैदास",
+    "दादू दयाल"
+   ],
+   "concept": "कबीर की वाणियाँ तीन परम्पराओं में सुरक्षित हैं: बीजक (वाराणसी आदि में कबीरपंथ द्वारा संरक्षित), कबीर ग्रन्थावली (राजस्थान, दादूपंथ) और गुरु ग्रन्थ साहिब।",
+   "optionNotes": [
+    "सही: बीजक कबीर का संग्रह है।",
+    "गुरु नानक की रचनाएँ आदि ग्रन्थ (गुरु ग्रन्थ साहिब) में हैं।",
+    "रैदास की वाणियाँ अंशतः गुरु ग्रन्थ साहिब में हैं, बीजक में नहीं।",
+    "दादू दयाल के अनुयायियों ने कबीर ग्रन्थावली सुरक्षित रखी, परन्तु बीजक दादू की रचना नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0067",
+  "subtopic": "medieval-india",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the early bhakti saints of Tamil Nadu:\nI. The Alvars were devotees of Vishnu.\nII. The Nalayira Divyaprabandham is an anthology of the compositions of the Nayanars.\nIII. The Nayanars were devotees of Shiva.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "Alvars (12) worshipped Vishnu; Nayanars (63) worshipped Shiva. The Nalayira Divyaprabandham collects the Alvars' hymns; the Nayanars' hymns are in the Tevaram.",
+   "optionNotes": [
+    "II is false, so 'I and II only' is wrong.",
+    "Correct: I and III are true; II is false because the Divyaprabandham is the Alvars' anthology.",
+    "II is false, so 'II and III only' is wrong.",
+    "II is false, so all three cannot be correct."
+   ],
+   "trap": "Divyaprabandham — Alvars (Vishnu); Tevaram — Nayanars (Shiva)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs202.txt",
+   "quote": "compositions of the 12 Alvars were compiled in an anthology known as the Nalayira Divyaprabandham",
+   "note": "Alvars = Vishnu devotees, Nayanars = Shiva devotees; so II is false.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "तमिलनाडु के आरम्भिक भक्ति सन्तों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. आलवार विष्णु के भक्त थे।\nII. नालायिर दिव्यप्रबन्धम् नायनारों की रचनाओं का संकलन है।\nIII. नायनार शिव के भक्त थे।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I और III",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "आलवार (12) विष्णु की आराधना करते थे; नायनार (63) शिव की। नालायिर दिव्यप्रबन्धम् आलवारों के भजनों का संग्रह है; नायनारों के भजन तेवारम् में हैं।",
+   "optionNotes": [
+    "II गलत है, अतः 'केवल I और II' गलत है।",
+    "सही: I और III सही हैं; II गलत है क्योंकि दिव्यप्रबन्धम् आलवारों का संकलन है।",
+    "II गलत है, अतः 'केवल II और III' गलत है।",
+    "II गलत है, अतः तीनों सही नहीं हो सकते।"
+   ],
+   "trap": "दिव्यप्रबन्धम् — आलवार (विष्णु); तेवारम् — नायनार (शिव)।"
+  }
+ },
+ {
+  "id": "GS-HB-0068",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Virashaiva (Lingayat) movement of Karnataka was initiated in the 12th century by:",
+  "options": [
+   "Basavanna",
+   "Ramanuja",
+   "Chaitanya",
+   "Namdev"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "Basavanna, a minister at the Kalachuri court, led the Virashaiva movement; Lingayats worship Shiva as a linga and questioned caste and rituals.",
+   "optionNotes": [
+    "Correct: Basavanna (12th century) initiated the Virashaiva movement.",
+    "Ramanuja was a Vaishnava philosopher (Vishishtadvaita).",
+    "Chaitanya led Krishna bhakti in Bengal in the 16th century.",
+    "Namdev was a Varkari saint of Maharashtra."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs202.txt",
+   "quote": "named Basavanna (1106-68) who was a minister in the court of a Kalachuri ruler. His followers were known as Virashaivas",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कर्नाटक का वीरशैव (लिंगायत) आन्दोलन 12वीं शताब्दी में किसने आरम्भ किया?",
+   "options": [
+    "बसवण्णा",
+    "रामानुज",
+    "चैतन्य",
+    "नामदेव"
+   ],
+   "concept": "कलचुरि दरबार के मन्त्री बसवण्णा ने वीरशैव आन्दोलन का नेतृत्व किया; लिंगायत शिव की उपासना लिंग के रूप में करते हैं और जाति तथा कर्मकाण्डों पर प्रश्न उठाते थे।",
+   "optionNotes": [
+    "सही: बसवण्णा (12वीं शताब्दी) ने वीरशैव आन्दोलन आरम्भ किया।",
+    "रामानुज वैष्णव दार्शनिक (विशिष्टाद्वैत) थे।",
+    "चैतन्य ने 16वीं शताब्दी में बंगाल में कृष्ण-भक्ति का नेतृत्व किया।",
+    "नामदेव महाराष्ट्र के वारकरी सन्त थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0069",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "According to tradition, the guru of Mirabai was:",
+  "options": [
+   "Kabir",
+   "Vallabhacharya",
+   "Tulsidas",
+   "Raidas"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "Mirabai, a Rajput princess from Merta married into the Sisodiya clan of Mewar, is believed to have been a disciple of Raidas, a saint from a 'low' caste of leather workers.",
+   "optionNotes": [
+    "Kabir is not regarded as Mirabai's guru.",
+    "Vallabhacharya founded the Pushtimarg; he is not linked to Mira as guru.",
+    "Tulsidas was a later Rama-bhakti poet; their famous 'correspondence' is a legend, not a guru-disciple tie.",
+    "Correct: tradition names Raidas (Ravidas) as her guru."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs202.txt",
+   "quote": "According to some traditions, her preceptor was Raidas, a leather worker.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "परम्परा के अनुसार मीराबाई के गुरु कौन थे?",
+   "options": [
+    "कबीर",
+    "वल्लभाचार्य",
+    "तुलसीदास",
+    "रैदास"
+   ],
+   "concept": "मेड़ता की राजपूत राजकुमारी मीराबाई, जिनका विवाह मेवाड़ के सिसोदिया कुल में हुआ, को चर्मकार 'निम्न' जाति के सन्त रैदास की शिष्या माना जाता है।",
+   "optionNotes": [
+    "कबीर को मीराबाई का गुरु नहीं माना जाता।",
+    "वल्लभाचार्य ने पुष्टिमार्ग की स्थापना की; वे मीरा के गुरु के रूप में नहीं जुड़े हैं।",
+    "तुलसीदास परवर्ती राम-भक्त कवि थे; उनका प्रसिद्ध 'पत्राचार' एक किंवदन्ती है, गुरु-शिष्य सम्बन्ध नहीं।",
+    "सही: परम्परा रैदास (रविदास) को उनका गुरु बताती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0070",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Adi Granth, containing the compositions of Guru Nanak and his successors, was compiled in 1604 by:",
+  "options": [
+   "Guru Angad",
+   "Guru Arjan",
+   "Guru Gobind Singh",
+   "Guru Ram Das"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "Guru Arjan compiled the Adi Granth in 1604. Guru Gobind Singh later added the compositions of Guru Tegh Bahadur, and the scripture came to be called the Guru Granth Sahib.",
+   "optionNotes": [
+    "Guru Angad is associated with the Gurmukhi script, not the compilation.",
+    "Correct: Guru Arjan compiled the Adi Granth.",
+    "Guru Gobind Singh added Guru Tegh Bahadur's verses later; he did not compile the 1604 text.",
+    "Guru Ram Das founded Ramdaspur (Amritsar)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs2/lehs202.txt",
+   "quote": "The fifth preceptor, Guru Arjan, compiled Baba Guru Nanak's hymns ... in the Adi Granth Sahib.",
+   "note": "1604 date not given in the extract.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "आदि ग्रन्थ, जिसमें गुरु नानक और उनके उत्तराधिकारियों की रचनाएँ हैं, का संकलन 1604 में किसने किया?",
+   "options": [
+    "गुरु अंगद",
+    "गुरु अर्जन",
+    "गुरु गोविन्द सिंह",
+    "गुरु राम दास"
+   ],
+   "concept": "गुरु अर्जन ने 1604 में आदि ग्रन्थ का संकलन किया। बाद में गुरु गोविन्द सिंह ने गुरु तेग़ बहादुर की रचनाएँ जोड़ीं और यह ग्रन्थ गुरु ग्रन्थ साहिब कहलाया।",
+   "optionNotes": [
+    "गुरु अंगद गुरुमुखी लिपि से जुड़े हैं, संकलन से नहीं।",
+    "सही: गुरु अर्जन ने आदि ग्रन्थ का संकलन किया।",
+    "गुरु गोविन्द सिंह ने बाद में गुरु तेग़ बहादुर की वाणी जोड़ी; उन्होंने 1604 का पाठ संकलित नहीं किया।",
+    "गुरु राम दास ने रामदासपुर (अमृतसर) बसाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0071",
+  "subtopic": "medieval-india",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "In the Sufi tradition, a 'khanqah' was:",
+  "options": [
+   "the tomb of a Sufi saint",
+   "a tax on non-Muslims",
+   "a hospice where a Sufi master (shaikh) lived and taught his disciples",
+   "a grant of revenue-free land to scholars"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "The khanqah was the Sufi lodge controlled by the shaikh (pir); disciples (murids) and visitors lived there. A saint's tomb-shrine is a dargah.",
+   "optionNotes": [
+    "A saint's tomb is called a dargah, not a khanqah.",
+    "A tax on non-Muslims is the jizya.",
+    "Correct: the khanqah was the shaikh's hospice.",
+    "Revenue-free grants to scholars were called madad-i-maash or inam."
+   ],
+   "trap": "Khanqah = the living master's lodge; dargah = the dead saint's shrine."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs202.txt",
+   "quote": "hospice or khanqah (Persian) controlled by a teaching master known as shaikh",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूफ़ी परम्परा में 'ख़ानक़ाह' क्या थी?",
+   "options": [
+    "किसी सूफ़ी सन्त का मक़बरा",
+    "ग़ैर-मुसलमानों पर कर",
+    "वह आश्रय-स्थल जहाँ सूफ़ी गुरु (शेख़) रहते और अपने शिष्यों को शिक्षा देते थे",
+    "विद्वानों को राजस्व-मुक्त भूमि का अनुदान"
+   ],
+   "concept": "ख़ानक़ाह शेख़ (पीर) द्वारा संचालित सूफ़ी मठ था; शिष्य (मुरीद) और आगन्तुक वहाँ रहते थे। सन्त का मक़बरा-स्थल दरगाह कहलाता है।",
+   "optionNotes": [
+    "सन्त के मक़बरे को दरगाह कहते हैं, ख़ानक़ाह नहीं।",
+    "ग़ैर-मुसलमानों पर कर जज़िया है।",
+    "सही: ख़ानक़ाह शेख़ का आश्रय-स्थल थी।",
+    "विद्वानों को राजस्व-मुक्त अनुदान मदद-ए-मआश या इनाम कहलाते थे।"
+   ],
+   "trap": "ख़ानक़ाह = जीवित गुरु का मठ; दरगाह = दिवंगत सन्त का स्थल।"
+  }
+ },
+ {
+  "id": "GS-HB-0072",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "'Kashf-ul-Mahjub', one of the earliest treatises on Sufism written in the subcontinent, was the work of:",
+  "options": [
+   "Ali bin Usman al-Hujwiri",
+   "Amir Khusrau",
+   "Ziyauddin Barani",
+   "Shaikh Nizamuddin Auliya"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "Al-Hujwiri (11th century), known as Data Ganj Bakhsh, settled in Lahore and wrote Kashf-ul-Mahjub, a Persian manual on Sufi ideas and practices.",
+   "optionNotes": [
+    "Correct: Kashf-ul-Mahjub is al-Hujwiri's work.",
+    "Amir Khusrau was a poet and disciple of Nizamuddin Auliya; he did not write this treatise.",
+    "Barani wrote the Tarikh-i Firoz Shahi, a political history.",
+    "Nizamuddin Auliya's sayings were recorded by others (e.g. Fawaid-al-Fuad), but this is not his work."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs202.txt",
+   "quote": "a native of Hujwir near Ghazni ... wrote a book in Persian called the Kashf-ul-Mahjub",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'कश्फ़-उल-महजूब', जो भारतीय उपमहाद्वीप में लिखे गए सूफ़ीवाद के प्रारम्भिक ग्रन्थों में से एक है, किसकी रचना थी?",
+   "options": [
+    "अली बिन उस्मान अल-हुजवेरी",
+    "अमीर ख़ुसरो",
+    "ज़ियाउद्दीन बरनी",
+    "शेख़ निज़ामुद्दीन औलिया"
+   ],
+   "concept": "अल-हुजवेरी (11वीं शताब्दी), जिन्हें दाता गंज बख़्श कहा जाता है, लाहौर में बस गए और उन्होंने सूफ़ी विचारों और प्रथाओं पर फ़ारसी ग्रन्थ कश्फ़-उल-महजूब लिखा।",
+   "optionNotes": [
+    "सही: कश्फ़-उल-महजूब अल-हुजवेरी की रचना है।",
+    "अमीर ख़ुसरो कवि और निज़ामुद्दीन औलिया के शिष्य थे; उन्होंने यह ग्रन्थ नहीं लिखा।",
+    "बरनी ने 'तारीख़-ए-फ़िरोज़शाही' लिखी, जो राजनीतिक इतिहास है।",
+    "निज़ामुद्दीन औलिया के उपदेश दूसरों ने (जैसे फ़वाइद-उल-फ़ुआद में) दर्ज किए, यह उनकी रचना नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0073",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Shivaji was crowned Chhatrapati in 1674 at:",
+  "options": [
+   "Raigad",
+   "Pune",
+   "Purandar",
+   "Satara"
+  ],
+  "answer": 0,
+  "source": "Satish Chandra, History of Medieval India, Ch on the Marathas; NCERT Class 7, Our Pasts II",
+  "solution": {
+   "concept": "Shivaji's formal coronation took place at Raigad fort in 1674; Raigad was his capital.",
+   "optionNotes": [
+    "Correct: the coronation was at Raigad.",
+    "Pune was Shivaji's early base (jagir of Shahji), not the coronation site.",
+    "Purandar is known for the treaty of 1665 with Raja Jai Singh.",
+    "Satara became an important Maratha seat later, under Shahu."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Shivaji's coronation/Raigad not found; Class 7 Our Pasts II unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "शिवाजी का 1674 में छत्रपति के रूप में राज्याभिषेक कहाँ हुआ?",
+   "options": [
+    "रायगढ़",
+    "पुणे",
+    "पुरन्दर",
+    "सतारा"
+   ],
+   "concept": "शिवाजी का औपचारिक राज्याभिषेक 1674 में रायगढ़ क़िले में हुआ; रायगढ़ उनकी राजधानी थी।",
+   "optionNotes": [
+    "सही: राज्याभिषेक रायगढ़ में हुआ।",
+    "पुणे शिवाजी का आरम्भिक आधार (शाहजी की जागीर) था, राज्याभिषेक-स्थल नहीं।",
+    "पुरन्दर राजा जयसिंह के साथ 1665 की सन्धि के लिए जाना जाता है।",
+    "सतारा बाद में शाहू के अधीन महत्त्वपूर्ण मराठा केन्द्र बना।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0074",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In 1498 Vasco da Gama reached which port on the Malabar coast, opening the sea route from Europe to India?",
+  "options": [
+   "Goa",
+   "Cochin",
+   "Calicut",
+   "Surat"
+  ],
+  "answer": 2,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum), Ch on the Advent of the Europeans; NCERT Class 8, Our Pasts III",
+  "solution": {
+   "concept": "Vasco da Gama sailed round the Cape of Good Hope and arrived at Calicut (Kozhikode), ruled by the Zamorin, in May 1498.",
+   "optionNotes": [
+    "Goa was captured by the Portuguese under Albuquerque in 1510.",
+    "Cochin later became a Portuguese base but was not da Gama's landfall.",
+    "Correct: he landed near Calicut.",
+    "Surat is on the west coast of Gujarat; the English set up a factory there in 1613."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Vasco da Gama's 1498 landing at Calicut not found (texts mention Calicut only as a port).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1498 में वास्को द गामा मालाबार तट के किस बन्दरगाह पर पहुँचा, जिससे यूरोप से भारत का समुद्री मार्ग खुला?",
+   "options": [
+    "गोवा",
+    "कोचीन",
+    "कालीकट",
+    "सूरत"
+   ],
+   "concept": "वास्को द गामा केप ऑफ़ गुड होप का चक्कर लगाकर मई 1498 में ज़मोरिन द्वारा शासित कालीकट (कोझिकोड) पहुँचा।",
+   "optionNotes": [
+    "गोवा पर पुर्तगालियों ने अल्बुकर्क के अधीन 1510 में अधिकार किया।",
+    "कोचीन बाद में पुर्तगाली अड्डा बना, परन्तु द गामा का पड़ाव नहीं था।",
+    "सही: वह कालीकट के निकट उतरा।",
+    "सूरत गुजरात के पश्चिमी तट पर है; अंग्रेज़ों ने वहाँ 1613 में कोठी स्थापित की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0075",
+  "subtopic": "modern-colonial",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following European trading companies by the year of their formation:\nI. French East India Company\nII. Dutch East India Company (VOC)\nIII. English East India Company\nIV. Danish East India Company",
+  "options": [
+   "II, III, IV, I",
+   "III, II, I, IV",
+   "III, II, IV, I",
+   "III, IV, II, I"
+  ],
+  "answer": 2,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum), Ch on the Advent of the Europeans",
+  "solution": {
+   "concept": "English EIC: 1600 (charter of Elizabeth I). Dutch VOC: 1602. Danish EIC: 1616. French Compagnie des Indes: 1664.",
+   "optionNotes": [
+    "Places the Dutch company before the English, but the English charter (1600) came two years earlier.",
+    "Places the French (1664) before the Danish (1616).",
+    "Correct: 1600 → 1602 → 1616 → 1664.",
+    "Places the Danish (1616) before the Dutch (1602)."
+   ],
+   "trap": "The Portuguese arrived first (1498) but the English company was the first of these chartered companies."
+  },
+  "hi": {
+   "question": "निम्नलिखित यूरोपीय व्यापारिक कम्पनियों को उनकी स्थापना के वर्ष के अनुसार व्यवस्थित कीजिए:\nI. फ़्रांसीसी ईस्ट इण्डिया कम्पनी\nII. डच ईस्ट इण्डिया कम्पनी (VOC)\nIII. अंग्रेज़ी ईस्ट इण्डिया कम्पनी\nIV. डेनिश ईस्ट इण्डिया कम्पनी",
+   "options": [
+    "II, III, IV, I",
+    "III, II, I, IV",
+    "III, II, IV, I",
+    "III, IV, II, I"
+   ],
+   "concept": "अंग्रेज़ी EIC: 1600 (एलिज़ाबेथ प्रथम का चार्टर)। डच VOC: 1602। डेनिश EIC: 1616। फ़्रांसीसी कम्पनी दे इण्ड: 1664।",
+   "optionNotes": [
+    "डच कम्पनी को अंग्रेज़ी से पहले रखता है, परन्तु अंग्रेज़ी चार्टर (1600) दो वर्ष पहले आया।",
+    "फ़्रांसीसी (1664) को डेनिश (1616) से पहले रखता है।",
+    "सही: 1600 → 1602 → 1616 → 1664।",
+    "डेनिश (1616) को डच (1602) से पहले रखता है।"
+   ],
+   "trap": "पुर्तगाली सबसे पहले (1498) आए, परन्तु इनमें से चार्टर प्राप्त पहली कम्पनी अंग्रेज़ी थी।"
+  }
+ },
+ {
+  "id": "GS-HB-0076",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Battle of Wandiwash (1760), which ended French hopes of building an empire in India, was fought between:",
+  "options": [
+   "the English and the Dutch",
+   "the English and the French",
+   "the Portuguese and the Dutch",
+   "the French and the Marathas"
+  ],
+  "answer": 1,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum), Ch on the Anglo-French Struggle",
+  "solution": {
+   "concept": "In the Third Carnatic War, Sir Eyre Coote's English army defeated Count de Lally's French army at Wandiwash (1760); Pondicherry fell in 1761.",
+   "optionNotes": [
+    "The English defeated the Dutch at Bedara (1759), not Wandiwash.",
+    "Correct: Wandiwash was the decisive Anglo-French battle.",
+    "The Portuguese and the Dutch fought over trade posts, but not at Wandiwash.",
+    "The Marathas were not a party to Wandiwash."
+   ]
+  },
+  "hi": {
+   "question": "वांडिवाश का युद्ध (1760), जिसने भारत में साम्राज्य बनाने की फ़्रांसीसी आशाओं को समाप्त किया, किनके बीच लड़ा गया?",
+   "options": [
+    "अंग्रेज़ों और डचों",
+    "अंग्रेज़ों और फ़्रांसीसियों",
+    "पुर्तगालियों और डचों",
+    "फ़्रांसीसियों और मराठों"
+   ],
+   "concept": "तृतीय कर्नाटक युद्ध में सर आयर कूट की अंग्रेज़ी सेना ने काउण्ट दे लाली की फ़्रांसीसी सेना को वांडिवाश (1760) में हराया; पाण्डिचेरी 1761 में गिर गया।",
+   "optionNotes": [
+    "अंग्रेज़ों ने डचों को बेदारा (1759) में हराया, वांडिवाश में नहीं।",
+    "सही: वांडिवाश निर्णायक आंग्ल-फ़्रांसीसी युद्ध था।",
+    "पुर्तगाली और डच व्यापारिक चौकियों के लिए लड़े, परन्तु वांडिवाश में नहीं।",
+    "मराठे वांडिवाश में पक्षकार नहीं थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0077",
+  "subtopic": "modern-colonial",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Governor-General) with List-II (measure):\nList-I\nA. Lord Cornwallis\nB. Lord Wellesley\nC. Lord William Bentinck\nD. Lord Dalhousie\nList-II\n1. Doctrine of Lapse\n2. Abolition of sati\n3. Permanent Settlement\n4. Subsidiary Alliance",
+  "options": [
+   "A-3, B-4, C-2, D-1",
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-2, C-4, D-1"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'From Trade to Territory'",
+  "solution": {
+   "concept": "Cornwallis — Permanent Settlement (1793); Wellesley — Subsidiary Alliance (1798 onwards); Bentinck — abolition of sati (1829); Dalhousie — Doctrine of Lapse (1848–56).",
+   "optionNotes": [
+    "Correct: Cornwallis–Permanent Settlement, Wellesley–Subsidiary Alliance, Bentinck–sati, Dalhousie–Lapse.",
+    "Swaps Cornwallis and Wellesley.",
+    "Swaps Bentinck and Dalhousie.",
+    "Swaps Wellesley and Bentinck."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "hess2/hess202.txt",
+   "quote": "Richard Wellesley was Governor-General (1798-1805), the Nawab of Awadh was forced to give over half of his territory ... failed to pay for the 'subsidiary forces'",
+   "note": "Cornwallis-Permanent Settlement (Themes III, 'Colonialism and the Countryside') and Dalhousie-Doctrine of Lapse supported; sati banned 1829 but Bentinck not named.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (गवर्नर-जनरल) का सूची-II (उपाय) से मिलान कीजिए:\nसूची-I\nA. लॉर्ड कॉर्नवालिस\nB. लॉर्ड वेलेज़ली\nC. लॉर्ड विलियम बेंटिंक\nD. लॉर्ड डलहौज़ी\nसूची-II\n1. व्यपगत का सिद्धान्त\n2. सती प्रथा का उन्मूलन\n3. स्थायी बन्दोबस्त\n4. सहायक सन्धि",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "concept": "कॉर्नवालिस — स्थायी बन्दोबस्त (1793); वेलेज़ली — सहायक सन्धि (1798 से); बेंटिंक — सती प्रथा का उन्मूलन (1829); डलहौज़ी — व्यपगत का सिद्धान्त (1848–56)।",
+   "optionNotes": [
+    "सही: कॉर्नवालिस–स्थायी बन्दोबस्त, वेलेज़ली–सहायक सन्धि, बेंटिंक–सती, डलहौज़ी–व्यपगत।",
+    "कॉर्नवालिस और वेलेज़ली को आपस में बदल देता है।",
+    "बेंटिंक और डलहौज़ी को आपस में बदल देता है।",
+    "वेलेज़ली और बेंटिंक को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0078",
+  "subtopic": "modern-colonial",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Which of the following states was NOT annexed by Lord Dalhousie under the Doctrine of Lapse?",
+  "options": [
+   "Jhansi",
+   "Nagpur",
+   "Sambalpur",
+   "Awadh"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'From Trade to Territory'",
+  "solution": {
+   "concept": "Jhansi, Nagpur, Sambalpur and Satara were annexed because the ruler died without a natural male heir. Awadh was annexed in 1856 on the charge of misgovernment.",
+   "optionNotes": [
+    "Jhansi was annexed under the Doctrine of Lapse.",
+    "Nagpur was annexed under the Doctrine of Lapse.",
+    "Sambalpur was annexed under the Doctrine of Lapse.",
+    "Correct: Awadh was annexed (1856) on grounds of misgovernment, not lapse."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess202.txt",
+   "quote": "Satara (1848), Sambalpur (1850), Udaipur (1852), Nagpur (1853) and Jhansi (1854). Finally, in 1856, the Company also took over Awadh.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से किस राज्य को लॉर्ड डलहौज़ी ने व्यपगत के सिद्धान्त के अन्तर्गत नहीं मिलाया?",
+   "options": [
+    "झाँसी",
+    "नागपुर",
+    "सम्बलपुर",
+    "अवध"
+   ],
+   "concept": "झाँसी, नागपुर, सम्बलपुर और सतारा को इसलिए मिलाया गया कि शासक बिना प्राकृतिक पुरुष उत्तराधिकारी के मरा। अवध को 1856 में कुशासन के आरोप पर मिलाया गया।",
+   "optionNotes": [
+    "झाँसी को व्यपगत के सिद्धान्त के अन्तर्गत मिलाया गया।",
+    "नागपुर को व्यपगत के सिद्धान्त के अन्तर्गत मिलाया गया।",
+    "सम्बलपुर को व्यपगत के सिद्धान्त के अन्तर्गत मिलाया गया।",
+    "सही: अवध को (1856) कुशासन के आधार पर मिलाया गया, व्यपगत से नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0079",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under the Treaty of Allahabad (1765), the East India Company obtained the Diwani of Bengal, Bihar and Orissa from:",
+  "options": [
+   "Nawab Mir Qasim",
+   "Nawab Shuja-ud-Daula",
+   "Mughal emperor Shah Alam II",
+   "Nawab Siraj-ud-Daulah"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'From Trade to Territory'",
+  "solution": {
+   "concept": "After Buxar (1764), the Mughal emperor Shah Alam II appointed the Company as Diwan of Bengal, Bihar and Orissa in 1765, giving it the right to collect revenue.",
+   "optionNotes": [
+    "Mir Qasim had fled after his defeat at Buxar; he had no power to grant the Diwani.",
+    "Shuja-ud-Daula of Awadh signed a separate treaty, paying an indemnity; he did not grant the Diwani.",
+    "Correct: the Diwani was granted by the Mughal emperor Shah Alam II.",
+    "Siraj-ud-Daulah died in 1757 after Plassey."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "hess2/hess202.txt",
+   "quote": "in 1765 the Mughal emperor appointed the Company as the Diwan of the provinces of Bengal.",
+   "note": "Shah Alam II and the Treaty of Allahabad are not named.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "इलाहाबाद की सन्धि (1765) के अन्तर्गत ईस्ट इण्डिया कम्पनी ने बंगाल, बिहार और उड़ीसा की दीवानी किससे प्राप्त की?",
+   "options": [
+    "नवाब मीर क़ासिम",
+    "नवाब शुजाउद्दौला",
+    "मुग़ल सम्राट शाह आलम द्वितीय",
+    "नवाब सिराजुद्दौला"
+   ],
+   "concept": "बक्सर (1764) के बाद मुग़ल सम्राट शाह आलम द्वितीय ने 1765 में कम्पनी को बंगाल, बिहार और उड़ीसा का दीवान नियुक्त किया, जिससे उसे राजस्व वसूलने का अधिकार मिला।",
+   "optionNotes": [
+    "मीर क़ासिम बक्सर में हारकर भाग चुका था; उसे दीवानी देने का अधिकार नहीं था।",
+    "अवध के शुजाउद्दौला ने क्षतिपूर्ति देकर पृथक सन्धि की; उसने दीवानी नहीं दी।",
+    "सही: दीवानी मुग़ल सम्राट शाह आलम द्वितीय ने प्रदान की।",
+    "सिराजुद्दौला की मृत्यु प्लासी (1757) के बाद हो गई थी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0080",
+  "subtopic": "modern-colonial",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Under the Regulating Act of 1773, who became the first Governor-General of Bengal?",
+  "options": [
+   "Robert Clive",
+   "Warren Hastings",
+   "Lord Cornwallis",
+   "Lord William Bentinck"
+  ],
+  "answer": 1,
+  "source": "Rajiv Ahir, A Brief History of Modern India (Spectrum), Ch on Constitutional Development; Laxmikanth, Indian Polity, Ch 1 (Historical Background)",
+  "solution": {
+   "concept": "The Regulating Act (1773) made the Governor of Bengal the Governor-General of Bengal; Warren Hastings was the first. It also set up a Supreme Court at Calcutta (1774).",
+   "optionNotes": [
+    "Clive was Governor of Bengal earlier and had left India by 1767.",
+    "Correct: Warren Hastings became Governor-General of Bengal in 1774.",
+    "Cornwallis came in 1786.",
+    "Bentinck became the first Governor-General of India under the Charter Act of 1833."
+   ],
+   "trap": "First GG of Bengal (1773 Act) — Hastings; first GG of India (1833 Act) — Bentinck."
+  },
+  "hi": {
+   "question": "1773 के रेग्यूलेटिंग एक्ट के अन्तर्गत बंगाल का प्रथम गवर्नर-जनरल कौन बना?",
+   "options": [
+    "रॉबर्ट क्लाइव",
+    "वॉरेन हेस्टिंग्स",
+    "लॉर्ड कॉर्नवालिस",
+    "लॉर्ड विलियम बेंटिंक"
+   ],
+   "concept": "रेग्यूलेटिंग एक्ट (1773) ने बंगाल के गवर्नर को बंगाल का गवर्नर-जनरल बनाया; वॉरेन हेस्टिंग्स पहले थे। इसने कलकत्ता में सर्वोच्च न्यायालय (1774) की भी स्थापना की।",
+   "optionNotes": [
+    "क्लाइव पहले बंगाल के गवर्नर थे और 1767 तक भारत छोड़ चुके थे।",
+    "सही: वॉरेन हेस्टिंग्स 1774 में बंगाल के गवर्नर-जनरल बने।",
+    "कॉर्नवालिस 1786 में आए।",
+    "बेंटिंक 1833 के चार्टर एक्ट के अन्तर्गत भारत के प्रथम गवर्नर-जनरल बने।"
+   ],
+   "trap": "बंगाल का प्रथम GG (1773 अधिनियम) — हेस्टिंग्स; भारत का प्रथम GG (1833 अधिनियम) — बेंटिंक।"
+  }
+ }
+]

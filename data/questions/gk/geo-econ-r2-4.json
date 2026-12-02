@@ -1,0 +1,799 @@
+[
+ {
+  "id": "GS-GE-0121",
+  "subtopic": "banking-reforms",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "In a budget, the fiscal deficit is ₹6 lakh crore and interest payments are ₹2.5 lakh crore. The primary deficit is (in ₹ lakh crore):",
+  "options": [
+   "3.5",
+   "8.5",
+   "2.5",
+   "6"
+  ],
+  "answer": 0,
+  "calc": "6-2.5",
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 'Government Budget and the Economy'",
+  "solution": {
+   "concept": "Primary deficit = fiscal deficit − interest payments. It shows the borrowing needed for current spending apart from interest on past debt.",
+   "steps": [
+    "Primary deficit = 6 − 2.5 = 3.5 lakh crore."
+   ],
+   "optionNotes": [
+    "Correct: Primary deficit = fiscal deficit − interest payments = 6 − 2.5.",
+    "Adds interest instead of subtracting it.",
+    "This is just the interest payments.",
+    "This is the fiscal deficit itself."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "leec1/leec105.txt",
+   "quote": "primary deficit ... is simply the fiscal deficit minus the interest payments",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किसी बजट में राजकोषीय घाटा ₹6 लाख करोड़ है और ब्याज भुगतान ₹2.5 लाख करोड़ हैं। प्राथमिक घाटा (₹ लाख करोड़ में) है:",
+   "options": [
+    "3.5",
+    "8.5",
+    "2.5",
+    "6"
+   ],
+   "concept": "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान। यह पिछले ऋण पर ब्याज को छोड़कर चालू व्यय के लिए आवश्यक उधारी दर्शाता है।",
+   "optionNotes": [
+    "सही: प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान = 6 − 2.5।",
+    "ब्याज को घटाने के स्थान पर जोड़ दिया गया है।",
+    "यह केवल ब्याज भुगतान है।",
+    "यह स्वयं राजकोषीय घाटा है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0122",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Fiscal Responsibility and Budget Management (FRBM) Act, which set targets to reduce the fiscal and revenue deficits of the Centre, was enacted in:",
+  "options": [
+   "1991",
+   "2016",
+   "2003",
+   "1999"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 'Government Budget and the Economy'",
+  "solution": {
+   "concept": "The FRBM Act, 2003 brought rule-based fiscal discipline, with targets for the deficits and for transparency.",
+   "optionNotes": [
+    "The year of the economic reforms, before any fiscal-rules law.",
+    "The year of the GST amendment and inflation targeting.",
+    "Correct: The FRBM Act was passed in 2003 and came into force in 2004.",
+    "The year FEMA replaced FERA."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "leec1/leec105.txt",
+   "quote": "The enactment of the FRBMA, in August 2003, marked a turning point in fiscal reforms",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन (FRBM) अधिनियम, जिसने केंद्र के राजकोषीय और राजस्व घाटे घटाने के लक्ष्य निर्धारित किए, कब अधिनियमित हुआ?",
+   "options": [
+    "1991",
+    "2016",
+    "2003",
+    "1999"
+   ],
+   "concept": "FRBM अधिनियम, 2003 ने घाटों और पारदर्शिता के लक्ष्यों सहित नियम-आधारित राजकोषीय अनुशासन स्थापित किया।",
+   "optionNotes": [
+    "आर्थिक सुधारों का वर्ष, किसी भी राजकोषीय नियम-कानून से पहले।",
+    "GST संशोधन और मुद्रास्फीति लक्ष्यीकरण का वर्ष।",
+    "सही: FRBM अधिनियम 2003 में पारित हुआ और 2004 में लागू हुआ।",
+    "वह वर्ष जब FEMA ने FERA का स्थान लिया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0123",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The World Trade Organization (WTO), founded in 1995, was the successor to:",
+  "options": [
+   "the International Monetary Fund",
+   "GATT (General Agreement on Tariffs and Trade), set up in 1948",
+   "UNCTAD",
+   "the World Bank"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 3 (Liberalisation, Privatisation and Globalisation)",
+  "solution": {
+   "concept": "GATT (1948) became the WTO (1995), which deals with trade in goods and also services and intellectual property.",
+   "optionNotes": [
+    "The IMF (1945) still exists; it deals with monetary stability.",
+    "Correct: NCERT: the WTO succeeded GATT.",
+    "UNCTAD (1964) still exists as a UN body.",
+    "The World Bank still exists; it gives development loans."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT mentions the World Trade Organisation only in passing (keec1/keec102.txt); GATT, its 1948 founding and the WTO-successor link are not stated. The LPG chapter is not downloaded.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "विश्व व्यापार संगठन (WTO), जिसकी स्थापना 1995 में हुई, किसका उत्तराधिकारी था?",
+   "options": [
+    "अंतरराष्ट्रीय मुद्रा कोष",
+    "GATT (प्रशुल्क और व्यापार पर सामान्य समझौता), जिसकी स्थापना 1948 में हुई",
+    "UNCTAD",
+    "विश्व बैंक"
+   ],
+   "concept": "GATT (1948) 1995 में WTO बना, जो वस्तुओं के व्यापार के साथ-साथ सेवाओं और बौद्धिक संपदा को भी देखता है।",
+   "optionNotes": [
+    "IMF (1945) अब भी विद्यमान है; यह मौद्रिक स्थिरता से संबंधित है।",
+    "सही: NCERT: WTO, GATT का उत्तराधिकारी बना।",
+    "UNCTAD (1964) संयुक्त राष्ट्र निकाय के रूप में अब भी विद्यमान है।",
+    "विश्व बैंक अब भी विद्यमान है; यह विकास ऋण देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0124",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Which currency note in India is issued by the Government of India (Ministry of Finance) and not by the RBI?",
+  "options": [
+   "The ₹2 note",
+   "The ₹10 note",
+   "The ₹2000 note",
+   "The ₹1 note"
+  ],
+  "answer": 3,
+  "source": "RBI Act 1934, Sec 22; Coinage Act, 2011; RBI FAQs on currency",
+  "solution": {
+   "concept": "The RBI has the sole right to issue bank notes (Sec 22, RBI Act), but ₹1 notes (and all coins) are issued by the Government of India.",
+   "optionNotes": [
+    "₹2 notes were issued by the RBI.",
+    "Issued by the RBI, signed by the Governor.",
+    "Issued by the RBI in 2016.",
+    "Correct: ₹1 notes are issued by the Government and signed by the Finance Secretary."
+   ]
+  },
+  "hi": {
+   "question": "भारत में कौन-सा करेंसी नोट RBI द्वारा नहीं, बल्कि भारत सरकार (वित्त मंत्रालय) द्वारा जारी किया जाता है?",
+   "options": [
+    "₹2 का नोट",
+    "₹10 का नोट",
+    "₹2000 का नोट",
+    "₹1 का नोट"
+   ],
+   "concept": "बैंक नोट जारी करने का एकमात्र अधिकार RBI के पास है (RBI अधिनियम, धारा 22), परंतु ₹1 के नोट (और सभी सिक्के) भारत सरकार द्वारा जारी किए जाते हैं।",
+   "optionNotes": [
+    "₹2 के नोट RBI द्वारा जारी किए गए थे।",
+    "RBI द्वारा जारी, गवर्नर के हस्ताक्षर सहित।",
+    "2016 में RBI द्वारा जारी।",
+    "सही: ₹1 के नोट सरकार द्वारा जारी होते हैं और उन पर वित्त सचिव के हस्ताक्षर होते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0125",
+  "subtopic": "banking-reforms",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Monetary Policy Committee (MPC):\nI. It has six members, three of whom (including the Governor) are from the RBI.\nII. In case of a tie, the RBI Governor has a casting vote.\nIII. The MPC fixes the Cash Reserve Ratio.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answer": 0,
+  "source": "RBI Act 1934, Sec 45ZB and 45ZI",
+  "solution": {
+   "concept": "Under Sections 45ZB–45ZI of the RBI Act, the six-member MPC decides the policy repo rate needed to meet the inflation target. The Governor chairs it and has a casting vote.",
+   "optionNotes": [
+    "Correct: I and II are true; the MPC sets the policy repo rate, not the CRR.",
+    "III is false; the CRR is set by the RBI, not by the MPC.",
+    "I is true and III is false.",
+    "II is true and III is false."
+   ]
+  },
+  "hi": {
+   "question": "मौद्रिक नीति समिति (MPC) के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसके छह सदस्य हैं, जिनमें से तीन (गवर्नर सहित) RBI से हैं।\nII. मत बराबर होने पर RBI गवर्नर का निर्णायक मत होता है।\nIII. MPC नकद आरक्षित अनुपात निर्धारित करती है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "I, II और III",
+    "केवल II और III",
+    "केवल I और III"
+   ],
+   "concept": "RBI अधिनियम की धाराओं 45ZB–45ZI के अंतर्गत छह सदस्यीय MPC मुद्रास्फीति लक्ष्य पूरा करने के लिए आवश्यक नीतिगत रेपो दर तय करती है। गवर्नर इसके अध्यक्ष होते हैं और उनका निर्णायक मत होता है।",
+   "optionNotes": [
+    "सही: I और II सत्य हैं; MPC नीतिगत रेपो दर तय करती है, CRR नहीं।",
+    "III असत्य है; CRR RBI तय करता है, MPC नहीं।",
+    "I सत्य है और III असत्य है।",
+    "II सत्य है और III असत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0126",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "'Agenda 21', a global action plan for sustainable development, was adopted at:",
+  "options": [
+   "the UN Conference on the Human Environment, Stockholm, 1972",
+   "the World Summit on Sustainable Development, Johannesburg, 2002",
+   "the UN Conference on Environment and Development (Earth Summit), Rio de Janeiro, 1992",
+   "the Kyoto conference, 1997"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 9 (Environment and Sustainable Development); UNCED 1992 documents",
+  "solution": {
+   "concept": "The 1992 Rio Earth Summit adopted Agenda 21 and the Rio Declaration, and opened the climate (UNFCCC) and biodiversity (CBD) conventions for signature.",
+   "optionNotes": [
+    "The first UN environment conference; it led to UNEP.",
+    "It reviewed Agenda 21 ten years later.",
+    "Correct: Agenda 21 was adopted at the Rio Earth Summit.",
+    "Adopted the Kyoto Protocol on greenhouse gases."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "No mention of Agenda 21, the Rio Earth Summit or UNCED in any downloaded NCERT text (Class 11 Environment chapter checked).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'एजेंडा 21', सतत विकास की एक वैश्विक कार्ययोजना, कहाँ अपनाई गई थी?",
+   "options": [
+    "मानव पर्यावरण पर संयुक्त राष्ट्र सम्मेलन, स्टॉकहोम, 1972",
+    "सतत विकास पर विश्व शिखर सम्मेलन, जोहान्सबर्ग, 2002",
+    "पर्यावरण और विकास पर संयुक्त राष्ट्र सम्मेलन (पृथ्वी शिखर सम्मेलन), रियो डी जेनेरियो, 1992",
+    "क्योटो सम्मेलन, 1997"
+   ],
+   "concept": "1992 के रियो पृथ्वी शिखर सम्मेलन ने एजेंडा 21 और रियो घोषणा अपनाई, तथा जलवायु (UNFCCC) और जैव विविधता (CBD) अभिसमयों को हस्ताक्षर के लिए खोला।",
+   "optionNotes": [
+    "संयुक्त राष्ट्र का पहला पर्यावरण सम्मेलन; इससे UNEP बना।",
+    "इसने दस वर्ष बाद एजेंडा 21 की समीक्षा की।",
+    "सही: एजेंडा 21 रियो पृथ्वी शिखर सम्मेलन में अपनाया गया।",
+    "ग्रीनहाउस गैसों पर क्योटो प्रोटोकॉल अपनाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0127",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Using the Tendulkar Committee methodology, the Planning Commission estimated the share of India's population below the poverty line in 2011–12 at about:",
+  "options": [
+   "29.5%",
+   "21.9%",
+   "37.2%",
+   "45.3%"
+  ],
+  "answer": 1,
+  "source": "Planning Commission, Press Note on Poverty Estimates 2011–12 (July 2013)",
+  "solution": {
+   "concept": "Tendulkar-method poverty: 45.3% (1993–94) → 37.2% (2004–05) → 21.9% (2011–12). The Rangarajan Committee (2014) put 2011–12 poverty at 29.5%.",
+   "optionNotes": [
+    "This is the Rangarajan Committee estimate for 2011–12.",
+    "Correct: Planning Commission press note (July 2013), Tendulkar method.",
+    "The Tendulkar estimate for 2004–05.",
+    "The Tendulkar estimate for 1993–94."
+   ],
+   "trap": "Two committees gave different numbers for the same year (21.9% Tendulkar vs 29.5% Rangarajan)."
+  },
+  "hi": {
+   "question": "तेंदुलकर समिति की पद्धति के अनुसार योजना आयोग ने 2011–12 में गरीबी रेखा से नीचे भारत की जनसंख्या का अनुपात लगभग कितना आँका?",
+   "options": [
+    "29.5%",
+    "21.9%",
+    "37.2%",
+    "45.3%"
+   ],
+   "concept": "तेंदुलकर पद्धति से गरीबी: 45.3% (1993–94) → 37.2% (2004–05) → 21.9% (2011–12)। रंगराजन समिति (2014) ने 2011–12 की गरीबी 29.5% आँकी।",
+   "optionNotes": [
+    "यह 2011–12 के लिए रंगराजन समिति का अनुमान है।",
+    "सही: योजना आयोग की प्रेस विज्ञप्ति (जुलाई 2013), तेंदुलकर पद्धति।",
+    "2004–05 का तेंदुलकर अनुमान।",
+    "1993–94 का तेंदुलकर अनुमान।"
+   ],
+   "trap": "दो समितियों ने एक ही वर्ष के लिए भिन्न आँकड़े दिए (तेंदुलकर 21.9% बनाम रंगराजन 29.5%)।"
+  }
+ },
+ {
+  "id": "GS-GE-0128",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In the calorie-based poverty line described by NCERT, the accepted average calorie requirement per person per day is:",
+  "options": [
+   "2100 in rural areas and 2400 in urban areas",
+   "2400 in both rural and urban areas",
+   "1800 in rural areas and 1600 in urban areas",
+   "2400 in rural areas and 2100 in urban areas"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Economics, Ch 'Poverty as a Challenge'",
+  "solution": {
+   "concept": "The poverty line was linked to calorie needs: 2400 kcal (rural) and 2100 kcal (urban), plus minimum non-food needs.",
+   "optionNotes": [
+    "Reverses the rural and urban norms.",
+    "Ignores the lower urban norm.",
+    "Much too low; not the norm used.",
+    "Correct: Rural people do more physical work, so their norm is higher."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess2/iess203.txt",
+   "quote": "accepted average calorie requirement in India was 2400 calories per person per day in rural areas and 2100 calories per person per day in urban areas",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "NCERT में वर्णित कैलोरी-आधारित गरीबी रेखा में प्रति व्यक्ति प्रतिदिन स्वीकृत औसत कैलोरी आवश्यकता है:",
+   "options": [
+    "ग्रामीण क्षेत्रों में 2100 और शहरी क्षेत्रों में 2400",
+    "ग्रामीण और शहरी दोनों में 2400",
+    "ग्रामीण क्षेत्रों में 1800 और शहरी क्षेत्रों में 1600",
+    "ग्रामीण क्षेत्रों में 2400 और शहरी क्षेत्रों में 2100"
+   ],
+   "concept": "गरीबी रेखा कैलोरी आवश्यकताओं से जुड़ी थी: 2400 किलोकैलोरी (ग्रामीण) और 2100 किलोकैलोरी (शहरी), साथ ही न्यूनतम गैर-खाद्य आवश्यकताएँ।",
+   "optionNotes": [
+    "ग्रामीण और शहरी मानकों को उलट दिया गया है।",
+    "शहरी क्षेत्र के कम मानक की उपेक्षा की गई है।",
+    "बहुत कम; यह प्रयुक्त मानक नहीं है।",
+    "सही: ग्रामीण लोग अधिक शारीरिक श्रम करते हैं, इसलिए उनका मानक अधिक है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0129",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Global Multidimensional Poverty Index (MPI), first published in 2010, was developed by:",
+  "options": [
+   "the Oxford Poverty and Human Development Initiative (OPHI) and UNDP",
+   "the World Bank and the IMF",
+   "NITI Aayog",
+   "the WHO and UNICEF"
+  ],
+  "answer": 0,
+  "source": "UNDP Human Development Report 2010; OPHI",
+  "solution": {
+   "concept": "The Global MPI measures overlapping deprivations in health, education and standard of living. It was launched by OPHI and UNDP in the 2010 Human Development Report.",
+   "optionNotes": [
+    "Correct: The Global MPI is a joint OPHI–UNDP measure.",
+    "The World Bank's main poverty measure is the $-a-day income line.",
+    "NITI publishes India's National MPI, based on the global method.",
+    "They track health and child indicators, not the MPI."
+   ]
+  },
+  "hi": {
+   "question": "वैश्विक बहुआयामी गरीबी सूचकांक (MPI), जो पहली बार 2010 में प्रकाशित हुआ, किसने विकसित किया?",
+   "options": [
+    "ऑक्सफ़ोर्ड गरीबी एवं मानव विकास पहल (OPHI) और UNDP ने",
+    "विश्व बैंक और IMF ने",
+    "नीति आयोग ने",
+    "WHO और UNICEF ने"
+   ],
+   "concept": "वैश्विक MPI स्वास्थ्य, शिक्षा और जीवन-स्तर में अतिव्यापी अभावों को मापता है। इसे OPHI और UNDP ने 2010 की मानव विकास रिपोर्ट में आरंभ किया।",
+   "optionNotes": [
+    "सही: वैश्विक MPI OPHI–UNDP का संयुक्त माप है।",
+    "विश्व बैंक का मुख्य गरीबी माप प्रतिदिन-डॉलर आय रेखा है।",
+    "नीति आयोग भारत का राष्ट्रीय MPI प्रकाशित करता है, जो वैश्विक पद्धति पर आधारित है।",
+    "वे स्वास्थ्य और बाल संकेतकों पर नज़र रखते हैं, MPI पर नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0130",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Human Development Index (HDI) was first published in 1990 in the Human Development Report of:",
+  "options": [
+   "the World Bank",
+   "the International Monetary Fund",
+   "the United Nations Development Programme (UNDP)",
+   "the World Health Organization"
+  ],
+  "answer": 2,
+  "source": "UNDP Human Development Report 1990; NCERT Class 10 Economics, Ch 1 (Development)",
+  "solution": {
+   "concept": "The HDI combines health (life expectancy), education (years of schooling) and standard of living (per capita income).",
+   "optionNotes": [
+    "Publishes the World Development Report, not the HDI.",
+    "Publishes the World Economic Outlook.",
+    "Correct: The UNDP has published the HDI since 1990, a concept led by Mahbub ul Haq.",
+    "Publishes health statistics, not the HDI."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT text does not say the HDI was first published in 1990 by UNDP (only passing UNDP/Human Development Report references).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मानव विकास सूचकांक (HDI) पहली बार 1990 में किसकी मानव विकास रिपोर्ट में प्रकाशित हुआ?",
+   "options": [
+    "विश्व बैंक",
+    "अंतरराष्ट्रीय मुद्रा कोष",
+    "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP)",
+    "विश्व स्वास्थ्य संगठन"
+   ],
+   "concept": "HDI स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (विद्यालयी शिक्षा के वर्ष) और जीवन-स्तर (प्रति व्यक्ति आय) को जोड़ता है।",
+   "optionNotes": [
+    "विश्व विकास रिपोर्ट प्रकाशित करता है, HDI नहीं।",
+    "विश्व आर्थिक परिदृश्य प्रकाशित करता है।",
+    "सही: UNDP 1990 से HDI प्रकाशित करता आ रहा है, जिसकी अवधारणा महबूब-उल-हक़ के नेतृत्व में बनी।",
+    "स्वास्थ्य सांख्यिकी प्रकाशित करता है, HDI नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0131",
+  "subtopic": "sustainable-development",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA):\nI. One-third of the proposed jobs are reserved for women.\nII. If work is not provided within 15 days of applying, the applicant is entitled to a daily unemployment allowance.\nIII. The Act was passed in 2005.\nIV. It guarantees employment to urban households as well.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 9 Economics, Ch 'Poverty as a Challenge'",
+  "solution": {
+   "concept": "MGNREGA (2005) guarantees 100 days of wage work a year to rural households. One-third of the jobs are for women, and an unemployment allowance is paid if work is not given within 15 days.",
+   "optionNotes": [
+    "III is also true; the Act dates from 2005.",
+    "Correct: I, II and III are true; MGNREGA covers rural households only.",
+    "IV is false and I is true.",
+    "IV is false; there is no urban guarantee under this Act."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "iess2/iess203.txt",
+   "quote": "Employment Guarantee Act, 2005 aims to provide 100 days of wage employment to every household ... rural areas. ... One-third of the proposed jobs have been reserved for women",
+   "note": "Statements I and III found and IV is contradicted (rural only, consistent with key); the 15-day unemployment allowance (II) is not stated in NCERT.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "महात्मा गांधी राष्ट्रीय ग्रामीण रोज़गार गारंटी अधिनियम (MGNREGA) के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. प्रस्तावित रोज़गारों का एक-तिहाई महिलाओं के लिए आरक्षित है।\nII. आवेदन के 15 दिन के भीतर काम न मिलने पर आवेदक दैनिक बेरोज़गारी भत्ते का हकदार है।\nIII. यह अधिनियम 2005 में पारित हुआ।\nIV. यह शहरी परिवारों को भी रोज़गार की गारंटी देता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, II और III",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "MGNREGA (2005) ग्रामीण परिवारों को वर्ष में 100 दिन के मज़दूरी वाले काम की गारंटी देता है। एक-तिहाई रोज़गार महिलाओं के लिए हैं, और 15 दिन में काम न मिलने पर बेरोज़गारी भत्ता दिया जाता है।",
+   "optionNotes": [
+    "III भी सत्य है; यह अधिनियम 2005 का है।",
+    "सही: I, II और III सत्य हैं; MGNREGA केवल ग्रामीण परिवारों को कवर करता है।",
+    "IV असत्य है और I सत्य है।",
+    "IV असत्य है; इस अधिनियम में शहरी गारंटी नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0132",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under the Antyodaya Anna Yojana (AAY), launched in December 2000 for the poorest families, each eligible family receives every month:",
+  "options": [
+   "5 kg of foodgrains per person",
+   "25 kg of foodgrains per family",
+   "a cash transfer of ₹6,000",
+   "35 kg of foodgrains at highly subsidised prices"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 9 Economics, Ch 'Food Security in India'",
+  "solution": {
+   "concept": "AAY targets the poorest of the poor. The quantity was raised from 25 kg to 35 kg per family per month in 2002, and the 35 kg entitlement continues under the NFSA 2013.",
+   "optionNotes": [
+    "This is the NFSA entitlement for priority households.",
+    "The quantity when AAY began in 2000; it was raised to 35 kg from April 2002.",
+    "That is PM-KISAN's yearly income support to farmers.",
+    "Correct: NCERT: AAY families get 35 kg of grain per month."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess2/iess204.txt",
+   "quote": "AAY 2002 Poorest of the poor 35 kg of foodgrains per household per month",
+   "note": "Text says Antyodaya Anna Yojana launched in 2000; table lists 2002 with 35 kg per household per month.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "दिसंबर 2000 में सबसे निर्धन परिवारों के लिए आरंभ की गई अंत्योदय अन्न योजना (AAY) के अंतर्गत प्रत्येक पात्र परिवार को प्रतिमाह क्या मिलता है?",
+   "options": [
+    "प्रति व्यक्ति 5 किग्रा खाद्यान्न",
+    "प्रति परिवार 25 किग्रा खाद्यान्न",
+    "₹6,000 का नकद अंतरण",
+    "अत्यधिक रियायती दरों पर 35 किग्रा खाद्यान्न"
+   ],
+   "concept": "AAY अत्यंत निर्धनतम को लक्षित करती है। 2002 में मात्रा प्रति परिवार प्रतिमाह 25 किग्रा से बढ़ाकर 35 किग्रा की गई, और 35 किग्रा का हक़ NFSA 2013 में भी जारी है।",
+   "optionNotes": [
+    "यह प्राथमिकता वाले परिवारों के लिए NFSA का हक़ है।",
+    "2000 में AAY आरंभ होने के समय की मात्रा; इसे अप्रैल 2002 से 35 किग्रा किया गया।",
+    "यह किसानों के लिए PM-KISAN की वार्षिक आय सहायता है।",
+    "सही: NCERT: AAY परिवारों को प्रतिमाह 35 किग्रा अनाज मिलता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0133",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The National Food Security Act, 2013 provides subsidised foodgrains to up to:",
+  "options": [
+   "75% of the rural and 50% of the urban population",
+   "50% of the rural and 75% of the urban population",
+   "100% of the population",
+   "only families below the poverty line"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 9 Economics, Ch 'Food Security in India'",
+  "solution": {
+   "concept": "The NFSA covers up to 75% of rural and 50% of urban people (about two-thirds overall). Priority households get 5 kg of grain per person per month.",
+   "optionNotes": [
+    "Correct: These are the coverage ceilings in the Act.",
+    "Reverses the rural and urban ceilings.",
+    "The Act is targeted, not universal.",
+    "The Act covers far more than the BPL population."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "iess2/iess204.txt",
+   "quote": "Under this act, 75% of the rural population and 50% of the urban population have been categorised as eligible households",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 कितनी जनसंख्या तक को रियायती खाद्यान्न उपलब्ध कराता है?",
+   "options": [
+    "ग्रामीण जनसंख्या के 75% और शहरी के 50% तक",
+    "ग्रामीण जनसंख्या के 50% और शहरी के 75% तक",
+    "जनसंख्या के 100% तक",
+    "केवल गरीबी रेखा से नीचे के परिवार"
+   ],
+   "concept": "NFSA ग्रामीण जनसंख्या के 75% और शहरी के 50% तक (कुल मिलाकर लगभग दो-तिहाई) को कवर करता है। प्राथमिकता वाले परिवारों को प्रति व्यक्ति प्रतिमाह 5 किग्रा अनाज मिलता है।",
+   "optionNotes": [
+    "सही: ये अधिनियम में कवरेज की ऊपरी सीमाएँ हैं।",
+    "ग्रामीण और शहरी सीमाओं को उलट दिया गया है।",
+    "अधिनियम लक्षित है, सार्वभौमिक नहीं।",
+    "अधिनियम BPL जनसंख्या से कहीं अधिक को कवर करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0134",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Among the 17 UN Sustainable Development Goals (Agenda 2030), Goal 2 is:",
+  "options": [
+   "No Poverty",
+   "Quality Education",
+   "Zero Hunger",
+   "Climate Action"
+  ],
+  "answer": 2,
+  "source": "UN General Assembly Resolution A/RES/70/1, 'Transforming our world: the 2030 Agenda for Sustainable Development' (2015)",
+  "solution": {
+   "concept": "The first goals are: 1 No Poverty, 2 Zero Hunger, 3 Good Health and Well-being, 4 Quality Education. SDG 13 is Climate Action.",
+   "optionNotes": [
+    "This is SDG 1.",
+    "This is SDG 4.",
+    "Correct: SDG 2: end hunger, achieve food security and improved nutrition, and promote sustainable agriculture.",
+    "This is SDG 13."
+   ]
+  },
+  "hi": {
+   "question": "संयुक्त राष्ट्र के 17 सतत विकास लक्ष्यों (एजेंडा 2030) में लक्ष्य 2 है:",
+   "options": [
+    "गरीबी उन्मूलन",
+    "गुणवत्तापूर्ण शिक्षा",
+    "शून्य भुखमरी",
+    "जलवायु कार्रवाई"
+   ],
+   "concept": "आरंभिक लक्ष्य हैं: 1 गरीबी उन्मूलन, 2 शून्य भुखमरी, 3 उत्तम स्वास्थ्य और कल्याण, 4 गुणवत्तापूर्ण शिक्षा। SDG 13 जलवायु कार्रवाई है।",
+   "optionNotes": [
+    "यह SDG 1 है।",
+    "यह SDG 4 है।",
+    "सही: SDG 2: भुखमरी समाप्त करना, खाद्य सुरक्षा और बेहतर पोषण प्राप्त करना, तथा सतत कृषि को बढ़ावा देना।",
+    "यह SDG 13 है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0135",
+  "subtopic": "sustainable-development",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (scheme) with List-II (main feature):\nList-I\nA. Pradhan Mantri Mudra Yojana\nB. Stand-Up India\nC. Pradhan Mantri Fasal Bima Yojana\nD. Deendayal Antyodaya Yojana – NRLM\nList-II\n1. Self-help groups of rural poor women\n2. Crop insurance for farmers\n3. Shishu, Kishore and Tarun loans for micro enterprises\n4. Bank loans to SC/ST and women entrepreneurs for greenfield enterprises",
+  "options": [
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-2, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-1, C-2, D-4"
+  ],
+  "answer": 1,
+  "source": "Ministry of Finance (PMMY, Stand-Up India), Ministry of Agriculture (PMFBY), Ministry of Rural Development (DAY-NRLM)",
+  "solution": {
+   "concept": "Mudra (2015): loans to micro units in Shishu/Kishore/Tarun categories. Stand-Up India (2016): loans to SC/ST and women entrepreneurs. PMFBY (2016): crop insurance. DAY-NRLM (Aajeevika): SHGs of rural women.",
+   "optionNotes": [
+    "Swaps Mudra and Stand-Up India.",
+    "Correct: Each scheme matched correctly.",
+    "Swaps crop insurance and the SHG mission.",
+    "Gives the SHG feature to Stand-Up India."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (योजना) का सूची-II (मुख्य विशेषता) से मिलान कीजिए:\nसूची-I\nA. प्रधानमंत्री मुद्रा योजना\nB. स्टैंड-अप इंडिया\nC. प्रधानमंत्री फसल बीमा योजना\nD. दीनदयाल अंत्योदय योजना – NRLM\nसूची-II\n1. ग्रामीण निर्धन महिलाओं के स्वयं सहायता समूह\n2. किसानों के लिए फसल बीमा\n3. सूक्ष्म उद्यमों के लिए शिशु, किशोर और तरुण ऋण\n4. SC/ST और महिला उद्यमियों को नए (ग्रीनफ़ील्ड) उद्यमों के लिए बैंक ऋण",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "concept": "मुद्रा (2015): शिशु/किशोर/तरुण श्रेणियों में सूक्ष्म इकाइयों को ऋण। स्टैंड-अप इंडिया (2016): SC/ST और महिला उद्यमियों को ऋण। PMFBY (2016): फसल बीमा। DAY-NRLM (आजीविका): ग्रामीण महिलाओं के SHG।",
+   "optionNotes": [
+    "मुद्रा और स्टैंड-अप इंडिया की अदला-बदली है।",
+    "सही: प्रत्येक योजना का मिलान सही है।",
+    "फसल बीमा और SHG मिशन की अदला-बदली है।",
+    "SHG वाली विशेषता स्टैंड-अप इंडिया को दे दी गई है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0136",
+  "subtopic": "sustainable-development",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following rural poverty and income-support programmes in the order in which they were launched (earliest first):\nI. Swarnajayanti Gram Swarozgar Yojana (SGSY)\nII. PM-KISAN\nIII. Integrated Rural Development Programme (IRDP)\nIV. National Rural Employment Guarantee Act (NREGA)",
+  "options": [
+   "I, III, IV, II",
+   "III, IV, I, II",
+   "III, I, II, IV",
+   "III, I, IV, II"
+  ],
+  "answer": 3,
+  "source": "Ministry of Rural Development; Ministry of Agriculture (PM-KISAN, 2019)",
+  "solution": {
+   "concept": "IRDP began in 1978 and was extended nationwide in 1980. SGSY replaced it in 1999. NREGA was enacted in 2005 and PM-KISAN launched in 2019.",
+   "optionNotes": [
+    "SGSY (1999) replaced the IRDP, so it came later.",
+    "NREGA (2005) came after SGSY (1999).",
+    "PM-KISAN (2019) is the most recent.",
+    "Correct: IRDP (1978–80) → SGSY (1999) → NREGA (2005) → PM-KISAN (2019)."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित ग्रामीण गरीबी और आय-सहायता कार्यक्रमों को उनके आरंभ के क्रम में व्यवस्थित कीजिए (सबसे पहले वाला पहले):\nI. स्वर्णजयंती ग्राम स्वरोज़गार योजना (SGSY)\nII. PM-KISAN\nIII. एकीकृत ग्रामीण विकास कार्यक्रम (IRDP)\nIV. राष्ट्रीय ग्रामीण रोज़गार गारंटी अधिनियम (NREGA)",
+   "options": [
+    "I, III, IV, II",
+    "III, IV, I, II",
+    "III, I, II, IV",
+    "III, I, IV, II"
+   ],
+   "concept": "IRDP 1978 में आरंभ हुआ और 1980 में पूरे देश में लागू किया गया। SGSY ने 1999 में इसका स्थान लिया। NREGA 2005 में अधिनियमित हुआ और PM-KISAN 2019 में आरंभ हुआ।",
+   "optionNotes": [
+    "SGSY (1999) ने IRDP का स्थान लिया, अतः वह बाद का है।",
+    "NREGA (2005) SGSY (1999) के बाद आया।",
+    "PM-KISAN (2019) सबसे नवीन है।",
+    "सही: IRDP (1978–80) → SGSY (1999) → NREGA (2005) → PM-KISAN (2019)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0137",
+  "subtopic": "sustainable-development",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "According to the strategy of economist Herman Daly described by NCERT, sustainable use of a renewable resource requires that:",
+  "options": [
+   "its rate of extraction should not exceed its rate of regeneration",
+   "it should not be used at all until technology improves",
+   "its use should grow at the same rate as GDP",
+   "it should be replaced by non-renewable resources"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Environment and Sustainable Development'",
+  "solution": {
+   "concept": "Daly's conditions: keep population within carrying capacity, use input-efficient technology, extract renewables no faster than they regenerate, deplete non-renewables no faster than renewable substitutes are created, and correct pollution.",
+   "optionNotes": [
+    "Correct: Daly's rule for renewable resources.",
+    "Daly allows use, at a sustainable rate.",
+    "Linking use to GDP growth ignores regeneration limits.",
+    "The reverse; non-renewables should be replaced by renewable substitutes."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec109.txt",
+   "quote": "renewable resources should be extracted on a sustainable basis, that is, rate of extraction should not exceed rate of regeneration",
+   "note": "Book is Class 11 (not 12).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "NCERT द्वारा वर्णित अर्थशास्त्री हरमन डेली की रणनीति के अनुसार किसी नवीकरणीय संसाधन के सतत उपयोग के लिए आवश्यक है कि:",
+   "options": [
+    "उसके निष्कर्षण की दर उसके पुनर्जनन की दर से अधिक न हो",
+    "प्रौद्योगिकी बेहतर होने तक उसका उपयोग बिल्कुल न किया जाए",
+    "उसके उपयोग की वृद्धि GDP की वृद्धि दर के बराबर हो",
+    "उसका स्थान अनवीकरणीय संसाधन ले लें"
+   ],
+   "concept": "डेली की शर्तें: जनसंख्या को धारण क्षमता के भीतर रखना, निवेश-कुशल प्रौद्योगिकी का उपयोग, नवीकरणीय संसाधनों का निष्कर्षण उनके पुनर्जनन से तेज़ न करना, अनवीकरणीय संसाधनों का क्षय नवीकरणीय विकल्प बनने की गति से तेज़ न होने देना, और प्रदूषण का सुधार करना।",
+   "optionNotes": [
+    "सही: नवीकरणीय संसाधनों के लिए डेली का नियम।",
+    "डेली उपयोग की अनुमति देते हैं, सतत दर पर।",
+    "उपयोग को GDP वृद्धि से जोड़ना पुनर्जनन की सीमाओं की उपेक्षा करता है।",
+    "उलटा है; अनवीकरणीय संसाधनों का स्थान नवीकरणीय विकल्पों को लेना चाहिए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0138",
+  "subtopic": "sustainable-development",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "According to NCERT, which of the following is NOT one of the four functions performed by the environment?",
+  "options": [
+   "It supplies resources",
+   "It assimilates waste",
+   "It guarantees an unlimited supply of non-renewable resources",
+   "It provides aesthetic services such as scenery"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Environment and Sustainable Development'",
+  "solution": {
+   "concept": "The environment supplies resources, assimilates waste, sustains life and provides aesthetic services. Problems arise when extraction exceeds regeneration or waste exceeds absorptive capacity.",
+   "optionNotes": [
+    "One of the four functions.",
+    "One of the four functions.",
+    "Correct: Non-renewables are exhaustible; this is not a function.",
+    "One of the four functions; the fourth is sustaining life (genetic and biodiversity)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec109.txt",
+   "quote": "environment ... assimilates waste ... sustains life by providing genetic and bio diversity ... also provides aesthetic services like scenery",
+   "note": "Four functions listed; unlimited supply of non-renewables is not one (non-renewables get exhausted).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "NCERT के अनुसार निम्नलिखित में से कौन-सा पर्यावरण द्वारा किए जाने वाले चार कार्यों में से एक नहीं है?",
+   "options": [
+    "यह संसाधन प्रदान करता है",
+    "यह अपशिष्ट को आत्मसात करता है",
+    "यह अनवीकरणीय संसाधनों की असीमित आपूर्ति की गारंटी देता है",
+    "यह दृश्यावली जैसी सौंदर्यपरक सेवाएँ प्रदान करता है"
+   ],
+   "concept": "पर्यावरण संसाधन प्रदान करता है, अपशिष्ट को आत्मसात करता है, जीवन को धारण करता है और सौंदर्यपरक सेवाएँ देता है। समस्याएँ तब आती हैं जब निष्कर्षण पुनर्जनन से या अपशिष्ट अवशोषण क्षमता से अधिक हो जाता है।",
+   "optionNotes": [
+    "चार कार्यों में से एक।",
+    "चार कार्यों में से एक।",
+    "सही: अनवीकरणीय संसाधन समाप्य हैं; यह पर्यावरण का कार्य नहीं है।",
+    "चार कार्यों में से एक; चौथा जीवन को धारण करना (आनुवंशिक और जैव विविधता) है।"
+   ]
+  }
+ }
+]

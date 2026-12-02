@@ -1,0 +1,55 @@
+{
+ "generatedFrom": [
+  "UP TGT 2021 (TG-01 Series D)"
+ ],
+ "questions": 120,
+ "units": {
+  "physics": {
+   "mechanics": 0.262,
+   "heat": 0.215,
+   "waves": 0.046,
+   "optics": 0.154,
+   "electromagnetism": 0.123,
+   "modern": 0.2
+  },
+  "chemistry": {
+   "basic-concepts": 0.109,
+   "atomic-nuclear": 0.145,
+   "bonding-periodicity": 0.545,
+   "reactions-electrochem": 0.073,
+   "organic": 0.127
+  }
+ },
+ "difficulty": {
+  "physics": {
+   "easy": 32,
+   "medium": 27,
+   "hard": 6,
+   "n": 65
+  },
+  "chemistry": {
+   "easy": 35,
+   "medium": 18,
+   "hard": 2,
+   "n": 55
+  }
+ },
+ "types": {
+  "physics": {
+   "factual": 3,
+   "concept": 26,
+   "numerical": 30,
+   "exception": 1,
+   "application": 1,
+   "dimension": 3,
+   "statement": 1
+  },
+  "chemistry": {
+   "concept": 36,
+   "factual": 6,
+   "exception": 8,
+   "numerical": 4,
+   "application": 1
+  }
+ }
+}

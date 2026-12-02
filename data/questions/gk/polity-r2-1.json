@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "GS-PB-0001",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Constituent Assembly of India was formed under a scheme proposed by the:",
+  "options": [
+   "Wavell Plan, 1945",
+   "Cabinet Mission Plan, 1946",
+   "Cripps Proposals, 1942",
+   "Mountbatten Plan, 1947"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Constitution: Why and How?'",
+  "solution": {
+   "concept": "The Constituent Assembly was constituted in 1946 under the Cabinet Mission Plan; its members from the provinces were elected indirectly by the provincial legislative assemblies.",
+   "optionNotes": [
+    "The Wavell Plan (Simla Conference, 1945) was about reconstituting the Viceroy's Executive Council, not a constitution-making body.",
+    "Correct: the Cabinet Mission (May 1946) laid down the size of the Assembly and how its members would be chosen; elections were held in July–August 1946.",
+    "The Cripps Proposals of 1942 promised a constitution-making body after the war but were rejected by the Indian parties.",
+    "The Mountbatten Plan of 3 June 1947 dealt with partition; the Assembly had already been meeting since December 1946."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keps2/keps201.txt",
+   "quote": "composed roughly along the lines suggested by the plan proposed by the committee of the British cabinet, known as the Cabinet Mission.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत की संविधान सभा का गठन किसके द्वारा प्रस्तावित योजना के अन्तर्गत हुआ?",
+   "options": [
+    "वेवेल योजना, 1945",
+    "कैबिनेट मिशन योजना, 1946",
+    "क्रिप्स प्रस्ताव, 1942",
+    "माउण्टबेटन योजना, 1947"
+   ],
+   "concept": "संविधान सभा का गठन 1946 में कैबिनेट मिशन योजना के अन्तर्गत हुआ; प्रान्तों से इसके सदस्य प्रान्तीय विधान सभाओं द्वारा अप्रत्यक्ष रूप से निर्वाचित हुए।",
+   "optionNotes": [
+    "वेवेल योजना (शिमला सम्मेलन, 1945) वायसराय की कार्यकारी परिषद के पुनर्गठन के बारे में थी, संविधान-निर्मात्री संस्था के बारे में नहीं।",
+    "सही: कैबिनेट मिशन (मई 1946) ने सभा का आकार और सदस्यों के चयन का तरीक़ा निर्धारित किया; चुनाव जुलाई–अगस्त 1946 में हुए।",
+    "1942 के क्रिप्स प्रस्तावों ने युद्ध के बाद संविधान-निर्मात्री संस्था का वचन दिया, परन्तु भारतीय दलों ने उन्हें अस्वीकार कर दिया।",
+    "3 जून 1947 की माउण्टबेटन योजना विभाजन से सम्बन्धित थी; सभा दिसम्बर 1946 से पहले ही बैठक कर रही थी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0002",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who was elected the permanent President of the Constituent Assembly on 11 December 1946?",
+  "options": [
+   "Dr B.R. Ambedkar",
+   "Jawaharlal Nehru",
+   "Dr Rajendra Prasad",
+   "Dr H.C. Mookerjee"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Constitution: Why and How?'",
+  "solution": {
+   "concept": "Dr Sachchidananda Sinha was only the temporary Chairman at the first sitting (9 December 1946); Dr Rajendra Prasad became the permanent President two days later.",
+   "optionNotes": [
+    "Dr B.R. Ambedkar was Chairman of the Drafting Committee, a committee of the Assembly.",
+    "Nehru moved the Objectives Resolution and chaired committees such as the Union Constitution Committee.",
+    "Correct: Dr Rajendra Prasad was elected permanent President of the Assembly on 11 December 1946.",
+    "H.C. Mookerjee was elected Vice-President of the Constituent Assembly, not its President."
+   ],
+   "trap": "Do not confuse the temporary Chairman (Sachchidananda Sinha) with the permanent President (Rajendra Prasad)."
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "keps2/keps201.txt",
+   "quote": "The President of the Constituent Assembly, Dr. Rajendra Prasad",
+   "note": "11 December 1946 date not given.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "11 दिसम्बर 1946 को संविधान सभा का स्थायी अध्यक्ष कौन निर्वाचित हुआ?",
+   "options": [
+    "डॉ. बी.आर. अम्बेडकर",
+    "जवाहरलाल नेहरू",
+    "डॉ. राजेन्द्र प्रसाद",
+    "डॉ. एच.सी. मुखर्जी"
+   ],
+   "concept": "डॉ. सच्चिदानन्द सिन्हा प्रथम बैठक (9 दिसम्बर 1946) में केवल अस्थायी अध्यक्ष थे; डॉ. राजेन्द्र प्रसाद दो दिन बाद स्थायी अध्यक्ष बने।",
+   "optionNotes": [
+    "डॉ. बी.आर. अम्बेडकर प्रारूप समिति के अध्यक्ष थे, जो सभा की एक समिति थी।",
+    "नेहरू ने उद्देश्य प्रस्ताव पेश किया और संघ संविधान समिति जैसी समितियों की अध्यक्षता की।",
+    "सही: डॉ. राजेन्द्र प्रसाद 11 दिसम्बर 1946 को सभा के स्थायी अध्यक्ष निर्वाचित हुए।",
+    "एच.सी. मुखर्जी संविधान सभा के उपाध्यक्ष निर्वाचित हुए, अध्यक्ष नहीं।"
+   ],
+   "trap": "अस्थायी अध्यक्ष (सच्चिदानन्द सिन्हा) को स्थायी अध्यक्ष (राजेन्द्र प्रसाद) से न मिलाएँ।"
+  }
+ },
+ {
+  "id": "GS-PB-0003",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Objectives Resolution, whose ideals later shaped the Preamble, was moved in the Constituent Assembly on 13 December 1946 by:",
+  "options": [
+   "Dr B.R. Ambedkar",
+   "Sardar Vallabhbhai Patel",
+   "Sir B.N. Rau",
+   "Jawaharlal Nehru"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Constitution: Why and How?'",
+  "solution": {
+   "concept": "The Objectives Resolution set out the philosophy of the Constitution (sovereign independent republic, justice, liberty, equality, safeguards for minorities); its modified form became the Preamble.",
+   "optionNotes": [
+    "Ambedkar piloted the Draft Constitution as Chairman of the Drafting Committee; he did not move the Objectives Resolution.",
+    "Patel chaired the Advisory Committee on Fundamental Rights and Minorities and the Provincial Constitution Committee.",
+    "B.N. Rau was the Constitutional Adviser and was not a member who moved resolutions in the Assembly.",
+    "Correct: Nehru moved the Objectives Resolution on 13 December 1946; the Assembly adopted it on 22 January 1947."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keps2/keps201.txt",
+   "quote": "the Objective Resolution (the resolution that defined the aims of the Assembly) moved by Nehru in 1946.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "उद्देश्य प्रस्ताव, जिसके आदर्शों ने आगे चलकर प्रस्तावना को आकार दिया, संविधान सभा में 13 दिसम्बर 1946 को किसने प्रस्तुत किया?",
+   "options": [
+    "डॉ. बी.आर. अम्बेडकर",
+    "सरदार वल्लभभाई पटेल",
+    "सर बी.एन. राव",
+    "जवाहरलाल नेहरू"
+   ],
+   "concept": "उद्देश्य प्रस्ताव ने संविधान के दर्शन (प्रभुत्वसम्पन्न स्वतन्त्र गणराज्य, न्याय, स्वतन्त्रता, समता, अल्पसंख्यकों के रक्षोपाय) को रखा; इसका संशोधित रूप प्रस्तावना बना।",
+   "optionNotes": [
+    "अम्बेडकर ने प्रारूप समिति के अध्यक्ष के रूप में प्रारूप संविधान प्रस्तुत किया; उन्होंने उद्देश्य प्रस्ताव पेश नहीं किया।",
+    "पटेल ने मौलिक अधिकारों और अल्पसंख्यकों पर सलाहकार समिति तथा प्रान्तीय संविधान समिति की अध्यक्षता की।",
+    "बी.एन. राव संवैधानिक सलाहकार थे और सभा में प्रस्ताव प्रस्तुत करने वाले सदस्य नहीं थे।",
+    "सही: नेहरू ने 13 दिसम्बर 1946 को उद्देश्य प्रस्ताव पेश किया; सभा ने इसे 22 जनवरी 1947 को अपनाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0004",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Who served as the Constitutional Adviser to the Constituent Assembly?",
+  "options": [
+   "Alladi Krishnaswami Ayyar",
+   "Sir B.N. Rau",
+   "S.N. Mukherjee",
+   "K.M. Munshi"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 1; Constituent Assembly Debates",
+  "solution": {
+   "concept": "B.N. Rau, an ICS officer and jurist, was the Constitutional Adviser; he later served as a judge of the International Court of Justice.",
+   "optionNotes": [
+    "Alladi Krishnaswami Ayyar was a member of the Drafting Committee.",
+    "Correct: Sir Benegal Narsing Rau was appointed Constitutional Adviser and prepared the initial draft that the Drafting Committee examined.",
+    "S.N. Mukherjee was the Chief Draftsman of the Constitution, not the Constitutional Adviser.",
+    "K.M. Munshi was a member of the Drafting Committee."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "B.N. Rau as Constitutional Adviser not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संविधान सभा के संवैधानिक सलाहकार के रूप में किसने कार्य किया?",
+   "options": [
+    "अल्लादि कृष्णास्वामी अय्यर",
+    "सर बी.एन. राव",
+    "एस.एन. मुखर्जी",
+    "के.एम. मुंशी"
+   ],
+   "concept": "बी.एन. राव, एक ICS अधिकारी और विधिवेत्ता, संवैधानिक सलाहकार थे; बाद में उन्होंने अन्तर्राष्ट्रीय न्यायालय के न्यायाधीश के रूप में कार्य किया।",
+   "optionNotes": [
+    "अल्लादि कृष्णास्वामी अय्यर प्रारूप समिति के सदस्य थे।",
+    "सही: सर बेनेगल नरसिंग राव संवैधानिक सलाहकार नियुक्त हुए और उन्होंने वह आरम्भिक प्रारूप तैयार किया जिसकी प्रारूप समिति ने जाँच की।",
+    "एस.एन. मुखर्जी संविधान के मुख्य प्रारूपकार थे, संवैधानिक सलाहकार नहीं।",
+    "के.एम. मुंशी प्रारूप समिति के सदस्य थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0005",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "From its first sitting to the final adoption of the Constitution, the Constituent Assembly took approximately:",
+  "options": [
+   "2 years, 6 months and 11 days",
+   "1 year, 11 months and 18 days",
+   "2 years, 11 months and 18 days",
+   "3 years, 2 months and 18 days"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Constitution: Why and How?'",
+  "solution": {
+   "concept": "The Assembly held 11 sessions over about 2 years, 11 months and 18 days, sitting on 165 days in all.",
+   "optionNotes": [
+    "Two and a half years would end around mid-1949, before the third reading was over.",
+    "One year short; the Assembly worked for nearly three years.",
+    "Correct: from 9 December 1946 to 26 November 1949 is the standard figure of 2 years, 11 months and 18 days.",
+    "This overshoots: three years would take us beyond November 1949."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "keps2/keps201.txt",
+   "quote": "the long search that went on for almost three years",
+   "note": "Only 'almost three years'; exact 2y 11m 18d not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पहली बैठक से संविधान को अन्तिम रूप से अंगीकार किए जाने तक संविधान सभा ने लगभग कितना समय लिया?",
+   "options": [
+    "2 वर्ष, 6 माह और 11 दिन",
+    "1 वर्ष, 11 माह और 18 दिन",
+    "2 वर्ष, 11 माह और 18 दिन",
+    "3 वर्ष, 2 माह और 18 दिन"
+   ],
+   "concept": "सभा ने लगभग 2 वर्ष, 11 माह और 18 दिन में 11 सत्र किए और कुल 165 दिन बैठकें कीं।",
+   "optionNotes": [
+    "ढाई वर्ष का समय तृतीय वाचन पूरा होने से पहले, 1949 के मध्य के आसपास समाप्त हो जाता।",
+    "एक वर्ष कम; सभा ने लगभग तीन वर्ष कार्य किया।",
+    "सही: 9 दिसम्बर 1946 से 26 नवम्बर 1949 तक का मानक आँकड़ा 2 वर्ष, 11 माह और 18 दिन है।",
+    "यह अधिक है: तीन वर्ष हमें नवम्बर 1949 से आगे ले जाते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0006",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "As adopted on 26 November 1949, the original Constitution of India contained:",
+  "options": [
+   "395 Articles, 22 Parts and 12 Schedules",
+   "448 Articles, 25 Parts and 12 Schedules",
+   "395 Articles, 24 Parts and 8 Schedules",
+   "395 Articles, 22 Parts and 8 Schedules"
+  ],
+  "answer": 3,
+  "source": "Constitution of India (as adopted, 1949); NCERT Class 11 Political Science, Indian Constitution at Work, Ch 1",
+  "solution": {
+   "concept": "Amendments have added Articles (numbered like 21A, 243A, 338A) and Parts, so the Article numbers still end at 395 though the actual count is far higher.",
+   "optionNotes": [
+    "12 Schedules is the present count; Schedules 9 to 12 were added by later amendments.",
+    "This is roughly the present-day count (about 448 Articles, 25 Parts, 12 Schedules), not the original.",
+    "The Part count is wrong; Parts such as IVA, IXA, IXB and XIVA were added later, but the original had 22.",
+    "Correct: the original text had 395 Articles in 22 Parts and 8 Schedules."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "395 Articles/22 Parts/8 Schedules not stated in the downloaded Class 11 texts.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "26 नवम्बर 1949 को अंगीकृत मूल भारतीय संविधान में क्या था?",
+   "options": [
+    "395 अनुच्छेद, 22 भाग और 12 अनुसूचियाँ",
+    "448 अनुच्छेद, 25 भाग और 12 अनुसूचियाँ",
+    "395 अनुच्छेद, 24 भाग और 8 अनुसूचियाँ",
+    "395 अनुच्छेद, 22 भाग और 8 अनुसूचियाँ"
+   ],
+   "concept": "संशोधनों ने अनुच्छेद (जैसे 21A, 243A, 338A) और भाग जोड़े हैं, इसलिए अनुच्छेद-संख्या अब भी 395 पर समाप्त होती है, यद्यपि वास्तविक संख्या कहीं अधिक है।",
+   "optionNotes": [
+    "12 अनुसूचियाँ वर्तमान संख्या है; अनुसूचियाँ 9 से 12 बाद के संशोधनों से जोड़ी गईं।",
+    "यह लगभग वर्तमान संख्या (लगभग 448 अनुच्छेद, 25 भाग, 12 अनुसूचियाँ) है, मूल नहीं।",
+    "भागों की संख्या गलत है; IVA, IXA, IXB और XIVA जैसे भाग बाद में जोड़े गए, मूल में 22 थे।",
+    "सही: मूल पाठ में 22 भागों में 395 अनुच्छेद और 8 अनुसूचियाँ थीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0007",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under the Cabinet Mission Plan, the total strength of the Constituent Assembly was fixed at:",
+  "options": [
+   "93",
+   "389",
+   "299",
+   "296"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 1; Cabinet Mission Plan, 1946",
+  "solution": {
+   "concept": "The Cabinet Mission allotted seats roughly in the ratio of one seat per million population: 296 to British India and 93 to the princely States, a total of 389.",
+   "optionNotes": [
+    "93 was only the share allotted to the princely States.",
+    "Correct: 389 seats — 296 for British India and 93 for the princely States.",
+    "299 was the strength after partition, when members from areas going to Pakistan left.",
+    "296 was only the share allotted to British India (292 provinces + 4 Chief Commissioners' provinces)."
+   ],
+   "trap": "389 (planned) vs 299 (after partition) is the classic mix-up."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT gives 292 provincial members plus a minimum of 93 for princely States, and 299 after Partition; the total 389 is not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कैबिनेट मिशन योजना के अन्तर्गत संविधान सभा की कुल संख्या कितनी निर्धारित की गई?",
+   "options": [
+    "93",
+    "389",
+    "299",
+    "296"
+   ],
+   "concept": "कैबिनेट मिशन ने स्थान लगभग प्रति दस लाख जनसंख्या पर एक के अनुपात में आवंटित किए: ब्रिटिश भारत को 296 और देशी रियासतों को 93, कुल 389।",
+   "optionNotes": [
+    "93 केवल देशी रियासतों को आवंटित हिस्सा था।",
+    "सही: 389 स्थान — ब्रिटिश भारत के लिए 296 और देशी रियासतों के लिए 93।",
+    "299 विभाजन के बाद की संख्या थी, जब पाकिस्तान में जाने वाले क्षेत्रों के सदस्य चले गए।",
+    "296 केवल ब्रिटिश भारत को आवंटित हिस्सा था (292 प्रान्त + 4 मुख्य आयुक्त प्रान्त)।"
+   ],
+   "trap": "389 (नियोजित) बनाम 299 (विभाजन के बाद) — यह क्लासिक भ्रम है।"
+  }
+ },
+ {
+  "id": "GS-PB-0008",
+  "subtopic": "constitution-making",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the composition of the Constituent Assembly:\nI. Members from the British provinces were elected indirectly by the members of the provincial legislative assemblies.\nII. Representatives of the princely States were to be nominated by the heads of those States.\nIII. Members of the Assembly were elected directly by the people on the basis of universal adult franchise.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I, II and III",
+   "I and II only",
+   "I and III only"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Constitution at Work, Ch 'Constitution: Why and How?'",
+  "solution": {
+   "concept": "The Assembly was partly elected and partly nominated: provincial legislators elected their members by proportional representation (single transferable vote); the princely States' rulers nominated theirs.",
+   "optionNotes": [
+    "III is false, and I is true, so this combination fails on both counts.",
+    "III is false, so 'all three' cannot be right.",
+    "Correct: provincial members were indirectly elected (by single transferable vote) and princely-State members were nominated.",
+    "III is false: there was no direct election by adult franchise in 1946."
+   ],
+   "trap": "Universal adult franchise came with the Constitution itself (Article 326), not with the Assembly that drafted it."
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "keps2/keps201.txt",
+   "quote": "Its members were chosen by indirect election by the members of the Provincial Legislative Assemblies",
+   "note": "Also 'not elected by universal suffrage' (III false); nomination of princely State members (II) is not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संविधान सभा की संरचना के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. ब्रिटिश प्रान्तों के सदस्य प्रान्तीय विधान सभाओं के सदस्यों द्वारा अप्रत्यक्ष रूप से निर्वाचित हुए।\nII. देशी रियासतों के प्रतिनिधि उन रियासतों के प्रमुखों द्वारा मनोनीत किए जाने थे।\nIII. सभा के सदस्य वयस्क मताधिकार के आधार पर जनता द्वारा प्रत्यक्ष रूप से निर्वाचित हुए।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और II",
+    "केवल I और III"
+   ],
+   "concept": "सभा अंशतः निर्वाचित और अंशतः मनोनीत थी: प्रान्तीय विधायकों ने आनुपातिक प्रतिनिधित्व (एकल संक्रमणीय मत) से अपने सदस्य चुने; देशी रियासतों के शासकों ने अपने सदस्य मनोनीत किए।",
+   "optionNotes": [
+    "III गलत है और I सही है, अतः यह संयोजन दोनों दृष्टि से विफल है।",
+    "III गलत है, अतः 'तीनों' सही नहीं हो सकते।",
+    "सही: प्रान्तीय सदस्य अप्रत्यक्ष रूप से (एकल संक्रमणीय मत से) निर्वाचित हुए और रियासतों के सदस्य मनोनीत थे।",
+    "III गलत है: 1946 में वयस्क मताधिकार से प्रत्यक्ष निर्वाचन नहीं हुआ था।"
+   ],
+   "trap": "सार्वभौमिक वयस्क मताधिकार संविधान के साथ ही आया (अनुच्छेद 326), उसे बनाने वाली सभा के साथ नहीं।"
+  }
+ },
+ {
+  "id": "GS-PB-0009",
+  "subtopic": "constitution-making",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following events of the Constituent Assembly in chronological order:\nA. Adoption of the National Flag\nB. Adoption of the Objectives Resolution\nC. Adoption of the National Anthem\nD. Setting up of the Drafting Committee",
+  "options": [
+   "A, B, D, C",
+   "B, D, A, C",
+   "D, B, A, C",
+   "B, A, D, C"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 1; Constituent Assembly Debates",
+  "solution": {
+   "concept": "Key dates: 22 Jan 1947 Objectives Resolution adopted; 22 Jul 1947 National Flag adopted; 29 Aug 1947 Drafting Committee set up; 24 Jan 1950 National Anthem and National Song adopted at the last sitting.",
+   "optionNotes": [
+    "The flag (July 1947) came after the Objectives Resolution was adopted (January 1947).",
+    "The Drafting Committee (29 August 1947) was set up about five weeks after the flag was adopted (22 July 1947).",
+    "The Drafting Committee was set up in August 1947, well after the Objectives Resolution was adopted in January 1947.",
+    "Correct: Objectives Resolution adopted 22 January 1947 → National Flag 22 July 1947 → Drafting Committee 29 August 1947 → National Anthem 24 January 1950."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Order of adoption of flag, anthem, Drafting Committee not given in the downloaded text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संविधान सभा की निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:\nA. राष्ट्रीय ध्वज को अपनाना\nB. उद्देश्य प्रस्ताव को अपनाना\nC. राष्ट्रगान को अपनाना\nD. प्रारूप समिति का गठन",
+   "options": [
+    "A, B, D, C",
+    "B, D, A, C",
+    "D, B, A, C",
+    "B, A, D, C"
+   ],
+   "concept": "प्रमुख तिथियाँ: 22 जनवरी 1947 उद्देश्य प्रस्ताव अंगीकृत; 22 जुलाई 1947 राष्ट्रीय ध्वज अंगीकृत; 29 अगस्त 1947 प्रारूप समिति का गठन; 24 जनवरी 1950 अन्तिम बैठक में राष्ट्रगान और राष्ट्रीय गीत अंगीकृत।",
+   "optionNotes": [
+    "ध्वज (जुलाई 1947) उद्देश्य प्रस्ताव (जनवरी 1947) अपनाए जाने के बाद आया।",
+    "प्रारूप समिति (29 अगस्त 1947) ध्वज अपनाए जाने (22 जुलाई 1947) के लगभग पाँच सप्ताह बाद गठित हुई।",
+    "प्रारूप समिति अगस्त 1947 में गठित हुई, जनवरी 1947 में उद्देश्य प्रस्ताव अपनाए जाने के काफ़ी बाद।",
+    "सही: उद्देश्य प्रस्ताव अंगीकृत 22 जनवरी 1947 → राष्ट्रीय ध्वज 22 जुलाई 1947 → प्रारूप समिति 29 अगस्त 1947 → राष्ट्रगान 24 जनवरी 1950।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0010",
+  "subtopic": "constitution-making",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): Some provisions of the Constitution, such as those on citizenship and elections, came into force on 26 November 1949 itself.\nReason (R): Article 394 lists the provisions (including Articles 5 to 9 and 324) that came into force at once on the date of adoption, while the rest commenced on 26 January 1950.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 394",
+  "solution": {
+   "concept": "Article 394 ('Commencement') brought citizenship, elections, provisional Parliament, interpretation and transitional provisions into force on 26 November 1949; the remaining provisions came into force on 26 January 1950.",
+   "optionNotes": [
+    "Correct: Article 394 is exactly the provision that made those Articles operative on 26 November 1949, so R explains A.",
+    "R is not a separate fact; it is the legal reason A happened.",
+    "R is true: Article 394 names Articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393 (and itself).",
+    "A is true: citizenship (Arts 5–9) and the Election Commission (Art 324) provisions were needed before the first elections and commenced at once."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 394: \"This article and articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393 shall come into force at once\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): संविधान के कुछ उपबन्ध, जैसे नागरिकता और निर्वाचन सम्बन्धी, 26 नवम्बर 1949 को ही प्रवृत्त हो गए।\nकारण (R): अनुच्छेद 394 उन उपबन्धों (अनुच्छेद 5 से 9 और 324 सहित) को सूचीबद्ध करता है जो अंगीकरण की तिथि पर तुरन्त प्रवृत्त हुए, जबकि शेष 26 जनवरी 1950 को प्रारम्भ हुए।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "अनुच्छेद 394 ('प्रारम्भ') ने नागरिकता, निर्वाचन, अनन्तिम संसद, निर्वचन और संक्रमणकालीन उपबन्धों को 26 नवम्बर 1949 को प्रवृत्त किया; शेष उपबन्ध 26 जनवरी 1950 को प्रवृत्त हुए।",
+   "optionNotes": [
+    "सही: अनुच्छेद 394 ही वह उपबन्ध है जिसने उन अनुच्छेदों को 26 नवम्बर 1949 को प्रवर्तित किया, अतः R, A की व्याख्या करता है।",
+    "R कोई पृथक तथ्य नहीं है; यह वह विधिक कारण है जिससे A घटित हुआ।",
+    "R सही है: अनुच्छेद 394 अनुच्छेद 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 और 393 (तथा स्वयं) का नाम लेता है।",
+    "A सही है: नागरिकता (अनु. 5–9) और निर्वाचन आयोग (अनु. 324) के उपबन्ध प्रथम चुनावों से पहले आवश्यक थे और तुरन्त प्रारम्भ हुए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0011",
+  "subtopic": "constitution-making",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (committee of the Constituent Assembly) with List-II (its chairman):\nList-I\nA. Union Constitution Committee\nB. Provincial Constitution Committee\nC. Steering Committee\nD. Drafting Committee\nList-II\n1. Dr Rajendra Prasad\n2. Jawaharlal Nehru\n3. Dr B.R. Ambedkar\n4. Sardar Vallabhbhai Patel",
+  "options": [
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-1, C-4, D-3",
+   "A-1, B-4, C-2, D-3"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 1; Constituent Assembly Debates",
+  "solution": {
+   "concept": "Nehru chaired the Union Powers, Union Constitution and States committees; Patel chaired the Provincial Constitution Committee and the Advisory Committee on Fundamental Rights and Minorities; Rajendra Prasad chaired the Steering and Rules of Procedure committees; Ambedkar chaired the Drafting Committee.",
+   "optionNotes": [
+    "Correct: Union Constitution Committee – Nehru; Provincial Constitution Committee – Patel; Steering Committee – Rajendra Prasad; Drafting Committee – Ambedkar.",
+    "Swaps Nehru and Patel: Nehru headed the Union-level committees (Union Constitution, Union Powers, States), Patel the Provincial one.",
+    "Rajendra Prasad chaired the Steering and Rules of Procedure committees, not the Provincial Constitution Committee.",
+    "Rajendra Prasad did not chair the Union Constitution Committee; Nehru did."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Committee chairmen (Union/Provincial/Steering) not found; only Ambedkar as Drafting Committee chairman.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (संविधान सभा की समिति) का सूची-II (उसके अध्यक्ष) से मिलान कीजिए:\nसूची-I\nA. संघ संविधान समिति\nB. प्रान्तीय संविधान समिति\nC. संचालन समिति\nD. प्रारूप समिति\nसूची-II\n1. डॉ. राजेन्द्र प्रसाद\n2. जवाहरलाल नेहरू\n3. डॉ. बी.आर. अम्बेडकर\n4. सरदार वल्लभभाई पटेल",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "concept": "नेहरू ने संघ शक्ति, संघ संविधान और राज्य समितियों की अध्यक्षता की; पटेल ने प्रान्तीय संविधान समिति तथा मौलिक अधिकार और अल्पसंख्यक सलाहकार समिति की; राजेन्द्र प्रसाद ने संचालन और प्रक्रिया-नियम समितियों की; अम्बेडकर ने प्रारूप समिति की।",
+   "optionNotes": [
+    "सही: संघ संविधान समिति – नेहरू; प्रान्तीय संविधान समिति – पटेल; संचालन समिति – राजेन्द्र प्रसाद; प्रारूप समिति – अम्बेडकर।",
+    "नेहरू और पटेल को आपस में बदल देता है: नेहरू संघ-स्तरीय समितियों (संघ संविधान, संघ शक्ति, राज्य) के अध्यक्ष थे, पटेल प्रान्तीय के।",
+    "राजेन्द्र प्रसाद ने संचालन और प्रक्रिया-नियम समितियों की अध्यक्षता की, प्रान्तीय संविधान समिति की नहीं।",
+    "राजेन्द्र प्रसाद संघ संविधान समिति के अध्यक्ष नहीं थे; नेहरू थे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0012",
+  "subtopic": "constitution-making",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following forms of liberty is NOT mentioned in the Preamble to the Constitution of India?",
+  "options": [
+   "Liberty of worship",
+   "Liberty of association",
+   "Liberty of thought",
+   "Liberty of belief"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Preamble; Art. 19(1)(c)",
+  "solution": {
+   "concept": "The Preamble secures 'LIBERTY of thought, expression, belief, faith and worship'. Freedoms like association, movement and profession are in Article 19, not the Preamble.",
+   "optionNotes": [
+    "Worship is the last of the listed liberties.",
+    "Correct: association is not in the Preamble; freedom to form associations is a Fundamental Right under Article 19(1)(c).",
+    "Thought is the first of the liberties listed in the Preamble.",
+    "Belief is listed: 'thought, expression, belief, faith and worship'."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Preamble: \"LIBERTY of thought, expression, belief, faith and worship\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से किस प्रकार की स्वतन्त्रता का उल्लेख भारत के संविधान की प्रस्तावना में नहीं है?",
+   "options": [
+    "उपासना की स्वतन्त्रता",
+    "संघ बनाने की स्वतन्त्रता",
+    "विचार की स्वतन्त्रता",
+    "विश्वास की स्वतन्त्रता"
+   ],
+   "concept": "प्रस्तावना 'विचार, अभिव्यक्ति, विश्वास, धर्म और उपासना की स्वतन्त्रता' सुनिश्चित करती है। संघ, आवागमन और वृत्ति की स्वतन्त्रताएँ अनुच्छेद 19 में हैं, प्रस्तावना में नहीं।",
+   "optionNotes": [
+    "उपासना सूचीबद्ध स्वतन्त्रताओं में अन्तिम है।",
+    "सही: संघ प्रस्तावना में नहीं है; संघ बनाने की स्वतन्त्रता अनुच्छेद 19(1)(c) के अन्तर्गत मौलिक अधिकार है।",
+    "विचार प्रस्तावना में सूचीबद्ध स्वतन्त्रताओं में पहली है।",
+    "विश्वास सूचीबद्ध है: 'विचार, अभिव्यक्ति, विश्वास, धर्म और उपासना'।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0013",
+  "subtopic": "constitution-making",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Preamble:\nI. It has been amended only once so far, by the 42nd Amendment Act, 1976.\nII. In the Berubari Union case (1960), the Supreme Court said that the Preamble is not a part of the Constitution.\nIII. The Preamble can be enforced in a court of law like any other provision.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and III only",
+   "I, II and III",
+   "I and II only",
+   "II and III only"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Preamble; In re Berubari Union (1960); Kesavananda Bharati v. State of Kerala (1973)",
+  "solution": {
+   "concept": "The Preamble is part of the Constitution (Kesavananda Bharati, 1973; LIC of India, 1995), can be amended without touching the basic structure, but is not enforceable in courts.",
+   "optionNotes": [
+    "III is false, so any option containing it is wrong.",
+    "III is false; the Preamble is neither a source of power nor enforceable by itself.",
+    "Correct: the 42nd Amendment is the only amendment to the Preamble, and Berubari (1960) held it was not part of the Constitution (a view reversed in Kesavananda Bharati, 1973).",
+    "III is false: the Preamble is non-justiciable; it is used as an aid to interpretation."
+   ],
+   "trap": "Berubari said 'not a part'; Kesavananda later said 'a part' — statement II is still true as a description of what Berubari held."
+  },
+  "hi": {
+   "question": "प्रस्तावना के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसमें अब तक केवल एक बार, 42वें संशोधन अधिनियम, 1976 द्वारा, संशोधन हुआ है।\nII. बेरुबारी संघ वाद (1960) में उच्चतम न्यायालय ने कहा कि प्रस्तावना संविधान का भाग नहीं है।\nIII. प्रस्तावना को किसी अन्य उपबन्ध की तरह न्यायालय में प्रवर्तित कराया जा सकता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और III",
+    "I, II और III",
+    "केवल I और II",
+    "केवल II और III"
+   ],
+   "concept": "प्रस्तावना संविधान का भाग है (केशवानन्द भारती, 1973; भारतीय जीवन बीमा निगम, 1995), इसे आधारभूत ढाँचे को छुए बिना संशोधित किया जा सकता है, परन्तु यह न्यायालयों में प्रवर्तनीय नहीं है।",
+   "optionNotes": [
+    "III गलत है, अतः इसे सम्मिलित करने वाला कोई भी विकल्प गलत है।",
+    "III गलत है; प्रस्तावना न तो शक्ति का स्रोत है और न स्वयं प्रवर्तनीय।",
+    "सही: प्रस्तावना का एकमात्र संशोधन 42वाँ संशोधन है, और बेरुबारी (1960) ने इसे संविधान का भाग नहीं माना (केशवानन्द भारती, 1973 में यह मत पलट दिया गया)।",
+    "III गलत है: प्रस्तावना अवाद-योग्य है; इसका उपयोग निर्वचन में सहायक के रूप में होता है।"
+   ],
+   "trap": "बेरुबारी ने 'भाग नहीं' कहा; केशवानन्द ने बाद में 'भाग है' कहा — कथन II बेरुबारी के निर्णय के वर्णन के रूप में अब भी सही है।"
+  }
+ },
+ {
+  "id": "GS-PB-0014",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The 'basic structure' doctrine, which limits Parliament's power to amend the Constitution, was laid down by the Supreme Court in:",
+  "options": [
+   "I.C. Golaknath v. State of Punjab (1967)",
+   "Minerva Mills v. Union of India (1980)",
+   "Shankari Prasad v. Union of India (1951)",
+   "Kesavananda Bharati v. State of Kerala (1973)"
+  ],
+  "answer": 3,
+  "source": "Kesavananda Bharati v. State of Kerala, (1973) 4 SCC 225; Constitution of India, Art. 368",
+  "solution": {
+   "concept": "Kesavananda Bharati (24 April 1973) is the source of the basic structure doctrine; later cases like Indira Gandhi v. Raj Narain (1975) and Minerva Mills (1980) applied it.",
+   "optionNotes": [
+    "Golaknath held that Parliament could not amend Fundamental Rights at all; it did not propound basic structure.",
+    "Minerva Mills applied the doctrine (judicial review, FR–DPSP balance) but did not originate it.",
+    "Shankari Prasad upheld the First Amendment and said Parliament could amend Fundamental Rights under Article 368.",
+    "Correct: a 13-judge Bench in Kesavananda Bharati held (7:6) that Parliament can amend any part of the Constitution but cannot destroy its basic structure."
+   ]
+  },
+  "hi": {
+   "question": "'आधारभूत ढाँचे' का सिद्धान्त, जो संविधान संशोधन की संसद की शक्ति को सीमित करता है, उच्चतम न्यायालय ने किस वाद में प्रतिपादित किया?",
+   "options": [
+    "आई.सी. गोलकनाथ बनाम पंजाब राज्य (1967)",
+    "मिनर्वा मिल्स बनाम भारत संघ (1980)",
+    "शंकरी प्रसाद बनाम भारत संघ (1951)",
+    "केशवानन्द भारती बनाम केरल राज्य (1973)"
+   ],
+   "concept": "केशवानन्द भारती (24 अप्रैल 1973) आधारभूत ढाँचे के सिद्धान्त का स्रोत है; इन्दिरा गाँधी बनाम राज नारायण (1975) और मिनर्वा मिल्स (1980) जैसे परवर्ती वादों ने इसे लागू किया।",
+   "optionNotes": [
+    "गोलकनाथ ने कहा कि संसद मौलिक अधिकारों में बिल्कुल संशोधन नहीं कर सकती; उसने आधारभूत ढाँचा प्रतिपादित नहीं किया।",
+    "मिनर्वा मिल्स ने सिद्धान्त (न्यायिक पुनर्विलोकन, मौलिक अधिकार–नीति निदेशक तत्त्व सन्तुलन) लागू किया, परन्तु उसे जन्म नहीं दिया।",
+    "शंकरी प्रसाद ने प्रथम संशोधन को वैध ठहराया और कहा कि संसद अनुच्छेद 368 के अन्तर्गत मौलिक अधिकारों में संशोधन कर सकती है।",
+    "सही: केशवानन्द भारती में 13 न्यायाधीशों की पीठ ने (7:6 से) माना कि संसद संविधान के किसी भी भाग में संशोधन कर सकती है परन्तु उसके आधारभूत ढाँचे को नष्ट नहीं कर सकती।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0015",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The power of Parliament to amend the Constitution and the procedure for it are laid down in:",
+  "options": [
+   "Article 368, in Part XX",
+   "Article 356, in Part XVIII",
+   "Article 352, in Part XVIII",
+   "Article 360, in Part XVIII"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Part XX, Art. 368",
+  "solution": {
+   "concept": "Article 368 lets Parliament amend by special majority (majority of total membership and two-thirds of those present and voting in each House), with State ratification for federal provisions.",
+   "optionNotes": [
+    "Correct: Part XX has a single Article, 368, on the power and procedure of amendment.",
+    "Article 356 deals with failure of constitutional machinery in a State (President's Rule).",
+    "Article 352 deals with the proclamation of a National Emergency.",
+    "Article 360 deals with Financial Emergency."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Part XX \"AMENDMENT OF THE CONSTITUTION\": \"368. Power of Parliament to amend the Constitution and procedure therefor.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संविधान में संशोधन करने की संसद की शक्ति और उसकी प्रक्रिया किसमें निर्धारित है?",
+   "options": [
+    "अनुच्छेद 368, भाग XX में",
+    "अनुच्छेद 356, भाग XVIII में",
+    "अनुच्छेद 352, भाग XVIII में",
+    "अनुच्छेद 360, भाग XVIII में"
+   ],
+   "concept": "अनुच्छेद 368 संसद को विशेष बहुमत (कुल सदस्यता का बहुमत और प्रत्येक सदन में उपस्थित और मतदान करने वालों का दो-तिहाई) से संशोधन करने देता है, तथा संघीय उपबन्धों के लिए राज्यों का अनुसमर्थन आवश्यक है।",
+   "optionNotes": [
+    "सही: भाग XX में एकमात्र अनुच्छेद 368 है, जो संशोधन की शक्ति और प्रक्रिया पर है।",
+    "अनुच्छेद 356 राज्य में संवैधानिक तन्त्र की विफलता (राष्ट्रपति शासन) से सम्बन्धित है।",
+    "अनुच्छेद 352 राष्ट्रीय आपात की उद्घोषणा से सम्बन्धित है।",
+    "अनुच्छेद 360 वित्तीय आपात से सम्बन्धित है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0016",
+  "subtopic": "constitution-making",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "A Constitution Amendment Bill on which of the following subjects needs only a special majority in Parliament and does NOT need ratification by half of the State Legislatures?",
+  "options": [
+   "Representation of States in Parliament",
+   "Changes in the Fundamental Rights (Part III)",
+   "Manner of election of the President",
+   "The Lists in the Seventh Schedule"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 368(2) proviso",
+  "solution": {
+   "concept": "The proviso to Article 368(2) requires ratification by at least half the States for federal matters: Arts 54, 55, 73, 162, 241, 279A; the Union and State judiciary chapters; the Seventh Schedule Lists; representation of States in Parliament; and Article 368 itself.",
+   "optionNotes": [
+    "Representation of States in Parliament is listed in the proviso (clause (d)).",
+    "Correct: Part III is not listed in the proviso to Article 368(2), so a special majority of Parliament is enough.",
+    "Articles 54 and 55 (election of the President) are listed in the proviso, so State ratification is needed.",
+    "Any of the Lists in the Seventh Schedule is listed in the proviso (clause (c))."
+   ],
+   "trap": "Fundamental Rights feel 'important', but importance is not the test; federal character is."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 368(2) proviso: \"(a) article 54, article 55, article 73, article 162, article 241 or article 279A ... (c) any of the Lists in the Seventh Schedule, or (d) the representation of States in Parliament\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से किस विषय पर संविधान संशोधन विधेयक के लिए संसद में केवल विशेष बहुमत चाहिए और आधे राज्य विधान-मण्डलों के अनुसमर्थन की आवश्यकता नहीं होती?",
+   "options": [
+    "संसद में राज्यों का प्रतिनिधित्व",
+    "मौलिक अधिकारों (भाग III) में परिवर्तन",
+    "राष्ट्रपति के निर्वाचन की रीति",
+    "सातवीं अनुसूची की सूचियाँ"
+   ],
+   "concept": "अनुच्छेद 368(2) का परन्तुक संघीय विषयों के लिए कम से कम आधे राज्यों का अनुसमर्थन अपेक्षित करता है: अनु. 54, 55, 73, 162, 241, 279A; संघ और राज्य न्यायपालिका के अध्याय; सातवीं अनुसूची की सूचियाँ; संसद में राज्यों का प्रतिनिधित्व; और स्वयं अनुच्छेद 368।",
+   "optionNotes": [
+    "संसद में राज्यों का प्रतिनिधित्व परन्तुक (खण्ड (घ)) में सूचीबद्ध है।",
+    "सही: भाग III परन्तुक में सूचीबद्ध नहीं है, अतः संसद का विशेष बहुमत ही पर्याप्त है।",
+    "अनुच्छेद 54 और 55 (राष्ट्रपति का निर्वाचन) परन्तुक में सूचीबद्ध हैं, अतः राज्यों का अनुसमर्थन आवश्यक है।",
+    "सातवीं अनुसूची की कोई भी सूची परन्तुक (खण्ड (ग)) में सूचीबद्ध है।"
+   ],
+   "trap": "मौलिक अधिकार 'महत्त्वपूर्ण' लगते हैं, परन्तु कसौटी महत्त्व नहीं है; संघीय स्वरूप है।"
+  }
+ },
+ {
+  "id": "GS-PB-0017",
+  "subtopic": "constitution-making",
+  "type": "application",
+  "difficulty": 2,
+  "question": "Parliament passes a law creating a new State by separating territory from an existing State. Which statement about this law is correct?",
+  "options": [
+   "It is valid only if the Legislature of the affected State consents to it",
+   "It needs a special majority because it amends the First Schedule",
+   "It needs only a simple majority, and Article 4 says it is not an amendment of the Constitution for the purposes of Article 368",
+   "It needs a special majority in each House and ratification by half of the State Legislatures"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 3, 4",
+  "solution": {
+   "concept": "Under Article 3 a Bill to form new States needs the President's recommendation and a reference to the affected State Legislature for its views (not consent); it then passes by simple majority.",
+   "optionNotes": [
+    "The President must refer the Bill to the State Legislature for its views, but Parliament is not bound by those views.",
+    "Changing the First Schedule this way is expressly excluded from Article 368 by Article 4(2).",
+    "Correct: laws under Articles 2 and 3 may amend the First and Fourth Schedules, yet Article 4(2) says they are not amendments under Article 368.",
+    "That is the procedure for federal amendments under the proviso to Article 368(2), not for reorganising States."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 4(2): \"No such law as aforesaid shall be deemed to be an amendment of this Constitution for the purposes of article 368.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संसद किसी विद्यमान राज्य से भू-भाग अलग करके नया राज्य बनाने वाला विधि पारित करती है। इस विधि के बारे में कौन-सा कथन सही है?",
+   "options": [
+    "यह तभी वैध है जब प्रभावित राज्य का विधान-मण्डल इसकी सहमति दे",
+    "इसके लिए विशेष बहुमत चाहिए क्योंकि यह प्रथम अनुसूची में संशोधन करता है",
+    "इसके लिए केवल साधारण बहुमत चाहिए, और अनुच्छेद 4 कहता है कि यह अनुच्छेद 368 के प्रयोजनों के लिए संविधान का संशोधन नहीं है",
+    "इसके लिए प्रत्येक सदन में विशेष बहुमत और आधे राज्य विधान-मण्डलों का अनुसमर्थन चाहिए"
+   ],
+   "concept": "अनुच्छेद 3 के अन्तर्गत नए राज्य बनाने वाले विधेयक के लिए राष्ट्रपति की सिफ़ारिश और प्रभावित राज्य विधान-मण्डल को उसके विचार (सहमति नहीं) जानने के लिए भेजना आवश्यक है; फिर वह साधारण बहुमत से पारित होता है।",
+   "optionNotes": [
+    "राष्ट्रपति को विधेयक राज्य विधान-मण्डल को उसके विचार जानने के लिए भेजना होता है, परन्तु संसद उन विचारों से बाध्य नहीं है।",
+    "प्रथम अनुसूची में इस प्रकार परिवर्तन को अनुच्छेद 4(2) द्वारा स्पष्ट रूप से अनुच्छेद 368 से बाहर रखा गया है।",
+    "सही: अनुच्छेद 2 और 3 के अन्तर्गत बनी विधियाँ प्रथम और चतुर्थ अनुसूचियों में संशोधन कर सकती हैं, फिर भी अनुच्छेद 4(2) कहता है कि वे अनुच्छेद 368 के अधीन संशोधन नहीं हैं।",
+    "यह अनुच्छेद 368(2) के परन्तुक के अन्तर्गत संघीय संशोधनों की प्रक्रिया है, राज्यों के पुनर्गठन की नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0018",
+  "subtopic": "constitution-making",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): A deadlock between the two Houses over a Constitution Amendment Bill cannot be resolved by a joint sitting.\nReason (R): Article 368 requires such a Bill to be passed in each House separately by the prescribed special majority.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 108, 368(2)",
+  "solution": {
+   "concept": "Joint sittings (Article 108) are available only for ordinary Bills; not for Money Bills or Constitution Amendment Bills.",
+   "optionNotes": [
+    "Correct: because each House must pass the Bill on its own by special majority, a joint sitting (Article 108) has no role, so R explains A.",
+    "R is the very reason there is no joint sitting, so 'not the correct explanation' is wrong.",
+    "R is true: Article 368(2) says 'passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting'.",
+    "A is true: joint sittings under Article 108 apply to ordinary Bills only."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 368(2): \"passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): संविधान संशोधन विधेयक पर दोनों सदनों के बीच गतिरोध संयुक्त बैठक द्वारा हल नहीं किया जा सकता।\nकारण (R): अनुच्छेद 368 अपेक्षा करता है कि ऐसा विधेयक प्रत्येक सदन में अलग-अलग निर्धारित विशेष बहुमत से पारित हो।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "संयुक्त बैठक (अनुच्छेद 108) केवल साधारण विधेयकों के लिए उपलब्ध है; धन विधेयकों या संविधान संशोधन विधेयकों के लिए नहीं।",
+   "optionNotes": [
+    "सही: क्योंकि प्रत्येक सदन को विधेयक अलग से विशेष बहुमत से पारित करना होता है, संयुक्त बैठक (अनुच्छेद 108) की कोई भूमिका नहीं है, अतः R, A की व्याख्या करता है।",
+    "R ही वह कारण है जिससे संयुक्त बैठक नहीं होती, अतः 'सही व्याख्या नहीं' कहना गलत है।",
+    "R सही है: अनुच्छेद 368(2) कहता है 'प्रत्येक सदन में उस सदन की कुल सदस्य-संख्या के बहुमत द्वारा तथा उस सदन के उपस्थित और मत देने वाले सदस्यों के कम से कम दो-तिहाई बहुमत द्वारा पारित'।",
+    "A सही है: अनुच्छेद 108 के अन्तर्गत संयुक्त बैठकें केवल साधारण विधेयकों पर लागू होती हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0019",
+  "subtopic": "constitution-making",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Schedule) with List-II (subject):\nList-I\nA. Second Schedule\nB. Third Schedule\nC. Fourth Schedule\nD. Ninth Schedule\nList-II\n1. Allocation of seats in the Rajya Sabha\n2. Forms of oaths or affirmations\n3. Emoluments and allowances of the President, Governors, judges and others\n4. Acts and Regulations protected from challenge (mostly land reforms)",
+  "options": [
+   "A-2, B-3, C-1, D-4",
+   "A-3, B-2, C-4, D-1",
+   "A-1, B-2, C-3, D-4",
+   "A-3, B-2, C-1, D-4"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Second, Third, Fourth and Ninth Schedules",
+  "solution": {
+   "concept": "Memory line: 1 States/UTs, 2 emoluments, 3 oaths, 4 Rajya Sabha seats, 5 Scheduled Areas, 6 tribal areas of Assam, Meghalaya, Tripura, Mizoram, 7 Lists, 8 languages, 9 protected Acts, 10 anti-defection, 11 Panchayats, 12 Municipalities.",
+   "optionNotes": [
+    "Swaps the Second (emoluments) and Third (oaths) Schedules.",
+    "Swaps the Fourth (Rajya Sabha seats) and Ninth (protected Acts) Schedules.",
+    "Puts Rajya Sabha seats in the Second Schedule; they are in the Fourth.",
+    "Correct: Second – emoluments; Third – oaths; Fourth – Rajya Sabha seats; Ninth – validated Acts (added by the 1st Amendment, 1951)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Fourth Schedule: \"[Articles 4(1) and 80(2)] Allocation of seats in the Council of States\"; Ninth Schedule: \"(Article 31B)\"; fn: \"Added by the Constitution (First Amendment) Act, 1951, s. 14\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुसूची) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. दूसरी अनुसूची\nB. तीसरी अनुसूची\nC. चौथी अनुसूची\nD. नौवीं अनुसूची\nसूची-II\n1. राज्य सभा में स्थानों का आवंटन\n2. शपथ या प्रतिज्ञान के प्ररूप\n3. राष्ट्रपति, राज्यपालों, न्यायाधीशों और अन्य की उपलब्धियाँ और भत्ते\n4. चुनौती से संरक्षित अधिनियम और विनियम (अधिकांशतः भूमि सुधार)",
+   "options": [
+    "A-2, B-3, C-1, D-4",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-2, C-3, D-4",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "concept": "स्मरण-सूत्र: 1 राज्य/संघ राज्यक्षेत्र, 2 उपलब्धियाँ, 3 शपथ, 4 राज्य सभा के स्थान, 5 अनुसूचित क्षेत्र, 6 असम, मेघालय, त्रिपुरा, मिज़ोरम के जनजातीय क्षेत्र, 7 सूचियाँ, 8 भाषाएँ, 9 संरक्षित अधिनियम, 10 दल-बदल विरोधी, 11 पंचायतें, 12 नगरपालिकाएँ।",
+   "optionNotes": [
+    "दूसरी (उपलब्धियाँ) और तीसरी (शपथ) अनुसूचियों को आपस में बदल देता है।",
+    "चौथी (राज्य सभा के स्थान) और नौवीं (संरक्षित अधिनियम) अनुसूचियों को आपस में बदल देता है।",
+    "राज्य सभा के स्थानों को दूसरी अनुसूची में रखता है; वे चौथी में हैं।",
+    "सही: दूसरी – उपलब्धियाँ; तीसरी – शपथ; चौथी – राज्य सभा के स्थान; नौवीं – विधिमान्य अधिनियम (प्रथम संशोधन, 1951 द्वारा जोड़ी गई)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0020",
+  "subtopic": "constitution-making",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "The Sixth Schedule provisions for the administration of tribal areas apply to four States. Which of the following is NOT one of them?",
+  "options": [
+   "Manipur",
+   "Assam",
+   "Meghalaya",
+   "Mizoram"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 244(2), Sixth Schedule; Art. 371C",
+  "solution": {
+   "concept": "Article 244(2) and the Sixth Schedule apply to tribal areas in Assam, Meghalaya, Tripura and Mizoram, which have Autonomous District Councils. Scheduled Areas elsewhere fall under the Fifth Schedule.",
+   "optionNotes": [
+    "Correct: Manipur is not covered by the Sixth Schedule; its hill areas have a separate arrangement under Article 371C.",
+    "Assam is covered (e.g. the Bodoland and Karbi Anglong councils).",
+    "Meghalaya is covered (Khasi, Jaintia and Garo Hills councils).",
+    "Mizoram is covered (e.g. the Chakma, Lai and Mara councils)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 244(2): \"The provisions of the Sixth Schedule shall apply to the administration of the tribal areas in the States of Assam, Meghalaya, Tripura and Mizoram.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जनजातीय क्षेत्रों के प्रशासन के लिए छठी अनुसूची के उपबन्ध चार राज्यों पर लागू होते हैं। निम्नलिखित में से कौन-सा उनमें से नहीं है?",
+   "options": [
+    "मणिपुर",
+    "असम",
+    "मेघालय",
+    "मिज़ोरम"
+   ],
+   "concept": "अनुच्छेद 244(2) और छठी अनुसूची असम, मेघालय, त्रिपुरा और मिज़ोरम के जनजातीय क्षेत्रों पर लागू होती है, जहाँ स्वायत्त जिला परिषदें हैं। अन्यत्र के अनुसूचित क्षेत्र पाँचवीं अनुसूची के अन्तर्गत आते हैं।",
+   "optionNotes": [
+    "सही: मणिपुर छठी अनुसूची में सम्मिलित नहीं है; इसके पहाड़ी क्षेत्रों की व्यवस्था अनुच्छेद 371C के अन्तर्गत पृथक है।",
+    "असम सम्मिलित है (जैसे बोडोलैण्ड और कार्बी आंगलोंग परिषदें)।",
+    "मेघालय सम्मिलित है (खासी, जयन्तिया और गारो हिल्स परिषदें)।",
+    "मिज़ोरम सम्मिलित है (जैसे चकमा, लाई और मारा परिषदें)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0021",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Bodo, Dogri, Maithili and Santhali were added to the Eighth Schedule by the:",
+  "options": [
+   "96th Amendment Act, 2011",
+   "92nd Amendment Act, 2003",
+   "71st Amendment Act, 1992",
+   "21st Amendment Act, 1967"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Eighth Schedule; Constitution (92nd Amendment) Act, 2003",
+  "solution": {
+   "concept": "The Eighth Schedule began with 14 languages; Sindhi (1967), Konkani, Manipuri, Nepali (1992), and Bodo, Dogri, Maithili, Santhali (2003) took it to 22.",
+   "optionNotes": [
+    "The 96th Amendment only changed 'Oriya' to 'Odia'.",
+    "Correct: the 92nd Amendment added these four languages, raising the count to 22.",
+    "The 71st Amendment added Konkani, Manipuri and Nepali.",
+    "The 21st Amendment added Sindhi."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Eighth Sch. fn: \"Ins. by the Constitution (Ninety-second Amendment) Act, 2003\" for Bodo, Dogri, Maithili, Santhali; 71st Act, 1992 for Konkani/Manipuri/Nepali; 96th for \"Oriya\"; 21st for Sindhi",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "बोडो, डोगरी, मैथिली और सन्थाली को आठवीं अनुसूची में किस संशोधन द्वारा जोड़ा गया?",
+   "options": [
+    "96वाँ संशोधन अधिनियम, 2011",
+    "92वाँ संशोधन अधिनियम, 2003",
+    "71वाँ संशोधन अधिनियम, 1992",
+    "21वाँ संशोधन अधिनियम, 1967"
+   ],
+   "concept": "आठवीं अनुसूची 14 भाषाओं से आरम्भ हुई; सिन्धी (1967), कोंकणी, मणिपुरी, नेपाली (1992), और बोडो, डोगरी, मैथिली, सन्थाली (2003) ने इसे 22 कर दिया।",
+   "optionNotes": [
+    "96वें संशोधन ने केवल 'Oriya' को 'Odia' में बदला।",
+    "सही: 92वें संशोधन ने ये चार भाषाएँ जोड़ीं, जिससे संख्या 22 हो गई।",
+    "71वें संशोधन ने कोंकणी, मणिपुरी और नेपाली जोड़ीं।",
+    "21वें संशोधन ने सिन्धी जोड़ी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0022",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Which Constitutional Amendment capped the size of the Council of Ministers at 15% of the strength of the Lok Sabha (or Legislative Assembly) and deleted the 'split' exception from the anti-defection law?",
+  "options": [
+   "97th Amendment Act, 2011",
+   "61st Amendment Act, 1989",
+   "91st Amendment Act, 2003",
+   "52nd Amendment Act, 1985"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 75(1A), 164(1A), Tenth Schedule; Constitution (91st Amendment) Act, 2003",
+  "solution": {
+   "concept": "91st Amendment (2003): total ministers ≤ 15% of the House (minimum 12 in a State); defectors disqualified also barred from holding remunerative political posts; only mergers (two-thirds of the legislature party) are protected.",
+   "optionNotes": [
+    "The 97th Amendment dealt with co-operative societies (Part IXB, Article 43B).",
+    "The 61st Amendment lowered the voting age from 21 to 18.",
+    "Correct: the 91st Amendment inserted Articles 75(1A) and 164(1A) and removed the one-third 'split' protection from the Tenth Schedule.",
+    "The 52nd Amendment first added the Tenth Schedule (anti-defection), including the split exception that was later deleted."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 75(1A): \"shall not exceed fifteen per cent. of the total number of members of the House of the People\"; Tenth Sch. fn: \"Paragraph 3 omitted by the Constitution (Ninety-first Amendment) Act, 2003\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किस संविधान संशोधन ने मन्त्रिपरिषद का आकार लोक सभा (या विधान सभा) की संख्या के 15% तक सीमित किया और दल-बदल विरोधी विधि से 'विभाजन' का अपवाद हटाया?",
+   "options": [
+    "97वाँ संशोधन अधिनियम, 2011",
+    "61वाँ संशोधन अधिनियम, 1989",
+    "91वाँ संशोधन अधिनियम, 2003",
+    "52वाँ संशोधन अधिनियम, 1985"
+   ],
+   "concept": "91वाँ संशोधन (2003): कुल मन्त्री सदन के 15% से अधिक नहीं (राज्य में न्यूनतम 12); अयोग्य घोषित दल-बदलू पारिश्रमिक वाले राजनीतिक पद भी नहीं धारण कर सकते; केवल विलय (विधायी दल के दो-तिहाई) सुरक्षित है।",
+   "optionNotes": [
+    "97वाँ संशोधन सहकारी समितियों (भाग IXB, अनुच्छेद 43B) से सम्बन्धित था।",
+    "61वें संशोधन ने मतदान आयु 21 से घटाकर 18 की।",
+    "सही: 91वें संशोधन ने अनुच्छेद 75(1A) और 164(1A) जोड़े और दसवीं अनुसूची से एक-तिहाई 'विभाजन' संरक्षण हटाया।",
+    "52वें संशोधन ने पहले-पहल दसवीं अनुसूची (दल-बदल विरोधी) जोड़ी, जिसमें विभाजन का अपवाद था जो बाद में हटा दिया गया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0023",
+  "subtopic": "constitution-making",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (feature of the Indian Constitution) with List-II (source it was borrowed from):\nList-I\nA. Concurrent List\nB. Suspension of Fundamental Rights during an Emergency\nC. Procedure for amendment of the Constitution\nD. Fundamental Duties\nList-II\n1. Weimar Constitution of Germany\n2. Constitution of the former USSR\n3. Australia\n4. South Africa",
+  "options": [
+   "A-4, B-1, C-3, D-2",
+   "A-3, B-2, C-4, D-1",
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-4, D-2"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 1; Constitution of India, Arts. 51A, 246, 359, 368",
+  "solution": {
+   "concept": "Other borrowings: Fundamental Rights and judicial review (USA), parliamentary system (Britain), DPSP (Ireland), strong Centre with residuary powers (Canada), Republic and liberty-equality-fraternity (France).",
+   "optionNotes": [
+    "Swaps Australia and South Africa: Australia gave the Concurrent List (and joint sitting), South Africa the amendment procedure.",
+    "Swaps Germany and the USSR.",
+    "Swaps Australia and Germany.",
+    "Correct: Concurrent List – Australia; Emergency suspension of rights – Weimar Germany; amendment procedure – South Africa; Fundamental Duties – USSR."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT says the framers borrowed from other countries but does not list these sources.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (भारतीय संविधान की विशेषता) का सूची-II (जिस स्रोत से ली गई) से मिलान कीजिए:\nसूची-I\nA. समवर्ती सूची\nB. आपात के दौरान मौलिक अधिकारों का निलम्बन\nC. संविधान संशोधन की प्रक्रिया\nD. मौलिक कर्तव्य\nसूची-II\n1. जर्मनी का वाइमर संविधान\n2. पूर्व सोवियत संघ का संविधान\n3. ऑस्ट्रेलिया\n4. दक्षिण अफ़्रीका",
+   "options": [
+    "A-4, B-1, C-3, D-2",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "concept": "अन्य उधार: मौलिक अधिकार और न्यायिक पुनर्विलोकन (अमेरिका), संसदीय प्रणाली (ब्रिटेन), नीति निदेशक तत्त्व (आयरलैण्ड), अवशिष्ट शक्तियों सहित सुदृढ़ केन्द्र (कनाडा), गणराज्य और स्वतन्त्रता-समता-बन्धुता (फ़्रांस)।",
+   "optionNotes": [
+    "ऑस्ट्रेलिया और दक्षिण अफ़्रीका को आपस में बदल देता है: ऑस्ट्रेलिया ने समवर्ती सूची (और संयुक्त बैठक) दी, दक्षिण अफ़्रीका ने संशोधन प्रक्रिया।",
+    "जर्मनी और सोवियत संघ को आपस में बदल देता है।",
+    "ऑस्ट्रेलिया और जर्मनी को आपस में बदल देता है।",
+    "सही: समवर्ती सूची – ऑस्ट्रेलिया; आपात में अधिकारों का निलम्बन – वाइमर जर्मनी; संशोधन प्रक्रिया – दक्षिण अफ़्रीका; मौलिक कर्तव्य – सोवियत संघ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0024",
+  "subtopic": "constitution-making",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The single largest source of the Indian Constitution, from which the federal scheme, the office of Governor and the emergency provisions were largely drawn, is the:",
+  "options": [
+   "Government of India Act, 1935",
+   "Indian Independence Act, 1947",
+   "Government of India Act, 1919",
+   "Indian Councils Act, 1909"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Political Science, Indian Constitution at Work, Ch 1; Government of India Act, 1935",
+  "solution": {
+   "concept": "From the Government of India Act, 1935 came the federal scheme, office of Governor, judiciary structure, Public Service Commissions, emergency provisions and administrative details.",
+   "optionNotes": [
+    "Correct: much of the structural and administrative detail came from the 1935 Act.",
+    "The Independence Act ended British rule and made the Constituent Assembly sovereign; it was not a template for structure.",
+    "The 1919 Act introduced dyarchy in the provinces; the later 1935 Act was the main model.",
+    "The 1909 (Morley–Minto) Act introduced separate electorates; it is not the main source."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT mentions only that provincial assemblies were set up under the GoI Act 1935; it does not name it as the largest source.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारतीय संविधान का सबसे बड़ा एकल स्रोत, जिससे संघीय योजना, राज्यपाल का पद और आपात उपबन्ध मुख्यतः लिए गए, कौन-सा है?",
+   "options": [
+    "भारत शासन अधिनियम, 1935",
+    "भारतीय स्वतन्त्रता अधिनियम, 1947",
+    "भारत शासन अधिनियम, 1919",
+    "भारतीय परिषद अधिनियम, 1909"
+   ],
+   "concept": "भारत शासन अधिनियम, 1935 से संघीय योजना, राज्यपाल का पद, न्यायपालिका का ढाँचा, लोक सेवा आयोग, आपात उपबन्ध और प्रशासनिक ब्योरे लिए गए।",
+   "optionNotes": [
+    "सही: संरचनात्मक और प्रशासनिक ब्योरे का अधिकांश 1935 के अधिनियम से आया।",
+    "स्वतन्त्रता अधिनियम ने ब्रिटिश शासन समाप्त किया और संविधान सभा को प्रभुत्वसम्पन्न बनाया; यह संरचना का आदर्श नहीं था।",
+    "1919 के अधिनियम ने प्रान्तों में द्वैध शासन आरम्भ किया; 1935 का अधिनियम मुख्य आदर्श था।",
+    "1909 (मॉर्ले–मिण्टो) अधिनियम ने पृथक निर्वाचन मण्डल आरम्भ किए; यह मुख्य स्रोत नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0025",
+  "subtopic": "constitution-making",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "In the Preamble, the word 'Republic' means that:",
+  "options": [
+   "the government is run by representatives chosen by the people",
+   "the Head of the State is elected and does not hold office by heredity",
+   "India is free from the control of any foreign power",
+   "the State has no official religion of its own"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Preamble; Art. 54",
+  "solution": {
+   "concept": "'Republic' signals an elected head of state and that all public offices are open to every citizen without discrimination.",
+   "optionNotes": [
+    "Government by elected representatives describes 'Democratic'; Britain is democratic but not a republic.",
+    "Correct: in a republic the head of state (here the President) is elected for a fixed term, unlike a hereditary monarch.",
+    "Freedom from external control is the meaning of 'Sovereign'.",
+    "Having no State religion is the meaning of 'Secular'."
+   ],
+   "trap": "Britain is a democracy but not a republic: its head of state is a hereditary monarch."
+  },
+  "hi": {
+   "question": "प्रस्तावना में 'गणराज्य' शब्द का अर्थ है कि:",
+   "options": [
+    "सरकार जनता द्वारा चुने गए प्रतिनिधियों द्वारा चलाई जाती है",
+    "राज्य का प्रमुख निर्वाचित होता है और वंशानुगत रूप से पद धारण नहीं करता",
+    "भारत किसी विदेशी शक्ति के नियन्त्रण से मुक्त है",
+    "राज्य का अपना कोई राजकीय धर्म नहीं है"
+   ],
+   "concept": "'गणराज्य' निर्वाचित राज्य-प्रमुख का संकेत देता है और यह कि सभी लोक पद बिना भेदभाव प्रत्येक नागरिक के लिए खुले हैं।",
+   "optionNotes": [
+    "निर्वाचित प्रतिनिधियों द्वारा सरकार 'लोकतन्त्रात्मक' का वर्णन है; ब्रिटेन लोकतान्त्रिक है पर गणराज्य नहीं।",
+    "सही: गणराज्य में राज्य-प्रमुख (यहाँ राष्ट्रपति) वंशानुगत राजा के विपरीत निश्चित कार्यकाल के लिए निर्वाचित होता है।",
+    "बाह्य नियन्त्रण से मुक्ति 'प्रभुत्वसम्पन्न' का अर्थ है।",
+    "कोई राजकीय धर्म न होना 'पंथनिरपेक्ष' का अर्थ है।"
+   ],
+   "trap": "ब्रिटेन लोकतन्त्र है पर गणराज्य नहीं: उसका राज्य-प्रमुख वंशानुगत राजा है।"
+  }
+ },
+ {
+  "id": "GS-PB-0026",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Goods and Services Tax (GST) was introduced through the:",
+  "options": [
+   "102nd Amendment Act, 2018",
+   "103rd Amendment Act, 2019",
+   "101st Amendment Act, 2016",
+   "100th Amendment Act, 2015"
+  ],
+  "answer": 2,
+  "source": "Constitution (101st Amendment) Act, 2016; Constitution of India, Arts. 246A, 269A, 279A",
+  "solution": {
+   "concept": "The 101st Amendment (in force from 2016; GST rolled out on 1 July 2017) gave concurrent taxing power on goods and services to the Union and States and created the GST Council.",
+   "optionNotes": [
+    "The 102nd Amendment gave constitutional status to the National Commission for Backward Classes (Article 338B).",
+    "The 103rd Amendment provided reservation for economically weaker sections.",
+    "Correct: the 101st Amendment inserted Articles 246A, 269A and 279A (GST Council).",
+    "The 100th Amendment gave effect to the India–Bangladesh Land Boundary Agreement."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 279A fn: \"Ins. by the Constitution (One Hundred and First Amendment) Act, 2016\"; Art. 338B fn: \"Ins. by the Constitution (One Hundred and Second Amendment) Act, 2018\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वस्तु एवं सेवा कर (GST) किस संशोधन द्वारा लागू किया गया?",
+   "options": [
+    "102वाँ संशोधन अधिनियम, 2018",
+    "103वाँ संशोधन अधिनियम, 2019",
+    "101वाँ संशोधन अधिनियम, 2016",
+    "100वाँ संशोधन अधिनियम, 2015"
+   ],
+   "concept": "101वें संशोधन (2016 से प्रवृत्त; GST 1 जुलाई 2017 को लागू हुआ) ने संघ और राज्यों को वस्तुओं और सेवाओं पर समवर्ती कराधान शक्ति दी और GST परिषद बनाई।",
+   "optionNotes": [
+    "102वें संशोधन ने राष्ट्रीय पिछड़ा वर्ग आयोग (अनुच्छेद 338B) को संवैधानिक दर्जा दिया।",
+    "103वें संशोधन ने आर्थिक रूप से कमज़ोर वर्गों के लिए आरक्षण का उपबन्ध किया।",
+    "सही: 101वें संशोधन ने अनुच्छेद 246A, 269A और 279A (GST परिषद) जोड़े।",
+    "100वें संशोधन ने भारत–बांग्लादेश भू-सीमा समझौते को प्रभावी किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0027",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which Constitutional Amendment of 2023 provides for reserving one-third of the seats for women in the Lok Sabha, the State Legislative Assemblies and the Legislative Assembly of Delhi?",
+  "options": [
+   "105th Amendment Act",
+   "104th Amendment Act",
+   "108th Amendment Act",
+   "106th Amendment Act"
+  ],
+  "answer": 3,
+  "source": "Constitution (106th Amendment) Act, 2023; Constitution of India, Arts. 330A, 332A, 334A",
+  "solution": {
+   "concept": "Under Article 334A the women's reservation takes effect after delimitation based on the first census published after the Act's commencement, and lasts 15 years (extendable by Parliament).",
+   "optionNotes": [
+    "The 105th Amendment (2021) restored the States' power to prepare their own lists of socially and educationally backward classes.",
+    "The 104th Amendment (2019) extended SC/ST seat reservation and ended Anglo-Indian nomination.",
+    "'108th' was the number of the 2008 Women's Reservation Bill, which lapsed; no 108th Amendment Act gave women's reservation.",
+    "Correct: the Constitution (106th Amendment) Act, 2023 inserted Articles 330A, 332A, 334A and 239AA(2)(ba)."
+   ],
+   "trap": "The 2008 Bill was the 108th Amendment Bill; the law actually enacted in 2023 is the 106th Amendment Act."
+  },
+  "hi": {
+   "question": "2023 का कौन-सा संविधान संशोधन लोक सभा, राज्य विधान सभाओं और दिल्ली विधान सभा में एक-तिहाई स्थान महिलाओं के लिए आरक्षित करने का उपबन्ध करता है?",
+   "options": [
+    "105वाँ संशोधन अधिनियम",
+    "104वाँ संशोधन अधिनियम",
+    "108वाँ संशोधन अधिनियम",
+    "106वाँ संशोधन अधिनियम"
+   ],
+   "concept": "अनुच्छेद 334A के अन्तर्गत महिला आरक्षण अधिनियम के प्रारम्भ के बाद प्रकाशित पहली जनगणना पर आधारित परिसीमन के बाद प्रभावी होता है और 15 वर्ष तक रहता है (संसद द्वारा बढ़ाया जा सकता है)।",
+   "optionNotes": [
+    "105वें संशोधन (2021) ने राज्यों की सामाजिक और शैक्षिक रूप से पिछड़े वर्गों की अपनी सूचियाँ बनाने की शक्ति बहाल की।",
+    "104वें संशोधन (2019) ने अनुसूचित जाति/जनजाति स्थान आरक्षण बढ़ाया और आंग्ल-भारतीय मनोनयन समाप्त किया।",
+    "'108वाँ' 2008 के महिला आरक्षण विधेयक की संख्या थी, जो व्यपगत हो गया; किसी 108वें संशोधन अधिनियम ने महिला आरक्षण नहीं दिया।",
+    "सही: संविधान (106वाँ संशोधन) अधिनियम, 2023 ने अनुच्छेद 330A, 332A, 334A और 239AA(2)(ba) जोड़े।"
+   ],
+   "trap": "2008 का विधेयक 108वाँ संशोधन विधेयक था; 2023 में वास्तव में अधिनियमित विधि 106वाँ संशोधन अधिनियम है।"
+  }
+ },
+ {
+  "id": "GS-PB-0028",
+  "subtopic": "constitution-making",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "The Constitution (104th Amendment) Act, 2019:",
+  "options": [
+   "extended reservation of seats for SCs and STs in the Lok Sabha and State Assemblies up to 2030 and ended the nomination of Anglo-Indian members",
+   "extended both SC/ST seat reservation and the nomination of Anglo-Indian members up to 2030",
+   "introduced 10% reservation for economically weaker sections in jobs and education",
+   "made reservation of seats for SCs and STs in legislatures permanent"
+  ],
+  "answer": 0,
+  "source": "Constitution (104th Amendment) Act, 2019; Constitution of India, Arts. 330, 331, 332, 333, 334",
+  "solution": {
+   "concept": "Article 334 has been extended every ten years since 1960; the 104th Amendment continued it for SCs and STs only.",
+   "optionNotes": [
+    "Correct: it amended Article 334 to extend SC/ST reservation by ten years (to January 2030, eighty years from commencement) and did not extend Anglo-Indian nomination.",
+    "Anglo-Indian nomination under Articles 331 and 333 was not extended; it lapsed in January 2020.",
+    "EWS reservation came from the 103rd Amendment, 2019.",
+    "The reservation remains time-bound under Article 334."
+   ]
+  },
+  "hi": {
+   "question": "संविधान (104वाँ संशोधन) अधिनियम, 2019:",
+   "options": [
+    "ने लोक सभा और राज्य विधान सभाओं में अनुसूचित जातियों और जनजातियों के लिए स्थानों का आरक्षण 2030 तक बढ़ाया और आंग्ल-भारतीय सदस्यों का मनोनयन समाप्त किया",
+    "ने अनुसूचित जाति/जनजाति स्थान आरक्षण और आंग्ल-भारतीय सदस्यों का मनोनयन दोनों 2030 तक बढ़ाए",
+    "ने नौकरियों और शिक्षा में आर्थिक रूप से कमज़ोर वर्गों के लिए 10% आरक्षण आरम्भ किया",
+    "ने विधान-मण्डलों में अनुसूचित जातियों और जनजातियों के लिए स्थानों का आरक्षण स्थायी बना दिया"
+   ],
+   "concept": "अनुच्छेद 334 को 1960 से प्रत्येक दस वर्ष बाद बढ़ाया गया है; 104वें संशोधन ने इसे केवल अनुसूचित जातियों और जनजातियों के लिए जारी रखा।",
+   "optionNotes": [
+    "सही: इसने अनुच्छेद 334 में संशोधन कर अनुसूचित जाति/जनजाति आरक्षण दस वर्ष (जनवरी 2030 तक, प्रारम्भ से अस्सी वर्ष) बढ़ाया और आंग्ल-भारतीय मनोनयन नहीं बढ़ाया।",
+    "अनुच्छेद 331 और 333 के अन्तर्गत आंग्ल-भारतीय मनोनयन नहीं बढ़ाया गया; यह जनवरी 2020 में समाप्त हो गया।",
+    "EWS आरक्षण 103वें संशोधन, 2019 से आया।",
+    "आरक्षण अनुच्छेद 334 के अन्तर्गत समय-सीमा से बँधा है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0029",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Which Article, inserted by the 58th Amendment (1987), provides for an authoritative text of the Constitution in Hindi?",
+  "options": [
+   "Article 348",
+   "Article 394A",
+   "Article 343",
+   "Article 351"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 394A; Constitution (58th Amendment) Act, 1987",
+  "solution": {
+   "concept": "Article 394A (Part XXII) was added by the 58th Amendment, 1987 to give an authoritative Hindi text, which the President publishes.",
+   "optionNotes": [
+    "Article 348 makes English the language of the Supreme Court, High Courts, Acts and Bills (unless Parliament provides otherwise).",
+    "Correct: Article 394A lets the President publish the authoritative Hindi translation of the Constitution and its amendments.",
+    "Article 343 declares Hindi in Devanagari script the official language of the Union.",
+    "Article 351 directs the Union to promote the spread and development of Hindi."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 394A fn: \"Ins. by the Constitution (Fifty-eighth Amendment) Act, 1987, s. 2\"; Part XXII heading: \"AUTHORITATIVE TEXT IN HINDI\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "58वें संशोधन (1987) द्वारा जोड़ा गया कौन-सा अनुच्छेद संविधान के हिन्दी में प्राधिकृत पाठ का उपबन्ध करता है?",
+   "options": [
+    "अनुच्छेद 348",
+    "अनुच्छेद 394A",
+    "अनुच्छेद 343",
+    "अनुच्छेद 351"
+   ],
+   "concept": "अनुच्छेद 394A (भाग XXII) 58वें संशोधन, 1987 द्वारा जोड़ा गया ताकि हिन्दी में प्राधिकृत पाठ हो, जिसे राष्ट्रपति प्रकाशित करता है।",
+   "optionNotes": [
+    "अनुच्छेद 348 अंग्रेज़ी को उच्चतम न्यायालय, उच्च न्यायालयों, अधिनियमों और विधेयकों की भाषा बनाता है (जब तक संसद अन्यथा उपबन्ध न करे)।",
+    "सही: अनुच्छेद 394A राष्ट्रपति को संविधान और उसके संशोधनों का प्राधिकृत हिन्दी अनुवाद प्रकाशित करने देता है।",
+    "अनुच्छेद 343 देवनागरी लिपि में हिन्दी को संघ की राजभाषा घोषित करता है।",
+    "अनुच्छेद 351 संघ को हिन्दी भाषा के प्रसार और विकास को बढ़ावा देने का निदेश देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0030",
+  "subtopic": "constitution-making",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "How many Schedules does the Constitution of India contain at present?",
+  "options": [
+   "10",
+   "14",
+   "12",
+   "8"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, First to Twelfth Schedules",
+  "solution": {
+   "concept": "Ninth (1st Amendment, 1951), Tenth (52nd, 1985), Eleventh (73rd, 1992) and Twelfth (74th, 1992) were added to the original eight.",
+   "optionNotes": [
+    "10 was the count after the 52nd Amendment (1985) added the Tenth Schedule.",
+    "No Schedules beyond the Twelfth have been added.",
+    "Correct: there are 12 Schedules.",
+    "8 was the original number in 1950."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Twelfth Schedule fn: \"Added by the Constitution (Seventy-fourth Amendment) Act, 1992\"; Ninth: First Amdt; Tenth: 52nd; Eleventh: 73rd",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के संविधान में वर्तमान में कितनी अनुसूचियाँ हैं?",
+   "options": [
+    "10",
+    "14",
+    "12",
+    "8"
+   ],
+   "concept": "नौवीं (प्रथम संशोधन, 1951), दसवीं (52वाँ, 1985), ग्यारहवीं (73वाँ, 1992) और बारहवीं (74वाँ, 1992) मूल आठ में जोड़ी गईं।",
+   "optionNotes": [
+    "10, 52वें संशोधन (1985) द्वारा दसवीं अनुसूची जोड़े जाने के बाद की संख्या थी।",
+    "बारहवीं के आगे कोई अनुसूची नहीं जोड़ी गई।",
+    "सही: 12 अनुसूचियाँ हैं।",
+    "8, 1950 की मूल संख्या थी।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0031",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Supreme Court (Number of Judges) Amendment Act, 2019 raised the maximum strength of the Supreme Court to:",
+  "options": [
+   "31 judges, including the Chief Justice of India",
+   "33 judges, including the Chief Justice of India",
+   "26 judges, including the Chief Justice of India",
+   "34 judges, including the Chief Justice of India"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 124(1); Supreme Court (Number of Judges) Amendment Act, 2019",
+  "solution": {
+   "concept": "Article 124(1) fixed the original strength at 8 (7 + CJI) and lets Parliament increase it by law; the 2019 Act set it at 33 + CJI.",
+   "optionNotes": [
+    "31 was the strength fixed by the 2008 amendment (30 + CJI).",
+    "33 is the number of judges other than the CJI; adding the CJI gives 34.",
+    "26 was the strength fixed in 1986 (25 + CJI).",
+    "Correct: 33 judges plus the Chief Justice = 34."
+   ]
+  },
+  "hi": {
+   "question": "उच्चतम न्यायालय (न्यायाधीशों की संख्या) संशोधन अधिनियम, 2019 ने उच्चतम न्यायालय की अधिकतम संख्या कितनी की?",
+   "options": [
+    "31 न्यायाधीश, भारत के मुख्य न्यायमूर्ति सहित",
+    "33 न्यायाधीश, भारत के मुख्य न्यायमूर्ति सहित",
+    "26 न्यायाधीश, भारत के मुख्य न्यायमूर्ति सहित",
+    "34 न्यायाधीश, भारत के मुख्य न्यायमूर्ति सहित"
+   ],
+   "concept": "अनुच्छेद 124(1) ने मूल संख्या 8 (7 + CJI) निर्धारित की और संसद को विधि द्वारा बढ़ाने देता है; 2019 के अधिनियम ने इसे 33 + CJI किया।",
+   "optionNotes": [
+    "31, 2008 के संशोधन द्वारा निर्धारित संख्या (30 + CJI) थी।",
+    "33 मुख्य न्यायमूर्ति के अतिरिक्त न्यायाधीशों की संख्या है; CJI को जोड़ने पर 34 होती है।",
+    "26, 1986 में निर्धारित संख्या (25 + CJI) थी।",
+    "सही: 33 न्यायाधीश और मुख्य न्यायमूर्ति = 34।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0032",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "A judge of a High Court holds office until the age of:",
+  "options": [
+   "62 years",
+   "65 years",
+   "60 years",
+   "58 years"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 124(2), 217(1)",
+  "solution": {
+   "concept": "Supreme Court judges retire at 65 (Article 124(2)); High Court judges at 62 (Article 217(1)).",
+   "optionNotes": [
+    "Correct: Article 217(1) — 62 years.",
+    "65 is the retirement age of Supreme Court judges (Article 124(2)).",
+    "60 was the original age; the 15th Amendment (1963) raised it to 62.",
+    "58 is a common retirement age in government service, not for High Court judges."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 217(1): \"until he attains the age of sixty-two years\"; fn: \"Subs. by the Constitution (Fifteenth Amendment) Act, 1963 ... for \\\"sixty years\\\"\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "उच्च न्यायालय का न्यायाधीश किस आयु तक पद धारण करता है?",
+   "options": [
+    "62 वर्ष",
+    "65 वर्ष",
+    "60 वर्ष",
+    "58 वर्ष"
+   ],
+   "concept": "उच्चतम न्यायालय के न्यायाधीश 65 वर्ष पर (अनुच्छेद 124(2)) और उच्च न्यायालय के न्यायाधीश 62 वर्ष पर (अनुच्छेद 217(1)) सेवानिवृत्त होते हैं।",
+   "optionNotes": [
+    "सही: अनुच्छेद 217(1) — 62 वर्ष।",
+    "65 उच्चतम न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु है (अनुच्छेद 124(2))।",
+    "60 मूल आयु थी; 15वें संशोधन (1963) ने इसे 62 किया।",
+    "58 सरकारी सेवा में सामान्य सेवानिवृत्ति आयु है, उच्च न्यायालय के न्यायाधीशों की नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0033",
+  "subtopic": "judiciary",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "A legal dispute between the Government of India and one or more States is heard by the Supreme Court under its:",
+  "options": [
+   "writ jurisdiction, under Article 32",
+   "original jurisdiction, under Article 131",
+   "appellate jurisdiction, under Article 132",
+   "advisory jurisdiction, under Article 143"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 32, 131, 132, 143",
+  "solution": {
+   "concept": "Article 131: disputes between the Union and States, or between States, involving a legal right, can be filed only in the Supreme Court (exclusive original jurisdiction).",
+   "optionNotes": [
+    "Article 32 is for enforcement of Fundamental Rights by persons, not federal disputes.",
+    "Correct: Article 131 gives the Supreme Court exclusive original jurisdiction over Centre–State and inter-State disputes.",
+    "Article 132 covers appeals from High Courts in cases involving a substantial question of constitutional interpretation.",
+    "Article 143 is the President's reference for the Court's opinion, not a dispute between parties."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 131: \"the Supreme Court shall, to the exclusion of any other court, have original jurisdiction in any dispute\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत सरकार और एक या अधिक राज्यों के बीच विधिक विवाद की सुनवाई उच्चतम न्यायालय अपनी किस अधिकारिता के अन्तर्गत करता है?",
+   "options": [
+    "रिट अधिकारिता, अनुच्छेद 32 के अन्तर्गत",
+    "मूल अधिकारिता, अनुच्छेद 131 के अन्तर्गत",
+    "अपीलीय अधिकारिता, अनुच्छेद 132 के अन्तर्गत",
+    "परामर्शदात्री अधिकारिता, अनुच्छेद 143 के अन्तर्गत"
+   ],
+   "concept": "अनुच्छेद 131: संघ और राज्यों, या राज्यों के बीच विधिक अधिकार वाले विवाद केवल उच्चतम न्यायालय में दायर किए जा सकते हैं (अनन्य मूल अधिकारिता)।",
+   "optionNotes": [
+    "अनुच्छेद 32 व्यक्तियों द्वारा मौलिक अधिकारों के प्रवर्तन के लिए है, संघीय विवादों के लिए नहीं।",
+    "सही: अनुच्छेद 131 उच्चतम न्यायालय को केन्द्र–राज्य और अन्तर-राज्यीय विवादों पर अनन्य मूल अधिकारिता देता है।",
+    "अनुच्छेद 132 उन मामलों में उच्च न्यायालयों से अपीलें समेटता है जिनमें संविधान के निर्वचन का सारभूत प्रश्न हो।",
+    "अनुच्छेद 143 न्यायालय की राय के लिए राष्ट्रपति का निर्देश है, पक्षकारों के बीच विवाद नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0034",
+  "subtopic": "judiciary",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Article) with List-II (power of the Supreme Court):\nList-I\nA. Article 129\nB. Article 137\nC. Article 141\nD. Article 142\nList-II\n1. Review of its own judgments or orders\n2. Court of record, with power to punish for contempt of itself\n3. Passing any decree or order needed to do complete justice\n4. Law declared by it is binding on all courts in India",
+  "options": [
+   "A-2, B-1, C-3, D-4",
+   "A-4, B-1, C-2, D-3",
+   "A-2, B-1, C-4, D-3",
+   "A-1, B-2, C-4, D-3"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 129, 137, 141, 142",
+  "solution": {
+   "concept": "Articles 129 (court of record), 137 (review), 141 (binding precedent) and 142 (complete justice) are among the Supreme Court's key powers in Part V, Chapter IV.",
+   "optionNotes": [
+    "Swaps Articles 141 and 142.",
+    "Swaps Articles 129 and 141.",
+    "Correct: 129 – court of record; 137 – review; 141 – binding law; 142 – complete justice.",
+    "Swaps Articles 129 and 137."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Contents, Chapter IV of Part V: \"129. Supreme Court to be a court of record.\" ; Arts 137 (review), 141, 142 in the same chapter",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (उच्चतम न्यायालय की शक्ति) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 129\nB. अनुच्छेद 137\nC. अनुच्छेद 141\nD. अनुच्छेद 142\nसूची-II\n1. अपने निर्णयों या आदेशों का पुनर्विलोकन\n2. अभिलेख न्यायालय, जिसे अपनी अवमानना के लिए दण्ड देने की शक्ति है\n3. पूर्ण न्याय करने के लिए आवश्यक कोई डिक्री या आदेश पारित करना\n4. उसके द्वारा घोषित विधि भारत के सभी न्यायालयों पर बाध्यकारी है",
+   "options": [
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "concept": "अनुच्छेद 129 (अभिलेख न्यायालय), 137 (पुनर्विलोकन), 141 (बाध्यकारी पूर्व-निर्णय) और 142 (पूर्ण न्याय) भाग V, अध्याय IV में उच्चतम न्यायालय की प्रमुख शक्तियों में से हैं।",
+   "optionNotes": [
+    "अनुच्छेद 141 और 142 को आपस में बदल देता है।",
+    "अनुच्छेद 129 और 141 को आपस में बदल देता है।",
+    "सही: 129 – अभिलेख न्यायालय; 137 – पुनर्विलोकन; 141 – बाध्यकारी विधि; 142 – पूर्ण न्याय।",
+    "अनुच्छेद 129 और 137 को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0035",
+  "subtopic": "judiciary",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Under Article 130, the Supreme Court sits in Delhi or in such other place or places as may be appointed by:",
+  "options": [
+   "Parliament, by law",
+   "the President, in consultation with the Governor of the State concerned",
+   "the Chief Justice of India alone",
+   "the Chief Justice of India, with the approval of the President"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 130",
+  "solution": {
+   "concept": "Article 130: 'The Supreme Court shall sit in Delhi or in such other place or places, as the Chief Justice of India may, with the approval of the President, from time to time, appoint.'",
+   "optionNotes": [
+    "Article 130 gives this to the CJI, not to Parliament.",
+    "The Governor has no role in deciding the seat of the Supreme Court.",
+    "The CJI needs the President's approval; he cannot decide alone.",
+    "Correct: Article 130 says the CJI may, with the approval of the President, appoint other places of sitting."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 130: \"The Supreme Court shall sit in Delhi or in such other place or places, as the Chief Justice of India may, with the approval of the President, from time to time, appoint.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 130 के अन्तर्गत उच्चतम न्यायालय दिल्ली में या ऐसे अन्य स्थान या स्थानों पर बैठता है जो किसके द्वारा नियत किए जाएँ?",
+   "options": [
+    "संसद, विधि द्वारा",
+    "राष्ट्रपति, सम्बन्धित राज्य के राज्यपाल से परामर्श करके",
+    "अकेले भारत के मुख्य न्यायमूर्ति",
+    "भारत के मुख्य न्यायमूर्ति, राष्ट्रपति के अनुमोदन से"
+   ],
+   "concept": "अनुच्छेद 130: 'उच्चतम न्यायालय दिल्ली में अथवा ऐसे अन्य स्थान या स्थानों में अधिवेशन करेगा जिन्हें भारत का मुख्य न्यायमूर्ति, राष्ट्रपति के अनुमोदन से, समय-समय पर नियत करे।'",
+   "optionNotes": [
+    "अनुच्छेद 130 यह शक्ति मुख्य न्यायमूर्ति को देता है, संसद को नहीं।",
+    "उच्चतम न्यायालय का स्थान तय करने में राज्यपाल की कोई भूमिका नहीं है।",
+    "मुख्य न्यायमूर्ति को राष्ट्रपति का अनुमोदन चाहिए; वे अकेले निर्णय नहीं कर सकते।",
+    "सही: अनुच्छेद 130 कहता है कि मुख्य न्यायमूर्ति, राष्ट्रपति के अनुमोदन से, बैठक के अन्य स्थान नियत कर सकते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0036",
+  "subtopic": "judiciary",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Can two or more States share one High Court?",
+  "options": [
+   "Yes; Article 231 lets Parliament by law set up a common High Court for two or more States, or for States and a Union territory",
+   "No; Article 214 requires every State to have a separate High Court of its own",
+   "Yes, but only by an order of the President with the consent of every State concerned",
+   "Only Union territories can share a High Court; States cannot"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 214, 231",
+  "solution": {
+   "concept": "Article 214 provides a High Court for each State, but Article 231 lets Parliament establish a common High Court for two or more States and a Union territory.",
+   "optionNotes": [
+    "Correct: Article 231 permits a common High Court (e.g. the Punjab and Haryana High Court, which also serves Chandigarh).",
+    "Article 214 provides a High Court for each State, but Article 231 allows a common one.",
+    "It is done by a law of Parliament, not by a Presidential order needing State consent.",
+    "States can share a High Court; for example, the Gauhati High Court serves several north-eastern States."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 231(1): \"Parliament may by law establish a common High Court for two or more States or for two or more States and a Union territory.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "क्या दो या अधिक राज्य एक उच्च न्यायालय साझा कर सकते हैं?",
+   "options": [
+    "हाँ; अनुच्छेद 231 संसद को विधि द्वारा दो या अधिक राज्यों, या राज्यों और किसी संघ राज्यक्षेत्र के लिए सामान्य उच्च न्यायालय स्थापित करने देता है",
+    "नहीं; अनुच्छेद 214 प्रत्येक राज्य के लिए अपना पृथक उच्च न्यायालय अपेक्षित करता है",
+    "हाँ, परन्तु केवल सभी सम्बन्धित राज्यों की सहमति से राष्ट्रपति के आदेश द्वारा",
+    "केवल संघ राज्यक्षेत्र उच्च न्यायालय साझा कर सकते हैं; राज्य नहीं"
+   ],
+   "concept": "अनुच्छेद 214 प्रत्येक राज्य के लिए उच्च न्यायालय का उपबन्ध करता है, परन्तु अनुच्छेद 231 संसद को दो या अधिक राज्यों और एक संघ राज्यक्षेत्र के लिए सामान्य उच्च न्यायालय स्थापित करने देता है।",
+   "optionNotes": [
+    "सही: अनुच्छेद 231 सामान्य उच्च न्यायालय की अनुमति देता है (जैसे पंजाब और हरियाणा उच्च न्यायालय, जो चण्डीगढ़ की भी सेवा करता है)।",
+    "अनुच्छेद 214 प्रत्येक राज्य के लिए उच्च न्यायालय का उपबन्ध करता है, परन्तु अनुच्छेद 231 सामान्य उच्च न्यायालय की अनुमति देता है।",
+    "यह संसद की विधि से होता है, राज्यों की सहमति वाले राष्ट्रपति के आदेश से नहीं।",
+    "राज्य उच्च न्यायालय साझा कर सकते हैं; उदाहरणार्थ, गौहाटी उच्च न्यायालय कई पूर्वोत्तर राज्यों की सेवा करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0037",
+  "subtopic": "judiciary",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The writ jurisdiction of a High Court is wider in scope than that of the Supreme Court.\nReason (R): Under Article 226, a High Court can issue writs not only to enforce Fundamental Rights but also 'for any other purpose'.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 32, 226",
+  "solution": {
+   "concept": "Article 32 is itself a Fundamental Right but limited to Part III; Article 226 is a constitutional (not fundamental) right but wider, covering any legal right.",
+   "optionNotes": [
+    "Correct: Article 32 covers only Fundamental Rights, while Article 226 also covers ordinary legal rights, so R explains A.",
+    "R is the exact textual reason for the wider scope, so it does explain A.",
+    "R is true: the words 'for any other purpose' are in Article 226(1).",
+    "A is true: High Courts can enforce legal rights beyond Part III."
+   ],
+   "trap": "Wider scope (High Court) vs guaranteed remedy (Supreme Court): Article 32 cannot be suspended except under Article 359, while Article 226 is discretionary."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 32(1): \"The right to move the Supreme Court ... for the enforcement of the rights conferred by this Part is guaranteed.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): उच्च न्यायालय की रिट अधिकारिता उच्चतम न्यायालय की अधिकारिता से अधिक व्यापक है।\nकारण (R): अनुच्छेद 226 के अन्तर्गत उच्च न्यायालय न केवल मौलिक अधिकारों के प्रवर्तन के लिए बल्कि 'किसी अन्य प्रयोजन के लिए' भी रिट जारी कर सकता है।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "अनुच्छेद 32 स्वयं एक मौलिक अधिकार है परन्तु भाग III तक सीमित है; अनुच्छेद 226 संवैधानिक (मौलिक नहीं) अधिकार है परन्तु अधिक व्यापक है, जो किसी भी विधिक अधिकार को समेटता है।",
+   "optionNotes": [
+    "सही: अनुच्छेद 32 केवल मौलिक अधिकारों को समेटता है, जबकि अनुच्छेद 226 सामान्य विधिक अधिकारों को भी, अतः R, A की व्याख्या करता है।",
+    "R व्यापक क्षेत्र का सटीक पाठगत कारण है, अतः यह A की व्याख्या करता है।",
+    "R सही है: 'किसी अन्य प्रयोजन के लिए' शब्द अनुच्छेद 226(1) में हैं।",
+    "A सही है: उच्च न्यायालय भाग III से परे विधिक अधिकारों का प्रवर्तन कर सकते हैं।"
+   ],
+   "trap": "व्यापक क्षेत्र (उच्च न्यायालय) बनाम सुनिश्चित उपचार (उच्चतम न्यायालय): अनुच्छेद 32 अनुच्छेद 359 के सिवाय निलम्बित नहीं हो सकता, जबकि अनुच्छेद 226 विवेकाधीन है।"
+  }
+ }
+]

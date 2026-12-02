@@ -1,0 +1,1443 @@
+{
+  "exam": "UP TGT Science (UPESSC, revised 2026 pattern) — Physics, Chemistry, General Studies",
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Physics",
+      "tierTargets": {
+        "H": 12,
+        "M": 6,
+        "L": 3
+      },
+      "units": [
+        {
+          "id": "mechanics",
+          "name": "General Physics (Mechanics)",
+          "topics": [
+            {
+              "id": "units-vectors",
+              "name": "Units, Dimensions & Vectors",
+              "subtopics": [
+                {
+                  "id": "units-dimensions",
+                  "name": "Units and dimensions, dimensional analysis",
+                  "tier": "H"
+                },
+                {
+                  "id": "scalars-vectors",
+                  "name": "Scalar and vector quantities, vector addition",
+                  "tier": "M"
+                },
+                {
+                  "id": "vector-products",
+                  "name": "Scalar (dot) and vector (cross) product",
+                  "tier": "M"
+                },
+                {
+                  "id": "vector-calculus",
+                  "name": "Gradient, divergence and curl",
+                  "tier": "M"
+                },
+                {
+                  "id": "gauss-stokes-theorems",
+                  "name": "Gauss divergence theorem and Stokes theorem",
+                  "tier": "L"
+                }
+              ]
+            },
+            {
+              "id": "motion-force-energy",
+              "name": "Motion, Force & Energy",
+              "subtopics": [
+                {
+                  "id": "equations-of-motion",
+                  "name": "Motion, acceleration and equations of motion",
+                  "tier": "H"
+                },
+                {
+                  "id": "newton-laws-force",
+                  "name": "Force and Newton's laws of motion",
+                  "tier": "H"
+                },
+                {
+                  "id": "work-energy",
+                  "name": "Work, kinetic and potential energy, conservation of energy",
+                  "tier": "H"
+                },
+                {
+                  "id": "momentum-conservation",
+                  "name": "Linear momentum, impulse, collisions, conservation of momentum",
+                  "tier": "H"
+                },
+                {
+                  "id": "conservative-forces",
+                  "name": "Conservative and non-conservative forces",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "rotational-motion",
+              "name": "Rotational Motion",
+              "subtopics": [
+                {
+                  "id": "circular-motion",
+                  "name": "Circular motion, centripetal and centrifugal force",
+                  "tier": "H"
+                },
+                {
+                  "id": "moment-of-inertia",
+                  "name": "Moment of inertia of ring, disc, sphere, cylinder, rod",
+                  "tier": "H"
+                },
+                {
+                  "id": "axis-theorems",
+                  "name": "Parallel and perpendicular axis theorems",
+                  "tier": "H"
+                },
+                {
+                  "id": "torque-angular-momentum",
+                  "name": "Torque, angular momentum and its conservation, rotational KE, rolling",
+                  "tier": "H"
+                },
+                {
+                  "id": "pendulums",
+                  "name": "Simple and compound pendulum",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "gravitation",
+              "name": "Gravitation",
+              "subtopics": [
+                {
+                  "id": "gravitational-force",
+                  "name": "Newton's law of gravitation, gravitational field and potential",
+                  "tier": "M"
+                },
+                {
+                  "id": "g-variation",
+                  "name": "Acceleration due to gravity and its variation",
+                  "tier": "H"
+                },
+                {
+                  "id": "kepler-laws",
+                  "name": "Kepler's laws of planetary motion",
+                  "tier": "H"
+                },
+                {
+                  "id": "satellites",
+                  "name": "Orbital velocity, geostationary satellites",
+                  "tier": "H"
+                },
+                {
+                  "id": "escape-velocity",
+                  "name": "Escape velocity",
+                  "tier": "H"
+                },
+                {
+                  "id": "central-force",
+                  "name": "Central force and its properties",
+                  "tier": "L"
+                }
+              ]
+            },
+            {
+              "id": "fluids",
+              "name": "Fluid Mechanics & Viscosity",
+              "subtopics": [
+                {
+                  "id": "streamline-turbulent",
+                  "name": "Streamline and turbulent flow, Reynolds number, critical velocity",
+                  "tier": "M"
+                },
+                {
+                  "id": "stokes-law",
+                  "name": "Viscosity, Stokes' formula, terminal velocity",
+                  "tier": "H"
+                },
+                {
+                  "id": "poiseuille",
+                  "name": "Poiseuille's formula",
+                  "tier": "M"
+                },
+                {
+                  "id": "bernoulli",
+                  "name": "Equation of continuity, Bernoulli's theorem and applications",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "surface-tension",
+              "name": "Surface Tension",
+              "subtopics": [
+                {
+                  "id": "surface-tension-energy",
+                  "name": "Surface tension and surface energy",
+                  "tier": "H"
+                },
+                {
+                  "id": "excess-pressure",
+                  "name": "Excess pressure inside drops and bubbles",
+                  "tier": "H"
+                },
+                {
+                  "id": "capillarity",
+                  "name": "Capillary action, angle of contact",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "elasticity",
+              "name": "Elasticity",
+              "subtopics": [
+                {
+                  "id": "stress-strain-moduli",
+                  "name": "Stress, strain, Hooke's law, Young's, bulk and rigidity moduli",
+                  "tier": "H"
+                },
+                {
+                  "id": "elastic-relations",
+                  "name": "Poisson's ratio and relations between elastic constants, elastic energy",
+                  "tier": "M"
+                },
+                {
+                  "id": "bending-cantilever",
+                  "name": "Bending moment and cantilever",
+                  "tier": "L"
+                }
+              ]
+            },
+            {
+              "id": "relativity",
+              "name": "Special Theory of Relativity",
+              "subtopics": [
+                {
+                  "id": "relativity-postulates",
+                  "name": "Postulates, Michelson-Morley experiment, Lorentz transformation",
+                  "tier": "M"
+                },
+                {
+                  "id": "length-time-mass",
+                  "name": "Length contraction, time dilation, variation of mass",
+                  "tier": "H"
+                },
+                {
+                  "id": "mass-energy",
+                  "name": "Mass-energy equivalence",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "heat",
+          "name": "Heat & Thermodynamics",
+          "topics": [
+            {
+              "id": "thermometry-expansion",
+              "name": "Temperature, Expansion & Conduction",
+              "subtopics": [
+                {
+                  "id": "temperature-scales",
+                  "name": "Heat and temperature, temperature scales, absolute temperature",
+                  "tier": "M"
+                },
+                {
+                  "id": "thermal-expansion",
+                  "name": "Thermal expansion of solids, liquids and gases",
+                  "tier": "M"
+                },
+                {
+                  "id": "conduction",
+                  "name": "Conductors, insulators, thermal conductivity",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "radiation",
+              "name": "Thermal Radiation",
+              "subtopics": [
+                {
+                  "id": "black-body",
+                  "name": "Heat radiation, black body, Kirchhoff's law",
+                  "tier": "M"
+                },
+                {
+                  "id": "stefan-law",
+                  "name": "Stefan-Boltzmann law",
+                  "tier": "H"
+                },
+                {
+                  "id": "wien-law",
+                  "name": "Wien's displacement law",
+                  "tier": "H"
+                },
+                {
+                  "id": "planck-rayleigh",
+                  "name": "Rayleigh-Jeans law and Planck's radiation formula",
+                  "tier": "M"
+                },
+                {
+                  "id": "newton-cooling",
+                  "name": "Newton's law of cooling",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "thermodynamics",
+              "name": "Thermodynamics",
+              "subtopics": [
+                {
+                  "id": "first-law",
+                  "name": "Internal energy and first law of thermodynamics",
+                  "tier": "H"
+                },
+                {
+                  "id": "iso-adiabatic",
+                  "name": "Isothermal and adiabatic processes",
+                  "tier": "H"
+                },
+                {
+                  "id": "second-law-carnot",
+                  "name": "Second law, Carnot engine, refrigerator",
+                  "tier": "H"
+                },
+                {
+                  "id": "entropy",
+                  "name": "Entropy",
+                  "tier": "H"
+                },
+                {
+                  "id": "maxwell-relations",
+                  "name": "Maxwell's thermodynamic relations",
+                  "tier": "L"
+                },
+                {
+                  "id": "joule-thomson",
+                  "name": "Joule-Thomson effect",
+                  "tier": "M"
+                },
+                {
+                  "id": "clausius-clapeyron",
+                  "name": "Clausius-Clapeyron equation",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "waves",
+          "name": "Waves & Oscillations",
+          "topics": [
+            {
+              "id": "oscillations",
+              "name": "Oscillations",
+              "subtopics": [
+                {
+                  "id": "shm",
+                  "name": "Simple harmonic motion",
+                  "tier": "H"
+                },
+                {
+                  "id": "damped-oscillations",
+                  "name": "Damped harmonic motion",
+                  "tier": "M"
+                },
+                {
+                  "id": "forced-resonance",
+                  "name": "Forced oscillations, resonance, sharpness of resonance",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "wave-motion",
+              "name": "Wave Motion & Sound",
+              "subtopics": [
+                {
+                  "id": "progressive-waves",
+                  "name": "Progressive waves, speed of sound",
+                  "tier": "H"
+                },
+                {
+                  "id": "stationary-waves",
+                  "name": "Stationary waves, strings and pipes",
+                  "tier": "H"
+                },
+                {
+                  "id": "phase-group-velocity",
+                  "name": "Phase velocity and group velocity",
+                  "tier": "M"
+                },
+                {
+                  "id": "superposition-beats",
+                  "name": "Superposition of waves and beats",
+                  "tier": "H"
+                },
+                {
+                  "id": "lissajous",
+                  "name": "Lissajous figures",
+                  "tier": "L"
+                },
+                {
+                  "id": "doppler",
+                  "name": "Doppler effect",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "optics",
+          "name": "Optics",
+          "topics": [
+            {
+              "id": "ray-optics",
+              "name": "Ray Optics & Optical Instruments",
+              "subtopics": [
+                {
+                  "id": "spherical-mirrors",
+                  "name": "Reflection and spherical mirrors",
+                  "tier": "H"
+                },
+                {
+                  "id": "refraction",
+                  "name": "Refraction, refractive index, total internal reflection, prism",
+                  "tier": "H"
+                },
+                {
+                  "id": "lenses",
+                  "name": "Lens formula, focal length, power",
+                  "tier": "H"
+                },
+                {
+                  "id": "lens-combination",
+                  "name": "Combination of thin lenses, coaxial systems",
+                  "tier": "M"
+                },
+                {
+                  "id": "eyepieces",
+                  "name": "Ramsden and Huygens eyepieces",
+                  "tier": "L"
+                },
+                {
+                  "id": "chromatic-aberration",
+                  "name": "Dispersion and chromatic aberration, achromatic doublet",
+                  "tier": "M"
+                },
+                {
+                  "id": "human-eye",
+                  "name": "Human eye, myopia, hypermetropia",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "interference",
+              "name": "Interference",
+              "subtopics": [
+                {
+                  "id": "interference-basics",
+                  "name": "Coherence, Young's double slit, fringe width",
+                  "tier": "H"
+                },
+                {
+                  "id": "biprism",
+                  "name": "Fresnel's biprism",
+                  "tier": "M"
+                },
+                {
+                  "id": "newtons-rings",
+                  "name": "Newton's rings and thin film interference",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "diffraction",
+              "name": "Diffraction",
+              "subtopics": [
+                {
+                  "id": "fresnel-zone",
+                  "name": "Fresnel diffraction, half-period zones, zone plate",
+                  "tier": "M"
+                },
+                {
+                  "id": "fraunhofer",
+                  "name": "Fraunhofer diffraction, single slit",
+                  "tier": "M"
+                },
+                {
+                  "id": "grating",
+                  "name": "Diffraction grating",
+                  "tier": "M"
+                },
+                {
+                  "id": "resolving-power",
+                  "name": "Rayleigh criterion and resolving power",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "polarization",
+              "name": "Polarization",
+              "subtopics": [
+                {
+                  "id": "polarization-basics",
+                  "name": "Polarization, Malus' law, Brewster's law",
+                  "tier": "H"
+                },
+                {
+                  "id": "double-refraction",
+                  "name": "Double refraction, plane, circular and elliptical polarization",
+                  "tier": "M"
+                },
+                {
+                  "id": "wave-plates",
+                  "name": "Quarter-wave and half-wave plates",
+                  "tier": "L"
+                }
+              ]
+            },
+            {
+              "id": "lasers",
+              "name": "Lasers",
+              "subtopics": [
+                {
+                  "id": "laser-basics",
+                  "name": "Laser principle: stimulated emission, population inversion",
+                  "tier": "M"
+                },
+                {
+                  "id": "ruby-hene",
+                  "name": "Ruby laser and helium-neon laser",
+                  "tier": "L"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electromagnetism",
+          "name": "Electricity & Magnetism",
+          "topics": [
+            {
+              "id": "electrostatics",
+              "name": "Electrostatics",
+              "subtopics": [
+                {
+                  "id": "electric-field",
+                  "name": "Coulomb's law and electric field",
+                  "tier": "H"
+                },
+                {
+                  "id": "gauss-law",
+                  "name": "Gauss's law and applications",
+                  "tier": "H"
+                },
+                {
+                  "id": "electric-potential",
+                  "name": "Electric potential and potential energy",
+                  "tier": "H"
+                },
+                {
+                  "id": "capacitors",
+                  "name": "Capacitors and combination of capacitors",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "current-electricity",
+              "name": "Current Electricity",
+              "subtopics": [
+                {
+                  "id": "cells-emf",
+                  "name": "Primary and secondary cells, EMF, internal resistance",
+                  "tier": "H"
+                },
+                {
+                  "id": "resistance-combination",
+                  "name": "Ohm's law, combination of resistances, Kirchhoff's laws",
+                  "tier": "H"
+                },
+                {
+                  "id": "drift-conductivity",
+                  "name": "Electric current, drift velocity, conductivity",
+                  "tier": "H"
+                },
+                {
+                  "id": "meters",
+                  "name": "Galvanometer, ammeter and voltmeter",
+                  "tier": "M"
+                },
+                {
+                  "id": "wheatstone",
+                  "name": "Wheatstone bridge, metre bridge, potentiometer",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "magnetism",
+              "name": "Magnetic Effects & Magnetism",
+              "subtopics": [
+                {
+                  "id": "biot-savart",
+                  "name": "Biot-Savart law, force on charges and currents",
+                  "tier": "H"
+                },
+                {
+                  "id": "ampere-law",
+                  "name": "Ampere's circuital law, solenoid, toroid",
+                  "tier": "H"
+                },
+                {
+                  "id": "magnetic-materials",
+                  "name": "Diamagnetism, paramagnetism, ferromagnetism",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "induction-ac",
+              "name": "Electromagnetic Induction & AC",
+              "subtopics": [
+                {
+                  "id": "faraday-lenz",
+                  "name": "Faraday's laws and Lenz's law",
+                  "tier": "H"
+                },
+                {
+                  "id": "self-mutual-induction",
+                  "name": "Self and mutual induction",
+                  "tier": "H"
+                },
+                {
+                  "id": "ac-lcr",
+                  "name": "Alternating current, series and parallel LCR circuits",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "em-waves",
+              "name": "Electromagnetic Waves",
+              "subtopics": [
+                {
+                  "id": "maxwell-equations",
+                  "name": "Maxwell's electromagnetic equations",
+                  "tier": "M"
+                },
+                {
+                  "id": "displacement-current",
+                  "name": "Displacement current",
+                  "tier": "M"
+                },
+                {
+                  "id": "em-spectrum",
+                  "name": "Electromagnetic waves and spectrum",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "modern",
+          "name": "Modern Physics & Electronics",
+          "topics": [
+            {
+              "id": "atomic-physics",
+              "name": "Atomic Physics & Spectra",
+              "subtopics": [
+                {
+                  "id": "bohr-model",
+                  "name": "Structure of atom, Bohr's model, hydrogen spectrum",
+                  "tier": "H"
+                },
+                {
+                  "id": "vector-atom-pauli",
+                  "name": "Vector atom model, quantum numbers, Pauli exclusion principle",
+                  "tier": "L"
+                },
+                {
+                  "id": "xray-spectra",
+                  "name": "Optical and X-ray spectra, Moseley's law",
+                  "tier": "M"
+                },
+                {
+                  "id": "zeeman-paschen",
+                  "name": "Zeeman effect and Paschen-Back effect",
+                  "tier": "L"
+                }
+              ]
+            },
+            {
+              "id": "quantum",
+              "name": "Quantum Physics",
+              "subtopics": [
+                {
+                  "id": "photoelectric",
+                  "name": "Photoelectric effect",
+                  "tier": "H"
+                },
+                {
+                  "id": "compton",
+                  "name": "Compton effect",
+                  "tier": "M"
+                },
+                {
+                  "id": "raman",
+                  "name": "Raman effect",
+                  "tier": "M"
+                },
+                {
+                  "id": "de-broglie",
+                  "name": "de Broglie waves",
+                  "tier": "H"
+                },
+                {
+                  "id": "uncertainty",
+                  "name": "Heisenberg uncertainty principle",
+                  "tier": "H"
+                },
+                {
+                  "id": "schrodinger",
+                  "name": "Schrödinger equation, particle in a box",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "nuclear",
+              "name": "Radioactivity & Nuclei",
+              "subtopics": [
+                {
+                  "id": "radioactivity-physics",
+                  "name": "Radioactive decay law, half-life, mean life, alpha/beta/gamma",
+                  "tier": "H"
+                },
+                {
+                  "id": "nuclear-binding",
+                  "name": "Mass defect, binding energy, fission and fusion",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "electronics",
+              "name": "Semiconductors & Digital Electronics",
+              "subtopics": [
+                {
+                  "id": "band-theory",
+                  "name": "Metals, semiconductors and insulators, band theory, doping",
+                  "tier": "M"
+                },
+                {
+                  "id": "pn-junction",
+                  "name": "P-N junction diode, rectifiers",
+                  "tier": "H"
+                },
+                {
+                  "id": "zener",
+                  "name": "Zener diode and voltage regulation",
+                  "tier": "M"
+                },
+                {
+                  "id": "transistor",
+                  "name": "Transistor and its applications",
+                  "tier": "M"
+                },
+                {
+                  "id": "logic-gates",
+                  "name": "Logic gates and truth tables",
+                  "tier": "H"
+                },
+                {
+                  "id": "boolean-algebra",
+                  "name": "Boolean algebra",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "tierTargets": {
+        "H": 16,
+        "M": 8,
+        "L": 4
+      },
+      "units": [
+        {
+          "id": "basic-concepts",
+          "name": "Basic Concepts of Chemistry",
+          "topics": [
+            {
+              "id": "matter",
+              "name": "Matter: Nature & Behaviour",
+              "subtopics": [
+                {
+                  "id": "states-of-matter",
+                  "name": "Nature and behaviour of matter, states of matter",
+                  "tier": "M"
+                },
+                {
+                  "id": "metals-nonmetals",
+                  "name": "Elements and their classification: metals and non-metals",
+                  "tier": "M"
+                },
+                {
+                  "id": "compounds-mixtures",
+                  "name": "Compounds and mixtures, separation methods",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "laws-of-combination",
+              "name": "Laws of Chemical Combination",
+              "subtopics": [
+                {
+                  "id": "proportion-laws",
+                  "name": "Laws of conservation of mass, constant, multiple and reciprocal proportions",
+                  "tier": "H"
+                },
+                {
+                  "id": "gay-lussac",
+                  "name": "Gay-Lussac's law of gaseous volumes, Avogadro's law",
+                  "tier": "M"
+                },
+                {
+                  "id": "isomorphism",
+                  "name": "Mitscherlich's law of isomorphism",
+                  "tier": "L"
+                }
+              ]
+            },
+            {
+              "id": "structure-of-matter",
+              "name": "Structure of Matter",
+              "subtopics": [
+                {
+                  "id": "dalton-theory",
+                  "name": "Dalton's atomic theory and its limitations",
+                  "tier": "M"
+                },
+                {
+                  "id": "atoms-molecules-mole",
+                  "name": "Atoms, molecules, atomic and molecular mass, mole concept",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "atomic-nuclear",
+          "name": "Atomic Structure & Radioactivity",
+          "topics": [
+            {
+              "id": "atomic-structure",
+              "name": "Atomic Structure",
+              "subtopics": [
+                {
+                  "id": "subatomic-particles",
+                  "name": "Discovery of electron, proton and neutron",
+                  "tier": "M"
+                },
+                {
+                  "id": "rutherford-model",
+                  "name": "Rutherford's alpha scattering and nuclear model",
+                  "tier": "M"
+                },
+                {
+                  "id": "bohr-sommerfeld",
+                  "name": "Bohr and Sommerfeld atomic models",
+                  "tier": "H"
+                },
+                {
+                  "id": "quantum-numbers",
+                  "name": "Quantum numbers",
+                  "tier": "H"
+                },
+                {
+                  "id": "dual-nature-chem",
+                  "name": "de Broglie equation and Heisenberg principle (chemistry)",
+                  "tier": "M"
+                },
+                {
+                  "id": "orbital-shapes",
+                  "name": "Shapes of s, p and d orbitals, nodes",
+                  "tier": "M"
+                },
+                {
+                  "id": "electronic-configuration",
+                  "name": "Electronic configuration: Aufbau, Hund's rule, Pauli principle",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "radioactivity-chem",
+              "name": "Radioactivity",
+              "subtopics": [
+                {
+                  "id": "radioactive-rays",
+                  "name": "Discovery of radioactivity, alpha, beta and gamma rays",
+                  "tier": "M"
+                },
+                {
+                  "id": "decay-half-life",
+                  "name": "Laws of radioactive decay, half-life and average life, group displacement law",
+                  "tier": "H"
+                },
+                {
+                  "id": "fission-fusion",
+                  "name": "Nuclear fission and fusion",
+                  "tier": "M"
+                },
+                {
+                  "id": "artificial-radioactivity",
+                  "name": "Artificial radioactivity and transmutation",
+                  "tier": "L"
+                },
+                {
+                  "id": "isotopes-isobars",
+                  "name": "Isotopes, isobars, isotones and isoelectronic species",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bonding-periodicity",
+          "name": "Chemical Bonding & Periodicity",
+          "topics": [
+            {
+              "id": "chemical-bonding",
+              "name": "Chemical Bonding",
+              "subtopics": [
+                {
+                  "id": "valency-octet",
+                  "name": "Valency, electronic theory, octet rule and exceptions",
+                  "tier": "H"
+                },
+                {
+                  "id": "bond-types",
+                  "name": "Electrovalent, covalent and coordinate bonds and their compounds",
+                  "tier": "H"
+                },
+                {
+                  "id": "fajans-rule",
+                  "name": "Polarisation and Fajans' rule",
+                  "tier": "H"
+                },
+                {
+                  "id": "inert-pair",
+                  "name": "Inert pair effect",
+                  "tier": "M"
+                },
+                {
+                  "id": "vbt",
+                  "name": "Valence bond theory (H₂ molecule), sigma and pi bonds",
+                  "tier": "M"
+                },
+                {
+                  "id": "hybridisation",
+                  "name": "Hybridisation and shapes (sp, sp², sp³, VSEPR)",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "periodic-table",
+              "name": "Periodic Classification",
+              "subtopics": [
+                {
+                  "id": "mendeleev",
+                  "name": "Mendeleev's classification, merits and demerits",
+                  "tier": "M"
+                },
+                {
+                  "id": "modern-periodic-table",
+                  "name": "Modern periodic table and its features",
+                  "tier": "M"
+                },
+                {
+                  "id": "periodic-properties",
+                  "name": "Atomic/ionic radii, ionisation energy, electron affinity, electronegativity and trends",
+                  "tier": "H"
+                },
+                {
+                  "id": "s-p-block",
+                  "name": "General properties of s- and p-block elements",
+                  "tier": "H"
+                },
+                {
+                  "id": "d-block",
+                  "name": "3d transition elements: configuration, oxidation states, colour, magnetism, complexes",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reactions-electrochem",
+          "name": "Chemical Reactions & Electrochemistry",
+          "topics": [
+            {
+              "id": "chemical-reactions",
+              "name": "Chemical Reactions & Equations",
+              "subtopics": [
+                {
+                  "id": "symbols-equations",
+                  "name": "Symbols, ions, formulas, balancing chemical equations",
+                  "tier": "M"
+                },
+                {
+                  "id": "physical-chemical-change",
+                  "name": "Physical and chemical changes",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "reaction-types",
+              "name": "Types of Chemical Reactions",
+              "subtopics": [
+                {
+                  "id": "reaction-classes",
+                  "name": "Combination, decomposition, displacement, double decomposition, redox",
+                  "tier": "H"
+                },
+                {
+                  "id": "energy-rate-catalysis",
+                  "name": "Exothermic/endothermic, slow/fast and catalysed reactions",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "electrochemical-cells",
+              "name": "Electrochemical Cells",
+              "subtopics": [
+                {
+                  "id": "voltaic-cell",
+                  "name": "Voltaic (galvanic) cell and its working, reversible cells",
+                  "tier": "M"
+                },
+                {
+                  "id": "commercial-cells",
+                  "name": "Dry cell and lead storage battery",
+                  "tier": "M"
+                },
+                {
+                  "id": "electrode-potential",
+                  "name": "Electrode potential, electrochemical series",
+                  "tier": "H"
+                },
+                {
+                  "id": "nernst",
+                  "name": "Nernst equation and its applications",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "organic",
+          "name": "Organic Chemistry",
+          "topics": [
+            {
+              "id": "goc",
+              "name": "General Organic Chemistry",
+              "subtopics": [
+                {
+                  "id": "electronic-effects",
+                  "name": "Inductive, electromeric and mesomeric effects",
+                  "tier": "H"
+                },
+                {
+                  "id": "resonance-hyperconjugation",
+                  "name": "Resonance and hyperconjugation",
+                  "tier": "H"
+                },
+                {
+                  "id": "reagents-intermediates",
+                  "name": "Electrophiles, nucleophiles, free radicals, carbocations, carbanions",
+                  "tier": "H"
+                },
+                {
+                  "id": "hydrogen-bonding",
+                  "name": "Hydrogen bonding and its effects",
+                  "tier": "M"
+                },
+                {
+                  "id": "nomenclature",
+                  "name": "Classification and IUPAC nomenclature of organic compounds",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "isomerism",
+              "name": "Isomerism & Reaction Mechanisms",
+              "subtopics": [
+                {
+                  "id": "structural-isomerism",
+                  "name": "Structural isomerism",
+                  "tier": "H"
+                },
+                {
+                  "id": "stereoisomerism",
+                  "name": "Geometrical and optical isomerism",
+                  "tier": "H"
+                },
+                {
+                  "id": "reaction-mechanisms",
+                  "name": "Mechanisms of substitution, addition and elimination reactions",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "organic-compounds",
+              "name": "Preparation & Properties of Organic Compounds",
+              "subtopics": [
+                {
+                  "id": "alkanes",
+                  "name": "Alkanes",
+                  "tier": "H"
+                },
+                {
+                  "id": "alkenes",
+                  "name": "Alkenes",
+                  "tier": "H"
+                },
+                {
+                  "id": "alkynes",
+                  "name": "Alkynes",
+                  "tier": "M"
+                },
+                {
+                  "id": "alkyl-halides",
+                  "name": "Alkyl halides",
+                  "tier": "H"
+                },
+                {
+                  "id": "aldehydes-ketones",
+                  "name": "Aldehydes and ketones",
+                  "tier": "M"
+                },
+                {
+                  "id": "carboxylic-acids",
+                  "name": "Carboxylic acids and their derivatives",
+                  "tier": "M"
+                },
+                {
+                  "id": "benzene",
+                  "name": "Benzene: preparation, structure, properties",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gs",
+      "name": "General Studies",
+      "tierTargets": {
+        "H": 36,
+        "M": 16,
+        "L": 8
+      },
+      "units": [
+        {
+          "id": "history",
+          "name": "Indian History & Culture",
+          "topics": [
+            {
+              "id": "ancient-medieval",
+              "name": "Ancient & Medieval India",
+              "subtopics": [
+                {
+                  "id": "ancient-india",
+                  "name": "Indus valley, Vedic age, Mauryas, Guptas, Buddhism and Jainism",
+                  "tier": "H"
+                },
+                {
+                  "id": "medieval-india",
+                  "name": "Delhi Sultanate, Vijayanagara, Mughals, Bhakti and Sufi",
+                  "tier": "H"
+                },
+                {
+                  "id": "art-culture",
+                  "name": "Indian art, architecture, literature, dance and music",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "modern-national",
+              "name": "Modern India & National Movement",
+              "subtopics": [
+                {
+                  "id": "modern-colonial",
+                  "name": "European arrival, British expansion, 1857 revolt, reform movements",
+                  "tier": "M"
+                },
+                {
+                  "id": "national-movement",
+                  "name": "Indian National Movement (1885–1947)",
+                  "tier": "H"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography",
+          "name": "Geography",
+          "topics": [
+            {
+              "id": "india-geography",
+              "name": "Physical Geography of India",
+              "subtopics": [
+                {
+                  "id": "physical-india",
+                  "name": "Location, physiography, mountains, plateaus",
+                  "tier": "H"
+                },
+                {
+                  "id": "rivers-climate-soils",
+                  "name": "Rivers, climate, monsoon, soils, vegetation",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "economic-world-geography",
+              "name": "Economic & World Geography",
+              "subtopics": [
+                {
+                  "id": "economic-geography",
+                  "name": "Agriculture, minerals, industries, transport, population of India",
+                  "tier": "M"
+                },
+                {
+                  "id": "world-geography",
+                  "name": "Earth, continents, oceans, atmosphere",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polity",
+          "name": "Indian Polity & Constitution",
+          "topics": [
+            {
+              "id": "constitution-rights",
+              "name": "Constitution & Rights",
+              "subtopics": [
+                {
+                  "id": "constitution-making",
+                  "name": "Making of the Constitution, Preamble, features, schedules, amendments",
+                  "tier": "H"
+                },
+                {
+                  "id": "rights-dpsp-duties",
+                  "name": "Fundamental Rights, Directive Principles, Fundamental Duties",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "government-institutions",
+              "name": "Government & Institutions",
+              "subtopics": [
+                {
+                  "id": "parliament-executive",
+                  "name": "President, PM, Council of Ministers, Parliament, Governor, state legislature",
+                  "tier": "H"
+                },
+                {
+                  "id": "judiciary",
+                  "name": "Supreme Court and High Courts",
+                  "tier": "M"
+                },
+                {
+                  "id": "local-government",
+                  "name": "Panchayati Raj and urban local bodies",
+                  "tier": "H"
+                },
+                {
+                  "id": "constitutional-bodies",
+                  "name": "Election Commission, CAG, UPSC, Finance Commission and others",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economy",
+          "name": "Indian Economy",
+          "topics": [
+            {
+              "id": "economy-core",
+              "name": "Indian Economy",
+              "subtopics": [
+                {
+                  "id": "planning",
+                  "name": "Economic planning, Five Year Plans, NITI Aayog",
+                  "tier": "M"
+                },
+                {
+                  "id": "national-income",
+                  "name": "National income, GDP, inflation",
+                  "tier": "M"
+                },
+                {
+                  "id": "banking-reforms",
+                  "name": "Banking, RBI, economic reforms of 1991, taxation",
+                  "tier": "M"
+                },
+                {
+                  "id": "sustainable-development",
+                  "name": "Sustainable development, poverty, schemes",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general-science",
+          "name": "General Science & Technology",
+          "topics": [
+            {
+              "id": "life-science",
+              "name": "Biology & Health",
+              "subtopics": [
+                {
+                  "id": "human-body",
+                  "name": "Human body systems",
+                  "tier": "H"
+                },
+                {
+                  "id": "health-disease",
+                  "name": "Nutrition, vitamins, diseases",
+                  "tier": "M"
+                },
+                {
+                  "id": "plants-ecology",
+                  "name": "Plants, ecology and environment",
+                  "tier": "M"
+                }
+              ]
+            },
+            {
+              "id": "sci-tech",
+              "name": "Science & Technology",
+              "subtopics": [
+                {
+                  "id": "everyday-science",
+                  "name": "Everyday physics and chemistry",
+                  "tier": "M"
+                },
+                {
+                  "id": "space-tech",
+                  "name": "Space, defence, IT and inventions",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "up-gk",
+          "name": "Uttar Pradesh GK",
+          "topics": [
+            {
+              "id": "up-history-culture",
+              "name": "UP History & Culture",
+              "subtopics": [
+                {
+                  "id": "up-history",
+                  "name": "History of Uttar Pradesh",
+                  "tier": "H"
+                },
+                {
+                  "id": "up-culture",
+                  "name": "Culture, festivals, fairs, crafts, dance, literature of UP",
+                  "tier": "H"
+                }
+              ]
+            },
+            {
+              "id": "up-geo-economy",
+              "name": "UP Geography, Economy & Administration",
+              "subtopics": [
+                {
+                  "id": "up-geography",
+                  "name": "Geography of UP: rivers, regions, soils, minerals, parks",
+                  "tier": "H"
+                },
+                {
+                  "id": "up-economy-schemes",
+                  "name": "Agriculture, industry, demographics and schemes of UP",
+                  "tier": "M"
+                },
+                {
+                  "id": "up-administration",
+                  "name": "Administration and polity of UP",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "current-affairs",
+          "name": "Current Affairs",
+          "topics": [
+            {
+              "id": "current-affairs-core",
+              "name": "Current Affairs",
+              "subtopics": [
+                {
+                  "id": "current-affairs",
+                  "name": "National and international events (dated)",
+                  "tier": "M"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

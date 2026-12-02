@@ -1,0 +1,521 @@
+{
+ "SKT-RF-0001": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0002": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0003": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0004": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0005": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0006": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0007": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0008": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0009": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0010": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0011": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0012": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0013": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0014": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0015": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0016": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0017": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0018": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0019": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0020": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "vocative +a: guro+atra could be gurO'tra (purvarupa) or gurav atra (optional); ambiguous"
+ },
+ "SKT-RF-0021": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0022": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0023": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0024": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0025": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0026": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0027": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0028": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "ut+jvala = ujjvala via shchutva; jashtva option udjvala also plausible"
+ },
+ "SKT-RF-0029": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0030": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0031": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0032": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0033": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0034": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0035": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0036": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0037": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0038": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "sam+dhi -> sandhi: anusvara+parasavarna; options ambiguous (anunasika vs parasavarna)"
+ },
+ "SKT-RF-0039": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0040": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0041": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "pari+cheda: tugagama (che ca) vs chatva; both defensible, tugagama chosen"
+ },
+ "SKT-RF-0042": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0043": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0044": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0045": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0046": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0047": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0048": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0049": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0050": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0051": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0052": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0053": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0054": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0055": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0056": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0057": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0058": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0059": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0060": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0061": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0062": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0063": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0064": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0065": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0066": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0067": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0068": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0069": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0070": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0071": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0072": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0073": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0074": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RF-0075": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0076": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RF-0077": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RF-0078": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RF-0079": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0001": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0002": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0003": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0004": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0005": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0006": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0007": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0008": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0009": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0010": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0011": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "ekonavimshati=19=navadasha; answer by value"
+ },
+ "SKT-RH-0012": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0013": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0014": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0015": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "ekannatrimshat is also a valid word for 29; only ekonavimshati (=19) is not 29; question wording flawed-ish"
+ },
+ "SKT-RH-0016": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0017": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0018": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0019": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0020": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0021": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0022": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0023": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0024": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0025": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0026": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0027": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0028": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0029": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0030": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0031": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0032": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0033": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0034": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0035": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0036": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0037": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0038": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0039": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0040": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "va-yoga: verb agrees with nearest subject; singular chosen"
+ },
+ "SKT-RH-0041": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0042": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0043": {
+  "answer": 1,
+  "confidence": "high"
+ },
+ "SKT-RH-0044": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0045": {
+  "answer": 0,
+  "confidence": "high"
+ },
+ "SKT-RH-0046": {
+  "answer": 2,
+  "confidence": "high"
+ },
+ "SKT-RH-0047": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0048": {
+  "answer": 3,
+  "confidence": "high"
+ },
+ "SKT-RH-0049": {
+  "answer": 1,
+  "confidence": "high"
+ }
+}

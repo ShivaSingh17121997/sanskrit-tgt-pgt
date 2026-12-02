@@ -1,0 +1,225 @@
+LOW-CONF  SKT-BA-0003 agrees (B) but solver unsure: Henry Sweet vs others for samanvaya theory; recall uncertain
+
+DISAGREE  SKT-BA-0007  (data\questions\sanskrit\ba-1.json)  key=D  solver=A  [low]
+  Q: श्लिष्टयोगात्मकभाषासु 'अन्तर्मुखी' इति उपवर्गस्य प्रसिद्धम् उदाहरणं का?
+  A  संस्कृतभाषा
+  B  ग्रीकभाषा
+  C  तुर्कीभाषा
+  D* अरबीभाषा
+  solver: Flawed: both Sanskrit (0) and Greek (1) are antarmukhi inflecting languages
+LOW-CONF  SKT-BA-0021 agrees (D) but solver unsure: could be metathesis vs assimilation debate
+LOW-CONF  SKT-BA-0024 agrees (C) but solver unsure: asura degradation is arthapakarsha; no such option; arthadesha closest
+LOW-CONF  SKT-BA-0030 agrees (B) but solver unsure: fisherman speaks Magadhi per tradition; some editions differ
+LOW-CONF  SKT-BA-0061 agrees (C) but solver unsure: Flawed: both vriddhirechi and etyedhatyuthsu apply; apavada etyedhatyuthsu chosen
+
+DISAGREE  SKT-BA-0065  (data\questions\sanskrit\ba-2.json)  key=C  solver=A  [high]
+  Q: 'लाकृतिः' (ऌ + आकृतिः) इत्यत्र केन सूत्रेण सन्धिः भवति?
+  A  अकः सवर्णे दीर्घः
+  B  उरण् रपरः
+  C* इको यणचि
+  D  आद्गुणः
+LOW-CONF  SKT-BA-0072 agrees (D) but solver unsure: sh to chh also via shashchho ati; stuna shchuna precedes
+LOW-CONF  SKT-BA-0073 agrees (A) but solver unsure: vaa padantasya also relevant to parasavarna option; chose mo anusvaarah
+LOW-CONF  SKT-BA-0074 agrees (C) but solver unsure: ambiguous: nashchapadantasya jhali also yields nasal context; parasavarna chosen
+
+DISAGREE  SKT-BA-0078  (data\questions\sanskrit\ba-3.json)  key=A  solver=D  [high]
+  Q: 'स्वतन्त्रः कर्ता' इति सूत्रानुसारं कर्ता कः?
+  A* क्रियायां स्वातन्त्र्येण विवक्षितः अर्थः
+  B  क्रियासिद्धौ प्रकृष्टोपकारकः
+  C  क्रियायाः आधारः
+  D  कर्मणा अभिप्रेतः
+
+DISAGREE  SKT-BA-0079  (data\questions\sanskrit\ba-3.json)  key=D  solver=A  [high]
+  Q: 'रामेण बाणेन हतो वाली' इत्यत्र 'बाण'-शब्दस्य करणसंज्ञा केन सूत्रेण?
+  A  कर्तृकरणयोस्तृतीया
+  B  स्वतन्त्रः कर्ता
+  C  हेतौ
+  D* साधकतमं करणम्
+LOW-CONF  SKT-DA-0024 agrees (A) but solver unsure: Bharata here = Dhritarashtra (Sanjaya narrating) but Arjuna also called Bharata
+LOW-CONF  SKT-DA-0033 agrees (D) but solver unsure: mA sma gamaH = lung (aorist) vs lang; recall
+LOW-CONF  SKT-DA-0047 agrees (D) but solver unsure: question wording odd: mulaprakriti is 'avikriti'; option 3 vs na prakritir na vikritir (=purusha)
+LOW-CONF  SKT-DA-0050 agrees (B) but solver unsure: tanmatras are prakriti-vikriti; 16 = 11 indriyas + 5 bhutas
+LOW-CONF  SKT-DA-0091 agrees (A) but solver unsure: smrti vs tarka; Tarkasangraha lists samshaya, viparyaya, tarka only
+LOW-CONF  SKT-GA-0010 agrees (C) but solver unsure: हरे is pada-final: पूर्वरूप हरेऽव expected; हरयव only if non-pada
+
+DISAGREE  SKT-GA-0012  (data\questions\sanskrit\ga-1.json)  key=A  solver=B  [high]
+  Q: सन्धिं करोतु – प्र + एजते
+  A* प्रेजते
+  B  प्रैजते
+  C  प्रएजते
+  D  प्राजते
+
+DISAGREE  SKT-GA-0041  (data\questions\sanskrit\ga-2.json)  key=D  solver=A  [high]
+  Q: सन्धिं करोतु – सः + गच्छति
+  A  सो गच्छति
+  B  सर्गच्छति
+  C  सस्गच्छति
+  D* स गच्छति
+LOW-CONF  SKT-GA-0042 agrees (C) but solver unsure: यशः+दा vs यशो+दा both plausible splits
+
+DISAGREE  SKT-GA-0053  (data\questions\sanskrit\ga-2.json)  key=B  solver=D  [high]
+  Q: 'ङम्' प्रत्याहारे के वर्णाः सन्ति?
+  A  ञ् म् ङ् ण् न्
+  B* ङ् ण् न्
+  C  म् ङ् ण्
+  D  ङ् ण् न् म्
+LOW-CONF  SKT-GA-0087 agrees (C) but solver unsure: न+अश्वः: अनश्वः expected (नञ् becomes अन् before vowel)
+LOW-CONF  SKT-GB-0041 agrees (D) but solver unsure: मतौ vs मत्याम्; only मतौ listed
+
+DISAGREE  SKT-GB-0044  (data\questions\sanskrit\gb-2.json)  key=B  solver=A  [high]
+  Q: वारिशब्दस्य षष्ठीद्विवचने रूपम्
+  A  वार्योः
+  B* वारिणोः
+  C  वारिणाम्
+  D  वारीणाम्
+LOW-CONF  SKT-GC-0025 agrees (C) but solver unsure: vak/vach both give vakshyati; only Bru offered
+LOW-CONF  SKT-GC-0041 agrees (B) but solver unsure: adhi+vas takes accusative; locative also common
+LOW-CONF  SKT-GC-0052 agrees (B) but solver unsure: tadarthya vs sampradana both plausible
+LOW-CONF  SKT-GC-0058 agrees (C) but solver unsure: krudh+sampradana (putraya); locative distractor
+LOW-CONF  SKT-GC-0064 agrees (C) but solver unsure: dura/antika yoga: 5th/6th (also 3rd); option wording loose
+LOW-CONF  SKT-KA-0006 agrees (C) but solver unsure: recall 'दारुणो लक्ष्मीमदः'
+LOW-CONF  SKT-KA-0016 agrees (D) but solver unsure: unsure of text
+LOW-CONF  SKT-KA-0017 agrees (D) but solver unsure: unsure
+LOW-CONF  SKT-KA-0018 agrees (A) but solver unsure: unsure
+LOW-CONF  SKT-KA-0050 agrees (C) but solver unsure: minister identity unsure
+LOW-CONF  SKT-KA-0051 agrees (D) but solver unsure: story detail unclear; question possibly flawed
+LOW-CONF  SKT-KA-0062 agrees (B) but solver unsure: कदम्ब=समूह; 'वृक्षविशेषः' also plausible
+
+DISAGREE  SKT-KB-0004  (data\questions\sanskrit\kb-1.json)  key=B  solver=A  [high]
+  Q: इयं सूक्तिः किरातार्जुनीये कस्य वचने अस्ति?
+  A  द्रौपद्याः
+  B* वनेचरस्य
+  C  युधिष्ठिरस्य
+  D  व्यासस्य
+LOW-CONF  SKT-KB-0008 agrees (C) but solver unsure: mallinatha gloss; option 3 correct-ish
+LOW-CONF  SKT-KB-0011 agrees (D) but solver unsure: unsure
+LOW-CONF  SKT-KB-0013 agrees (B) but solver unsure: वर्णी=ब्रह्मचारी
+LOW-CONF  SKT-KB-0017 agrees (C) but solver unsure: unsure whether यम=twins
+LOW-CONF  SKT-KB-0018 agrees (A) but solver unsure: source unsure
+LOW-CONF  SKT-KB-0035 agrees (D) but solver unsure: Anasuya vs Priyamvada
+
+DISAGREE  SKT-KB-0065  (data\questions\sanskrit\kb-3.json)  key=C  solver=D  [low]
+  Q: उत्तररामचरिते इयम् उक्तिः कस्य?
+  A  मुरलायाः
+  B  वासन्त्याः
+  C* तमसायाः
+  D  रामस्य
+  solver: Rama vs Tamasa
+
+DISAGREE  SKT-KB-0071  (data\questions\sanskrit\kb-3.json)  key=A  solver=C  [high]
+  Q: कस्येयमुक्तिः?
+  A* वासन्त्याः
+  B  तमसायाः
+  C  सीतायाः
+  D  मुरलायाः
+LOW-CONF  SKT-KB-0074 agrees (A) but solver unsure: unsure
+LOW-CONF  SKT-KB-0076 agrees (B) but solver unsure: Bhagirathi vs Tamasa
+LOW-CONF  SKT-KB-0083 agrees (D) but solver unsure: Tamasa accompanies Sita; Vasanti is with Rama; wording odd
+LOW-CONF  SKT-KC-0013 agrees (B) but solver unsure: vidyadhara recalled
+LOW-CONF  SKT-KC-0017 agrees (B) but solver unsure: canto 2 mostly upajati
+LOW-CONF  SKT-KC-0025 agrees (A) but solver unsure: 10th parichheda = alankara (recalled)
+LOW-CONF  SKT-KC-0031 agrees (B) but solver unsure: khanda-anvaya vs dandanvaya terminology
+LOW-CONF  SKT-KC-0049 agrees (D) but solver unsure: sitasharkara vs katukaushadha
+LOW-CONF  SKT-KC-0054 agrees (D) but solver unsure: unsure of Visvanatha's exact example
+LOW-CONF  SKT-KC-0075 agrees (B) but solver unsure: Panchatantra vs Hitopadesha-style source
+LOW-CONF  SKT-LA-0029 agrees (A) but solver unsure: verse identity recalled, fairly sure
+LOW-CONF  SKT-LA-0032 agrees (C) but solver unsure: श्लेष vs other; moderately sure
+LOW-CONF  SKT-LA-0039 agrees (C) but solver unsure: mangala type debatable (vastunirdesha vs ashirvada)
+LOW-CONF  SKT-LA-0051 agrees (D) but solver unsure: recalled from text, unsure
+
+DISAGREE  SKT-LB-0002  (data\questions\sanskrit\lb-1.json)  key=D  solver=A  [high]
+  Q: अभिज्ञानशाकुन्तलस्य नान्दीश्लोकः कस्मिन् छन्दसि निबद्धः?
+  A  शार्दूलविक्रीडितम्
+  B  मन्दाक्रान्ता
+  C  वसन्ततिलका
+  D* स्रग्धरा
+LOW-CONF  SKT-LB-0012 agrees (A) but solver unsure: nav-malika vs madhavi
+LOW-CONF  SKT-LB-0016 agrees (B) but solver unsure: Dushyanta type disputed (dhiralalita vs dhirodatta)
+
+DISAGREE  SKT-LB-0018  (data\questions\sanskrit\lb-1.json)  key=D  solver=A  [high]
+  Q: मृगयायाः गुणान् वर्णयन् कः इदं वदति?
+  A  राजा
+  B  सूतः
+  C  वैखानसः
+  D* सेनापतिः
+LOW-CONF  SKT-LB-0026 agrees (A) but solver unsure: unsure of guest named
+
+DISAGREE  SKT-LB-0035  (data\questions\sanskrit\lb-1.json)  key=C  solver=B  [low]
+  Q: प्रथमाङ्के अन्धकारे शकारः वसन्तसेनां मत्वा कां गृह्णाति?
+  A  धूताम्
+  B  मदनिकाम्
+  C* रदनिकाम्
+  D  चतुरिकाम्
+  solver: unsure which woman
+LOW-CONF  SKT-LB-0036 agrees (A) but solver unsure: unsure of item
+LOW-CONF  SKT-LB-0048 agrees (C) but solver unsure: act number unsure
+LOW-CONF  SKT-LB-0049 agrees (D) but solver unsure: unsure
+LOW-CONF  SKT-LB-0051 agrees (B) but solver unsure: act uncertain
+LOW-CONF  SKT-LB-0052 agrees (C) but solver unsure: unsure of reason
+LOW-CONF  SKT-LC-0028 agrees (A) but solver unsure: dating range
+LOW-CONF  SKT-LC-0032 agrees (B) but solver unsure: tradition Shrimala vs others
+LOW-CONF  SKT-LC-0059 agrees (B) but solver unsure: attribution to Rajashekhara recalled
+LOW-CONF  SKT-PA-0031 agrees (B) but solver unsure: tva vs tal; question asks for tva
+LOW-CONF  SKT-PA-0046 agrees (C) but solver unsure: nartaki via shid-gaura-adibhyash ca (ngish) assumed
+LOW-CONF  SKT-PA-0047 agrees (A) but solver unsure: kumari: vayasi prathame ngip; some texts ngish
+
+DISAGREE  SKT-SA-0026  (data\questions\sanskrit\sa-1.json)  key=B  solver=A  [high]
+  Q: लक्षणायाः हेतवः कति स्वीक्रियन्ते?
+  A  द्वौ
+  B* त्रयः
+  C  चत्वारः
+  D  पञ्च
+
+DISAGREE  SKT-SA-0056  (data\questions\sanskrit\sa-2.json)  key=A  solver=B  [high]
+  Q: 'मुखं चन्द्र इव' इत्यत्र का उपमा?
+  A* धर्मलुप्ता
+  B  पूर्णा
+  C  वाचकलुप्ता
+  D  उपमानलुप्ता
+LOW-CONF  SKT-SA-0057 agrees (C) but solver unsure: tulya-type words: arthi vs shrauti
+
+DISAGREE  SKT-SA-0063  (data\questions\sanskrit\sa-2.json)  key=C  solver=D  [high]
+  Q: इदम् उत्प्रेक्षालक्षणं कस्मिन् ग्रन्थे?
+  A  साहित्यदर्पणे
+  B  काव्यादर्शे
+  C* काव्यप्रकाशे
+  D  चन्द्रालोके
+LOW-CONF  SKT-SA-0065 agrees (D) but solver unsure: verse's alankara per KP uncertain
+
+DISAGREE  SKT-SA-0066  (data\questions\sanskrit\sa-2.json)  key=C  solver=D  [high]
+  Q: मम्मटमते अतिशयोक्तिः कतिविधा?
+  A  द्विविधा
+  B  त्रिविधा
+  C* चतुर्विधा
+  D  पञ्चविधा
+
+DISAGREE  SKT-SA-0070  (data\questions\sanskrit\sa-2.json)  key=C  solver=B  [high]
+  Q: इदं विभावनालक्षणं कस्मिन् ग्रन्थे?
+  A  काव्यप्रकाशे
+  B  काव्यादर्शे
+  C* साहित्यदर्पणे
+  D  ध्वन्यालोके
+LOW-CONF  SKT-SA-0079 agrees (A) but solver unsure: unsure whom Anandavardhana means by suri
+LOW-CONF  SKT-SB-0001 agrees (B) but solver unsure: Dhananjaya's definition; Bharata also credited
+
+DISAGREE  SKT-SB-0019  (data\questions\sanskrit\sb-1.json)  key=D  solver=B  [high]
+  Q: आदौ स्वल्पमात्रम् उद्दिष्टं, पश्चात् अनेकधा विस्तीर्यमाणं, फलस्य हेतुभूतं यत् तत्त्वं, सा अर्थप्रकृतिः का?
+  A  पताका
+  B  बिन्दुः
+  C  कार्यम्
+  D* बीजम्
+LOW-CONF  SKT-SB-0034 agrees (A) but solver unsure: Madhava as dhirashanta per commentary
+LOW-CONF  SKT-SB-0043 agrees (B) but solver unsure: vikatthana as non-general quality
+LOW-CONF  SKT-SB-0050 agrees (C) but solver unsure: kathodghata vs prayogatishaya definition recall
+LOW-CONF  SKT-SB-0059 agrees (B) but solver unsure: niyatashravya split (janantika/apavarita) recall
+LOW-CONF  SKT-VA-0008 agrees (B) but solver unsure: लेट् vs लट् form; vah subjunctive
+LOW-CONF  SKT-VA-0018 agrees (B) but solver unsure: त्रिभिः pada vs त्रेधा phrasing
+LOW-CONF  SKT-VA-0022 agrees (C) but solver unsure: उरुगाय meaning gloss varies
+LOW-CONF  SKT-VA-0025 agrees (D) but solver unsure: ऋषि traditionally हिरण्यगर्भः प्राजापत्यः; परमेष्ठी also sometimes cited
+LOW-CONF  SKT-VA-0033 agrees (C) but solver unsure: हिमवन्तः: वतुप् and मतुप् both defensible (मतुप् with म->व)
+LOW-CONF  SKT-VA-0044 agrees (B) but solver unsure: शम्बर in 40th year (RV 2.12.11)
+LOW-CONF  SKT-VA-0055 agrees (D) but solver unsure: खच्/ड/खश् for दूरङ्गम unsure
+LOW-CONF  SKT-VA-0057 agrees (D) but solver unsure: option 0 is a different image from option 3
+LOW-CONF  SKT-VA-0103 agrees (C) but solver unsure: Atharvaveda has no Aranyaka; ok but question wording
+
+1228 agree, 20 disagree, 80 low-confidence agreements, 0 not answered by solver

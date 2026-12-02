@@ -1,0 +1,1629 @@
+[
+ {
+  "id": "GS-GA-0001",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Remains of a dockyard, indicating maritime trade, have been identified at which Harappan site?",
+  "options": [
+   "Kalibangan",
+   "Banawali",
+   "Lothal",
+   "Rakhigarhi"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History Part I, chapter 'Bricks, Beads and Bones'",
+  "solution": {
+   "concept": "Lothal in Gujarat, near the Gulf of Khambhat, has a large brick basin interpreted as a dockyard, which points to sea-borne trade by the Harappans.",
+   "optionNotes": [
+    "Kalibangan (Rajasthan) is famous for a ploughed field and fire altars, not a dockyard.",
+    "Banawali (Haryana) yielded a terracotta plough model; it is an inland site with no dockyard.",
+    "Correct: the brick basin at Lothal (Gujarat) is identified as a dockyard.",
+    "Rakhigarhi (Haryana) is one of the largest Harappan sites, but it is inland and has no dockyard."
+   ],
+   "trap": "Students often pick Dholavira or Kalibangan because they are well known; only Lothal is linked with the dockyard."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Lothal is mentioned (fortified, citadel at a height) but no dockyard or maritime-trade statement in the downloaded Class 12 Bricks, Beads and Bones.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "समुद्री व्यापार के सूचक एक गोदी (डॉकयार्ड) के अवशेष किस हड़प्पाई स्थल से पहचाने गए हैं?",
+   "options": [
+    "कालीबंगा",
+    "बनावली",
+    "लोथल",
+    "राखीगढ़ी"
+   ],
+   "concept": "गुजरात में खंभात की खाड़ी के निकट लोथल में ईंटों का एक विशाल कुंड है, जिसे गोदी माना गया है; यह हड़प्पावासियों के समुद्री व्यापार की ओर संकेत करता है।",
+   "optionNotes": [
+    "कालीबंगा (राजस्थान) जुते हुए खेत और अग्निवेदियों के लिए प्रसिद्ध है, गोदी के लिए नहीं।",
+    "बनावली (हरियाणा) से मिट्टी के हल का नमूना मिला है; यह भीतरी स्थल है, वहाँ गोदी नहीं है।",
+    "सही: लोथल (गुजरात) का ईंटों का कुंड गोदी के रूप में पहचाना गया है।",
+    "राखीगढ़ी (हरियाणा) सबसे बड़े हड़प्पाई स्थलों में से एक है, परंतु यह भीतरी स्थल है और यहाँ गोदी नहीं है।"
+   ],
+   "trap": "विद्यार्थी प्रायः धौलावीरा या कालीबंगा चुन लेते हैं क्योंकि वे प्रसिद्ध हैं; गोदी केवल लोथल से जुड़ी है।"
+  }
+ },
+ {
+  "id": "GS-GA-0002",
+  "subtopic": "ancient-india",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the ruling dynasties of Magadha in chronological order:\nI. Nanda\nII. Haryanka\nIII. Maurya\nIV. Shishunaga",
+  "options": [
+   "II, IV, I, III",
+   "IV, II, I, III",
+   "II, I, IV, III",
+   "IV, I, II, III"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History Part I, chapter 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "Magadha rose under the Haryankas (Bimbisara, Ajatashatru), followed by the Shishunagas, then the Nandas, who were overthrown by Chandragupta Maurya (c. 321 BCE).",
+   "optionNotes": [
+    "Correct: Haryanka → Shishunaga → Nanda → Maurya.",
+    "Puts the Shishunagas before the Haryankas; Shishunaga replaced the Haryanka line, not the other way round.",
+    "Places the Nandas before the Shishunagas; Mahapadma Nanda came after the Shishunaga dynasty.",
+    "Reverses the first three dynasties; only the Maurya position is right."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT names Bimbisara, Ajatasattu and Mahapadma Nanda and says Maurya empire c. 321 BCE, but never mentions Haryanka or Shishunaga dynasties.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मगध के शासक राजवंशों को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:\nI. नंद\nII. हर्यंक\nIII. मौर्य\nIV. शिशुनाग",
+   "options": [
+    "II, IV, I, III",
+    "IV, II, I, III",
+    "II, I, IV, III",
+    "IV, I, II, III"
+   ],
+   "concept": "मगध का उत्कर्ष हर्यंकों (बिंबिसार, अजातशत्रु) के अधीन हुआ, उसके बाद शिशुनाग, फिर नंद आए, जिन्हें चंद्रगुप्त मौर्य ने उखाड़ फेंका (लगभग 321 ई.पू.)।",
+   "optionNotes": [
+    "सही: हर्यंक → शिशुनाग → नंद → मौर्य।",
+    "शिशुनागों को हर्यंकों से पहले रखा गया है; शिशुनाग ने हर्यंक वंश का स्थान लिया, उलटा नहीं।",
+    "नंदों को शिशुनागों से पहले रखा गया है; महापद्म नंद शिशुनाग वंश के बाद आया।",
+    "प्रथम तीन वंशों का क्रम उलटा है; केवल मौर्य का स्थान सही है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0003",
+  "subtopic": "ancient-india",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Buddhist Council) with List-II (Venue):\nList-I\nA. First Council\nB. Second Council\nC. Third Council\nD. Fourth Council\nList-II\n1. Pataliputra\n2. Kashmir\n3. Vaishali\n4. Rajagriha",
+  "options": [
+   "A-3, B-4, C-1, D-2",
+   "A-4, B-3, C-2, D-1",
+   "A-1, B-3, C-4, D-2",
+   "A-4, B-3, C-1, D-2"
+  ],
+  "answer": 3,
+  "source": "R.S. Sharma, India's Ancient Past (Oxford), ch. on Jainism and Buddhism; Buddhist tradition (Vinaya Pitaka, Mahavamsa)",
+  "solution": {
+   "concept": "First Council at Rajagriha (under Ajatashatru), Second at Vaishali (Kalashoka), Third at Pataliputra (Ashoka), Fourth in Kashmir (Kanishka).",
+   "optionNotes": [
+    "Swaps the first two councils: Rajagriha hosted the first council soon after the Buddha's death, Vaishali the second.",
+    "Swaps the third and fourth: Ashoka's council was at Pataliputra, Kanishka's in Kashmir.",
+    "Swaps the first and third: Pataliputra was the Mauryan capital where Ashoka's (third) council met.",
+    "Correct: Rajagriha, Vaishali, Pataliputra, Kashmir."
+   ],
+   "trap": "Link each council with its patron: Ajatashatru–Rajagriha, Kalashoka–Vaishali, Ashoka–Pataliputra, Kanishka–Kashmir."
+  },
+  "hi": {
+   "question": "सूची-I (बौद्ध संगीति) का सूची-II (स्थल) से मिलान कीजिए:\nसूची-I\nA. प्रथम संगीति\nB. द्वितीय संगीति\nC. तृतीय संगीति\nD. चतुर्थ संगीति\nसूची-II\n1. पाटलिपुत्र\n2. कश्मीर\n3. वैशाली\n4. राजगृह",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "concept": "प्रथम संगीति राजगृह में (अजातशत्रु के अधीन), द्वितीय वैशाली में (कालाशोक), तृतीय पाटलिपुत्र में (अशोक), चतुर्थ कश्मीर में (कनिष्क)।",
+   "optionNotes": [
+    "प्रथम दो संगीतियों की अदला-बदली है: बुद्ध की मृत्यु के शीघ्र बाद प्रथम संगीति राजगृह में हुई, द्वितीय वैशाली में।",
+    "तृतीय और चतुर्थ की अदला-बदली है: अशोक की संगीति पाटलिपुत्र में, कनिष्क की कश्मीर में हुई।",
+    "प्रथम और तृतीय की अदला-बदली है: पाटलिपुत्र मौर्य राजधानी थी जहाँ अशोक की (तृतीय) संगीति हुई।",
+    "सही: राजगृह, वैशाली, पाटलिपुत्र, कश्मीर।"
+   ],
+   "trap": "प्रत्येक संगीति को उसके संरक्षक से जोड़ें: अजातशत्रु–राजगृह, कालाशोक–वैशाली, अशोक–पाटलिपुत्र, कनिष्क–कश्मीर।"
+  }
+ },
+ {
+  "id": "GS-GA-0004",
+  "subtopic": "ancient-india",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about Jainism:\nI. Vardhamana Mahavira is regarded as the 24th Tirthankara.\nII. The Jaina canon was finally compiled and written down at a council held at Vallabhi.\nIII. Jainism limits the principle of ahimsa to human beings and animals, excluding plants.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "I only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History Part I, chapter 'Thinkers, Beliefs and Buildings'",
+  "solution": {
+   "concept": "Mahavira was the 24th Tirthankara (Parshvanatha the 23rd). The Svetambara canon was written down at the Vallabhi council (c. 5th–6th century CE). Jaina ahimsa extends to all living beings, including plants and insects.",
+   "optionNotes": [
+    "Leaves out II, but the Vallabhi council (presided over by Devarddhi Kshamashramana) did compile the canon.",
+    "Correct: I and II are true; III is false because Jaina non-violence covers plants and even insects.",
+    "Includes III, which is false, and leaves out the true statement I.",
+    "Includes III, which contradicts the Jaina view that even plants have life (jiva)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT says Jaina non-injury covers 'humans, animals, plants and insects' (so III is false, consistent), but Mahavira as 24th Tirthankara and the Vallabhi compilation are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जैन धर्म के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. वर्धमान महावीर को 24वाँ तीर्थंकर माना जाता है।\nII. जैन आगम का अंतिम संकलन और लेखन वल्लभी में हुई एक सभा में हुआ।\nIII. जैन धर्म अहिंसा के सिद्धांत को मनुष्यों और पशुओं तक सीमित रखता है, पौधों को छोड़कर।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "महावीर 24वें तीर्थंकर थे (पार्श्वनाथ 23वें)। श्वेतांबर आगम वल्लभी सभा (लगभग 5वीं–6ठी शताब्दी ई.) में लिपिबद्ध किया गया। जैन अहिंसा सभी जीवों, पौधों और कीटों तक विस्तृत है।",
+   "optionNotes": [
+    "II को छोड़ देता है, परंतु वल्लभी सभा (अध्यक्ष देवर्धि क्षमाश्रमण) ने आगम का संकलन किया था।",
+    "सही: I और II सत्य हैं; III असत्य है क्योंकि जैन अहिंसा पौधों और कीटों तक भी जाती है।",
+    "III को सम्मिलित करता है, जो असत्य है, और सत्य कथन I को छोड़ देता है।",
+    "III को सम्मिलित करता है, जो जैन मत के विपरीत है कि पौधों में भी जीव है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0005",
+  "subtopic": "ancient-india",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): Most of Ashoka's inscriptions were written in the Prakrit language using the Brahmi script.\nReason (R): Ashoka's inscriptions in the north-western part of the subcontinent were written in the Kharosthi script.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "Ashoka's edicts were mostly in Prakrit in Brahmi; in the north-west they used Kharosthi, and in Afghanistan Aramaic and Greek. Both statements are facts, but R describes a regional exception, so it cannot explain A.",
+   "optionNotes": [
+    "R does not explain why Brahmi was used in most places; it describes a different region.",
+    "Correct: both are true, but the north-western use of Kharosthi does not explain the general use of Brahmi.",
+    "R is true: the Shahbazgarhi and Mansehra edicts are in Kharosthi.",
+    "A is true: Brahmi was the script of most Ashokan edicts (deciphered by James Prinsep in 1838)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs102.txt",
+   "quote": "Most Prakrit inscriptions were written in the Brahmi script; however, some, in the northwest, were written in Kharosthi.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): अशोक के अधिकांश अभिलेख ब्राह्मी लिपि में प्राकृत भाषा में लिखे गए थे।\nकारण (R): उपमहाद्वीप के उत्तर-पश्चिमी भाग में अशोक के अभिलेख खरोष्ठी लिपि में लिखे गए थे।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "अशोक के अधिकांश अभिलेख ब्राह्मी में प्राकृत भाषा में थे; उत्तर-पश्चिम में खरोष्ठी, और अफ़गानिस्तान में अरामाइक तथा यूनानी का प्रयोग हुआ। दोनों कथन तथ्य हैं, परंतु R एक क्षेत्रीय अपवाद बताता है, इसलिए A की व्याख्या नहीं कर सकता।",
+   "optionNotes": [
+    "R यह नहीं बताता कि अधिकांश स्थानों पर ब्राह्मी क्यों प्रयुक्त हुई; वह भिन्न क्षेत्र का वर्णन करता है।",
+    "सही: दोनों सत्य हैं, परंतु उत्तर-पश्चिम में खरोष्ठी का प्रयोग ब्राह्मी के सामान्य प्रयोग की व्याख्या नहीं करता।",
+    "R सत्य है: शाहबाज़गढ़ी और मानसेहरा के अभिलेख खरोष्ठी में हैं।",
+    "A सत्य है: ब्राह्मी अधिकांश अशोक-अभिलेखों की लिपि थी (जिसे जेम्स प्रिंसेप ने 1838 में पढ़ा)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0006",
+  "subtopic": "ancient-india",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following was NOT one of the sixteen Mahajanapadas listed in Buddhist texts such as the Anguttara Nikaya?",
+  "options": [
+   "Avanti",
+   "Kamarupa",
+   "Vatsa",
+   "Kuru"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "The sixteen Mahajanapadas were Anga, Magadha, Kashi, Kosala, Vajji, Malla, Chedi, Vatsa, Kuru, Panchala, Matsya, Surasena, Assaka, Avanti, Gandhara and Kamboja. Kamarupa (Assam) is a later kingdom.",
+   "optionNotes": [
+    "Avanti (capital Ujjayini/Mahishmati) was a Mahajanapada and a rival of Magadha.",
+    "Correct: Kamarupa (ancient Assam) is not in the list; it rose to prominence much later.",
+    "Vatsa (capital Kaushambi) was a Mahajanapada ruled by Udayana.",
+    "Kuru (around Indraprastha/Hastinapura) was a Mahajanapada."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs102.txt",
+   "quote": "sixteen states known as mahajanapadas ... names such as Vajji, Magadha, Koshala, Kuru, Panchala, Gandhara and Avanti occur frequently",
+   "note": "Kuru and Avanti named; Kamarupa is never listed. NCERT does not give the full 16 list.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा अंगुत्तर निकाय जैसे बौद्ध ग्रंथों में सूचीबद्ध सोलह महाजनपदों में से एक नहीं था?",
+   "options": [
+    "अवंति",
+    "कामरूप",
+    "वत्स",
+    "कुरु"
+   ],
+   "concept": "सोलह महाजनपद थे: अंग, मगध, काशी, कोसल, वज्जि, मल्ल, चेदि, वत्स, कुरु, पांचाल, मत्स्य, शूरसेन, अश्मक, अवंति, गांधार और कंबोज। कामरूप (असम) बाद का राज्य है।",
+   "optionNotes": [
+    "अवंति (राजधानी उज्जयिनी/महिष्मती) एक महाजनपद था और मगध का प्रतिद्वंद्वी।",
+    "सही: कामरूप (प्राचीन असम) सूची में नहीं है; इसका उत्कर्ष बहुत बाद में हुआ।",
+    "वत्स (राजधानी कौशांबी) उदयन द्वारा शासित महाजनपद था।",
+    "कुरु (इंद्रप्रस्थ/हस्तिनापुर के आसपास) एक महाजनपद था।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0007",
+  "subtopic": "medieval-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Vijayanagara empire was founded in 1336 by:",
+  "options": [
+   "Krishnadeva Raya of the Tuluva dynasty",
+   "Alauddin Hasan Bahman Shah",
+   "Devaraya II",
+   "Harihara and Bukka of the Sangama dynasty"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'An Imperial Capital: Vijayanagara'",
+  "solution": {
+   "concept": "According to tradition and epigraphic evidence, two brothers, Harihara and Bukka, founded Vijayanagara in 1336 and began the Sangama dynasty.",
+   "optionNotes": [
+    "Krishnadeva Raya (Tuluva dynasty) was its most famous ruler (1509–1529), not its founder.",
+    "Bahman Shah founded the rival Bahmani kingdom in 1347.",
+    "Devaraya II was a later Sangama ruler of the 15th century.",
+    "Correct: Harihara and Bukka founded the empire and the Sangama dynasty."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs203.txt",
+   "quote": "brothers, Harihara and Bukka, founded the Vijayanagara Empire in 1336",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "विजयनगर साम्राज्य की स्थापना 1336 में किसने की?",
+   "options": [
+    "तुलुव वंश के कृष्णदेव राय ने",
+    "अलाउद्दीन हसन बहमन शाह ने",
+    "देवराय द्वितीय ने",
+    "संगम वंश के हरिहर और बुक्का ने"
+   ],
+   "concept": "परंपरा और अभिलेखीय साक्ष्य के अनुसार दो भाइयों, हरिहर और बुक्का, ने 1336 में विजयनगर की स्थापना की और संगम वंश आरंभ किया।",
+   "optionNotes": [
+    "कृष्णदेव राय (तुलुव वंश) इसके सबसे प्रसिद्ध शासक (1509–1529) थे, संस्थापक नहीं।",
+    "बहमन शाह ने 1347 में प्रतिद्वंद्वी बहमनी राज्य की स्थापना की।",
+    "देवराय द्वितीय 15वीं शताब्दी के संगम वंश के परवर्ती शासक थे।",
+    "सही: हरिहर और बुक्का ने साम्राज्य और संगम वंश की स्थापना की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0008",
+  "subtopic": "medieval-india",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following dynasties of the Delhi Sultanate in chronological order:\nI. Khalji\nII. Lodi\nIII. Tughluq\nIV. Sayyid",
+  "options": [
+   "I, III, IV, II",
+   "III, I, IV, II",
+   "I, III, II, IV",
+   "I, IV, III, II"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 7 Our Pasts II, chapter 'The Delhi Sultans'",
+  "solution": {
+   "concept": "After the early Turkish (Mamluk) Sultans came the Khaljis (1290–1320), the Tughluqs (1320–1414), the Sayyids (1414–1451) and the Lodis (1451–1526).",
+   "optionNotes": [
+    "Correct: Khalji → Tughluq → Sayyid → Lodi.",
+    "Puts the Tughluqs before the Khaljis; Ghiyasuddin Tughluq came to power after the Khalji line ended in 1320.",
+    "Places the Lodis before the Sayyids; the Lodis were the last Sultanate dynasty, ended by Babur in 1526.",
+    "Places the Sayyids before the Tughluqs; the Sayyids took over only after Timur's invasion weakened the Tughluqs."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited Class 7 Our Pasts II is unavailable; the downloaded books do not give the Khalji-Tughluq-Sayyid-Lodi order.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "दिल्ली सल्तनत के निम्नलिखित वंशों को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:\nI. खलजी\nII. लोदी\nIII. तुगलक\nIV. सैयद",
+   "options": [
+    "I, III, IV, II",
+    "III, I, IV, II",
+    "I, III, II, IV",
+    "I, IV, III, II"
+   ],
+   "concept": "आरंभिक तुर्क (ममलूक) सुल्तानों के बाद खलजी (1290–1320), तुगलक (1320–1414), सैयद (1414–1451) और लोदी (1451–1526) आए।",
+   "optionNotes": [
+    "सही: खलजी → तुगलक → सैयद → लोदी।",
+    "तुगलकों को खलजियों से पहले रखा गया है; ग़ियासुद्दीन तुगलक 1320 में खलजी वंश समाप्त होने के बाद सत्ता में आया।",
+    "लोदियों को सैयदों से पहले रखा गया है; लोदी सल्तनत का अंतिम वंश था, जिसे बाबर ने 1526 में समाप्त किया।",
+    "सैयदों को तुगलकों से पहले रखा गया है; तैमूर के आक्रमण से तुगलक कमज़ोर हुए तब सैयदों ने सत्ता ली।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0009",
+  "subtopic": "medieval-india",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Sufi saint) with List-II (place of the dargah):\nList-I\nA. Khwaja Muinuddin Chishti\nB. Shaikh Nizamuddin Auliya\nC. Shaikh Salim Chishti\nD. Shaikh Fariduddin Ganj-i Shakar\nList-II\n1. Fatehpur Sikri\n2. Ajmer\n3. Pakpattan\n4. Delhi",
+  "options": [
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-1, C-4, D-3"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Bhakti-Sufi Traditions'",
+  "solution": {
+   "concept": "Muinuddin Chishti's dargah is at Ajmer, Nizamuddin Auliya's in Delhi, Salim Chishti's at Fatehpur Sikri, and Baba Farid's at Pakpattan (Punjab, now in Pakistan).",
+   "optionNotes": [
+    "Swaps Ajmer and Delhi; Muinuddin Chishti settled in Ajmer, Nizamuddin Auliya in Delhi (Ghiyaspur).",
+    "Swaps Fatehpur Sikri and Pakpattan; Akbar built Fatehpur Sikri near Salim Chishti's hospice.",
+    "Correct: Ajmer, Delhi, Fatehpur Sikri, Pakpattan.",
+    "Places Nizamuddin at Fatehpur Sikri and Salim Chishti in Delhi, the reverse of the facts."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs2/lehs202.txt",
+   "quote": "Shaikh Muinuddin Sijzi ... Ajmer; Fariduddin Ganj-i Shakar ... Ajodhan (Pakistan); Nizamuddin Auliya ... Delhi; dargah of Shaikh Salim Chishti ... Fatehpur Sikri",
+   "note": "Ajodhan is the old name of Pakpattan; NCERT does not use 'Pakpattan'.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (सूफ़ी संत) का सूची-II (दरगाह का स्थान) से मिलान कीजिए:\nसूची-I\nA. ख़्वाजा मुईनुद्दीन चिश्ती\nB. शेख़ निज़ामुद्दीन औलिया\nC. शेख़ सलीम चिश्ती\nD. शेख़ फ़रीदुद्दीन गंज-ए-शकर\nसूची-II\n1. फ़तेहपुर सीकरी\n2. अजमेर\n3. पाकपट्टन\n4. दिल्ली",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "concept": "मुईनुद्दीन चिश्ती की दरगाह अजमेर में, निज़ामुद्दीन औलिया की दिल्ली में, सलीम चिश्ती की फ़तेहपुर सीकरी में और बाबा फ़रीद की पाकपट्टन (पंजाब, अब पाकिस्तान में) में है।",
+   "optionNotes": [
+    "अजमेर और दिल्ली की अदला-बदली है; मुईनुद्दीन चिश्ती अजमेर में बसे, निज़ामुद्दीन औलिया दिल्ली (ग़ियासपुर) में।",
+    "फ़तेहपुर सीकरी और पाकपट्टन की अदला-बदली है; अकबर ने सलीम चिश्ती के खानकाह के निकट फ़तेहपुर सीकरी बनवाया।",
+    "सही: अजमेर, दिल्ली, फ़तेहपुर सीकरी, पाकपट्टन।",
+    "निज़ामुद्दीन को फ़तेहपुर सीकरी और सलीम चिश्ती को दिल्ली में रखा गया है, जो तथ्यों के उलट है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0010",
+  "subtopic": "medieval-india",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about Mughal administration:\nI. The mansabdari system was introduced by Akbar.\nII. 'Zat' denoted the number of cavalrymen a mansabdar had to maintain.\nIII. Raja Todar Mal is associated with the revenue survey and assessment (zabt) system under Akbar.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Kings and Chronicles'",
+  "solution": {
+   "concept": "In the mansabdari system, 'zat' was a numerical rank that fixed position and salary, while 'sawar' fixed the number of cavalrymen to be maintained. Todar Mal carried out the revenue survey on which the zabt system was based.",
+   "optionNotes": [
+    "Includes II, but the number of horsemen was given by the sawar rank, not zat.",
+    "Includes the false statement II and leaves out the true statement I.",
+    "Statement II is false, so all three cannot be correct.",
+    "Correct: I and III are true; II confuses zat with sawar."
+   ],
+   "trap": "Zat = personal rank and salary; Sawar = cavalry to be maintained."
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs2/lehs205.txt",
+   "quote": "mansabs comprising two numerical designations: zat ... indicator of position ... and salary ..., and sawar which indicated the number of horsemen",
+   "note": "Confirms II is false; Todar Mal named as Akbar's finance minister; Akbar introducing mansabdari and the zabt system are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मुग़ल प्रशासन के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. मनसबदारी प्रथा अकबर द्वारा आरंभ की गई थी।\nII. 'ज़ात' उन घुड़सवारों की संख्या दर्शाता था जिन्हें मनसबदार को रखना होता था।\nIII. राजा टोडरमल अकबर के अधीन भू-राजस्व सर्वेक्षण और निर्धारण (ज़ब्ती) प्रणाली से जुड़े हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III",
+    "केवल I और III"
+   ],
+   "concept": "मनसबदारी प्रथा में 'ज़ात' संख्यात्मक पद था जो हैसियत और वेतन तय करता था, जबकि 'सवार' रखे जाने वाले घुड़सवारों की संख्या तय करता था। टोडरमल ने वह भू-राजस्व सर्वेक्षण कराया जिस पर ज़ब्ती प्रणाली आधारित थी।",
+   "optionNotes": [
+    "II को सम्मिलित करता है, परंतु घुड़सवारों की संख्या सवार पद से तय होती थी, ज़ात से नहीं।",
+    "असत्य कथन II को सम्मिलित करता है और सत्य कथन I को छोड़ देता है।",
+    "कथन II असत्य है, इसलिए तीनों सही नहीं हो सकते।",
+    "सही: I और III सत्य हैं; II में ज़ात और सवार को मिला दिया गया है।"
+   ],
+   "trap": "ज़ात = व्यक्तिगत पद और वेतन; सवार = रखे जाने वाले घुड़सवार।"
+  }
+ },
+ {
+  "id": "GS-GA-0011",
+  "subtopic": "medieval-india",
+  "type": "assertion-reason",
+  "difficulty": 1,
+  "question": "Assertion (A): Sher Shah Suri issued a silver coin called the rupiya.\nReason (R): Sher Shah Suri was the founder of the Mughal dynasty in India.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 7 Our Pasts II, chapter 'The Mughal Empire'",
+  "solution": {
+   "concept": "Sher Shah Sur (1540–1545), who defeated Humayun, introduced the silver rupiya. He founded the Sur dynasty, which briefly interrupted Mughal rule; the Mughal dynasty was founded by Babur in 1526.",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false, so 'both true' is wrong.",
+    "Correct: A is true (the rupiya), R is false (Babur founded the Mughal dynasty; Sher Shah founded the Sur dynasty).",
+    "A is true: the silver rupiya is one of Sher Shah's best-known reforms."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT says Sher Shah Sur drove Humayun out but never mentions the silver rupiya; Babur founding the Mughal dynasty (R false) is consistent with lehs2/lehs205.txt. Cited Class 7 book unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): शेरशाह सूरी ने रुपया नामक चाँदी का सिक्का चलाया।\nकारण (R): शेरशाह सूरी भारत में मुग़ल वंश का संस्थापक था।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "शेरशाह सूर (1540–1545) ने, जिसने हुमायूँ को पराजित किया, चाँदी का रुपया चलाया। उसने सूर वंश की स्थापना की, जिसने कुछ समय के लिए मुग़ल शासन को बाधित किया; मुग़ल वंश की स्थापना बाबर ने 1526 में की थी।",
+   "optionNotes": [
+    "R असत्य है, इसलिए A की व्याख्या नहीं कर सकता।",
+    "R असत्य है, इसलिए 'दोनों सत्य' गलत है।",
+    "सही: A सत्य है (रुपया), R असत्य है (मुग़ल वंश के संस्थापक बाबर थे; शेरशाह ने सूर वंश की स्थापना की)।",
+    "A सत्य है: चाँदी का रुपया शेरशाह के सबसे प्रसिद्ध सुधारों में से है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0012",
+  "subtopic": "medieval-india",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following monuments was NOT built during the reign of Shah Jahan?",
+  "options": [
+   "Taj Mahal, Agra",
+   "Buland Darwaza, Fatehpur Sikri",
+   "Red Fort (Lal Qila), Delhi",
+   "Jama Masjid, Delhi"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History II, Ch 'Kings and Chronicles'",
+  "solution": {
+   "concept": "The Buland Darwaza was built by Akbar (c. 1575–76) to commemorate his Gujarat victory. The Taj Mahal, Delhi's Red Fort and Jama Masjid belong to Shah Jahan's reign, when he built Shahjahanabad.",
+   "optionNotes": [
+    "The Taj Mahal was built by Shah Jahan as the tomb of Mumtaz Mahal.",
+    "Correct: the Buland Darwaza is Akbar's work at Fatehpur Sikri.",
+    "The Red Fort of Delhi was part of Shah Jahan's new capital Shahjahanabad.",
+    "The Jama Masjid of Delhi was also built by Shah Jahan."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs2/lehs205.txt",
+   "quote": "Buland Darwaza ... was meant to remind visitors of the Mughal victory in Gujarat.",
+   "note": "Shahjahanabad with Red Fort and Jama Masjid also there; Taj Mahal not mentioned. Cited Class 7 book unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा स्मारक शाहजहाँ के शासनकाल में नहीं बना था?",
+   "options": [
+    "ताजमहल, आगरा",
+    "बुलंद दरवाज़ा, फ़तेहपुर सीकरी",
+    "लाल क़िला, दिल्ली",
+    "जामा मस्जिद, दिल्ली"
+   ],
+   "concept": "बुलंद दरवाज़ा अकबर ने अपनी गुजरात विजय की स्मृति में बनवाया (लगभग 1575–76)। ताजमहल, दिल्ली का लाल क़िला और जामा मस्जिद शाहजहाँ के काल के हैं, जब उसने शाहजहाँनाबाद बसाया।",
+   "optionNotes": [
+    "ताजमहल शाहजहाँ ने मुमताज़ महल के मक़बरे के रूप में बनवाया।",
+    "सही: बुलंद दरवाज़ा फ़तेहपुर सीकरी में अकबर की कृति है।",
+    "दिल्ली का लाल क़िला शाहजहाँ की नई राजधानी शाहजहाँनाबाद का भाग था।",
+    "दिल्ली की जामा मस्जिद भी शाहजहाँ ने बनवाई।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0013",
+  "subtopic": "art-culture",
+  "type": "match",
+  "difficulty": 1,
+  "question": "Match List-I (classical dance) with List-II (state of origin):\nList-I\nA. Kathakali\nB. Kuchipudi\nC. Sattriya\nD. Odissi\nList-II\n1. Odisha\n2. Assam\n3. Kerala\n4. Andhra Pradesh",
+  "options": [
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-4, C-2, D-1",
+   "A-3, B-2, C-4, D-1"
+  ],
+  "answer": 2,
+  "source": "Sangeet Natak Akademi: recognised classical dance forms of India",
+  "solution": {
+   "concept": "Kathakali comes from Kerala, Kuchipudi from Andhra Pradesh, Sattriya from the Vaishnava monasteries (sattras) of Assam, and Odissi from Odisha.",
+   "optionNotes": [
+    "Swaps Kathakali and Kuchipudi; Kuchipudi is named after a village in Krishna district of Andhra Pradesh.",
+    "Swaps Sattriya and Odissi; Sattriya was developed by Srimanta Sankaradeva in Assam.",
+    "Correct: Kerala, Andhra Pradesh, Assam, Odisha.",
+    "Puts Kuchipudi in Assam and Sattriya in Andhra Pradesh, the reverse of the facts."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (शास्त्रीय नृत्य) का सूची-II (उद्गम राज्य) से मिलान कीजिए:\nसूची-I\nA. कथकली\nB. कुचिपुड़ी\nC. सत्त्रिया\nD. ओडिसी\nसूची-II\n1. ओडिशा\n2. असम\n3. केरल\n4. आंध्र प्रदेश",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "concept": "कथकली केरल से, कुचिपुड़ी आंध्र प्रदेश से, सत्त्रिया असम के वैष्णव मठों (सत्रों) से, और ओडिसी ओडिशा से है।",
+   "optionNotes": [
+    "कथकली और कुचिपुड़ी की अदला-बदली है; कुचिपुड़ी का नाम आंध्र प्रदेश के कृष्णा जिले के एक गाँव पर पड़ा है।",
+    "सत्त्रिया और ओडिसी की अदला-बदली है; सत्त्रिया को असम में श्रीमंत शंकरदेव ने विकसित किया।",
+    "सही: केरल, आंध्र प्रदेश, असम, ओडिशा।",
+    "कुचिपुड़ी को असम में और सत्त्रिया को आंध्र प्रदेश में रखा गया है, जो तथ्यों के उलट है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0014",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The rock-cut Kailasa temple (Cave 16) at Ellora was built under the patronage of which dynasty?",
+  "options": [
+   "Rashtrakutas",
+   "Chalukyas of Badami",
+   "Pallavas",
+   "Cholas"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 An Introduction to Indian Art Part I, chapter 'Temple Architecture and Sculpture'; ASI / UNESCO World Heritage: Ellora Caves",
+  "solution": {
+   "concept": "The monolithic Kailasa (Kailashanatha) temple at Ellora was carved in the 8th century under the Rashtrakuta king Krishna I.",
+   "optionNotes": [
+    "Correct: it was excavated under Rashtrakuta king Krishna I.",
+    "The Badami Chalukyas built temples at Badami, Aihole and Pattadakal, not the Ellora Kailasa.",
+    "The Pallavas built the Mamallapuram rathas and the Kailasanatha temple at Kanchipuram, a different temple with a similar name.",
+    "The Cholas built structural temples such as the Brihadeshwara at Thanjavur."
+   ],
+   "trap": "Do not confuse the Kailasa at Ellora (Rashtrakuta) with the Kailasanatha at Kanchipuram (Pallava)."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT says only that in the eighth century an entire temple, Kailashnatha, was carved out; Ellora and Rashtrakutas are not named (lehs1/lehs104.txt).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "एलोरा की शैलकृत कैलास मंदिर (गुफा 16) किस वंश के संरक्षण में बनी?",
+   "options": [
+    "राष्ट्रकूट",
+    "बादामी के चालुक्य",
+    "पल्लव",
+    "चोल"
+   ],
+   "concept": "एलोरा का एकाश्म कैलास (कैलाशनाथ) मंदिर 8वीं शताब्दी में राष्ट्रकूट राजा कृष्ण प्रथम के अधीन तराशा गया।",
+   "optionNotes": [
+    "सही: इसकी खुदाई राष्ट्रकूट राजा कृष्ण प्रथम के अधीन हुई।",
+    "बादामी के चालुक्यों ने बादामी, ऐहोल और पट्टदकल में मंदिर बनवाए, एलोरा का कैलास नहीं।",
+    "पल्लवों ने महाबलीपुरम के रथ और कांचीपुरम का कैलासनाथ मंदिर बनवाया, जो समान नाम वाला भिन्न मंदिर है।",
+    "चोलों ने तंजावुर का बृहदीश्वर जैसे संरचनात्मक मंदिर बनवाए।"
+   ],
+   "trap": "एलोरा के कैलास (राष्ट्रकूट) को कांचीपुरम के कैलासनाथ (पल्लव) से न मिलाएँ।"
+  }
+ },
+ {
+  "id": "GS-GA-0015",
+  "subtopic": "art-culture",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following temples is NOT built in the Nagara style of temple architecture?",
+  "options": [
+   "Kandariya Mahadeva Temple, Khajuraho",
+   "Lingaraja Temple, Bhubaneswar",
+   "Brihadeshwara Temple, Thanjavur",
+   "Sun Temple, Konark"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 An Introduction to Indian Art Part I, chapter 'Temple Architecture and Sculpture'",
+  "solution": {
+   "concept": "North Indian temples follow the Nagara style with a curvilinear shikhara; South Indian temples follow the Dravida style with a pyramidal vimana and gopurams. The Brihadeshwara (Rajarajeshwara) temple of the Cholas is a classic Dravida temple.",
+   "optionNotes": [
+    "Kandariya Mahadeva (Chandela, Khajuraho) is a classic Nagara temple.",
+    "Lingaraja is a Nagara temple of the Kalinga (Odishan) sub-type.",
+    "Correct: the Brihadeshwara temple is the leading example of the Dravida style.",
+    "The Konark Sun temple also belongs to the Odishan branch of the Nagara style."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "No NCERT text on Nagara vs Dravida styles (Class 11 Indian Art book downloaded only for prehistoric and Indus chapters); Brihadishvara temple appears only in passing in lehs2/lehs203.txt.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा मंदिर मंदिर वास्तुकला की नागर शैली में नहीं बना है?",
+   "options": [
+    "कंदरिया महादेव मंदिर, खजुराहो",
+    "लिंगराज मंदिर, भुवनेश्वर",
+    "बृहदीश्वर मंदिर, तंजावुर",
+    "सूर्य मंदिर, कोणार्क"
+   ],
+   "concept": "उत्तर भारतीय मंदिर वक्ररेखीय शिखर वाली नागर शैली के हैं; दक्षिण भारतीय मंदिर पिरामिडीय विमान और गोपुरम वाली द्रविड़ शैली के हैं। चोलों का बृहदीश्वर (राजराजेश्वर) मंदिर द्रविड़ शैली का उत्कृष्ट उदाहरण है।",
+   "optionNotes": [
+    "कंदरिया महादेव (चंदेल, खजुराहो) नागर शैली का उत्कृष्ट मंदिर है।",
+    "लिंगराज कलिंग (ओडिशा) उप-प्रकार का नागर मंदिर है।",
+    "सही: बृहदीश्वर मंदिर द्रविड़ शैली का प्रमुख उदाहरण है।",
+    "कोणार्क का सूर्य मंदिर भी नागर शैली की ओडिशा शाखा का है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0016",
+  "subtopic": "modern-colonial",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following events in chronological order:\nI. Permanent Settlement of Bengal\nII. Battle of Buxar\nIII. Battle of Plassey\nIV. Annexation of Satara under the Doctrine of Lapse",
+  "options": [
+   "III, II, I, IV",
+   "II, III, I, IV",
+   "III, I, II, IV",
+   "III, II, IV, I"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'From Trade to Territory'; Permanent Settlement 1793 in Class 12 Themes III 'Colonialism and the Countryside'",
+  "solution": {
+   "concept": "Plassey (1757) → Buxar (1764) → Permanent Settlement by Cornwallis (1793) → Satara annexed by Dalhousie under the Doctrine of Lapse (1848).",
+   "optionNotes": [
+    "Correct: 1757, 1764, 1793, 1848.",
+    "Puts Buxar (1764) before Plassey (1757).",
+    "Puts the Permanent Settlement (1793) before Buxar (1764).",
+    "Puts the annexation of Satara (1848, Dalhousie) before the Permanent Settlement (1793, Cornwallis)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess202.txt",
+   "quote": "The Battle of Plassey ... 1757 ... battle fought at Buxar (1764) ... Satara (1848)",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित घटनाओं को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:\nI. बंगाल का स्थायी बंदोबस्त\nII. बक्सर का युद्ध\nIII. प्लासी का युद्ध\nIV. व्यपगत सिद्धांत के अंतर्गत सतारा का विलय",
+   "options": [
+    "III, II, I, IV",
+    "II, III, I, IV",
+    "III, I, II, IV",
+    "III, II, IV, I"
+   ],
+   "concept": "प्लासी (1757) → बक्सर (1764) → कॉर्नवालिस का स्थायी बंदोबस्त (1793) → डलहौज़ी द्वारा व्यपगत सिद्धांत के अंतर्गत सतारा का विलय (1848)।",
+   "optionNotes": [
+    "सही: 1757, 1764, 1793, 1848।",
+    "बक्सर (1764) को प्लासी (1757) से पहले रखा गया है।",
+    "स्थायी बंदोबस्त (1793) को बक्सर (1764) से पहले रखा गया है।",
+    "सतारा का विलय (1848, डलहौज़ी) स्थायी बंदोबस्त (1793, कॉर्नवालिस) से पहले रखा गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0017",
+  "subtopic": "modern-colonial",
+  "type": "match",
+  "difficulty": 1,
+  "question": "Match List-I (leader of the Revolt of 1857) with List-II (centre of the revolt):\nList-I\nA. Rani Lakshmibai\nB. Kunwar Singh\nC. Begum Hazrat Mahal\nD. Nana Saheb\nList-II\n1. Lucknow\n2. Arrah (Bihar)\n3. Kanpur\n4. Jhansi",
+  "options": [
+   "A-4, B-3, C-1, D-2",
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-3, D-1",
+   "A-4, B-2, C-1, D-3"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Themes in Indian History III, Ch 'Rebels and the Raj'",
+  "solution": {
+   "concept": "Rani Lakshmibai led at Jhansi, Kunwar Singh (a zamindar of Jagdishpur) at Arrah in Bihar, Begum Hazrat Mahal at Lucknow, and Nana Saheb (adopted son of Peshwa Baji Rao II) at Kanpur.",
+   "optionNotes": [
+    "Swaps Kunwar Singh and Nana Saheb; Kunwar Singh fought in Bihar, Nana Saheb at Kanpur.",
+    "Swaps Rani Lakshmibai and Kunwar Singh.",
+    "Swaps Lucknow and Kanpur; Begum Hazrat Mahal ruled from Lucknow in the name of her son Birjis Qadr.",
+    "Correct: Jhansi, Arrah, Lucknow, Kanpur."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs3/lehs302.txt",
+   "quote": "In Jhansi, the rani ... Kunwar Singh, a local zamindar in Arrah in Bihar ... Begum Hazrat Mahal ... Lucknow ... Nana Sahib",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (1857 के विद्रोह के नेता) का सूची-II (विद्रोह का केंद्र) से मिलान कीजिए:\nसूची-I\nA. रानी लक्ष्मीबाई\nB. कुँवर सिंह\nC. बेगम हज़रत महल\nD. नाना साहब\nसूची-II\n1. लखनऊ\n2. आरा (बिहार)\n3. कानपुर\n4. झाँसी",
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-2, C-1, D-3"
+   ],
+   "concept": "रानी लक्ष्मीबाई ने झाँसी में, कुँवर सिंह (जगदीशपुर के ज़मींदार) ने बिहार के आरा में, बेगम हज़रत महल ने लखनऊ में, और नाना साहब (पेशवा बाजीराव द्वितीय के दत्तक पुत्र) ने कानपुर में नेतृत्व किया।",
+   "optionNotes": [
+    "कुँवर सिंह और नाना साहब की अदला-बदली है; कुँवर सिंह बिहार में लड़े, नाना साहब कानपुर में।",
+    "रानी लक्ष्मीबाई और कुँवर सिंह की अदला-बदली है।",
+    "लखनऊ और कानपुर की अदला-बदली है; बेगम हज़रत महल ने अपने पुत्र बिरजिस क़द्र के नाम पर लखनऊ से शासन किया।",
+    "सही: झाँसी, आरा, लखनऊ, कानपुर।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0018",
+  "subtopic": "modern-colonial",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following pairs (organisation – founder):\nI. Brahmo Samaj – Raja Rammohun Roy\nII. Arya Samaj – Swami Dayanand Saraswati\nIII. Satyashodhak Samaj – Jyotirao Phule\nIV. Ramakrishna Mission – Keshab Chandra Sen\nWhich of the pairs given above are correctly matched?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'Women, Caste and Reform'",
+  "solution": {
+   "concept": "Rammohun Roy founded the Brahmo Sabha (1828), Dayanand Saraswati the Arya Samaj (1875), Jyotirao Phule the Satyashodhak Samaj (1873), and Swami Vivekananda the Ramakrishna Mission (1897).",
+   "optionNotes": [
+    "Leaves out III, but Phule did found the Satyashodhak Samaj.",
+    "Correct: only IV is wrong; the Ramakrishna Mission was founded by Swami Vivekananda.",
+    "Includes IV and leaves out I; Keshab Chandra Sen was a Brahmo leader, not the founder of the Ramakrishna Mission.",
+    "IV is wrongly matched, so all four cannot be correct."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess207.txt",
+   "quote": "Raja Rammohun Roy ... founded ... Brahmo Sabha; Swami Dayanand Saraswati ... founded the Arya Samaj; Satyashodhak Samaj, an association Phule founded",
+   "note": "Ramakrishna Mission is tied to Vivekananda, not Keshab Chandra Sen, so IV is wrong as keyed.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित युग्मों (संगठन – संस्थापक) पर विचार कीजिए:\nI. ब्रह्म समाज – राजा राममोहन राय\nII. आर्य समाज – स्वामी दयानंद सरस्वती\nIII. सत्यशोधक समाज – ज्योतिराव फुले\nIV. रामकृष्ण मिशन – केशव चंद्र सेन\nउपर्युक्त युग्मों में से कौन-से सही सुमेलित हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, II और III",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "राममोहन राय ने ब्रह्म सभा (1828), दयानंद सरस्वती ने आर्य समाज (1875), ज्योतिराव फुले ने सत्यशोधक समाज (1873), और स्वामी विवेकानंद ने रामकृष्ण मिशन (1897) की स्थापना की।",
+   "optionNotes": [
+    "III को छोड़ देता है, परंतु फुले ने सत्यशोधक समाज की स्थापना की थी।",
+    "सही: केवल IV गलत है; रामकृष्ण मिशन की स्थापना स्वामी विवेकानंद ने की।",
+    "IV को सम्मिलित करता है और I को छोड़ देता है; केशव चंद्र सेन ब्रह्म समाज के नेता थे, रामकृष्ण मिशन के संस्थापक नहीं।",
+    "IV गलत सुमेलित है, इसलिए चारों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0019",
+  "subtopic": "national-movement",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who presided over the first session of the Indian National Congress held at Bombay in December 1885?",
+  "options": [
+   "Dadabhai Naoroji",
+   "W.C. Bonnerjee",
+   "A.O. Hume",
+   "Surendranath Banerjee"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 8 Our Pasts III, chapter 'The Making of the National Movement: 1870s–1947'",
+  "solution": {
+   "concept": "The first session of the INC met at Bombay in December 1885 with 72 delegates and was presided over by Womesh Chandra Bonnerjee.",
+   "optionNotes": [
+    "Dadabhai Naoroji presided over the second session (Calcutta, 1886).",
+    "Correct: W.C. Bonnerjee presided over the first session.",
+    "A.O. Hume, a retired civil servant, helped organise the Congress but did not preside over the first session.",
+    "Surendranath Banerjee led the Indian Association and joined the Congress later; he did not preside in 1885."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT gives Bombay, December 1885, 72 delegates and names W.C. Bonnerji among early leaders, but never says who presided (hess2/hess205.txt).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "दिसंबर 1885 में बंबई में हुए भारतीय राष्ट्रीय कांग्रेस के प्रथम अधिवेशन की अध्यक्षता किसने की?",
+   "options": [
+    "दादाभाई नौरोजी",
+    "डब्ल्यू.सी. बनर्जी",
+    "ए.ओ. ह्यूम",
+    "सुरेंद्रनाथ बनर्जी"
+   ],
+   "concept": "INC का प्रथम अधिवेशन दिसंबर 1885 में बंबई में 72 प्रतिनिधियों के साथ हुआ और इसकी अध्यक्षता व्योमेश चंद्र बनर्जी ने की।",
+   "optionNotes": [
+    "दादाभाई नौरोजी ने दूसरे अधिवेशन (कलकत्ता, 1886) की अध्यक्षता की।",
+    "सही: डब्ल्यू.सी. बनर्जी ने प्रथम अधिवेशन की अध्यक्षता की।",
+    "ए.ओ. ह्यूम, एक सेवानिवृत्त सिविल सेवक, ने कांग्रेस के गठन में सहायता की, परंतु प्रथम अधिवेशन की अध्यक्षता नहीं की।",
+    "सुरेंद्रनाथ बनर्जी ने इंडियन एसोसिएशन का नेतृत्व किया और बाद में कांग्रेस में आए; उन्होंने 1885 में अध्यक्षता नहीं की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0020",
+  "subtopic": "national-movement",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following events in chronological order:\nI. Dandi March\nII. Jallianwala Bagh massacre\nIII. Champaran Satyagraha\nIV. Chauri Chaura incident",
+  "options": [
+   "II, III, IV, I",
+   "III, IV, II, I",
+   "III, II, I, IV",
+   "III, II, IV, I"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 India and the Contemporary World II, Ch 'Nationalism in India'; Class 8 Our Pasts III",
+  "solution": {
+   "concept": "Champaran (1917) → Jallianwala Bagh (13 April 1919) → Chauri Chaura (February 1922) → Dandi March (March–April 1930).",
+   "optionNotes": [
+    "Puts Jallianwala Bagh (1919) before Champaran (1917).",
+    "Puts Chauri Chaura (1922) before Jallianwala Bagh (1919).",
+    "Puts the Dandi March (1930) before Chauri Chaura (1922).",
+    "Correct: 1917, 1919, 1922, 1930."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "Gandhi ... called off the Non-Cooperation Movement when in February 1922 a crowd of peasants set fire to a police station in Chauri Chaura",
+   "note": "Champaran, Jallianwala Bagh, Chauri Chaura and Dandi (1930) all in jess3/jess302.txt, lehs3/lehs303.txt.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित घटनाओं को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:\nI. दांडी मार्च\nII. जलियाँवाला बाग हत्याकांड\nIII. चंपारण सत्याग्रह\nIV. चौरी चौरा घटना",
+   "options": [
+    "II, III, IV, I",
+    "III, IV, II, I",
+    "III, II, I, IV",
+    "III, II, IV, I"
+   ],
+   "concept": "चंपारण (1917) → जलियाँवाला बाग (13 अप्रैल 1919) → चौरी चौरा (फ़रवरी 1922) → दांडी मार्च (मार्च–अप्रैल 1930)।",
+   "optionNotes": [
+    "जलियाँवाला बाग (1919) को चंपारण (1917) से पहले रखा गया है।",
+    "चौरी चौरा (1922) को जलियाँवाला बाग (1919) से पहले रखा गया है।",
+    "दांडी मार्च (1930) को चौरी चौरा (1922) से पहले रखा गया है।",
+    "सही: 1917, 1919, 1922, 1930।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0021",
+  "subtopic": "national-movement",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (event) with List-II (year):\nList-I\nA. Surat split in the Congress\nB. Lucknow Pact\nC. Purna Swaraj resolution at Lahore\nD. Karachi resolution on Fundamental Rights\nList-II\n1. 1929\n2. 1907\n3. 1916\n4. 1931",
+  "options": [
+   "A-2, B-3, C-1, D-4",
+   "A-3, B-2, C-1, D-4",
+   "A-2, B-3, C-4, D-1",
+   "A-2, B-1, C-3, D-4"
+  ],
+  "answer": 0,
+  "source": "Bipan Chandra et al., India's Struggle for Independence; NCERT Class 12 Themes in Indian History Part III, chapter 'Mahatma Gandhi and the Nationalist Movement'",
+  "solution": {
+   "concept": "Surat split between Moderates and Extremists – 1907; Lucknow Pact between Congress and Muslim League – 1916; Purna Swaraj at Lahore under Nehru – December 1929; Karachi session resolution on Fundamental Rights and Economic Policy – 1931.",
+   "optionNotes": [
+    "Correct: 1907, 1916, 1929, 1931.",
+    "Swaps Surat (1907) and Lucknow (1916).",
+    "Swaps Lahore (1929) and Karachi (1931).",
+    "Puts the Lucknow Pact in 1929 and Lahore in 1916; Lahore's Purna Swaraj resolution came just before the Civil Disobedience Movement."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Surat split 1907 (hess2/hess205.txt) and Lahore Purna Swaraj Dec 1929 (jess3/jess302.txt) found; Lucknow Pact year 1916 and Karachi 1931 Fundamental Rights resolution are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (घटना) का सूची-II (वर्ष) से मिलान कीजिए:\nसूची-I\nA. कांग्रेस में सूरत का विभाजन\nB. लखनऊ समझौता\nC. लाहौर में पूर्ण स्वराज प्रस्ताव\nD. मौलिक अधिकारों पर कराची प्रस्ताव\nसूची-II\n1. 1929\n2. 1907\n3. 1916\n4. 1931",
+   "options": [
+    "A-2, B-3, C-1, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "concept": "नरमपंथियों और गरमपंथियों के बीच सूरत विभाजन – 1907; कांग्रेस और मुस्लिम लीग के बीच लखनऊ समझौता – 1916; नेहरू की अध्यक्षता में लाहौर में पूर्ण स्वराज – दिसंबर 1929; मौलिक अधिकारों और आर्थिक नीति पर कराची अधिवेशन का प्रस्ताव – 1931।",
+   "optionNotes": [
+    "सही: 1907, 1916, 1929, 1931।",
+    "सूरत (1907) और लखनऊ (1916) की अदला-बदली है।",
+    "लाहौर (1929) और कराची (1931) की अदला-बदली है।",
+    "लखनऊ समझौते को 1929 में और लाहौर को 1916 में रखा गया है; लाहौर का पूर्ण स्वराज प्रस्ताव सविनय अवज्ञा आंदोलन से ठीक पहले आया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0022",
+  "subtopic": "national-movement",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Quit India Movement:\nI. The Quit India resolution was passed by the AICC at Bombay in August 1942.\nII. Gandhiji gave the call 'Do or Die' for this movement.\nIII. It was launched after the failure of the Cripps Mission.\nIV. The Muslim League gave full support to the movement.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 India and the Contemporary World II, Ch 'Nationalism in India'",
+  "solution": {
+   "concept": "After the Cripps Mission (March–April 1942) failed, the AICC passed the Quit India resolution at Bombay on 8 August 1942 and Gandhiji gave the call 'Do or Die'. The Muslim League stayed away from the movement.",
+   "optionNotes": [
+    "Leaves out III, but the failure of the Cripps Mission directly preceded the movement.",
+    "Includes IV, which is false, and leaves out the true statement I.",
+    "Correct: I, II and III are true; the League did not support the movement.",
+    "IV is false, so all four cannot be correct."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jess3/jess302.txt",
+   "quote": "After the failure of the Cripps Mission ... 8 August 1942 in Bombay, the All India Congress Committee ... 'Do or Die' speech",
+   "note": "Muslim League support (IV) not examined in detail; key consistent.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत छोड़ो आंदोलन के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. भारत छोड़ो प्रस्ताव अगस्त 1942 में बंबई में AICC द्वारा पारित किया गया।\nII. गांधीजी ने इस आंदोलन के लिए 'करो या मरो' का आह्वान किया।\nIII. यह क्रिप्स मिशन की विफलता के बाद आरंभ हुआ।\nIV. मुस्लिम लीग ने आंदोलन को पूर्ण समर्थन दिया।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II, III और IV",
+    "केवल I, II और III",
+    "I, II, III और IV"
+   ],
+   "concept": "क्रिप्स मिशन (मार्च–अप्रैल 1942) की विफलता के बाद AICC ने 8 अगस्त 1942 को बंबई में भारत छोड़ो प्रस्ताव पारित किया और गांधीजी ने 'करो या मरो' का आह्वान किया। मुस्लिम लीग आंदोलन से दूर रही।",
+   "optionNotes": [
+    "III को छोड़ देता है, परंतु क्रिप्स मिशन की विफलता आंदोलन से ठीक पहले की घटना थी।",
+    "IV को सम्मिलित करता है, जो असत्य है, और सत्य कथन I को छोड़ देता है।",
+    "सही: I, II और III सत्य हैं; लीग ने आंदोलन का समर्थन नहीं किया।",
+    "IV असत्य है, इसलिए चारों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0023",
+  "subtopic": "national-movement",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Mahatma Gandhi called off the Non-Cooperation Movement in February 1922.\nReason (R): At Chauri Chaura, a crowd set fire to a police station, killing several policemen.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "Gandhiji withdrew the Non-Cooperation Movement because it was turning violent; the immediate trigger was the Chauri Chaura incident (Gorakhpur district, February 1922), in which a crowd burnt the police station and policemen were killed.",
+   "optionNotes": [
+    "Correct: the violence at Chauri Chaura was the reason Gandhiji withdrew the movement.",
+    "R is the direct cause of A, so 'not the correct explanation' is wrong.",
+    "R is true: the police station at Chauri Chaura was burnt in February 1922.",
+    "A is true: the movement was withdrawn in February 1922."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "He abruptly called off the Non-Cooperation Movement when in February 1922 a crowd of peasants set fire to a police station in Chauri Chaura. Twenty-two policemen were killed",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): महात्मा गांधी ने फ़रवरी 1922 में असहयोग आंदोलन वापस ले लिया।\nकारण (R): चौरी चौरा में भीड़ ने थाने में आग लगा दी, जिसमें कई पुलिसकर्मी मारे गए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "गांधीजी ने असहयोग आंदोलन इसलिए वापस लिया क्योंकि वह हिंसक होता जा रहा था; तात्कालिक कारण चौरी चौरा की घटना (गोरखपुर ज़िला, फ़रवरी 1922) थी, जिसमें भीड़ ने थाना जला दिया और पुलिसकर्मी मारे गए।",
+   "optionNotes": [
+    "सही: चौरी चौरा की हिंसा ही वह कारण थी जिससे गांधीजी ने आंदोलन वापस लिया।",
+    "R, A का प्रत्यक्ष कारण है, इसलिए 'सही व्याख्या नहीं' कहना गलत है।",
+    "R सत्य है: चौरी चौरा का थाना फ़रवरी 1922 में जलाया गया।",
+    "A सत्य है: आंदोलन फ़रवरी 1922 में वापस लिया गया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0024",
+  "subtopic": "national-movement",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following leaders was NOT a 'Moderate' in the early Congress?",
+  "options": [
+   "Gopal Krishna Gokhale",
+   "Pherozeshah Mehta",
+   "Dadabhai Naoroji",
+   "Bal Gangadhar Tilak"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 8 Our Pasts III, Ch 'The Making of the National Movement'",
+  "solution": {
+   "concept": "The Moderates believed in petitions and constitutional methods. Tilak, with Lala Lajpat Rai and Bipin Chandra Pal (Lal-Bal-Pal), led the Radicals or Extremists ('Swaraj is my birthright').",
+   "optionNotes": [
+    "Gokhale was a leading Moderate and Gandhiji's political guru.",
+    "Pherozeshah Mehta was a prominent Moderate from Bombay.",
+    "Dadabhai Naoroji, author of the 'drain theory', was a Moderate.",
+    "Correct: Tilak was a leading Radical (Extremist), not a Moderate."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hess2/hess205.txt",
+   "quote": "Bepin Chandra Pal, Bal Gangadhar Tilak and Lala Lajpat Rai ... were beginning to explore more radical objectives ... criticised the Moderates for their politics of prayers",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा नेता आरंभिक कांग्रेस में 'नरमपंथी' नहीं था?",
+   "options": [
+    "गोपाल कृष्ण गोखले",
+    "फ़िरोज़शाह मेहता",
+    "दादाभाई नौरोजी",
+    "बाल गंगाधर तिलक"
+   ],
+   "concept": "नरमपंथी याचिकाओं और संवैधानिक तरीकों में विश्वास करते थे। तिलक ने लाला लाजपत राय और बिपिन चंद्र पाल (लाल-बाल-पाल) के साथ उग्रपंथियों/गरमपंथियों का नेतृत्व किया ('स्वराज मेरा जन्मसिद्ध अधिकार है')।",
+   "optionNotes": [
+    "गोखले प्रमुख नरमपंथी और गांधीजी के राजनीतिक गुरु थे।",
+    "फ़िरोज़शाह मेहता बंबई के प्रमुख नरमपंथी थे।",
+    "'धन-निकासी सिद्धांत' के प्रवर्तक दादाभाई नौरोजी नरमपंथी थे।",
+    "सही: तिलक प्रमुख उग्रपंथी (गरमपंथी) थे, नरमपंथी नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0025",
+  "subtopic": "planning",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "NITI Aayog replaced the Planning Commission with effect from:",
+  "options": [
+   "15 August 2014",
+   "1 January 2015",
+   "1 April 2015",
+   "26 January 2015"
+  ],
+  "answer": 1,
+  "source": "Government of India, Cabinet Secretariat Resolution constituting NITI Aayog, 1 January 2015",
+  "solution": {
+   "concept": "NITI Aayog (National Institution for Transforming India) was set up by a Union Cabinet resolution dated 1 January 2015, replacing the Planning Commission (1950).",
+   "optionNotes": [
+    "15 August 2014 is when the Prime Minister announced the Planning Commission would be replaced, not when NITI Aayog was set up.",
+    "Correct: it was constituted on 1 January 2015.",
+    "1 April 2015 is the start of a financial year; it is not the constitution date.",
+    "26 January 2015 (Republic Day) has no link with NITI Aayog's formation."
+   ],
+   "trap": "Announcement (Independence Day 2014) and constitution (1 January 2015) are different dates."
+  },
+  "hi": {
+   "question": "नीति आयोग ने किस तिथि से प्रभावी रूप में योजना आयोग का स्थान लिया?",
+   "options": [
+    "15 अगस्त 2014",
+    "1 जनवरी 2015",
+    "1 अप्रैल 2015",
+    "26 जनवरी 2015"
+   ],
+   "concept": "नीति आयोग (भारत को रूपांतरित करने हेतु राष्ट्रीय संस्था) की स्थापना 1 जनवरी 2015 के केंद्रीय मंत्रिमंडल प्रस्ताव द्वारा हुई, जिसने योजना आयोग (1950) का स्थान लिया।",
+   "optionNotes": [
+    "15 अगस्त 2014 को प्रधानमंत्री ने योजना आयोग के स्थान पर नई संस्था की घोषणा की थी, यह नीति आयोग की स्थापना की तिथि नहीं है।",
+    "सही: इसका गठन 1 जनवरी 2015 को हुआ।",
+    "1 अप्रैल 2015 वित्तीय वर्ष का आरंभ है; यह गठन की तिथि नहीं है।",
+    "26 जनवरी 2015 (गणतंत्र दिवस) का नीति आयोग के गठन से कोई संबंध नहीं है।"
+   ],
+   "trap": "घोषणा (स्वतंत्रता दिवस 2014) और गठन (1 जनवरी 2015) भिन्न तिथियाँ हैं।"
+  }
+ },
+ {
+  "id": "GS-GA-0026",
+  "subtopic": "planning",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Five Year Plan) with List-II (main feature or theme):\nList-I\nA. First Plan (1951–56)\nB. Second Plan (1956–61)\nC. Eleventh Plan (2007–12)\nD. Twelfth Plan (2012–17)\nList-II\n1. Mahalanobis model, emphasis on heavy industry\n2. Priority to agriculture and irrigation, based on the Harrod–Domar model\n3. 'Towards faster and more inclusive growth'\n4. 'Faster, more inclusive and sustainable growth'",
+  "options": [
+   "A-1, B-2, C-3, D-4",
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-1, C-3, D-4",
+   "A-1, B-2, C-4, D-3"
+  ],
+  "answer": 2,
+  "source": "Planning Commission of India, Five Year Plan documents (First, Second, Eleventh, Twelfth)",
+  "solution": {
+   "concept": "The First Plan stressed agriculture and irrigation; the Second (P.C. Mahalanobis) stressed heavy industry. The Eleventh Plan's title was 'Towards Faster and More Inclusive Growth' and the Twelfth's 'Faster, More Inclusive and Sustainable Growth'.",
+   "optionNotes": [
+    "Swaps the first two plans; the Mahalanobis model belongs to the Second Plan.",
+    "Swaps the themes of the Eleventh and Twelfth Plans; 'sustainable' was added in the Twelfth.",
+    "Correct: A-2, B-1, C-3, D-4.",
+    "Gets both pairs reversed."
+   ],
+   "trap": "The word 'sustainable' entered the plan title only with the Twelfth Plan."
+  },
+  "hi": {
+   "question": "सूची-I (पंचवर्षीय योजना) का सूची-II (मुख्य विशेषता या विषय) से मिलान कीजिए:\nसूची-I\nA. प्रथम योजना (1951–56)\nB. द्वितीय योजना (1956–61)\nC. ग्यारहवीं योजना (2007–12)\nD. बारहवीं योजना (2012–17)\nसूची-II\n1. महालनोबिस मॉडल, भारी उद्योग पर बल\n2. हैरोड–डोमर मॉडल पर आधारित, कृषि और सिंचाई को प्राथमिकता\n3. 'तीव्रतर और अधिक समावेशी विकास की ओर'\n4. 'तीव्रतर, अधिक समावेशी और सतत विकास'",
+   "options": [
+    "A-1, B-2, C-3, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "concept": "प्रथम योजना में कृषि और सिंचाई पर बल था; द्वितीय (पी.सी. महालनोबिस) में भारी उद्योग पर। ग्यारहवीं योजना का शीर्षक 'तीव्रतर और अधिक समावेशी विकास की ओर' और बारहवीं का 'तीव्रतर, अधिक समावेशी और सतत विकास' था।",
+   "optionNotes": [
+    "प्रथम दो योजनाओं की अदला-बदली है; महालनोबिस मॉडल द्वितीय योजना का है।",
+    "ग्यारहवीं और बारहवीं योजनाओं के विषयों की अदला-बदली है; 'सतत' शब्द बारहवीं में जोड़ा गया।",
+    "सही: A-2, B-1, C-3, D-4।",
+    "दोनों युग्म उलट गए हैं।"
+   ],
+   "trap": "'सतत' शब्द योजना के शीर्षक में केवल बारहवीं योजना के साथ आया।"
+  }
+ },
+ {
+  "id": "GS-GA-0027",
+  "subtopic": "planning",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "The three Annual Plans of 1966–69, often called the 'Plan Holiday', came between which two Five Year Plans?",
+  "options": [
+   "Third and Fourth Plans",
+   "Second and Third Plans",
+   "Fourth and Fifth Plans",
+   "Fifth and Sixth Plans"
+  ],
+  "answer": 0,
+  "source": "Planning Commission of India, Fourth Five Year Plan document (Introduction)",
+  "solution": {
+   "concept": "The Third Plan (1961–66) was hit by the 1962 and 1965 wars and droughts, so the Fourth Plan was postponed and three Annual Plans (1966–69) were run before it began in 1969.",
+   "optionNotes": [
+    "Correct: between the Third (ended 1966) and the Fourth (began 1969).",
+    "The Second Plan ended in 1961 and the Third began immediately in 1961.",
+    "The Fourth Plan (1969–74) was followed directly by the Fifth (1974–79).",
+    "The Fifth and Sixth Plans were separated by the Rolling Plan (1978–80), not the 1966–69 Plan Holiday."
+   ],
+   "trap": "Plan Holiday = 1966–69; Rolling Plan = 1978–80."
+  },
+  "hi": {
+   "question": "1966–69 की तीन वार्षिक योजनाएँ, जिन्हें प्रायः 'योजना अवकाश' कहा जाता है, किन दो पंचवर्षीय योजनाओं के बीच आईं?",
+   "options": [
+    "तीसरी और चौथी योजना",
+    "दूसरी और तीसरी योजना",
+    "चौथी और पाँचवीं योजना",
+    "पाँचवीं और छठी योजना"
+   ],
+   "concept": "तीसरी योजना (1961–66) 1962 और 1965 के युद्धों और सूखे से प्रभावित हुई, इसलिए चौथी योजना स्थगित हुई और 1969 में उसके आरंभ से पहले तीन वार्षिक योजनाएँ (1966–69) चलाई गईं।",
+   "optionNotes": [
+    "सही: तीसरी (1966 में समाप्त) और चौथी (1969 में आरंभ) के बीच।",
+    "दूसरी योजना 1961 में समाप्त हुई और तीसरी तुरंत 1961 में आरंभ हुई।",
+    "चौथी योजना (1969–74) के बाद सीधे पाँचवीं (1974–79) आई।",
+    "पाँचवीं और छठी योजनाओं के बीच रोलिंग योजना (1978–80) थी, 1966–69 का योजना अवकाश नहीं।"
+   ],
+   "trap": "योजना अवकाश = 1966–69; रोलिंग योजना = 1978–80।"
+  }
+ },
+ {
+  "id": "GS-GA-0028",
+  "subtopic": "national-income",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Gross National Product (GNP) of a country is obtained from its Gross Domestic Product (GDP) by:",
+  "options": [
+   "subtracting depreciation",
+   "adding net indirect taxes",
+   "adding net factor income from abroad",
+   "subtracting net exports"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Introductory Macroeconomics, chapter 'National Income Accounting'",
+  "solution": {
+   "concept": "GDP measures output produced within the domestic territory. GNP = GDP + net factor income from abroad (factor income earned by residents abroad minus factor income paid to non-residents).",
+   "optionNotes": [
+    "Subtracting depreciation gives Net Domestic Product, not GNP.",
+    "Net indirect taxes convert values at factor cost to market prices; they do not change domestic into national.",
+    "Correct: GNP = GDP + NFIA.",
+    "Net exports are already a part of GDP by the expenditure method; subtracting them does not give GNP."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किसी देश का सकल राष्ट्रीय उत्पाद (GNP) उसके सकल घरेलू उत्पाद (GDP) से कैसे प्राप्त होता है?",
+   "options": [
+    "मूल्यह्रास घटाकर",
+    "शुद्ध अप्रत्यक्ष कर जोड़कर",
+    "विदेशों से शुद्ध कारक आय जोड़कर",
+    "शुद्ध निर्यात घटाकर"
+   ],
+   "concept": "GDP घरेलू क्षेत्र के भीतर उत्पादित उत्पादन को मापता है। GNP = GDP + विदेशों से शुद्ध कारक आय (निवासियों द्वारा विदेश में अर्जित कारक आय घटा अनिवासियों को दी गई कारक आय)।",
+   "optionNotes": [
+    "मूल्यह्रास घटाने से शुद्ध घरेलू उत्पाद मिलता है, GNP नहीं।",
+    "शुद्ध अप्रत्यक्ष कर साधन लागत के मूल्यों को बाज़ार कीमतों में बदलते हैं; वे घरेलू को राष्ट्रीय नहीं बनाते।",
+    "सही: GNP = GDP + NFIA।",
+    "व्यय विधि में शुद्ध निर्यात पहले से GDP का भाग है; उन्हें घटाने से GNP नहीं मिलता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0029",
+  "subtopic": "national-income",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Nominal GDP can rise even when the actual quantity of goods and services produced does not change.\nReason (R): Nominal GDP values output at current prices, whereas real GDP values it at constant (base-year) prices.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Introductory Macroeconomics, chapter 'National Income Accounting'",
+  "solution": {
+   "concept": "Because nominal GDP uses current prices, a rise in prices alone raises it. Real GDP removes this price effect by using base-year prices. The ratio of the two is the GDP deflator.",
+   "optionNotes": [
+    "Correct: valuation at current prices is exactly why price rises alone can increase nominal GDP.",
+    "R directly explains A, so this option is wrong.",
+    "R is the standard definition of nominal and real GDP, so it is true.",
+    "A is true: inflation alone can raise nominal GDP."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): मौद्रिक (नाममात्र) GDP तब भी बढ़ सकता है जब उत्पादित वस्तुओं और सेवाओं की वास्तविक मात्रा न बदले।\nकारण (R): मौद्रिक GDP उत्पादन का मूल्यांकन चालू कीमतों पर करता है, जबकि वास्तविक GDP स्थिर (आधार वर्ष की) कीमतों पर।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "चूँकि मौद्रिक GDP चालू कीमतें प्रयोग करता है, केवल कीमतें बढ़ने से भी वह बढ़ जाता है। वास्तविक GDP आधार वर्ष की कीमतों से इस कीमत-प्रभाव को हटा देता है। दोनों का अनुपात GDP अपस्फीतिक है।",
+   "optionNotes": [
+    "सही: चालू कीमतों पर मूल्यांकन ही वह कारण है कि केवल कीमतें बढ़ने से मौद्रिक GDP बढ़ सकता है।",
+    "R सीधे A की व्याख्या करता है, इसलिए यह विकल्प गलत है।",
+    "R मौद्रिक और वास्तविक GDP की मानक परिभाषा है, अतः सत्य है।",
+    "A सत्य है: केवल मुद्रास्फीति से भी मौद्रिक GDP बढ़ सकता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0030",
+  "subtopic": "national-income",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Which of the following is NOT included while estimating India's GDP?",
+  "options": [
+   "Household services performed by a homemaker for her own family",
+   "Salary of a government school teacher",
+   "Imputed rent of owner-occupied houses",
+   "Value of cars produced by a factory in India"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Introductory Macroeconomics, chapter 'National Income Accounting'",
+  "solution": {
+   "concept": "GDP counts the market value of final goods and services. Unpaid domestic services within the household have no market transaction and are left out, whereas imputed rent of owner-occupied houses is specifically included.",
+   "optionNotes": [
+    "Correct: unpaid household services of a homemaker are not counted in GDP.",
+    "A teacher's salary is payment for a service and is counted.",
+    "Imputed rent of self-occupied houses is included by convention, which is a common trap.",
+    "Cars produced in India are final output within the domestic territory and are counted."
+   ],
+   "trap": "Owner-occupied housing is included through imputed rent even though no rent is paid."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के GDP का आकलन करते समय निम्नलिखित में से कौन-सा सम्मिलित नहीं किया जाता?",
+   "options": [
+    "गृहिणी द्वारा अपने परिवार के लिए किए गए घरेलू कार्य",
+    "सरकारी विद्यालय के शिक्षक का वेतन",
+    "स्व-आवासित मकानों का आरोपित किराया",
+    "भारत में किसी कारख़ाने द्वारा उत्पादित कारों का मूल्य"
+   ],
+   "concept": "GDP में अंतिम वस्तुओं और सेवाओं का बाज़ार मूल्य गिना जाता है। परिवार के भीतर अवैतनिक घरेलू सेवाओं में कोई बाज़ार लेन-देन नहीं होता, इसलिए वे छूट जाती हैं, जबकि स्व-आवासित मकानों का आरोपित किराया विशेष रूप से सम्मिलित किया जाता है।",
+   "optionNotes": [
+    "सही: गृहिणी की अवैतनिक घरेलू सेवाएँ GDP में नहीं गिनी जातीं।",
+    "शिक्षक का वेतन सेवा का भुगतान है और गिना जाता है।",
+    "स्व-आवासित मकानों का आरोपित किराया परिपाटी से सम्मिलित है, जो एक सामान्य भ्रम है।",
+    "भारत में उत्पादित कारें घरेलू क्षेत्र के भीतर अंतिम उत्पादन हैं और गिनी जाती हैं।"
+   ],
+   "trap": "स्व-आवासित आवास आरोपित किराये के माध्यम से सम्मिलित है, भले ही कोई किराया न चुकाया जाए।"
+  }
+ },
+ {
+  "id": "GS-GA-0031",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Reserve Bank of India was set up in 1935 on the recommendation of the:",
+  "options": [
+   "Narasimham Committee",
+   "Raja Chelliah Committee",
+   "Kelkar Task Force",
+   "Hilton Young Commission"
+  ],
+  "answer": 3,
+  "source": "Reserve Bank of India: history of the RBI (RBI Act, 1934)",
+  "solution": {
+   "concept": "The Royal Commission on Indian Currency and Finance (Hilton Young Commission, 1926) recommended a central bank. The RBI Act was passed in 1934 and the RBI began operations on 1 April 1935; it was nationalised in 1949.",
+   "optionNotes": [
+    "The Narasimham Committees (1991, 1998) dealt with banking sector reforms, long after 1935.",
+    "The Raja Chelliah Committee (1991) dealt with tax reforms.",
+    "The Kelkar Task Forces (2002) dealt with direct and indirect taxes.",
+    "Correct: the Hilton Young Commission recommended setting up a central bank."
+   ]
+  },
+  "hi": {
+   "question": "भारतीय रिज़र्व बैंक की स्थापना 1935 में किसकी अनुशंसा पर हुई?",
+   "options": [
+    "नरसिम्हम समिति",
+    "राजा चेलैया समिति",
+    "केलकर कार्यदल",
+    "हिल्टन यंग आयोग"
+   ],
+   "concept": "भारतीय मुद्रा और वित्त पर रॉयल आयोग (हिल्टन यंग आयोग, 1926) ने केंद्रीय बैंक की अनुशंसा की। RBI अधिनियम 1934 में पारित हुआ और RBI ने 1 अप्रैल 1935 को कार्य आरंभ किया; इसका राष्ट्रीयकरण 1949 में हुआ।",
+   "optionNotes": [
+    "नरसिम्हम समितियाँ (1991, 1998) बैंकिंग क्षेत्र के सुधारों से संबंधित थीं, जो 1935 के बहुत बाद की हैं।",
+    "राजा चेलैया समिति (1991) कर सुधारों से संबंधित थी।",
+    "केलकर कार्यदल (2002) प्रत्यक्ष और अप्रत्यक्ष करों से संबंधित थे।",
+    "सही: हिल्टन यंग आयोग ने केंद्रीय बैंक की स्थापना की अनुशंसा की।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0032",
+  "subtopic": "banking-reforms",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the economic reforms of 1991:\nI. The reforms are summed up as Liberalisation, Privatisation and Globalisation (LPG).\nII. The New Industrial Policy of 1991 abolished industrial licensing for most industries.\nIII. A balance-of-payments crisis was a major trigger for the reforms.\nIV. The Narasimham Committee of 1991 was set up to reform direct taxes.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Indian Economic Development, chapter 'Liberalisation, Privatisation and Globalisation: An Appraisal'",
+  "solution": {
+   "concept": "In 1991 India faced a foreign-exchange crisis, which led to the LPG reforms; industrial licensing was abolished except for a few industries. The Narasimham Committee (1991) dealt with the financial/banking sector, not taxes.",
+   "optionNotes": [
+    "Leaves out III, but the 1991 BoP crisis was the immediate trigger.",
+    "Correct: I, II and III are true; IV is false because the Narasimham Committee was on banking reform.",
+    "Includes IV and leaves out I.",
+    "IV is false, so all four cannot be correct."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Class 11 'Liberalisation, Privatisation and Globalisation' chapter is not downloaded; no Narasimham Committee, licensing abolition or LPG text found (keec1).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1991 के आर्थिक सुधारों के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. सुधारों को उदारीकरण, निजीकरण और वैश्वीकरण (LPG) के रूप में संक्षेपित किया जाता है।\nII. 1991 की नई औद्योगिक नीति ने अधिकांश उद्योगों के लिए औद्योगिक लाइसेंसिंग समाप्त कर दी।\nIII. भुगतान-संतुलन संकट सुधारों का एक प्रमुख कारण था।\nIV. 1991 की नरसिम्हम समिति प्रत्यक्ष करों में सुधार के लिए गठित हुई थी।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I, II और III",
+    "केवल II, III और IV",
+    "I, II, III और IV"
+   ],
+   "concept": "1991 में भारत को विदेशी-मुद्रा संकट का सामना करना पड़ा, जिससे LPG सुधार हुए; कुछ उद्योगों को छोड़कर औद्योगिक लाइसेंसिंग समाप्त कर दी गई। नरसिम्हम समिति (1991) वित्तीय/बैंकिंग क्षेत्र से संबंधित थी, करों से नहीं।",
+   "optionNotes": [
+    "III को छोड़ देता है, परंतु 1991 का BoP संकट तात्कालिक कारण था।",
+    "सही: I, II और III सत्य हैं; IV असत्य है क्योंकि नरसिम्हम समिति बैंकिंग सुधार पर थी।",
+    "IV को सम्मिलित करता है और I को छोड़ देता है।",
+    "IV असत्य है, इसलिए चारों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0033",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Goods and Services Tax (GST) Council is provided for in which Article of the Constitution?",
+  "options": [
+   "Article 246A",
+   "Article 279A",
+   "Article 269A",
+   "Article 280"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 246A, 269A, 279A (inserted by the Constitution (101st Amendment) Act, 2016)",
+  "solution": {
+   "concept": "The 101st Amendment (2016) introduced GST. Article 279A creates the GST Council, chaired by the Union Finance Minister, with State Finance Ministers as members.",
+   "optionNotes": [
+    "Article 246A gives Parliament and State legislatures the power to make laws on GST.",
+    "Correct: Article 279A constitutes the GST Council.",
+    "Article 269A deals with GST on inter-State supplies (IGST).",
+    "Article 280 is about the Finance Commission."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 279A(1): \"The President shall, within sixty days ... constitute a Council to be called the Goods and Services Tax Council.\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वस्तु एवं सेवा कर (GST) परिषद का प्रावधान संविधान के किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 246A",
+    "अनुच्छेद 279A",
+    "अनुच्छेद 269A",
+    "अनुच्छेद 280"
+   ],
+   "concept": "101वें संशोधन (2016) ने GST लागू किया। अनुच्छेद 279A GST परिषद का गठन करता है, जिसके अध्यक्ष केंद्रीय वित्त मंत्री और सदस्य राज्यों के वित्त मंत्री होते हैं।",
+   "optionNotes": [
+    "अनुच्छेद 246A संसद और राज्य विधानमंडलों को GST पर कानून बनाने की शक्ति देता है।",
+    "सही: अनुच्छेद 279A GST परिषद का गठन करता है।",
+    "अनुच्छेद 269A अंतर-राज्यीय आपूर्तियों पर GST (IGST) से संबंधित है।",
+    "अनुच्छेद 280 वित्त आयोग के विषय में है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0034",
+  "subtopic": "sustainable-development",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Sustainable development was defined as 'development that meets the needs of the present without compromising the ability of future generations to meet their own needs' in:",
+  "options": [
+   "The Stockholm Declaration (1972)",
+   "The Kyoto Protocol (1997)",
+   "The Club of Rome's 'The Limits to Growth' (1972)",
+   "The Brundtland Report, 'Our Common Future' (1987)"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Environment and Sustainable Development'",
+  "solution": {
+   "concept": "The World Commission on Environment and Development, chaired by Gro Harlem Brundtland, gave this widely used definition in its 1987 report 'Our Common Future'.",
+   "optionNotes": [
+    "The Stockholm Conference (1972) was the first UN conference on the human environment but did not give this definition.",
+    "The Kyoto Protocol (1997) set greenhouse-gas reduction targets.",
+    "'The Limits to Growth' warned about resource limits but is not the source of this definition.",
+    "Correct: the definition comes from the Brundtland Report."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "keec1/keec109.txt",
+   "quote": "The seminal report - Our Common Future - that gave the above definition explained sustainable development",
+   "note": "Year 1987 not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सतत विकास की परिभाषा 'ऐसा विकास जो भविष्य की पीढ़ियों की अपनी आवश्यकताएँ पूरी करने की क्षमता से समझौता किए बिना वर्तमान की आवश्यकताओं को पूरा करे' किसमें दी गई?",
+   "options": [
+    "स्टॉकहोम घोषणा (1972)",
+    "क्योटो प्रोटोकॉल (1997)",
+    "क्लब ऑफ़ रोम की 'द लिमिट्स टू ग्रोथ' (1972)",
+    "ब्रंटलैंड रिपोर्ट, 'हमारा साझा भविष्य' (1987)"
+   ],
+   "concept": "ग्रो हार्लेम ब्रंटलैंड की अध्यक्षता वाले पर्यावरण और विकास पर विश्व आयोग ने अपनी 1987 की रिपोर्ट 'हमारा साझा भविष्य' (Our Common Future) में यह बहुप्रचलित परिभाषा दी।",
+   "optionNotes": [
+    "स्टॉकहोम सम्मेलन (1972) मानव पर्यावरण पर संयुक्त राष्ट्र का पहला सम्मेलन था, परंतु उसने यह परिभाषा नहीं दी।",
+    "क्योटो प्रोटोकॉल (1997) ने ग्रीनहाउस गैस कटौती के लक्ष्य निर्धारित किए।",
+    "'द लिमिट्स टू ग्रोथ' ने संसाधनों की सीमाओं के प्रति चेताया, परंतु यह इस परिभाषा का स्रोत नहीं है।",
+    "सही: परिभाषा ब्रंटलैंड रिपोर्ट से आती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0035",
+  "subtopic": "sustainable-development",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (scheme) with List-II (main objective):\nList-I\nA. MGNREGA\nB. Pradhan Mantri Jan Dhan Yojana\nC. Pradhan Mantri Ujjwala Yojana\nD. Swachh Bharat Mission\nList-II\n1. LPG connections to women of poor households\n2. Bank accounts for all households (financial inclusion)\n3. 100 days of guaranteed wage employment in rural areas\n4. Sanitation and an open-defecation-free India",
+  "options": [
+   "A-3, B-2, C-1, D-4",
+   "A-2, B-3, C-1, D-4",
+   "A-3, B-2, C-4, D-1",
+   "A-3, B-1, C-2, D-4"
+  ],
+  "answer": 0,
+  "source": "Ministry of Rural Development (MGNREGA, 2005); Ministry of Finance (PMJDY, 2014); Ministry of Petroleum & Natural Gas (PMUY, 2016); Ministry of Jal Shakti (SBM, 2014)",
+  "solution": {
+   "concept": "MGNREGA guarantees 100 days of wage employment a year to rural households; PMJDY gives basic bank accounts; PMUY gives LPG connections to women from poor households; Swachh Bharat Mission targets sanitation.",
+   "optionNotes": [
+    "Correct: A-3, B-2, C-1, D-4.",
+    "Swaps MGNREGA and Jan Dhan.",
+    "Swaps Ujjwala and Swachh Bharat.",
+    "Swaps Jan Dhan and Ujjwala; Jan Dhan is about bank accounts, Ujjwala about cooking gas."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (योजना) का सूची-II (मुख्य उद्देश्य) से मिलान कीजिए:\nसूची-I\nA. MGNREGA\nB. प्रधानमंत्री जन धन योजना\nC. प्रधानमंत्री उज्ज्वला योजना\nD. स्वच्छ भारत मिशन\nसूची-II\n1. निर्धन परिवारों की महिलाओं को LPG कनेक्शन\n2. सभी परिवारों के लिए बैंक खाते (वित्तीय समावेशन)\n3. ग्रामीण क्षेत्रों में 100 दिन के गारंटीकृत मज़दूरी रोज़गार\n4. स्वच्छता और खुले में शौच से मुक्त भारत",
+   "options": [
+    "A-3, B-2, C-1, D-4",
+    "A-2, B-3, C-1, D-4",
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "concept": "MGNREGA ग्रामीण परिवारों को वर्ष में 100 दिन के मज़दूरी रोज़गार की गारंटी देता है; PMJDY बुनियादी बैंक खाते देती है; PMUY निर्धन परिवारों की महिलाओं को LPG कनेक्शन देती है; स्वच्छ भारत मिशन स्वच्छता को लक्षित करता है।",
+   "optionNotes": [
+    "सही: A-3, B-2, C-1, D-4।",
+    "MGNREGA और जन धन की अदला-बदली है।",
+    "उज्ज्वला और स्वच्छ भारत की अदला-बदली है।",
+    "जन धन और उज्ज्वला की अदला-बदली है; जन धन बैंक खातों से संबंधित है, उज्ज्वला रसोई गैस से।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GA-0036",
+  "subtopic": "sustainable-development",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Sustainable Development Goals (SDGs), adopted by the UN General Assembly in 2015 under Agenda 2030, comprise:",
+  "options": [
+   "8 goals",
+   "12 goals",
+   "17 goals",
+   "21 goals"
+  ],
+  "answer": 2,
+  "source": "UN General Assembly Resolution A/RES/70/1, Transforming our World: the 2030 Agenda for Sustainable Development (2015)",
+  "solution": {
+   "concept": "Agenda 2030 has 17 SDGs with 169 targets. They replaced the 8 Millennium Development Goals (2000–2015).",
+   "optionNotes": [
+    "8 was the number of Millennium Development Goals, which the SDGs replaced.",
+    "12 is the number of SDG 12 (responsible consumption), not the total.",
+    "Correct: there are 17 SDGs (with 169 targets).",
+    "21 does not correspond to the SDG framework."
+   ],
+   "trap": "MDGs = 8 (2000–2015); SDGs = 17 (2015–2030)."
+  },
+  "hi": {
+   "question": "संयुक्त राष्ट्र महासभा द्वारा 2015 में एजेंडा 2030 के अंतर्गत अपनाए गए सतत विकास लक्ष्य (SDGs) कितने हैं?",
+   "options": [
+    "8 लक्ष्य",
+    "12 लक्ष्य",
+    "17 लक्ष्य",
+    "21 लक्ष्य"
+   ],
+   "concept": "एजेंडा 2030 में 17 SDG और 169 लक्ष्य हैं। इन्होंने 8 सहस्राब्दी विकास लक्ष्यों (2000–2015) का स्थान लिया।",
+   "optionNotes": [
+    "8 सहस्राब्दी विकास लक्ष्यों की संख्या थी, जिनका स्थान SDGs ने लिया।",
+    "12 SDG 12 (उत्तरदायी उपभोग) की संख्या है, कुल नहीं।",
+    "सही: कुल 17 SDG हैं (169 लक्ष्यों सहित)।",
+    "21 का SDG ढाँचे से कोई संबंध नहीं है।"
+   ],
+   "trap": "MDG = 8 (2000–2015); SDG = 17 (2015–2030)।"
+  }
+ }
+]

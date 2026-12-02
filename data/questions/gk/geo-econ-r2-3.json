@@ -1,0 +1,1824 @@
+[
+ {
+  "id": "GS-GE-0081",
+  "subtopic": "world-geography",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Which of the following seas records low salinity because a large amount of river water flows into it?",
+  "options": [
+   "Red Sea",
+   "Mediterranean Sea",
+   "Persian Gulf",
+   "Baltic Sea"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Water (Oceans)'",
+  "solution": {
+   "concept": "Salinity rises with evaporation and falls with fresh-water inflow. The average ocean salinity is about 35‰. Cool, enclosed seas fed by many rivers, like the Baltic, are much less salty.",
+   "optionNotes": [
+    "Very saline because of high evaporation and little river inflow.",
+    "Saline because of high evaporation.",
+    "Very saline because of high evaporation.",
+    "Correct: NCERT: the Baltic Sea has low salinity due to a large inflow of river water."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy212.txt",
+   "quote": "Baltic Sea records low salinity due to influx of river waters in large quantity.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से किस सागर में लवणता कम दर्ज की जाती है क्योंकि उसमें नदियों का बहुत अधिक जल गिरता है?",
+   "options": [
+    "लाल सागर",
+    "भूमध्य सागर",
+    "फ़ारस की खाड़ी",
+    "बाल्टिक सागर"
+   ],
+   "concept": "वाष्पीकरण से लवणता बढ़ती है और मीठे जल के प्रवाह से घटती है। महासागरों की औसत लवणता लगभग 35‰ है। अनेक नदियों से पोषित ठंडे, घिरे सागर, जैसे बाल्टिक, बहुत कम खारे होते हैं।",
+   "optionNotes": [
+    "उच्च वाष्पीकरण और अल्प नदी-प्रवाह के कारण अत्यधिक लवणीय।",
+    "उच्च वाष्पीकरण के कारण लवणीय।",
+    "उच्च वाष्पीकरण के कारण अत्यधिक लवणीय।",
+    "सही: NCERT: नदियों के जल के बड़े प्रवाह के कारण बाल्टिक सागर में लवणता कम है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0082",
+  "subtopic": "world-geography",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Spring tides, which are higher than normal tides, occur when:",
+  "options": [
+   "the Sun and the Moon are at right angles to each other as seen from the Earth",
+   "the Earth is at aphelion",
+   "the Sun, the Moon and the Earth are in a straight line, at new moon and full moon",
+   "the wind blows from sea to land"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Movements of Ocean Water'",
+  "solution": {
+   "concept": "Spring tides come about twice a month, at new and full moon, when the Sun, Moon and Earth line up. Neap tides come at the first and last quarters, when the Sun and Moon are at right angles.",
+   "optionNotes": [
+    "This produces neap tides, which are weaker than normal.",
+    "Distance from the Sun has only a small effect; spring tides come twice a month.",
+    "Correct: The pulls of the Sun and the Moon add up.",
+    "Winds can cause storm surges, but they are not tides."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy213.txt",
+   "quote": "When the sun, the moon and the earth are in a straight line, the height of the tide will be higher. These are called spring tides... full moon... new moon",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वृहत ज्वार (स्प्रिंग टाइड), जो सामान्य ज्वार से ऊँचे होते हैं, कब आते हैं?",
+   "options": [
+    "जब पृथ्वी से देखने पर सूर्य और चंद्रमा एक-दूसरे से समकोण पर हों",
+    "जब पृथ्वी अपसौर (एफ़ीलियन) पर हो",
+    "जब अमावस्या और पूर्णिमा पर सूर्य, चंद्रमा और पृथ्वी एक सरल रेखा में हों",
+    "जब पवन समुद्र से स्थल की ओर बहे"
+   ],
+   "concept": "वृहत ज्वार महीने में लगभग दो बार, अमावस्या और पूर्णिमा पर आते हैं, जब सूर्य, चंद्रमा और पृथ्वी एक रेखा में होते हैं। लघु ज्वार (नीप टाइड) प्रथम और अंतिम चतुर्थांश पर आते हैं, जब सूर्य और चंद्रमा समकोण पर होते हैं।",
+   "optionNotes": [
+    "इससे लघु ज्वार आते हैं, जो सामान्य से कमज़ोर होते हैं।",
+    "सूर्य से दूरी का प्रभाव बहुत कम है; वृहत ज्वार महीने में दो बार आते हैं।",
+    "सही: सूर्य और चंद्रमा के आकर्षण बल जुड़ जाते हैं।",
+    "पवनें तूफ़ानी लहरें ला सकती हैं, परंतु वे ज्वार नहीं हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0083",
+  "subtopic": "world-geography",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Earth is nearest to the Sun (perihelion, about 147 million km) around:",
+  "options": [
+   "4 July",
+   "3 January",
+   "21 June",
+   "23 September"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Solar Radiation, Heat Balance and Temperature'; tides chapter gives 'around 3rd January'",
+  "solution": {
+   "concept": "Perihelion is around 3 January and aphelion around 4 July. Seasons are caused by the tilt of the Earth's axis, not by its distance from the Sun.",
+   "optionNotes": [
+    "That is aphelion, when the Earth is farthest (about 152 million km).",
+    "Correct: Perihelion falls in early January.",
+    "The summer solstice in the northern hemisphere.",
+    "Around the autumnal equinox."
+   ],
+   "trap": "The northern hemisphere has winter when the Earth is closest to the Sun, so distance does not cause the seasons."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy208.txt",
+   "quote": "nearest to the sun (147 million km). This position is called perihelion.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पृथ्वी सूर्य के निकटतम (उपसौर, लगभग 14.7 करोड़ किमी) लगभग कब होती है?",
+   "options": [
+    "4 जुलाई",
+    "3 जनवरी",
+    "21 जून",
+    "23 सितंबर"
+   ],
+   "concept": "उपसौर लगभग 3 जनवरी को और अपसौर लगभग 4 जुलाई को होता है। ऋतुएँ पृथ्वी के अक्ष के झुकाव से होती हैं, सूर्य से दूरी से नहीं।",
+   "optionNotes": [
+    "यह अपसौर है, जब पृथ्वी सबसे दूर (लगभग 15.2 करोड़ किमी) होती है।",
+    "सही: उपसौर जनवरी के आरंभ में पड़ता है।",
+    "उत्तरी गोलार्ध का ग्रीष्म अयनांत।",
+    "शरद विषुव के आसपास।"
+   ],
+   "trap": "जब पृथ्वी सूर्य के सबसे निकट होती है तब उत्तरी गोलार्ध में शीत ऋतु होती है, अतः दूरी ऋतुओं का कारण नहीं है।"
+  }
+ },
+ {
+  "id": "GS-GE-0084",
+  "subtopic": "world-geography",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which is the only continent through which the Tropic of Cancer, the Equator and the Tropic of Capricorn all pass?",
+  "options": [
+   "South America",
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 6 The Earth: Our Habitat, Ch 5 (Major Domains of the Earth)",
+  "solution": {
+   "concept": "The Equator passes through the middle of Africa, and the continent stretches from north of the Tropic of Cancer to south of the Tropic of Capricorn.",
+   "optionNotes": [
+    "Crossed by the Equator and the Tropic of Capricorn, but not the Tropic of Cancer.",
+    "Correct: NCERT: Africa is the only continent crossed by all three.",
+    "Crossed by the Tropic of Cancer and the Equator (in Indonesia), but not the Tropic of Capricorn.",
+    "Crossed only by the Tropic of Capricorn."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited source (Class 6 The Earth: Our Habitat) is not downloaded; no downloaded NCERT text states which continent the Tropic of Cancer, Equator and Tropic of Capricorn all cross.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वह एकमात्र महाद्वीप कौन-सा है जिससे कर्क रेखा, भूमध्य रेखा और मकर रेखा तीनों गुज़रती हैं?",
+   "options": [
+    "दक्षिण अमेरिका",
+    "अफ़्रीका",
+    "एशिया",
+    "ऑस्ट्रेलिया"
+   ],
+   "concept": "भूमध्य रेखा अफ़्रीका के मध्य से गुज़रती है और यह महाद्वीप कर्क रेखा के उत्तर से मकर रेखा के दक्षिण तक फैला है।",
+   "optionNotes": [
+    "भूमध्य रेखा और मकर रेखा से गुज़रता है, कर्क रेखा से नहीं।",
+    "सही: NCERT: अफ़्रीका ही एकमात्र महाद्वीप है जिससे तीनों गुज़रती हैं।",
+    "कर्क रेखा और भूमध्य रेखा (इंडोनेशिया में) से गुज़रता है, मकर रेखा से नहीं।",
+    "केवल मकर रेखा से गुज़रता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0085",
+  "subtopic": "world-geography",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "Which of the following is true about the Coriolis force?",
+  "options": [
+   "It is maximum at the equator and absent at the poles",
+   "It deflects winds to the left in the northern hemisphere",
+   "It changes the speed of the wind but not its direction",
+   "It is maximum at the poles and absent at the equator"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Fundamentals of Physical Geography, Ch 'Atmospheric Circulation and Weather Systems'",
+  "solution": {
+   "concept": "The Earth's rotation deflects moving air to the right in the northern hemisphere and to the left in the southern. The effect is proportional to the sine of the latitude, so it is zero at the equator. This is why tropical cyclones do not form at the equator.",
+   "optionNotes": [
+    "The reverse; there is no deflection at the equator.",
+    "It deflects to the right in the northern hemisphere and to the left in the southern.",
+    "It changes direction (deflection), not speed.",
+    "Correct: NCERT: the Coriolis force is greatest at the poles and absent at the equator."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kegy2/kegy209.txt",
+   "quote": "The Coriolis force is directly proportional to the angle of latitude. It is maximum at the poles and is absent at the equator.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कोरिऑलिस बल के विषय में निम्नलिखित में से कौन-सा सत्य है?",
+   "options": [
+    "यह भूमध्य रेखा पर अधिकतम और ध्रुवों पर शून्य होता है",
+    "यह उत्तरी गोलार्ध में पवनों को बाईं ओर विक्षेपित करता है",
+    "यह पवन की चाल बदलता है, दिशा नहीं",
+    "यह ध्रुवों पर अधिकतम और भूमध्य रेखा पर शून्य होता है"
+   ],
+   "concept": "पृथ्वी का घूर्णन गतिमान वायु को उत्तरी गोलार्ध में दाईं ओर और दक्षिणी गोलार्ध में बाईं ओर विक्षेपित करता है। प्रभाव अक्षांश की ज्या (sine) के अनुपाती होता है, इसलिए भूमध्य रेखा पर शून्य है। इसीलिए उष्णकटिबंधीय चक्रवात भूमध्य रेखा पर नहीं बनते।",
+   "optionNotes": [
+    "उलटा है; भूमध्य रेखा पर कोई विक्षेपण नहीं होता।",
+    "यह उत्तरी गोलार्ध में दाईं ओर और दक्षिणी में बाईं ओर विक्षेपित करता है।",
+    "यह दिशा (विक्षेपण) बदलता है, चाल नहीं।",
+    "सही: NCERT: कोरिऑलिस बल ध्रुवों पर सबसे अधिक और भूमध्य रेखा पर अनुपस्थित होता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0086",
+  "subtopic": "world-geography",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The 'Roaring Forties' are:",
+  "options": [
+   "north-east trade winds between 5°N and 30°N",
+   "cold polar easterlies near the Antarctic",
+   "strong westerly winds of the southern hemisphere around 40°S",
+   "the calm belt of high pressure near 30° latitude"
+  ],
+  "answer": 2,
+  "source": "G.C. Leong, Certificate Physical and Human Geography, Ch on Winds; NCERT Class 11 Fundamentals of Physical Geography, Ch 10",
+  "solution": {
+   "concept": "The southern hemisphere has little land to slow the westerlies, so they blow with great force at about 40°S (Roaring Forties), 50°S (Furious Fifties) and 60°S (Shrieking Sixties).",
+   "optionNotes": [
+    "The trades are steady winds of the tropics.",
+    "The polar easterlies blow beyond 60°S.",
+    "Correct: Over open oceans, the westerlies blow strongly and steadily at about 40°S.",
+    "That is the 'horse latitudes', a zone of calm."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "'Roaring Forties' does not appear in any downloaded NCERT text; cited source is G.C. Leong.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'रोअरिंग फ़ोर्टीज़' (गरजती चालीसा) क्या हैं?",
+   "options": [
+    "5°N और 30°N के बीच उत्तर-पूर्वी व्यापारिक पवनें",
+    "अंटार्कटिक के निकट ठंडी ध्रुवीय पूर्वी पवनें",
+    "लगभग 40°S पर दक्षिणी गोलार्ध की प्रबल पछुआ पवनें",
+    "लगभग 30° अक्षांश के निकट उच्च दाब की शांत पेटी"
+   ],
+   "concept": "दक्षिणी गोलार्ध में पछुआ पवनों को धीमा करने के लिए बहुत कम स्थल है, इसलिए वे लगभग 40°S (रोअरिंग फ़ोर्टीज़), 50°S (फ़्यूरियस फ़िफ़्टीज़) और 60°S (श्रीकिंग सिक्स्टीज़) पर अत्यंत प्रबलता से बहती हैं।",
+   "optionNotes": [
+    "व्यापारिक पवनें उष्णकटिबंध की स्थिर पवनें हैं।",
+    "ध्रुवीय पूर्वी पवनें 60°S से आगे बहती हैं।",
+    "सही: खुले महासागरों पर पछुआ पवनें लगभग 40°S पर प्रबलता और स्थिरता से बहती हैं।",
+    "वह 'अश्व अक्षांश' (हॉर्स लैटिट्यूड्स) हैं, जो शांत पेटी है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0087",
+  "subtopic": "planning",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The Planning Commission of India, set up in March 1950, was created by:",
+  "options": [
+   "an Act of Parliament",
+   "Article 280 of the Constitution",
+   "a resolution of the Union Cabinet",
+   "a Presidential ordinance"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 2 (Indian Economy 1950–1990); Government of India Resolution, 15 March 1950",
+  "solution": {
+   "concept": "The Planning Commission (1950) and its successor NITI Aayog (2015) were both created by Union Cabinet resolutions. Neither is constitutional or statutory.",
+   "optionNotes": [
+    "It was never a statutory body.",
+    "Article 280 provides for the Finance Commission.",
+    "Correct: It was an extra-constitutional, non-statutory body set up by a Cabinet resolution.",
+    "No ordinance was used to set it up."
+   ],
+   "trap": "The Finance Commission (Art. 280) is constitutional; the Planning Commission was not."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "keec1/keec102.txt says only 'In 1950, the Planning Commission was set up with the Prime Minister as its Chairperson'; it does not say it was created by a Cabinet resolution.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत का योजना आयोग, जो मार्च 1950 में स्थापित हुआ, किसके द्वारा बनाया गया था?",
+   "options": [
+    "संसद के एक अधिनियम द्वारा",
+    "संविधान के अनुच्छेद 280 द्वारा",
+    "केंद्रीय मंत्रिमंडल के एक प्रस्ताव द्वारा",
+    "राष्ट्रपति के एक अध्यादेश द्वारा"
+   ],
+   "concept": "योजना आयोग (1950) और उसका उत्तराधिकारी नीति आयोग (2015) दोनों केंद्रीय मंत्रिमंडल के प्रस्तावों द्वारा बनाए गए। दोनों न संवैधानिक हैं, न सांविधिक।",
+   "optionNotes": [
+    "यह कभी सांविधिक निकाय नहीं था।",
+    "अनुच्छेद 280 वित्त आयोग का प्रावधान करता है।",
+    "सही: यह मंत्रिमंडलीय प्रस्ताव द्वारा स्थापित एक असंवैधानिक, गैर-सांविधिक निकाय था।",
+    "इसकी स्थापना में कोई अध्यादेश प्रयुक्त नहीं हुआ।"
+   ],
+   "trap": "वित्त आयोग (अनु. 280) संवैधानिक है; योजना आयोग नहीं था।"
+  }
+ },
+ {
+  "id": "GS-GE-0088",
+  "subtopic": "planning",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Five Year Plan) with List-II (main objective or slogan):\nList-I\nA. Fourth Plan (1969–74)\nB. Fifth Plan (1974–79)\nC. Seventh Plan (1985–90)\nD. Ninth Plan (1997–2002)\nList-II\n1. 'Food, work and productivity'\n2. 'Growth with social justice and equality'\n3. Removal of poverty ('Garibi Hatao') and attainment of self-reliance\n4. 'Growth with stability' and progressive achievement of self-reliance",
+  "options": [
+   "A-3, B-4, C-1, D-2",
+   "A-4, B-3, C-1, D-2",
+   "A-4, B-3, C-2, D-1",
+   "A-4, B-1, C-3, D-2"
+  ],
+  "answer": 1,
+  "source": "Planning Commission, Five Year Plan documents (4th, 5th, 7th, 9th Plans)",
+  "solution": {
+   "concept": "Fourth Plan: growth with stability and self-reliance. Fifth: poverty removal (Garibi Hatao) and self-reliance. Seventh: food, work and productivity. Ninth: growth with social justice and equality.",
+   "optionNotes": [
+    "Swaps the Fourth and Fifth Plans; 'Garibi Hatao' belongs to the Fifth Plan.",
+    "Correct: Each plan matched with its objective.",
+    "Swaps the Seventh and Ninth Plans.",
+    "Gives the Seventh Plan slogan to the Fifth Plan."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (पंचवर्षीय योजना) का सूची-II (मुख्य उद्देश्य या नारा) से मिलान कीजिए:\nसूची-I\nA. चौथी योजना (1969–74)\nB. पाँचवीं योजना (1974–79)\nC. सातवीं योजना (1985–90)\nD. नौवीं योजना (1997–2002)\nसूची-II\n1. 'खाद्यान्न, रोज़गार और उत्पादकता'\n2. 'सामाजिक न्याय और समता के साथ संवृद्धि'\n3. गरीबी का उन्मूलन ('गरीबी हटाओ') और आत्मनिर्भरता की प्राप्ति\n4. 'स्थिरता के साथ संवृद्धि' और आत्मनिर्भरता की क्रमिक प्राप्ति",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "concept": "चौथी योजना: स्थिरता और आत्मनिर्भरता के साथ संवृद्धि। पाँचवीं: गरीबी उन्मूलन (गरीबी हटाओ) और आत्मनिर्भरता। सातवीं: खाद्यान्न, रोज़गार और उत्पादकता। नौवीं: सामाजिक न्याय और समता के साथ संवृद्धि।",
+   "optionNotes": [
+    "चौथी और पाँचवीं योजनाओं की अदला-बदली है; 'गरीबी हटाओ' पाँचवीं योजना का है।",
+    "सही: प्रत्येक योजना का मिलान उसके उद्देश्य से सही है।",
+    "सातवीं और नौवीं योजनाओं की अदला-बदली है।",
+    "सातवीं योजना का नारा पाँचवीं योजना को दे दिया गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0089",
+  "subtopic": "planning",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): For the first seven Five Year Plans, India followed an inward-looking trade strategy of import substitution.\nReason (R): Protecting domestic industries from foreign competition was expected to let them develop and replace imported goods.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy 1950-1990'",
+  "solution": {
+   "concept": "Import substitution replaced imports with domestic production, using tariffs and quotas to protect home industries from foreign competition.",
+   "optionNotes": [
+    "Correct: Both are true; protection for infant domestic industries was the logic behind import substitution.",
+    "R states the purpose of the policy, so it does explain A.",
+    "R is true; NCERT gives exactly this reasoning.",
+    "A is true; tariffs and quotas protected industry until 1991."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec102.txt",
+   "quote": "In the first seven plans, trade was characterised by... an inward looking trade strategy... called import substitution. This policy aimed at replacing or substituting imports with domestic production.",
+   "note": "Book is Class 11 Indian Economic Development, not Class 12.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): पहली सात पंचवर्षीय योजनाओं में भारत ने आयात प्रतिस्थापन की अंतर्मुखी व्यापार रणनीति अपनाई।\nकारण (R): घरेलू उद्योगों को विदेशी प्रतिस्पर्धा से बचाने से अपेक्षा थी कि वे विकसित होकर आयातित वस्तुओं का स्थान ले लेंगे।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "आयात प्रतिस्थापन में आयातों के स्थान पर घरेलू उत्पादन किया जाता है, तथा शुल्कों और कोटा द्वारा घरेलू उद्योगों को विदेशी प्रतिस्पर्धा से बचाया जाता है।",
+   "optionNotes": [
+    "सही: दोनों सत्य हैं; आयात प्रतिस्थापन के पीछे तर्क नवजात घरेलू उद्योगों का संरक्षण था।",
+    "R नीति का उद्देश्य बताता है, अतः यह A की व्याख्या करता है।",
+    "R सत्य है; NCERT ठीक यही तर्क देती है।",
+    "A सत्य है; 1991 तक शुल्कों और कोटा ने उद्योग को संरक्षण दिया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0090",
+  "subtopic": "planning",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about NITI Aayog:\nI. The Prime Minister is its Chairperson.\nII. Its Governing Council includes the Chief Ministers of all states and of Union Territories with legislatures.\nIII. Like the Planning Commission, it allocates plan funds to states.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I only"
+  ],
+  "answer": 0,
+  "source": "Government of India, Cabinet Resolution constituting NITI Aayog, 1 January 2015",
+  "solution": {
+   "concept": "NITI Aayog (2015) is the government's policy think tank, based on cooperative federalism. It has no power to allocate funds, unlike the old Planning Commission.",
+   "optionNotes": [
+    "Correct: I and II are true; NITI Aayog is a think tank and does not allocate funds to states.",
+    "III is false.",
+    "I is true and III is false.",
+    "II is also true."
+   ]
+  },
+  "hi": {
+   "question": "नीति आयोग के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. प्रधानमंत्री इसके अध्यक्ष हैं।\nII. इसकी शासी परिषद में सभी राज्यों और विधानमंडल वाले केंद्र शासित प्रदेशों के मुख्यमंत्री सम्मिलित हैं।\nIII. योजना आयोग की तरह यह राज्यों को योजना निधि आवंटित करता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "I, II और III",
+    "केवल II और III",
+    "केवल I"
+   ],
+   "concept": "नीति आयोग (2015) सरकार का नीति थिंक टैंक है, जो सहकारी संघवाद पर आधारित है। पुराने योजना आयोग के विपरीत, इसे निधि आवंटित करने की शक्ति नहीं है।",
+   "optionNotes": [
+    "सही: I और II सत्य हैं; नीति आयोग थिंक टैंक है और राज्यों को निधि आवंटित नहीं करता।",
+    "III असत्य है।",
+    "I सत्य है और III असत्य है।",
+    "II भी सत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0091",
+  "subtopic": "planning",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (pre-Independence plan or work) with List-II (its author/proposer):\nList-I\nA. 'Planned Economy for India' (1934)\nB. Bombay Plan (1944)\nC. Gandhian Plan (1944)\nD. People's Plan (1945)\nList-II\n1. M. Visvesvaraya\n2. A group of leading industrialists\n3. M.N. Roy\n4. Shriman Narayan Agarwal",
+  "options": [
+   "A-1, B-2, C-3, D-4",
+   "A-2, B-1, C-4, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-1, B-2, C-4, D-3"
+  ],
+  "answer": 3,
+  "source": "Ramesh Singh, Indian Economy (Economic Planning chapter); Planning Commission history",
+  "solution": {
+   "concept": "Early planning ideas: Visvesvaraya's 'Planned Economy for India' (1934), the Bombay Plan by industrialists (1944), the Gandhian Plan by S.N. Agarwal (1944) and the People's Plan by M.N. Roy (1945).",
+   "optionNotes": [
+    "Swaps the Gandhian Plan and the People's Plan.",
+    "Swaps Visvesvaraya and the industrialists.",
+    "Gives Visvesvaraya's book to S.N. Agarwal.",
+    "Correct: Each plan matched with its author."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (स्वतंत्रता-पूर्व योजना या कृति) का सूची-II (उसके लेखक/प्रस्तावक) से मिलान कीजिए:\nसूची-I\nA. 'भारत के लिए नियोजित अर्थव्यवस्था' (1934)\nB. बंबई योजना (1944)\nC. गांधीवादी योजना (1944)\nD. जन योजना (1945)\nसूची-II\n1. एम. विश्वेश्वरैया\n2. प्रमुख उद्योगपतियों का एक समूह\n3. एम.एन. रॉय\n4. श्रीमन नारायण अग्रवाल",
+   "options": [
+    "A-1, B-2, C-3, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "concept": "आरंभिक नियोजन विचार: विश्वेश्वरैया की 'भारत के लिए नियोजित अर्थव्यवस्था' (1934), उद्योगपतियों की बंबई योजना (1944), एस.एन. अग्रवाल की गांधीवादी योजना (1944) और एम.एन. रॉय की जन योजना (1945)।",
+   "optionNotes": [
+    "गांधीवादी योजना और जन योजना की अदला-बदली है।",
+    "विश्वेश्वरैया और उद्योगपतियों की अदला-बदली है।",
+    "विश्वेश्वरैया की पुस्तक एस.एन. अग्रवाल को दे दी गई है।",
+    "सही: प्रत्येक योजना का मिलान उसके लेखक से सही है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0092",
+  "subtopic": "planning",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Which policy classified industries into three categories based on the role of the State, and formed the basis of the Second Five Year Plan?",
+  "options": [
+   "Industrial Policy Resolution, 1948",
+   "Industrial Policy Resolution, 1956",
+   "New Industrial Policy, 1991",
+   "MRTP Act, 1969"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy 1950-1990'",
+  "solution": {
+   "concept": "IPR 1956: the first category was reserved for the State, the second had the State in the lead with private help, and the third was left to the private sector. It made the public sector the leading sector.",
+   "optionNotes": [
+    "The first policy, which divided industries into four categories.",
+    "Correct: NCERT: the IPR 1956 formed the basis of the Second Plan.",
+    "Dismantled licensing; it came much later.",
+    "Aimed at curbing monopolies; it did not classify industries this way."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec102.txt",
+   "quote": "Industrial Policy Resolution of 1956 was adopted. This resolution formed the basis of the Second Five Year Plan... classified industries into three categories.",
+   "note": "Book is Class 11 Indian Economic Development, not Class 12.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किस नीति ने राज्य की भूमिका के आधार पर उद्योगों को तीन श्रेणियों में वर्गीकृत किया और द्वितीय पंचवर्षीय योजना का आधार बनी?",
+   "options": [
+    "औद्योगिक नीति प्रस्ताव, 1948",
+    "औद्योगिक नीति प्रस्ताव, 1956",
+    "नई औद्योगिक नीति, 1991",
+    "MRTP अधिनियम, 1969"
+   ],
+   "concept": "IPR 1956: पहली श्रेणी राज्य के लिए आरक्षित थी, दूसरी में राज्य अग्रणी था और निजी क्षेत्र सहायक, तथा तीसरी निजी क्षेत्र पर छोड़ी गई थी। इसने सार्वजनिक क्षेत्र को अग्रणी क्षेत्र बनाया।",
+   "optionNotes": [
+    "पहली नीति, जिसने उद्योगों को चार श्रेणियों में बाँटा था।",
+    "सही: NCERT: IPR 1956 द्वितीय योजना का आधार बनी।",
+    "लाइसेंसिंग समाप्त की; यह बहुत बाद की है।",
+    "एकाधिकार रोकने के लिए था; इसने उद्योगों का ऐसा वर्गीकरण नहीं किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0093",
+  "subtopic": "planning",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "According to NCERT, which of the following was NOT one of the four broad goals of India's Five Year Plans?",
+  "options": [
+   "Growth",
+   "Modernisation",
+   "Equity",
+   "Privatisation of the public sector"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy 1950-1990'",
+  "solution": {
+   "concept": "The four goals of planning: growth, modernisation, self-reliance and equity.",
+   "optionNotes": [
+    "One of the four goals.",
+    "One of the four goals.",
+    "One of the four goals, along with self-reliance.",
+    "Correct: Not a plan goal; privatisation came with the 1991 reforms."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec102.txt",
+   "quote": "The goals of the five year plans were: growth, modernisation, self-reliance and equity.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "NCERT के अनुसार निम्नलिखित में से कौन-सा भारत की पंचवर्षीय योजनाओं के चार व्यापक लक्ष्यों में से एक नहीं था?",
+   "options": [
+    "संवृद्धि",
+    "आधुनिकीकरण",
+    "समता",
+    "सार्वजनिक क्षेत्र का निजीकरण"
+   ],
+   "concept": "नियोजन के चार लक्ष्य: संवृद्धि, आधुनिकीकरण, आत्मनिर्भरता और समता।",
+   "optionNotes": [
+    "चार लक्ष्यों में से एक।",
+    "चार लक्ष्यों में से एक।",
+    "आत्मनिर्भरता के साथ चार लक्ष्यों में से एक।",
+    "सही: योजना का लक्ष्य नहीं; निजीकरण 1991 के सुधारों के साथ आया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0094",
+  "subtopic": "planning",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "In the first phase of the Green Revolution (mid-1960s to mid-1970s), the use of high-yielding variety (HYV) seeds mainly benefited regions growing:",
+  "options": [
+   "wheat",
+   "pulses",
+   "cotton",
+   "millets"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy 1950-1990'",
+  "solution": {
+   "concept": "In its first phase, HYV use was limited to richer states such as Punjab, Andhra Pradesh and Tamil Nadu, and mainly to wheat. It spread to more states and crops in the second phase.",
+   "optionNotes": [
+    "Correct: NCERT: HYV seeds primarily benefited the wheat-growing regions at first.",
+    "Pulses gained little from the Green Revolution.",
+    "HYV technology first spread in foodgrains, not cotton.",
+    "Coarse cereals were largely left out."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec102.txt",
+   "quote": "in the first phase of the green revolution (approximately mid 1960s upto mid 1970s)... HYV seeds primarily benefited the wheat-growing regions only.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हरित क्रांति के प्रथम चरण (1960 के दशक के मध्य से 1970 के दशक के मध्य तक) में उच्च उपज किस्म (HYV) बीजों के उपयोग से मुख्यतः किन फसलों वाले क्षेत्रों को लाभ हुआ?",
+   "options": [
+    "गेहूँ",
+    "दलहन",
+    "कपास",
+    "मोटे अनाज"
+   ],
+   "concept": "प्रथम चरण में HYV का उपयोग पंजाब, आंध्र प्रदेश और तमिलनाडु जैसे समृद्ध राज्यों तक और मुख्यतः गेहूँ तक सीमित था। द्वितीय चरण में यह अधिक राज्यों और फसलों में फैला।",
+   "optionNotes": [
+    "सही: NCERT: आरंभ में HYV बीजों से मुख्यतः गेहूँ उगाने वाले क्षेत्रों को लाभ हुआ।",
+    "दलहनों को हरित क्रांति से बहुत कम लाभ हुआ।",
+    "HYV प्रौद्योगिकी पहले खाद्यान्नों में फैली, कपास में नहीं।",
+    "मोटे अनाज लगभग छूट गए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0095",
+  "subtopic": "planning",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "According to NCERT, land reforms such as 'land to the tiller' were relatively successful in which states, because their governments were committed to the policy?",
+  "options": [
+   "Punjab and Haryana",
+   "Bihar and Odisha",
+   "Kerala and West Bengal",
+   "Gujarat and Maharashtra"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy 1950-1990'",
+  "solution": {
+   "concept": "Land ceiling laws were often evaded by big landlords. Implementation was better in Kerala and West Bengal.",
+   "optionNotes": [
+    "These states are known for the Green Revolution, not for land redistribution.",
+    "Land reform there was weak, with large holdings untouched.",
+    "Correct: NCERT names Kerala and West Bengal.",
+    "Not cited as examples of land reform."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec102.txt",
+   "quote": "Land reforms were successful in Kerala and West Bengal because these states had governments committed to the policy of land to the tiller.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "NCERT के अनुसार 'जोतने वाले को भूमि' जैसे भूमि सुधार किन राज्यों में अपेक्षाकृत सफल रहे, क्योंकि वहाँ की सरकारें इस नीति के प्रति प्रतिबद्ध थीं?",
+   "options": [
+    "पंजाब और हरियाणा",
+    "बिहार और ओडिशा",
+    "केरल और पश्चिम बंगाल",
+    "गुजरात और महाराष्ट्र"
+   ],
+   "concept": "भूमि की उच्चतम सीमा संबंधी कानूनों से बड़े भूस्वामी प्रायः बच निकलते थे। केरल और पश्चिम बंगाल में क्रियान्वयन बेहतर रहा।",
+   "optionNotes": [
+    "ये राज्य हरित क्रांति के लिए जाने जाते हैं, भूमि पुनर्वितरण के लिए नहीं।",
+    "वहाँ भूमि सुधार कमज़ोर रहा, बड़ी जोतें अछूती रहीं।",
+    "सही: NCERT केरल और पश्चिम बंगाल का नाम लेती है।",
+    "भूमि सुधार के उदाहरण के रूप में उल्लिखित नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0096",
+  "subtopic": "planning",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Village and Small-Scale Industries Committee of 1955, which saw small industry as a way to promote rural development, is also known as the:",
+  "options": [
+   "Mahalanobis Committee",
+   "Karve Committee",
+   "Narasimham Committee",
+   "Chelliah Committee"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy 1950-1990'",
+  "solution": {
+   "concept": "The Karve Committee (1955) recommended using small-scale industries for rural development.",
+   "optionNotes": [
+    "Mahalanobis built the Second Plan model; he did not head this committee.",
+    "Correct: NCERT: the 1955 committee is also called the Karve Committee.",
+    "A 1991 committee on financial sector (banking) reforms.",
+    "A 1991 committee on tax reforms."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec102.txt",
+   "quote": "In 1955, the Village and Small-Scale Industries Committee, also called the Karve Committee, noted the possibility of using small-scale industries for promoting rural development.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1955 की ग्राम एवं लघु उद्योग समिति, जिसने लघु उद्योग को ग्रामीण विकास के साधन के रूप में देखा, किस नाम से भी जानी जाती है?",
+   "options": [
+    "महालनोबिस समिति",
+    "कार्वे समिति",
+    "नरसिम्हम समिति",
+    "चेलैया समिति"
+   ],
+   "concept": "कार्वे समिति (1955) ने ग्रामीण विकास के लिए लघु उद्योगों के उपयोग की अनुशंसा की।",
+   "optionNotes": [
+    "महालनोबिस ने द्वितीय योजना का मॉडल बनाया; वे इस समिति के अध्यक्ष नहीं थे।",
+    "सही: NCERT: 1955 की समिति कार्वे समिति भी कहलाती है।",
+    "1991 की वित्तीय क्षेत्र (बैंकिंग) सुधार समिति।",
+    "1991 की कर सुधार समिति।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0097",
+  "subtopic": "planning",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Indian Statistical Institute (ISI) in Calcutta and the journal 'Sankhya' were founded by:",
+  "options": [
+   "V.K.R.V. Rao",
+   "D.R. Gadgil",
+   "Dadabhai Naoroji",
+   "P.C. Mahalanobis"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy 1950-1990'",
+  "solution": {
+   "concept": "Mahalanobis, the architect of the Second Plan, founded the ISI (1931) and the journal Sankhya.",
+   "optionNotes": [
+    "Known for colonial-era national income estimates.",
+    "Deputy Chairman of the Planning Commission and author of the Gadgil formula.",
+    "Made the earliest estimate of India's per capita income.",
+    "Correct: NCERT credits Mahalanobis with founding the ISI and starting Sankhya."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec102.txt",
+   "quote": "Mahalanobis established the Indian Statistical Institute (ISI) in Calcutta and started a journal, Sankhya",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कलकत्ता में भारतीय सांख्यिकी संस्थान (ISI) और पत्रिका 'संख्या' की स्थापना किसने की?",
+   "options": [
+    "वी.के.आर.वी. राव",
+    "डी.आर. गाडगिल",
+    "दादाभाई नौरोजी",
+    "पी.सी. महालनोबिस"
+   ],
+   "concept": "द्वितीय योजना के शिल्पी महालनोबिस ने ISI (1931) और पत्रिका संख्या की स्थापना की।",
+   "optionNotes": [
+    "औपनिवेशिक काल के राष्ट्रीय आय अनुमानों के लिए प्रसिद्ध।",
+    "योजना आयोग के उपाध्यक्ष और गाडगिल फ़ॉर्मूले के रचयिता।",
+    "भारत की प्रति व्यक्ति आय का सबसे प्रारंभिक अनुमान लगाया।",
+    "सही: NCERT ISI की स्थापना और संख्या के आरंभ का श्रेय महालनोबिस को देती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0098",
+  "subtopic": "planning",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following in chronological order:\nI. NITI Aayog replaces the Planning Commission\nII. National Development Council (NDC) is set up\nIII. Two Annual Plans are run between the Seventh and Eighth Plans\nIV. Rolling Plan of the Janata government",
+  "options": [
+   "II, IV, III, I",
+   "IV, II, III, I",
+   "II, III, IV, I",
+   "II, IV, I, III"
+  ],
+  "answer": 0,
+  "source": "Planning Commission history; Cabinet Resolution on NITI Aayog (2015)",
+  "solution": {
+   "concept": "NDC: 1952. Rolling Plan: 1978–80. Annual Plans: 1990–92 (political uncertainty). NITI Aayog: 1 January 2015.",
+   "optionNotes": [
+    "Correct: NDC (1952) → Rolling Plan (1978–80) → Annual Plans (1990–92) → NITI Aayog (2015).",
+    "The NDC (1952) came long before the Rolling Plan (1978).",
+    "The Rolling Plan (1978–80) came before the 1990–92 Annual Plans.",
+    "NITI Aayog (2015) is the latest event."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:\nI. नीति आयोग का योजना आयोग का स्थान लेना\nII. राष्ट्रीय विकास परिषद (NDC) की स्थापना\nIII. सातवीं और आठवीं योजनाओं के बीच दो वार्षिक योजनाएँ चलना\nIV. जनता सरकार की रोलिंग योजना",
+   "options": [
+    "II, IV, III, I",
+    "IV, II, III, I",
+    "II, III, IV, I",
+    "II, IV, I, III"
+   ],
+   "concept": "NDC: 1952। रोलिंग योजना: 1978–80। वार्षिक योजनाएँ: 1990–92 (राजनीतिक अनिश्चितता)। नीति आयोग: 1 जनवरी 2015।",
+   "optionNotes": [
+    "सही: NDC (1952) → रोलिंग योजना (1978–80) → वार्षिक योजनाएँ (1990–92) → नीति आयोग (2015)।",
+    "NDC (1952) रोलिंग योजना (1978) से बहुत पहले का है।",
+    "रोलिंग योजना (1978–80) 1990–92 की वार्षिक योजनाओं से पहले की है।",
+    "नीति आयोग (2015) सबसे नवीन घटना है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0099",
+  "subtopic": "planning",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "After the Twelfth Five Year Plan ended in March 2017, NITI Aayog replaced Five Year Plans with a framework of:",
+  "options": [
+   "a Thirteenth Five Year Plan",
+   "rolling plans revised every year",
+   "a 15-year vision, a 7-year strategy and a 3-year action agenda",
+   "10-year perspective plans prepared by the RBI"
+  ],
+  "answer": 2,
+  "source": "NITI Aayog, Three Year Action Agenda 2017–18 to 2019–20",
+  "solution": {
+   "concept": "The Twelfth Plan (2012–17) was the last Five Year Plan. NITI Aayog moved to a 15-year vision, a 7-year strategy and a 3-year action agenda (the first ran 2017–18 to 2019–20).",
+   "optionNotes": [
+    "There was no Thirteenth Plan; the Twelfth was the last.",
+    "That was the Janata government's idea for 1978–80.",
+    "Correct: This three-tier framework replaced Five Year Plans.",
+    "The RBI does not prepare development plans."
+   ]
+  },
+  "hi": {
+   "question": "मार्च 2017 में बारहवीं पंचवर्षीय योजना समाप्त होने के बाद नीति आयोग ने पंचवर्षीय योजनाओं का स्थान किस ढाँचे से लिया?",
+   "options": [
+    "तेरहवीं पंचवर्षीय योजना",
+    "प्रतिवर्ष संशोधित होने वाली रोलिंग योजनाएँ",
+    "15-वर्षीय दृष्टिपत्र, 7-वर्षीय रणनीति और 3-वर्षीय कार्य एजेंडा",
+    "RBI द्वारा तैयार 10-वर्षीय परिप्रेक्ष्य योजनाएँ"
+   ],
+   "concept": "बारहवीं योजना (2012–17) अंतिम पंचवर्षीय योजना थी। नीति आयोग 15-वर्षीय दृष्टिपत्र, 7-वर्षीय रणनीति और 3-वर्षीय कार्य एजेंडा की ओर बढ़ा (पहला 2017–18 से 2019–20 तक चला)।",
+   "optionNotes": [
+    "तेरहवीं योजना नहीं बनी; बारहवीं अंतिम थी।",
+    "यह जनता सरकार का 1978–80 का विचार था।",
+    "सही: इस त्रि-स्तरीय ढाँचे ने पंचवर्षीय योजनाओं का स्थान लिया।",
+    "RBI विकास योजनाएँ नहीं बनाता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0100",
+  "subtopic": "national-income",
+  "type": "numerical",
+  "difficulty": 3,
+  "question": "Given (₹ crore): GDP at market price = 1000; depreciation = 100; net factor income from abroad = −20; indirect taxes = 80; subsidies = 30. National income (NNP at factor cost) is:",
+  "options": [
+   "870 crore",
+   "830 crore",
+   "800 crore",
+   "930 crore"
+  ],
+  "answer": 1,
+  "calc": "1000-100+(-20)-(80-30)",
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "NNP at FC (national income) = GDP at MP − depreciation + NFIA − (indirect taxes − subsidies).",
+   "steps": [
+    "NDP at MP = 1000 − 100 = 900.",
+    "NNP at MP = 900 + (−20) = 880.",
+    "Net indirect taxes = 80 − 30 = 50.",
+    "NNP at FC = 880 − 50 = 830."
+   ],
+   "optionNotes": [
+    "Adds 20 of factor income instead of subtracting it (sign of NFIA ignored).",
+    "Correct: 1000 − 100 + (−20) − (80 − 30) = 830.",
+    "Subtracts indirect taxes but forgets to add back subsidies.",
+    "Adds net indirect taxes instead of subtracting them."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited source is Class 12 Macroeconomics Ch 2 (National Income Accounting), which is unavailable; the arithmetic itself (1000-100-20-50=830) is consistent with standard definitions.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "दिया गया है (₹ करोड़): बाज़ार कीमत पर GDP = 1000; मूल्यह्रास = 100; विदेशों से शुद्ध कारक आय = −20; अप्रत्यक्ष कर = 80; सब्सिडी = 30। राष्ट्रीय आय (साधन लागत पर NNP) है:",
+   "options": [
+    "870 करोड़",
+    "830 करोड़",
+    "800 करोड़",
+    "930 करोड़"
+   ],
+   "concept": "साधन लागत पर NNP (राष्ट्रीय आय) = बाज़ार कीमत पर GDP − मूल्यह्रास + विदेशों से शुद्ध कारक आय − (अप्रत्यक्ष कर − सब्सिडी)।",
+   "optionNotes": [
+    "20 की कारक आय घटाने के स्थान पर जोड़ दी गई है (NFIA का चिह्न नज़रअंदाज़)।",
+    "सही: 1000 − 100 + (−20) − (80 − 30) = 830।",
+    "अप्रत्यक्ष कर घटाए गए, परंतु सब्सिडी जोड़ना भूल गए।",
+    "शुद्ध अप्रत्यक्ष कर घटाने के स्थान पर जोड़ दिए गए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0101",
+  "subtopic": "national-income",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "Nominal GDP of a country is ₹2500 crore and the GDP deflator is 125. Its real GDP is:",
+  "options": [
+   "3125 crore",
+   "2500 crore",
+   "1875 crore",
+   "2000 crore"
+  ],
+  "answer": 3,
+  "calc": "2500/125*100",
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "GDP deflator = (nominal GDP ÷ real GDP) × 100, so real GDP = nominal GDP × 100 ÷ deflator.",
+   "steps": [
+    "Real GDP = 2500 × 100 / 125.",
+    "= 2000 crore."
+   ],
+   "optionNotes": [
+    "Multiplies by 1.25 instead of dividing.",
+    "Ignores the price change.",
+    "Subtracts 25% of nominal GDP instead of deflating.",
+    "Correct: Real GDP = 2500 × 100/125 = 2000."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited source is Class 12 Macroeconomics Ch 2, unavailable; real GDP = 2500/125x100 = 2000 matches the standard deflator formula, not stated in downloaded text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किसी देश का मौद्रिक (नाममात्र) GDP ₹2500 करोड़ है और GDP अपस्फीतिक 125 है। उसका वास्तविक GDP है:",
+   "options": [
+    "3125 करोड़",
+    "2500 करोड़",
+    "1875 करोड़",
+    "2000 करोड़"
+   ],
+   "concept": "GDP अपस्फीतिक = (मौद्रिक GDP ÷ वास्तविक GDP) × 100, अतः वास्तविक GDP = मौद्रिक GDP × 100 ÷ अपस्फीतिक।",
+   "optionNotes": [
+    "भाग देने के स्थान पर 1.25 से गुणा कर दिया गया है।",
+    "कीमत परिवर्तन की उपेक्षा की गई है।",
+    "अपस्फीति करने के स्थान पर मौद्रिक GDP का 25% घटा दिया गया है।",
+    "सही: वास्तविक GDP = 2500 × 100/125 = 2000।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0102",
+  "subtopic": "national-income",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT included in the national income of India?",
+  "options": [
+   "Old-age pension paid by the government",
+   "Salaries of government school teachers",
+   "Rent received by a landlord",
+   "Profit earned by a company"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "National income counts only factor incomes earned for producing goods and services. Transfer payments (pensions, scholarships, unemployment allowances) are excluded.",
+   "optionNotes": [
+    "Correct: A transfer payment with no productive service in return.",
+    "Payment for services rendered (compensation of employees).",
+    "Factor income for the service of land or buildings.",
+    "Factor income of entrepreneurs."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा भारत की राष्ट्रीय आय में सम्मिलित नहीं है?",
+   "options": [
+    "सरकार द्वारा दी गई वृद्धावस्था पेंशन",
+    "सरकारी विद्यालय के शिक्षकों का वेतन",
+    "भूस्वामी को प्राप्त किराया",
+    "कंपनी द्वारा अर्जित लाभ"
+   ],
+   "concept": "राष्ट्रीय आय में केवल वस्तुओं और सेवाओं के उत्पादन के लिए अर्जित कारक आय गिनी जाती है। हस्तांतरण भुगतान (पेंशन, छात्रवृत्ति, बेरोज़गारी भत्ते) शामिल नहीं होते।",
+   "optionNotes": [
+    "सही: हस्तांतरण भुगतान, जिसके बदले कोई उत्पादक सेवा नहीं दी जाती।",
+    "प्रदत्त सेवाओं का भुगतान (कर्मचारियों का पारिश्रमिक)।",
+    "भूमि या भवनों की सेवा की कारक आय।",
+    "उद्यमियों की कारक आय।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0103",
+  "subtopic": "national-income",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "A farmer grows wheat and sells it to a miller for ₹100. The miller sells flour to a baker for ₹160. The baker sells bread to consumers for ₹250. Assume the farmer uses no purchased inputs. The total contribution of these three producers to GDP (in ₹) is:",
+  "options": [
+   "510",
+   "90",
+   "250",
+   "160"
+  ],
+  "answer": 2,
+  "calc": "100+(160-100)+(250-160)",
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "To avoid double counting, GDP counts only value added at each stage (output − intermediate consumption), or equivalently the value of final goods.",
+   "steps": [
+    "Farmer's value added = 100 − 0 = 100.",
+    "Miller's value added = 160 − 100 = 60.",
+    "Baker's value added = 250 − 160 = 90.",
+    "Total = 100 + 60 + 90 = 250 = value of the final bread."
+   ],
+   "optionNotes": [
+    "Adds all sales, counting wheat and flour twice (double counting).",
+    "Only the baker's value added.",
+    "Correct: Value added: 100 + 60 + 90 = 250, which equals the value of the final good.",
+    "Only the value of the flour, an intermediate good."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "एक किसान गेहूँ उगाकर उसे मिलर को ₹100 में बेचता है। मिलर आटा बेकर को ₹160 में बेचता है। बेकर ब्रेड उपभोक्ताओं को ₹250 में बेचता है। मान लीजिए किसान कोई खरीदे हुए निवेश प्रयोग नहीं करता। इन तीनों उत्पादकों का GDP में कुल योगदान (₹ में) है:",
+   "options": [
+    "510",
+    "90",
+    "250",
+    "160"
+   ],
+   "concept": "दोहरी गणना से बचने के लिए GDP में केवल प्रत्येक चरण का मूल्य-वर्धन (उत्पादन − मध्यवर्ती उपभोग) गिना जाता है, या समतुल्य रूप से अंतिम वस्तु का मूल्य।",
+   "optionNotes": [
+    "सभी बिक्रियाँ जोड़ दी गईं, जिससे गेहूँ और आटा दो बार गिने गए (दोहरी गणना)।",
+    "केवल बेकर का मूल्य-वर्धन।",
+    "सही: मूल्य-वर्धन: 100 + 60 + 90 = 250, जो अंतिम वस्तु के मूल्य के बराबर है।",
+    "केवल आटे का मूल्य, जो मध्यवर्ती वस्तु है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0104",
+  "subtopic": "national-income",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "When flexible inflation targeting was formally adopted in 2016 under the amended RBI Act, the Government set the inflation target as:",
+  "options": [
+   "4% WPI inflation, with a tolerance band of ±1%",
+   "4% CPI inflation, with a tolerance band of ±2%",
+   "6% CPI inflation, with a tolerance band of ±2%",
+   "2% GDP-deflator inflation"
+  ],
+  "answer": 1,
+  "source": "RBI Act 1934, Sec 45ZA; Government of India Gazette notification, 5 August 2016",
+  "solution": {
+   "concept": "Under Section 45ZA of the RBI Act (2016 amendment), the Government set the target at 4% CPI-Combined inflation with a ±2% band. The Monetary Policy Committee works to achieve it.",
+   "optionNotes": [
+    "The target uses the CPI, not the WPI, and the band is ±2%.",
+    "Correct: The target is 4% CPI (combined) inflation, with an upper limit of 6% and a lower limit of 2%.",
+    "6% is the upper tolerance limit, not the target.",
+    "The GDP deflator is not used for the target."
+   ]
+  },
+  "hi": {
+   "question": "2016 में संशोधित RBI अधिनियम के अंतर्गत लचीले मुद्रास्फीति लक्ष्यीकरण को औपचारिक रूप से अपनाने पर सरकार ने मुद्रास्फीति लक्ष्य निर्धारित किया:",
+   "options": [
+    "4% WPI मुद्रास्फीति, ±1% सहनशीलता सीमा सहित",
+    "4% CPI मुद्रास्फीति, ±2% सहनशीलता सीमा सहित",
+    "6% CPI मुद्रास्फीति, ±2% सहनशीलता सीमा सहित",
+    "2% GDP-अपस्फीतिक मुद्रास्फीति"
+   ],
+   "concept": "RBI अधिनियम (2016 संशोधन) की धारा 45ZA के अंतर्गत सरकार ने लक्ष्य 4% CPI-संयुक्त मुद्रास्फीति, ±2% सीमा के साथ निर्धारित किया। मौद्रिक नीति समिति इसे प्राप्त करने के लिए कार्य करती है।",
+   "optionNotes": [
+    "लक्ष्य CPI पर आधारित है, WPI पर नहीं, और सीमा ±2% है।",
+    "सही: लक्ष्य 4% CPI (संयुक्त) मुद्रास्फीति है, जिसकी ऊपरी सीमा 6% और निचली सीमा 2% है।",
+    "6% ऊपरी सहनशीलता सीमा है, लक्ष्य नहीं।",
+    "लक्ष्य के लिए GDP अपस्फीतिक का उपयोग नहीं होता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0105",
+  "subtopic": "national-income",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I with List-II:\nList-I\nA. Demand-pull inflation\nB. Cost-push inflation\nC. Stagflation\nD. Disinflation\nList-II\n1. Prices rise because wages and raw-material costs go up\n2. High inflation together with stagnant output and high unemployment\n3. A fall in the rate of inflation, though prices are still rising\n4. 'Too much money chasing too few goods'",
+  "options": [
+   "A-1, B-4, C-2, D-3",
+   "A-4, B-1, C-3, D-2",
+   "A-4, B-2, C-1, D-3",
+   "A-4, B-1, C-2, D-3"
+  ],
+  "answer": 3,
+  "source": "Standard macroeconomics (e.g. Dornbusch, Fischer & Startz, Macroeconomics); NCERT Class 12 Introductory Macroeconomics",
+  "solution": {
+   "concept": "Demand-pull: excess aggregate demand. Cost-push: higher input costs. Stagflation: inflation with stagnation. Disinflation: inflation slowing down. Deflation, by contrast, is an actual fall in the price level.",
+   "optionNotes": [
+    "Swaps demand-pull and cost-push.",
+    "Swaps stagflation and disinflation.",
+    "Calls stagflation a pure cost rise.",
+    "Correct: Each term matched correctly."
+   ],
+   "trap": "Disinflation is a fall in the inflation rate; deflation is a fall in prices themselves."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT text has no definitions of demand-pull, cost-push, stagflation or disinflation (only a one-line 'inflation' glossary entry).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I का सूची-II से मिलान कीजिए:\nसूची-I\nA. माँग-जनित मुद्रास्फीति\nB. लागत-जनित मुद्रास्फीति\nC. स्टैगफ़्लेशन (मुद्रा-स्फीतिजन्य मंदी)\nD. विस्फीति (डिसइन्फ़्लेशन)\nसूची-II\n1. मज़दूरी और कच्चे माल की लागत बढ़ने से कीमतें बढ़ती हैं\n2. उच्च मुद्रास्फीति के साथ ठहरा हुआ उत्पादन और उच्च बेरोज़गारी\n3. मुद्रास्फीति की दर में गिरावट, यद्यपि कीमतें अब भी बढ़ रही हैं\n4. 'बहुत अधिक मुद्रा, बहुत कम वस्तुओं के पीछे'",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "concept": "माँग-जनित: अत्यधिक समग्र माँग। लागत-जनित: निवेश लागत में वृद्धि। स्टैगफ़्लेशन: स्फीति के साथ ठहराव। विस्फीति: स्फीति की गति धीमी होना। इसके विपरीत अपस्फीति कीमत स्तर में वास्तविक गिरावट है।",
+   "optionNotes": [
+    "माँग-जनित और लागत-जनित की अदला-बदली है।",
+    "स्टैगफ़्लेशन और विस्फीति की अदला-बदली है।",
+    "स्टैगफ़्लेशन को केवल लागत वृद्धि कहा गया है।",
+    "सही: प्रत्येक पद का मिलान सही है।"
+   ],
+   "trap": "विस्फीति मुद्रास्फीति दर में गिरावट है; अपस्फीति कीमतों में ही गिरावट है।"
+  }
+ },
+ {
+  "id": "GS-GE-0106",
+  "subtopic": "national-income",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "National income (GDP) estimates for India are compiled and released by:",
+  "options": [
+   "the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation",
+   "the Reserve Bank of India",
+   "NITI Aayog",
+   "the Finance Commission"
+  ],
+  "answer": 0,
+  "source": "Ministry of Statistics and Programme Implementation (MoSPI), order of 2019 merging the CSO and NSSO into the NSO",
+  "solution": {
+   "concept": "National accounts were prepared by the Central Statistical Office (CSO). Since 2019 the CSO and NSSO have been merged into the NSO under MoSPI.",
+   "optionNotes": [
+    "Correct: The NSO, formed by merging the CSO and NSSO in 2019, compiles national accounts.",
+    "The RBI compiles monetary and balance-of-payments data, not GDP.",
+    "A policy think tank; it does not compile national accounts.",
+    "It recommends tax devolution to states."
+   ]
+  },
+  "hi": {
+   "question": "भारत के राष्ट्रीय आय (GDP) अनुमान कौन संकलित और जारी करता है?",
+   "options": [
+    "सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय के अंतर्गत राष्ट्रीय सांख्यिकी कार्यालय (NSO)",
+    "भारतीय रिज़र्व बैंक",
+    "नीति आयोग",
+    "वित्त आयोग"
+   ],
+   "concept": "राष्ट्रीय लेखे केंद्रीय सांख्यिकी कार्यालय (CSO) तैयार करता था। 2019 से CSO और NSSO को मिलाकर MoSPI के अंतर्गत NSO बनाया गया है।",
+   "optionNotes": [
+    "सही: NSO, जो 2019 में CSO और NSSO के विलय से बना, राष्ट्रीय लेखे संकलित करता है।",
+    "RBI मौद्रिक और भुगतान-संतुलन आँकड़े संकलित करता है, GDP नहीं।",
+    "नीतिगत थिंक टैंक; यह राष्ट्रीय लेखे संकलित नहीं करता।",
+    "यह राज्यों को कर-हस्तांतरण की अनुशंसा करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0107",
+  "subtopic": "national-income",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Several people estimated India's national income during the colonial period. According to NCERT, whose estimates were considered very significant?",
+  "options": [
+   "Adam Smith",
+   "P.C. Mahalanobis",
+   "V.K.R.V. Rao",
+   "Amartya Sen"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Indian Economy on the Eve of Independence'",
+  "solution": {
+   "concept": "Colonial-era estimates were made by Dadabhai Naoroji, William Digby, Findlay Shirras, V.K.R.V. Rao and R.C. Desai. Rao's estimates are considered the most significant.",
+   "optionNotes": [
+    "Never estimated India's national income.",
+    "Known for the Second Plan model and the ISI; he did not make the colonial estimates.",
+    "Correct: NCERT singles out V.K.R.V. Rao's estimates as very significant.",
+    "A post-Independence economist of welfare and famines."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec101.txt",
+   "quote": "it was Rao, whose estimates during the colonial period was considered very significant.",
+   "note": "Book is Class 11 (not 12).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "औपनिवेशिक काल में अनेक लोगों ने भारत की राष्ट्रीय आय का अनुमान लगाया। NCERT के अनुसार किसके अनुमान बहुत महत्वपूर्ण माने गए?",
+   "options": [
+    "एडम स्मिथ",
+    "पी.सी. महालनोबिस",
+    "वी.के.आर.वी. राव",
+    "अमर्त्य सेन"
+   ],
+   "concept": "औपनिवेशिक काल के अनुमान दादाभाई नौरोजी, विलियम डिग्बी, फ़िंडले शिरास, वी.के.आर.वी. राव और आर.सी. देसाई ने लगाए। राव के अनुमान सबसे महत्वपूर्ण माने जाते हैं।",
+   "optionNotes": [
+    "उन्होंने कभी भारत की राष्ट्रीय आय का अनुमान नहीं लगाया।",
+    "द्वितीय योजना मॉडल और ISI के लिए प्रसिद्ध; उन्होंने औपनिवेशिक अनुमान नहीं लगाए।",
+    "सही: NCERT वी.के.आर.वी. राव के अनुमानों को बहुत महत्वपूर्ण बताती है।",
+    "स्वतंत्रता के बाद के कल्याण और अकाल के अर्थशास्त्री।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0108",
+  "subtopic": "national-income",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements:\nI. Net Domestic Product = Gross Domestic Product − depreciation.\nII. Net National Product at factor cost is called national income.\nIII. GDP at market price = GDP at factor cost − net indirect taxes.\nWhich of the statements given above are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "Market price = factor cost + indirect taxes − subsidies. So GDP_MP = GDP_FC + net indirect taxes. NNP at FC is national income.",
+   "optionNotes": [
+    "III has the wrong sign.",
+    "Correct: I and II are true; in III, net indirect taxes must be added, not subtracted.",
+    "III is false; I is true.",
+    "III is false; II is true."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित कथनों पर विचार कीजिए:\nI. शुद्ध घरेलू उत्पाद = सकल घरेलू उत्पाद − मूल्यह्रास।\nII. साधन लागत पर शुद्ध राष्ट्रीय उत्पाद राष्ट्रीय आय कहलाता है।\nIII. बाज़ार कीमत पर GDP = साधन लागत पर GDP − शुद्ध अप्रत्यक्ष कर।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "I, II और III",
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I और III"
+   ],
+   "concept": "बाज़ार कीमत = साधन लागत + अप्रत्यक्ष कर − सब्सिडी। अतः बाज़ार कीमत पर GDP = साधन लागत पर GDP + शुद्ध अप्रत्यक्ष कर। साधन लागत पर NNP राष्ट्रीय आय है।",
+   "optionNotes": [
+    "III में चिह्न गलत है।",
+    "सही: I और II सत्य हैं; III में शुद्ध अप्रत्यक्ष कर जोड़ने चाहिए, घटाने नहीं।",
+    "III असत्य है; I सत्य है।",
+    "III असत्य है; II सत्य है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0109",
+  "subtopic": "national-income",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): A rise in GDP does not necessarily mean a rise in the welfare of the people.\nReason (R): GDP ignores how income is distributed, leaves out non-monetary exchanges, and does not account for externalities such as pollution.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "NCERT lists three limits of GDP as a welfare index: distribution of GDP, non-monetary exchanges and externalities.",
+   "optionNotes": [
+    "Correct: Both are true; these three limits of GDP are why it is a poor index of welfare.",
+    "R lists the exact reasons that support A.",
+    "R is true; NCERT gives these limitations.",
+    "A is true; GDP can rise while most people become worse off."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): GDP में वृद्धि का अनिवार्यतः यह अर्थ नहीं कि लोगों के कल्याण में वृद्धि हुई।\nकारण (R): GDP यह नहीं देखता कि आय का वितरण कैसे हुआ, गैर-मौद्रिक विनिमयों को छोड़ देता है, और प्रदूषण जैसे बाह्य प्रभावों का लेखा नहीं करता।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है, परंतु R असत्य है",
+    "A असत्य है, परंतु R सत्य है"
+   ],
+   "concept": "NCERT कल्याण सूचकांक के रूप में GDP की तीन सीमाएँ बताती है: GDP का वितरण, गैर-मौद्रिक विनिमय और बाह्य प्रभाव।",
+   "optionNotes": [
+    "सही: दोनों सत्य हैं; GDP की ये तीन सीमाएँ ही इसे कल्याण का कमज़ोर सूचकांक बनाती हैं।",
+    "R वही सटीक कारण बताता है जो A का समर्थन करते हैं।",
+    "R सत्य है; NCERT ये सीमाएँ बताती है।",
+    "A सत्य है; GDP बढ़ सकता है जबकि अधिकांश लोग बदतर स्थिति में हों।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0110",
+  "subtopic": "national-income",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "In the simple two-sector circular flow of income model:",
+  "options": [
+   "households supply factor services to firms, and firms pay them factor incomes",
+   "firms supply factor services to households",
+   "the government collects taxes from both sectors",
+   "exports and imports link the economy to the rest of the world"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "The two-sector model has only households and firms. Factor services and goods flow one way; factor incomes and consumption spending flow the other way.",
+   "optionNotes": [
+    "Correct: The circular flow between households and firms.",
+    "Households own the factors and supply them.",
+    "There is no government in a two-sector model.",
+    "The foreign sector appears only in the four-sector model."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "आय के सरल द्वि-क्षेत्रीय चक्रीय प्रवाह मॉडल में:",
+   "options": [
+    "परिवार फ़र्मों को कारक सेवाएँ प्रदान करते हैं, और फ़र्में उन्हें कारक आय का भुगतान करती हैं",
+    "फ़र्में परिवारों को कारक सेवाएँ प्रदान करती हैं",
+    "सरकार दोनों क्षेत्रों से कर वसूलती है",
+    "निर्यात और आयात अर्थव्यवस्था को शेष विश्व से जोड़ते हैं"
+   ],
+   "concept": "द्वि-क्षेत्रीय मॉडल में केवल परिवार और फ़र्में होती हैं। कारक सेवाएँ और वस्तुएँ एक दिशा में प्रवाहित होती हैं; कारक आय और उपभोग व्यय दूसरी दिशा में।",
+   "optionNotes": [
+    "सही: परिवारों और फ़र्मों के बीच चक्रीय प्रवाह।",
+    "कारकों के स्वामी परिवार हैं और वे ही उन्हें प्रदान करते हैं।",
+    "द्वि-क्षेत्रीय मॉडल में सरकार नहीं होती।",
+    "विदेशी क्षेत्र केवल चतुर्क्षेत्रीय मॉडल में आता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0111",
+  "subtopic": "national-income",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The difference between gross investment and net investment in an economy equals:",
+  "options": [
+   "net indirect taxes",
+   "net factor income from abroad",
+   "depreciation (consumption of fixed capital)",
+   "inventory change"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 2 (National Income Accounting)",
+  "solution": {
+   "concept": "Depreciation is the wear and tear of fixed capital. Net investment = gross investment − depreciation, just as NDP = GDP − depreciation.",
+   "optionNotes": [
+    "These separate market price from factor cost.",
+    "This separates domestic product from national product.",
+    "Correct: Gross investment − depreciation = net investment.",
+    "Inventory change is part of investment, not the gap between gross and net."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Cited chapter (Class 12 Macro Ch 2 National Income Accounting) is not among the downloaded books; no other NCERT text states it.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किसी अर्थव्यवस्था में सकल निवेश और शुद्ध निवेश का अंतर बराबर होता है:",
+   "options": [
+    "शुद्ध अप्रत्यक्ष करों के",
+    "विदेशों से शुद्ध कारक आय के",
+    "मूल्यह्रास (स्थिर पूँजी के उपभोग) के",
+    "मालसूची परिवर्तन के"
+   ],
+   "concept": "मूल्यह्रास स्थिर पूँजी की घिसावट है। शुद्ध निवेश = सकल निवेश − मूल्यह्रास, जैसे NDP = GDP − मूल्यह्रास।",
+   "optionNotes": [
+    "ये बाज़ार कीमत को साधन लागत से अलग करते हैं।",
+    "यह घरेलू उत्पाद को राष्ट्रीय उत्पाद से अलग करता है।",
+    "सही: सकल निवेश − मूल्यह्रास = शुद्ध निवेश।",
+    "मालसूची परिवर्तन निवेश का भाग है, सकल और शुद्ध के बीच का अंतर नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0112",
+  "subtopic": "national-income",
+  "type": "application",
+  "difficulty": 2,
+  "question": "During a period of high, unexpected inflation, which of the following groups usually gains?",
+  "options": [
+   "Lenders who receive fixed-interest repayments",
+   "Pensioners on a fixed money pension",
+   "People holding large cash balances",
+   "Borrowers who repay fixed-interest loans"
+  ],
+  "answer": 3,
+  "source": "Standard macroeconomics (e.g. Mankiw, Principles of Economics, Ch on Inflation)",
+  "solution": {
+   "concept": "Unanticipated inflation transfers wealth from creditors and fixed-income earners to debtors, because fixed money payments lose real value.",
+   "optionNotes": [
+    "They lose, because the repayments buy less.",
+    "Their real income falls.",
+    "Cash loses purchasing power.",
+    "Correct: They repay with money that buys less, so the real burden of the debt falls."
+   ]
+  },
+  "hi": {
+   "question": "उच्च, अप्रत्याशित मुद्रास्फीति के दौरान निम्नलिखित में से कौन-सा वर्ग सामान्यतः लाभ में रहता है?",
+   "options": [
+    "ऋणदाता जिन्हें निश्चित ब्याज पर चुकौती मिलती है",
+    "निश्चित मौद्रिक पेंशन पाने वाले पेंशनभोगी",
+    "बड़े नकद शेष रखने वाले लोग",
+    "निश्चित ब्याज के ऋण चुकाने वाले उधारकर्ता"
+   ],
+   "concept": "अप्रत्याशित मुद्रास्फीति लेनदारों और निश्चित आय वालों से धन देनदारों की ओर हस्तांतरित करती है, क्योंकि निश्चित मौद्रिक भुगतानों का वास्तविक मूल्य घट जाता है।",
+   "optionNotes": [
+    "उन्हें हानि होती है, क्योंकि चुकौती से कम खरीदा जा सकता है।",
+    "उनकी वास्तविक आय घटती है।",
+    "नकदी की क्रय शक्ति घटती है।",
+    "सही: वे कम क्रय शक्ति वाले धन से चुकाते हैं, इसलिए ऋण का वास्तविक भार घट जाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0113",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Reserve Bank of India, set up in 1935 as a shareholders' bank, was nationalised with effect from:",
+  "options": [
+   "1 April 1935",
+   "19 July 1969",
+   "1 July 1955",
+   "1 January 1949"
+  ],
+  "answer": 3,
+  "source": "Reserve Bank of India, 'History of the RBI'; RBI (Transfer to Public Ownership) Act, 1948",
+  "solution": {
+   "concept": "The RBI began on 1 April 1935 and became fully state-owned on 1 January 1949.",
+   "optionNotes": [
+    "The date the RBI began operations, as a private shareholders' bank.",
+    "The date 14 major commercial banks were nationalised.",
+    "The date the Imperial Bank became the State Bank of India.",
+    "Correct: The RBI was nationalised under the RBI (Transfer to Public Ownership) Act, 1948, from 1 January 1949."
+   ]
+  },
+  "hi": {
+   "question": "भारतीय रिज़र्व बैंक, जिसकी स्थापना 1935 में अंशधारकों के बैंक के रूप में हुई, का राष्ट्रीयकरण किस तिथि से प्रभावी हुआ?",
+   "options": [
+    "1 अप्रैल 1935",
+    "19 जुलाई 1969",
+    "1 जुलाई 1955",
+    "1 जनवरी 1949"
+   ],
+   "concept": "RBI ने 1 अप्रैल 1935 को कार्य आरंभ किया और 1 जनवरी 1949 को पूर्णतः राज्य-स्वामित्व वाला बना।",
+   "optionNotes": [
+    "वह तिथि जब RBI ने निजी अंशधारक बैंक के रूप में कार्य आरंभ किया।",
+    "वह तिथि जब 14 प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण हुआ।",
+    "वह तिथि जब इंपीरियल बैंक भारतीय स्टेट बैंक बना।",
+    "सही: RBI का राष्ट्रीयकरण RBI (सार्वजनिक स्वामित्व में अंतरण) अधिनियम, 1948 के अंतर्गत 1 जनवरी 1949 से हुआ।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0114",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "In July 1969, how many major commercial banks were nationalised by the Government of India?",
+  "options": [
+   "14",
+   "6",
+   "20",
+   "27"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 3 (Liberalisation, Privatisation and Globalisation); RBI history",
+  "solution": {
+   "concept": "Bank nationalisation took place in two rounds: 14 banks in 1969 and 6 in 1980. The aim was to spread banking to rural areas and to priority sectors.",
+   "optionNotes": [
+    "Correct: 14 banks, each with deposits over ₹50 crore, were nationalised on 19 July 1969.",
+    "Six more banks were nationalised in April 1980.",
+    "The total after the 1980 round (14 + 6).",
+    "Roughly the number of public sector banks in the 2010s, before the mergers."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT only says 'a major change occurred after 1969 when India adopted social banking'; no count of 14 banks or 1969/1980 rounds (keec1/keec105.txt).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जुलाई 1969 में भारत सरकार द्वारा कितने प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण किया गया?",
+   "options": [
+    "14",
+    "6",
+    "20",
+    "27"
+   ],
+   "concept": "बैंक राष्ट्रीयकरण दो चरणों में हुआ: 1969 में 14 बैंक और 1980 में 6 बैंक। उद्देश्य बैंकिंग को ग्रामीण क्षेत्रों और प्राथमिकता वाले क्षेत्रों तक फैलाना था।",
+   "optionNotes": [
+    "सही: 19 जुलाई 1969 को ₹50 करोड़ से अधिक जमा वाले 14 बैंकों का राष्ट्रीयकरण हुआ।",
+    "अप्रैल 1980 में छह और बैंकों का राष्ट्रीयकरण हुआ।",
+    "1980 के चरण के बाद का कुल (14 + 6)।",
+    "विलय से पहले, 2010 के दशक में सार्वजनिक क्षेत्र के बैंकों की लगभग संख्या।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0115",
+  "subtopic": "banking-reforms",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (monetary policy tool) with List-II (meaning):\nList-I\nA. Repo rate\nB. Reverse repo rate\nC. Cash Reserve Ratio (CRR)\nD. Statutory Liquidity Ratio (SLR)\nList-II\n1. Rate at which the RBI absorbs surplus funds from banks against government securities\n2. Rate at which the RBI lends short-term funds to banks against government securities\n3. Share of deposits that banks must keep in liquid assets such as cash, gold and approved securities\n4. Share of deposits that banks must keep as a cash balance with the RBI",
+  "options": [
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-3, D-4",
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-4, C-1, D-3"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 'Money and Banking'",
+  "solution": {
+   "concept": "Repo: the RBI lends to banks. Reverse repo: the RBI absorbs funds from banks. CRR: cash kept with the RBI. SLR: liquid assets kept by the bank itself. Raising any of these tightens money supply.",
+   "optionNotes": [
+    "Swaps repo and reverse repo; under repo the RBI lends to banks.",
+    "Swaps CRR and SLR; CRR is held with the RBI, SLR by the banks themselves.",
+    "Correct: Each tool matched correctly.",
+    "Calls reverse repo a reserve ratio."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "leec1/leec103.txt",
+   "quote": "Cash Reserve Ratio (CRR) = Percentage of deposits which a bank must keep as cash reserves with the bank.",
+   "note": "CRR, SLR, repo (RBI buys securities with agreement to resell) and reverse repo (RBI withdraws money) are all defined there.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (मौद्रिक नीति उपकरण) का सूची-II (अर्थ) से मिलान कीजिए:\nसूची-I\nA. रेपो दर\nB. रिवर्स रेपो दर\nC. नकद आरक्षित अनुपात (CRR)\nD. सांविधिक तरलता अनुपात (SLR)\nसूची-II\n1. वह दर जिस पर RBI सरकारी प्रतिभूतियों के बदले बैंकों से अधिशेष धन अवशोषित करता है\n2. वह दर जिस पर RBI सरकारी प्रतिभूतियों के बदले बैंकों को अल्पकालिक धन उधार देता है\n3. जमाओं का वह भाग जो बैंकों को नकदी, स्वर्ण और अनुमोदित प्रतिभूतियों जैसी तरल परिसंपत्तियों में रखना होता है\n4. जमाओं का वह भाग जो बैंकों को RBI के पास नकद शेष के रूप में रखना होता है",
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "concept": "रेपो: RBI बैंकों को उधार देता है। रिवर्स रेपो: RBI बैंकों से धन अवशोषित करता है। CRR: RBI के पास रखी नकदी। SLR: बैंक द्वारा स्वयं रखी तरल परिसंपत्तियाँ। इनमें से किसी को भी बढ़ाने से मुद्रा आपूर्ति सख़्त होती है।",
+   "optionNotes": [
+    "रेपो और रिवर्स रेपो की अदला-बदली है; रेपो में RBI बैंकों को उधार देता है।",
+    "CRR और SLR की अदला-बदली है; CRR RBI के पास रखा जाता है, SLR बैंक स्वयं रखते हैं।",
+    "सही: प्रत्येक उपकरण का मिलान सही है।",
+    "रिवर्स रेपो को आरक्षित अनुपात कहा गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0116",
+  "subtopic": "banking-reforms",
+  "type": "numerical",
+  "difficulty": 2,
+  "question": "A bank receives a fresh deposit of ₹1,000. If the required reserve ratio is 20% and banks lend out everything above the reserve, the maximum total deposits finally created in the banking system are (in ₹):",
+  "options": [
+   "1,250",
+   "5,000",
+   "800",
+   "10,000"
+  ],
+  "answer": 1,
+  "calc": "1000/0.2",
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 'Money and Banking' (Money Multiplier)",
+  "solution": {
+   "concept": "Money (deposit) multiplier = 1/reserve ratio. Total deposits = initial deposit × multiplier.",
+   "steps": [
+    "Multiplier = 1/0.2 = 5.",
+    "Total deposits = 1000 × 5 = 5,000."
+   ],
+   "optionNotes": [
+    "Divides by (1 − 0.2) instead of by 0.2.",
+    "Correct: Total deposits = initial deposit × 1/reserve ratio = 1000 × 5.",
+    "Only the first round of lending.",
+    "Uses a 10% reserve ratio."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "leec1/leec103.txt",
+   "quote": "Rs 100 ... reserve ratio is 20 per cent ... deposits of Rs 500, cash reserves would have to be [100]",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किसी बैंक को ₹1,000 की नई जमा प्राप्त होती है। यदि अपेक्षित आरक्षित अनुपात 20% है और बैंक आरक्षित से अधिक सब कुछ उधार दे देते हैं, तो बैंकिंग प्रणाली में अंततः सृजित अधिकतम कुल जमाएँ (₹ में) हैं:",
+   "options": [
+    "1,250",
+    "5,000",
+    "800",
+    "10,000"
+   ],
+   "concept": "मुद्रा (जमा) गुणक = 1/आरक्षित अनुपात। कुल जमाएँ = प्रारंभिक जमा × गुणक।",
+   "optionNotes": [
+    "0.2 से भाग देने के स्थान पर (1 − 0.2) से भाग दिया गया है।",
+    "सही: कुल जमाएँ = प्रारंभिक जमा × 1/आरक्षित अनुपात = 1000 × 5।",
+    "केवल उधार देने का पहला चरण।",
+    "10% आरक्षित अनुपात लिया गया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0117",
+  "subtopic": "banking-reforms",
+  "type": "application",
+  "difficulty": 2,
+  "question": "To reduce the money supply and control inflation through open market operations, the RBI would:",
+  "options": [
+   "buy government securities in the open market",
+   "lower the repo rate",
+   "reduce the CRR",
+   "sell government securities in the open market"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 'Money and Banking' (Open Market Operations)",
+  "solution": {
+   "concept": "Open market operations: RBI sales of securities absorb liquidity (contractionary); RBI purchases inject liquidity (expansionary).",
+   "optionNotes": [
+    "This injects money and expands the money supply.",
+    "Makes borrowing cheaper, which expands credit.",
+    "Frees bank funds for lending, which expands credit.",
+    "Correct: Buyers pay the RBI, which drains reserves from the banking system."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "leec1/leec103.txt",
+   "quote": "Selling of a bond by RBI ... leads to reduction in quantity of reserves and hence the money supply.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "खुले बाज़ार की क्रियाओं द्वारा मुद्रा आपूर्ति घटाने और मुद्रास्फीति को नियंत्रित करने के लिए RBI को क्या करना चाहिए?",
+   "options": [
+    "खुले बाज़ार में सरकारी प्रतिभूतियाँ खरीदना",
+    "रेपो दर घटाना",
+    "CRR घटाना",
+    "खुले बाज़ार में सरकारी प्रतिभूतियाँ बेचना"
+   ],
+   "concept": "खुले बाज़ार की क्रियाएँ: RBI द्वारा प्रतिभूतियों की बिक्री तरलता अवशोषित करती है (संकुचनकारी); RBI की खरीद तरलता बढ़ाती है (विस्तारकारी)।",
+   "optionNotes": [
+    "इससे मुद्रा डलती है और मुद्रा आपूर्ति बढ़ती है।",
+    "उधार लेना सस्ता हो जाता है, जिससे ऋण का विस्तार होता है।",
+    "बैंकों का उधार देने योग्य धन बढ़ता है, जिससे ऋण का विस्तार होता है।",
+    "सही: खरीदार RBI को भुगतान करते हैं, जिससे बैंकिंग प्रणाली के आरक्षित कोष घटते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0118",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The National Bank for Agriculture and Rural Development (NABARD), the apex body for rural credit, was set up in:",
+  "options": [
+   "1982",
+   "1969",
+   "1975",
+   "1992"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11 Indian Economic Development, Ch 'Rural Development'",
+  "solution": {
+   "concept": "NABARD (1982) took over the rural credit functions of the RBI and the ARDC. It is the apex body coordinating rural financing.",
+   "optionNotes": [
+    "Correct: NABARD was established on 12 July 1982.",
+    "The year of the first bank nationalisation.",
+    "The year Regional Rural Banks were started.",
+    "The year SEBI got statutory powers."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "keec1/keec105.txt",
+   "quote": "National Bank for Agriculture and Rural Development (NABARD) was set up in 1982 as an apex body",
+   "note": "Book is Class 11 (not 12).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "ग्रामीण ऋण की शीर्ष संस्था, राष्ट्रीय कृषि एवं ग्रामीण विकास बैंक (NABARD), की स्थापना कब हुई?",
+   "options": [
+    "1982",
+    "1969",
+    "1975",
+    "1992"
+   ],
+   "concept": "NABARD (1982) ने RBI और ARDC के ग्रामीण ऋण कार्य अपने हाथ में लिए। यह ग्रामीण वित्तपोषण का समन्वय करने वाली शीर्ष संस्था है।",
+   "optionNotes": [
+    "सही: NABARD की स्थापना 12 जुलाई 1982 को हुई।",
+    "प्रथम बैंक राष्ट्रीयकरण का वर्ष।",
+    "क्षेत्रीय ग्रामीण बैंकों के आरंभ का वर्ष।",
+    "वह वर्ष जब SEBI को सांविधिक शक्तियाँ मिलीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0119",
+  "subtopic": "banking-reforms",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following is NOT an indirect tax?",
+  "options": [
+   "Goods and Services Tax (GST)",
+   "Customs duty",
+   "Corporation tax",
+   "Central excise duty"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Introductory Macroeconomics, Ch 'Government Budget and the Economy'",
+  "solution": {
+   "concept": "A direct tax (income tax, corporation tax) is paid by the person on whom it is levied. An indirect tax (GST, customs, excise) is shifted to the final buyer.",
+   "optionNotes": [
+    "A tax on supply of goods and services, passed on to buyers.",
+    "A tax on imports and exports, passed on in prices.",
+    "Correct: A direct tax on company profits; its burden cannot be shifted.",
+    "A tax on manufacture, passed on in prices."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "leec1/leec105.txt",
+   "quote": "direct taxes (personal income tax) and firms (corporation tax), and indirect taxes like excise taxes ... customs duties",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा अप्रत्यक्ष कर नहीं है?",
+   "options": [
+    "वस्तु एवं सेवा कर (GST)",
+    "सीमा शुल्क",
+    "निगम कर",
+    "केंद्रीय उत्पाद शुल्क"
+   ],
+   "concept": "प्रत्यक्ष कर (आयकर, निगम कर) उसी व्यक्ति द्वारा चुकाया जाता है जिस पर लगाया गया हो। अप्रत्यक्ष कर (GST, सीमा शुल्क, उत्पाद शुल्क) अंतिम क्रेता पर डाल दिया जाता है।",
+   "optionNotes": [
+    "वस्तुओं और सेवाओं की आपूर्ति पर कर, जो क्रेताओं पर डाल दिया जाता है।",
+    "आयात-निर्यात पर कर, जो कीमतों में जोड़ दिया जाता है।",
+    "सही: कंपनी के लाभ पर प्रत्यक्ष कर; इसका भार अन्य पर नहीं डाला जा सकता।",
+    "विनिर्माण पर कर, जो कीमतों में जोड़ दिया जाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-GE-0120",
+  "subtopic": "banking-reforms",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Goods and Services Tax (GST), which came into force on 1 July 2017, was introduced through which Constitutional Amendment Act?",
+  "options": [
+   "73rd Amendment Act, 1992",
+   "101st Amendment Act, 2016",
+   "86th Amendment Act, 2002",
+   "122nd Amendment Act, 2017"
+  ],
+  "answer": 1,
+  "source": "Constitution (One Hundred and First Amendment) Act, 2016",
+  "solution": {
+   "concept": "The Constitution (122nd Amendment) Bill became the Constitution (101st Amendment) Act, 2016, which brought in GST.",
+   "optionNotes": [
+    "Concerns Panchayati Raj.",
+    "Correct: Inserted Article 246A, Article 269A and Article 279A (the GST Council).",
+    "Made elementary education a fundamental right (Art. 21A).",
+    "122nd was the Bill number of the GST amendment, not the Act number."
+   ],
+   "trap": "Bill number (122nd) ≠ Act number (101st)."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 279A fn: \"Ins. by the Constitution (One Hundred and First Amendment) Act, 2016, s. 12\"; Art. 246A: \"Special provision with respect to goods and services tax\"",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वस्तु एवं सेवा कर (GST), जो 1 जुलाई 2017 से लागू हुआ, किस संविधान संशोधन अधिनियम के माध्यम से लाया गया?",
+   "options": [
+    "73वाँ संशोधन अधिनियम, 1992",
+    "101वाँ संशोधन अधिनियम, 2016",
+    "86वाँ संशोधन अधिनियम, 2002",
+    "122वाँ संशोधन अधिनियम, 2017"
+   ],
+   "concept": "संविधान (122वाँ संशोधन) विधेयक संविधान (101वाँ संशोधन) अधिनियम, 2016 बना, जिसने GST लागू किया।",
+   "optionNotes": [
+    "पंचायती राज से संबंधित।",
+    "सही: इसने अनुच्छेद 246A, अनुच्छेद 269A और अनुच्छेद 279A (GST परिषद) जोड़े।",
+    "प्रारंभिक शिक्षा को मौलिक अधिकार बनाया (अनु. 21A)।",
+    "122वाँ GST संशोधन का विधेयक क्रमांक था, अधिनियम क्रमांक नहीं।"
+   ],
+   "trap": "विधेयक क्रमांक (122वाँ) ≠ अधिनियम क्रमांक (101वाँ)।"
+  }
+ }
+]

@@ -1,0 +1,1689 @@
+[
+ {
+  "id": "GS-PB-0074",
+  "subtopic": "parliament-executive",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the impeachment of the President:\nI. The only ground for impeachment is 'violation of the Constitution'.\nII. The charge may be initiated in either House of Parliament.\nIII. The resolution can be moved only after at least 14 days' written notice signed by not less than one-fourth of the total members of that House.\nIV. The resolution must be passed by a two-thirds majority of the members present and voting in each House.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and IV only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 61",
+  "solution": {
+   "concept": "Article 61: the charging House passes the resolution by two-thirds of its total membership; the other House investigates and, if it too passes a resolution by two-thirds of its total membership, the President stands removed.",
+   "optionNotes": [
+    "Leaves out true statements II and III and includes the false IV.",
+    "Includes the false IV and leaves out the true I.",
+    "IV is false: the resolution needs two-thirds of the total membership of the House, not of those present and voting.",
+    "Correct: I, II and III restate Article 61; IV is wrong."
+   ],
+   "trap": "Impeachment needs two-thirds of TOTAL membership, a stiffer test than the special majority used for constitutional amendments."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 61(2): 'at least fourteen days' notice in writing signed by not less than one-fourth of the total number of members ... passed by a majority of not less than two-thirds of the total membership of the House'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राष्ट्रपति के महाभियोग के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. महाभियोग का एकमात्र आधार 'संविधान का अतिक्रमण' है।\nII. आरोप संसद के किसी भी सदन में आरम्भ किया जा सकता है।\nIII. प्रस्ताव उस सदन के कुल सदस्यों के कम से कम एक-चौथाई द्वारा हस्ताक्षरित कम से कम 14 दिन की लिखित सूचना के बाद ही प्रस्तुत किया जा सकता है।\nIV. प्रस्ताव प्रत्येक सदन में उपस्थित और मतदान करने वाले सदस्यों के दो-तिहाई बहुमत से पारित होना चाहिए।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और IV",
+    "केवल II, III और IV",
+    "I, II, III और IV",
+    "केवल I, II और III"
+   ],
+   "concept": "अनुच्छेद 61: आरोप लगाने वाला सदन प्रस्ताव अपनी कुल सदस्यता के दो-तिहाई से पारित करता है; दूसरा सदन जाँच करता है और यदि वह भी अपनी कुल सदस्यता के दो-तिहाई से प्रस्ताव पारित करे तो राष्ट्रपति पदच्युत हो जाता है।",
+   "optionNotes": [
+    "सही कथनों II और III को छोड़ देता है और गलत IV को सम्मिलित करता है।",
+    "गलत IV को सम्मिलित करता है और सही I को छोड़ देता है।",
+    "IV गलत है: प्रस्ताव के लिए सदन की कुल सदस्यता का दो-तिहाई चाहिए, उपस्थित और मतदान करने वालों का नहीं।",
+    "सही: I, II और III अनुच्छेद 61 को दोहराते हैं; IV गलत है।"
+   ],
+   "trap": "महाभियोग के लिए कुल सदस्यता का दो-तिहाई चाहिए, जो संविधान संशोधन के विशेष बहुमत से कड़ी कसौटी है।"
+  }
+ },
+ {
+  "id": "GS-PB-0075",
+  "subtopic": "parliament-executive",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Nominated members of both Houses of Parliament can take part in the impeachment of the President.\nReason (R): Nominated members of Parliament do not take part in the election of the President.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 54, 61, 66",
+  "solution": {
+   "concept": "A common contrast: nominated MPs vote in impeachment of the President and in the Vice-President's election, but not in the President's election; elected MLAs vote in the President's election but have no role in impeachment.",
+   "optionNotes": [
+    "R describes the electoral college (Article 54), which has nothing to do with who votes on impeachment (Article 61); R does not explain A.",
+    "Correct: both statements are true, but they concern different Articles and R does not explain A.",
+    "R is true: Article 54 limits the electoral college to elected members of Parliament and of State (and Delhi, Puducherry) Assemblies.",
+    "A is true: Article 61 counts all members of a House, including nominated ones."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 54: electoral college is 'the elected members of both Houses of Parliament' and Assemblies; Art. 61(2)(b): 'two-thirds of the total membership of the House'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): संसद के दोनों सदनों के मनोनीत सदस्य राष्ट्रपति के महाभियोग में भाग ले सकते हैं।\nकारण (R): संसद के मनोनीत सदस्य राष्ट्रपति के निर्वाचन में भाग नहीं लेते।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "एक सामान्य अन्तर: मनोनीत सांसद राष्ट्रपति के महाभियोग और उपराष्ट्रपति के निर्वाचन में मतदान करते हैं, परन्तु राष्ट्रपति के निर्वाचन में नहीं; निर्वाचित विधायक राष्ट्रपति के निर्वाचन में मतदान करते हैं परन्तु महाभियोग में उनकी कोई भूमिका नहीं है।",
+   "optionNotes": [
+    "R निर्वाचक-मण्डल (अनुच्छेद 54) का वर्णन करता है, जिसका इससे कोई सम्बन्ध नहीं कि महाभियोग (अनुच्छेद 61) में कौन मतदान करता है; R, A की व्याख्या नहीं करता।",
+    "सही: दोनों कथन सही हैं, परन्तु वे भिन्न अनुच्छेदों से सम्बन्धित हैं और R, A की व्याख्या नहीं करता।",
+    "R सही है: अनुच्छेद 54 निर्वाचक-मण्डल को संसद और राज्य (तथा दिल्ली, पुदुच्चेरी) विधान सभाओं के निर्वाचित सदस्यों तक सीमित करता है।",
+    "A सही है: अनुच्छेद 61 सदन के सभी सदस्यों, मनोनीत सहित, की गणना करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0076",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The Vice-President of India is elected by an electoral college consisting of:",
+  "options": [
+   "all members (elected and nominated) of both Houses of Parliament",
+   "elected members of both Houses of Parliament and of the State Legislative Assemblies",
+   "elected members of both Houses of Parliament only",
+   "all members of the Rajya Sabha only"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 54, 66(1)",
+  "solution": {
+   "concept": "The Vice-President is elected by proportional representation by single transferable vote and secret ballot; State Legislatures have no part in it.",
+   "optionNotes": [
+    "Correct: Article 66(1) — members of both Houses, including nominated members.",
+    "This is the electoral college for the President (Article 54), not the Vice-President.",
+    "Nominated members are not excluded from the Vice-Presidential election.",
+    "Lok Sabha members also vote, even though the Vice-President chairs the Rajya Sabha."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 66(1): 'elected by the members of an electoral college consisting of the members of both Houses of Parliament'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत के उपराष्ट्रपति का निर्वाचन किस निर्वाचक-मण्डल द्वारा होता है?",
+   "options": [
+    "संसद के दोनों सदनों के सभी सदस्य (निर्वाचित और मनोनीत)",
+    "संसद के दोनों सदनों के और राज्य विधान सभाओं के निर्वाचित सदस्य",
+    "केवल संसद के दोनों सदनों के निर्वाचित सदस्य",
+    "केवल राज्य सभा के सभी सदस्य"
+   ],
+   "concept": "उपराष्ट्रपति का निर्वाचन एकल संक्रमणीय मत द्वारा आनुपातिक प्रतिनिधित्व और गुप्त मतदान से होता है; राज्य विधान-मण्डलों की इसमें कोई भागीदारी नहीं है।",
+   "optionNotes": [
+    "सही: अनुच्छेद 66(1) — दोनों सदनों के सदस्य, मनोनीत सदस्यों सहित।",
+    "यह राष्ट्रपति का निर्वाचक-मण्डल (अनुच्छेद 54) है, उपराष्ट्रपति का नहीं।",
+    "मनोनीत सदस्य उपराष्ट्रपति के निर्वाचन से बाहर नहीं हैं।",
+    "लोक सभा के सदस्य भी मतदान करते हैं, यद्यपि उपराष्ट्रपति राज्य सभा के सभापति होते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0077",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Vice-President of India is, by virtue of office:",
+  "options": [
+   "Presiding officer of joint sittings of Parliament",
+   "Chairman of the Rajya Sabha",
+   "Chairman of NITI Aayog",
+   "Chairman of the Inter-State Council"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 64, 118(4)",
+  "solution": {
+   "concept": "While acting as President, the Vice-President does not perform the duties of Chairman of the Rajya Sabha (Article 64 proviso).",
+   "optionNotes": [
+    "Joint sittings are presided over by the Speaker of the Lok Sabha (Article 118(4)).",
+    "Correct: Article 64 makes the Vice-President ex officio Chairman of the Council of States.",
+    "NITI Aayog is chaired by the Prime Minister.",
+    "The Inter-State Council is chaired by the Prime Minister."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 64: 'The Vice-President shall be ex officio Chairman of the Council of the States'; Art. 118(4): 'the Speaker of the House of the People ... shall preside' at joint sitting",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत का उपराष्ट्रपति पदेन होता है:",
+   "options": [
+    "संसद की संयुक्त बैठकों का पीठासीन अधिकारी",
+    "राज्य सभा का सभापति",
+    "नीति आयोग का अध्यक्ष",
+    "अन्तर-राज्य परिषद का अध्यक्ष"
+   ],
+   "concept": "राष्ट्रपति के रूप में कार्य करते समय उपराष्ट्रपति राज्य सभा के सभापति के कर्तव्यों का निर्वहन नहीं करता (अनुच्छेद 64 का परन्तुक)।",
+   "optionNotes": [
+    "संयुक्त बैठकों की अध्यक्षता लोक सभा का अध्यक्ष करता है (अनुच्छेद 118(4))।",
+    "सही: अनुच्छेद 64 उपराष्ट्रपति को पदेन राज्य सभा का सभापति बनाता है।",
+    "नीति आयोग के अध्यक्ष प्रधानमन्त्री हैं।",
+    "अन्तर-राज्य परिषद के अध्यक्ष प्रधानमन्त्री हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0078",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "Under Article 67(b), the Vice-President can be removed from office by:",
+  "options": [
+   "a resolution of the Lok Sabha passed by a simple majority and agreed to by the Rajya Sabha",
+   "an order of the President on the advice of the Council of Ministers",
+   "a resolution of the Rajya Sabha passed by a majority of all its then members and agreed to by the Lok Sabha",
+   "impeachment on the ground of violation of the Constitution by a two-thirds majority of each House"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 67(b)",
+  "solution": {
+   "concept": "No ground is specified for removing the Vice-President, unlike the President (violation of the Constitution) or judges (proved misbehaviour or incapacity).",
+   "optionNotes": [
+    "The resolution must originate in the Rajya Sabha, not the Lok Sabha.",
+    "The Vice-President does not hold office at the pleasure of the President.",
+    "Correct: the resolution can only start in the Rajya Sabha, needs an effective majority there, and a simple majority agreement in the Lok Sabha; 14 days' notice is required.",
+    "Impeachment is the procedure for the President (Article 61), not the Vice-President."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 67(b): 'removed from his office by a resolution of the Council of States passed by a majority of all the then members of the Council and agreed to by the House of the People'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 67(ख) के अन्तर्गत उपराष्ट्रपति को पद से किसके द्वारा हटाया जा सकता है?",
+   "options": [
+    "लोक सभा के साधारण बहुमत से पारित और राज्य सभा द्वारा सहमत प्रस्ताव द्वारा",
+    "मन्त्रिपरिषद की सलाह पर राष्ट्रपति के आदेश द्वारा",
+    "राज्य सभा के तत्कालीन सभी सदस्यों के बहुमत से पारित और लोक सभा द्वारा सहमत प्रस्ताव द्वारा",
+    "संविधान के अतिक्रमण के आधार पर प्रत्येक सदन के दो-तिहाई बहुमत से महाभियोग द्वारा"
+   ],
+   "concept": "उपराष्ट्रपति को हटाने का कोई आधार निर्दिष्ट नहीं है, जबकि राष्ट्रपति (संविधान का अतिक्रमण) या न्यायाधीशों (सिद्ध कदाचार या अक्षमता) के लिए है।",
+   "optionNotes": [
+    "प्रस्ताव राज्य सभा में ही आरम्भ होना चाहिए, लोक सभा में नहीं।",
+    "उपराष्ट्रपति राष्ट्रपति के प्रसादपर्यन्त पद धारण नहीं करता।",
+    "सही: प्रस्ताव केवल राज्य सभा में आरम्भ हो सकता है, वहाँ प्रभावी बहुमत चाहिए, और लोक सभा में साधारण बहुमत की सहमति चाहिए; 14 दिन की सूचना आवश्यक है।",
+    "महाभियोग राष्ट्रपति (अनुच्छेद 61) की प्रक्रिया है, उपराष्ट्रपति की नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0079",
+  "subtopic": "parliament-executive",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following pardoning powers is available to the President under Article 72 but NOT to the Governor under Article 161?",
+  "options": [
+   "Commuting a sentence of imprisonment",
+   "Remitting a sentence",
+   "Suspending a sentence or granting a reprieve",
+   "Pardoning a sentence passed by a court martial"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 72, 161",
+  "solution": {
+   "concept": "Article 72 covers offences against Union laws, court-martial sentences and death sentences; Article 161 covers offences against laws on matters to which the State's executive power extends.",
+   "optionNotes": [
+    "Commutation is available to both the President and the Governor.",
+    "Remission is available to both.",
+    "Reprieve, respite and suspension are available to both.",
+    "Correct: Article 72(1)(a) covers court-martial sentences; the Governor has no such power."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 72(1)(a): 'in all cases where the punishment or sentence is by a Court Martial'; Art. 161 has no court-martial clause",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी क्षमादान शक्ति राष्ट्रपति को अनुच्छेद 72 के अन्तर्गत उपलब्ध है, परन्तु राज्यपाल को अनुच्छेद 161 के अन्तर्गत नहीं?",
+   "options": [
+    "कारावास के दण्ड का लघुकरण",
+    "दण्ड का परिहार",
+    "दण्ड का निलम्बन या प्रविलम्बन देना",
+    "सैन्य न्यायालय द्वारा दिए गए दण्ड को क्षमा करना"
+   ],
+   "concept": "अनुच्छेद 72 संघ की विधियों के विरुद्ध अपराधों, सैन्य न्यायालय के दण्डों और मृत्युदण्डों को समेटता है; अनुच्छेद 161 उन विषयों की विधियों के विरुद्ध अपराधों को समेटता है जिन पर राज्य की कार्यपालिका शक्ति का विस्तार है।",
+   "optionNotes": [
+    "लघुकरण राष्ट्रपति और राज्यपाल दोनों को उपलब्ध है।",
+    "परिहार दोनों को उपलब्ध है।",
+    "प्रविलम्बन, विराम और निलम्बन दोनों को उपलब्ध हैं।",
+    "सही: अनुच्छेद 72(1)(क) सैन्य न्यायालय के दण्डों को समेटता है; राज्यपाल को ऐसी शक्ति नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0080",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Under Article 75(3), the Council of Ministers is collectively responsible to:",
+  "options": [
+   "the House of the People (Lok Sabha)",
+   "the President",
+   "both Houses of Parliament",
+   "the Council of States (Rajya Sabha)"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 75(2), 75(3)",
+  "solution": {
+   "concept": "Collective responsibility means the ministry stands or falls together in the Lok Sabha; individual responsibility is to the President (pleasure doctrine).",
+   "optionNotes": [
+    "Correct: collective responsibility is to the Lok Sabha, which can remove the ministry by a no-confidence motion.",
+    "Ministers hold office during the President's pleasure (Article 75(2)), but collective responsibility runs to the Lok Sabha.",
+    "The Rajya Sabha cannot remove the Council of Ministers.",
+    "The Rajya Sabha can question ministers but cannot bring them down."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 75(3): 'The Council of Ministers shall be collectively responsible to the House of the People.' Art. 75(2): 'hold office during the pleasure of the President'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 75(3) के अन्तर्गत मन्त्रिपरिषद सामूहिक रूप से किसके प्रति उत्तरदायी है?",
+   "options": [
+    "लोक सभा",
+    "राष्ट्रपति",
+    "संसद के दोनों सदन",
+    "राज्य सभा"
+   ],
+   "concept": "सामूहिक उत्तरदायित्व का अर्थ है कि मन्त्रिमण्डल लोक सभा में एक साथ बना रहता या गिरता है; व्यक्तिगत उत्तरदायित्व राष्ट्रपति के प्रति है (प्रसादपर्यन्त सिद्धान्त)।",
+   "optionNotes": [
+    "सही: सामूहिक उत्तरदायित्व लोक सभा के प्रति है, जो अविश्वास प्रस्ताव द्वारा मन्त्रिमण्डल को हटा सकती है।",
+    "मन्त्री राष्ट्रपति के प्रसादपर्यन्त पद धारण करते हैं (अनुच्छेद 75(2)), परन्तु सामूहिक उत्तरदायित्व लोक सभा के प्रति है।",
+    "राज्य सभा मन्त्रिपरिषद को नहीं हटा सकती।",
+    "राज्य सभा मन्त्रियों से प्रश्न पूछ सकती है, परन्तु उन्हें गिरा नहीं सकती।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0081",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "A person who is not a member of either House of Parliament may be appointed a Union Minister, but he ceases to be a minister if he does not become a member within:",
+  "options": [
+   "fourteen days",
+   "six consecutive months",
+   "three months",
+   "one year"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 75(5), 164(4)",
+  "solution": {
+   "concept": "The same six-month rule applies to State ministers under Article 164(4).",
+   "optionNotes": [
+    "Fourteen days is the period for the Rajya Sabha to return a Money Bill.",
+    "Correct: Article 75(5).",
+    "Three months is not the period in Article 75(5).",
+    "One year is not the period in Article 75(5)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 75(5): 'A Minister who for any period of six consecutive months is not a member of either House of Parliament'; Art. 164(4) same for States",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संसद के किसी भी सदन का सदस्य न होने वाला व्यक्ति संघ का मन्त्री नियुक्त हो सकता है, परन्तु यदि वह कितने समय के भीतर सदस्य नहीं बन जाता तो वह मन्त्री नहीं रहता?",
+   "options": [
+    "चौदह दिन",
+    "लगातार छह माह",
+    "तीन माह",
+    "एक वर्ष"
+   ],
+   "concept": "यही छह माह का नियम अनुच्छेद 164(4) के अन्तर्गत राज्य के मन्त्रियों पर लागू होता है।",
+   "optionNotes": [
+    "चौदह दिन वह अवधि है जिसमें राज्य सभा धन विधेयक लौटा सकती है।",
+    "सही: अनुच्छेद 75(5)।",
+    "तीन माह अनुच्छेद 75(5) की अवधि नहीं है।",
+    "एक वर्ष अनुच्छेद 75(5) की अवधि नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0082",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under Article 81, the maximum number of members of the Lok Sabha chosen by direct election from territorial constituencies in the States is:",
+  "options": [
+   "550",
+   "552",
+   "530",
+   "543"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 81(1); Constitution (104th Amendment) Act, 2019",
+  "solution": {
+   "concept": "Article 81(1): (a) not more than 530 members from the States; (b) not more than 20 from the Union territories.",
+   "optionNotes": [
+    "550 is the overall ceiling (530 + 20) under Article 81.",
+    "552 was the older ceiling including two nominated Anglo-Indians, whose nomination ended with the 104th Amendment.",
+    "Correct: not more than 530 from the States (and not more than 20 from the Union territories).",
+    "543 is the present number of elected seats for States and Union territories together."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 81(1)(a): 'not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States'; (b) 'not more than twenty members' for Union territories",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 81 के अन्तर्गत राज्यों में प्रादेशिक निर्वाचन क्षेत्रों से प्रत्यक्ष निर्वाचन द्वारा चुने जाने वाले लोक सभा सदस्यों की अधिकतम संख्या कितनी है?",
+   "options": [
+    "550",
+    "552",
+    "530",
+    "543"
+   ],
+   "concept": "अनुच्छेद 81(1): (क) राज्यों से 530 से अधिक नहीं; (ख) संघ राज्यक्षेत्रों से 20 से अधिक नहीं।",
+   "optionNotes": [
+    "550 अनुच्छेद 81 के अन्तर्गत समग्र उच्चतम सीमा (530 + 20) है।",
+    "552 दो मनोनीत आंग्ल-भारतीयों सहित पुरानी उच्चतम सीमा थी, जिनका मनोनयन 104वें संशोधन से समाप्त हुआ।",
+    "सही: राज्यों से 530 से अधिक नहीं (और संघ राज्यक्षेत्रों से 20 से अधिक नहीं)।",
+    "543 राज्यों और संघ राज्यक्षेत्रों को मिलाकर निर्वाचित स्थानों की वर्तमान संख्या है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0083",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "How many members of the Rajya Sabha are nominated by the President?",
+  "options": [
+   "2",
+   "10",
+   "14",
+   "12"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 80(1)(a), 80(3)",
+  "solution": {
+   "concept": "Nominees are persons with special knowledge or practical experience in literature, science, art and social service (Article 80(3)). The Rajya Sabha's maximum strength is 250 (238 + 12).",
+   "optionNotes": [
+    "2 was the number of Anglo-Indian members the President could nominate to the Lok Sabha (now ended).",
+    "10 is not the constitutional figure.",
+    "14 is not the constitutional figure.",
+    "Correct: Article 80(1)(a) — 12 members."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 80(1)(a): 'twelve members to be nominated by the President in accordance with the provisions of clause (3)'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राज्य सभा के कितने सदस्य राष्ट्रपति द्वारा मनोनीत किए जाते हैं?",
+   "options": [
+    "2",
+    "10",
+    "14",
+    "12"
+   ],
+   "concept": "मनोनीत सदस्य साहित्य, विज्ञान, कला और समाज सेवा में विशेष ज्ञान या व्यावहारिक अनुभव रखने वाले व्यक्ति होते हैं (अनुच्छेद 80(3))। राज्य सभा की अधिकतम संख्या 250 (238 + 12) है।",
+   "optionNotes": [
+    "2 वे आंग्ल-भारतीय सदस्य थे जिन्हें राष्ट्रपति लोक सभा में मनोनीत कर सकता था (अब समाप्त)।",
+    "10 संवैधानिक संख्या नहीं है।",
+    "14 संवैधानिक संख्या नहीं है।",
+    "सही: अनुच्छेद 80(1)(क) — 12 सदस्य।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0084",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Which of the following statements about the Rajya Sabha is correct?",
+  "options": [
+   "It is a permanent body; about one-third of its members retire on the expiry of every second year",
+   "It is dissolved every six years and elected afresh",
+   "Half of its members retire every third year",
+   "The President may dissolve it on the advice of the Prime Minister"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 83(1), 85(2)",
+  "solution": {
+   "concept": "Each member's term is six years (fixed by the Representation of the People Act, 1951), but staggered retirement keeps the House continuous.",
+   "optionNotes": [
+    "Correct: Article 83(1) — not subject to dissolution; one-third retire every second year.",
+    "It is never dissolved as a whole; members have staggered six-year terms.",
+    "One-third, not half, retire, and every second year, not every third.",
+    "Only the Lok Sabha can be dissolved by the President (Article 85(2)(b))."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 83(1): 'The Council of States shall not be subject to dissolution, but as nearly as possible one-third of the members thereof shall retire ... on the expiration of every second year'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राज्य सभा के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+   "options": [
+    "यह स्थायी निकाय है; प्रत्येक दूसरे वर्ष की समाप्ति पर इसके लगभग एक-तिहाई सदस्य सेवानिवृत्त होते हैं",
+    "यह प्रत्येक छह वर्ष में विघटित होकर नए सिरे से निर्वाचित होती है",
+    "प्रत्येक तीसरे वर्ष इसके आधे सदस्य सेवानिवृत्त होते हैं",
+    "राष्ट्रपति प्रधानमन्त्री की सलाह पर इसे विघटित कर सकता है"
+   ],
+   "concept": "प्रत्येक सदस्य का कार्यकाल छह वर्ष है (लोक प्रतिनिधित्व अधिनियम, 1951 द्वारा निर्धारित), परन्तु क्रमबद्ध सेवानिवृत्ति सदन को सतत बनाए रखती है।",
+   "optionNotes": [
+    "सही: अनुच्छेद 83(1) — विघटन के अधीन नहीं; प्रत्येक दूसरे वर्ष एक-तिहाई सेवानिवृत्त होते हैं।",
+    "यह कभी पूरी तरह विघटित नहीं होती; सदस्यों के क्रमबद्ध छह वर्ष के कार्यकाल हैं।",
+    "आधे नहीं, एक-तिहाई सेवानिवृत्त होते हैं, और प्रत्येक तीसरे नहीं, प्रत्येक दूसरे वर्ष।",
+    "केवल लोक सभा को राष्ट्रपति विघटित कर सकता है (अनुच्छेद 85(2)(ख))।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0085",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The minimum age for becoming a member of the Rajya Sabha is:",
+  "options": [
+   "21 years",
+   "30 years",
+   "25 years",
+   "35 years"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 84",
+  "solution": {
+   "concept": "Article 84: citizen of India; 30 years for the Council of States, 25 years for the House of the People; other qualifications by law.",
+   "optionNotes": [
+    "21 years is for Panchayat and Municipal membership.",
+    "Correct: Article 84(b).",
+    "25 years is for the Lok Sabha.",
+    "35 years is for the President, Vice-President and Governor."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 84(b): 'not less than thirty years of age' for the Council of States and 'twenty-five years' for the House of the People",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राज्य सभा का सदस्य बनने के लिए न्यूनतम आयु कितनी है?",
+   "options": [
+    "21 वर्ष",
+    "30 वर्ष",
+    "25 वर्ष",
+    "35 वर्ष"
+   ],
+   "concept": "अनुच्छेद 84: भारत का नागरिक; राज्य सभा के लिए 30 वर्ष, लोक सभा के लिए 25 वर्ष; अन्य अर्हताएँ विधि द्वारा।",
+   "optionNotes": [
+    "21 वर्ष पंचायत और नगरपालिका की सदस्यता के लिए है।",
+    "सही: अनुच्छेद 84(ख)।",
+    "25 वर्ष लोक सभा के लिए है।",
+    "35 वर्ष राष्ट्रपति, उपराष्ट्रपति और राज्यपाल के लिए है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0086",
+  "subtopic": "parliament-executive",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Article) with List-II (subject):\nList-I\nA. Article 53\nB. Article 79\nC. Article 108\nD. Article 118\nList-II\n1. Joint sitting of both Houses in certain cases\n2. Executive power of the Union vested in the President\n3. Rules of procedure of each House\n4. Constitution of Parliament (the President and two Houses)",
+  "options": [
+   "A-2, B-4, C-3, D-1",
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-1, D-3"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 53, 79, 108, 118",
+  "solution": {
+   "concept": "Article 79 makes the President a part of Parliament even though he sits in neither House; Article 118(4) makes the Speaker preside over joint sittings.",
+   "optionNotes": [
+    "Swaps Articles 108 and 118.",
+    "Swaps Articles 79 and 108.",
+    "Correct: 53 executive power; 79 Parliament consists of the President and two Houses; 108 joint sitting; 118 rules of procedure.",
+    "Swaps Articles 53 and 79."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 53: executive power vested in President; Art. 79: 'Parliament ... shall consist of the President and two Houses'; Art. 108 joint sitting; Art. 118 rules of procedure",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 53\nB. अनुच्छेद 79\nC. अनुच्छेद 108\nD. अनुच्छेद 118\nसूची-II\n1. कुछ मामलों में दोनों सदनों की संयुक्त बैठक\n2. संघ की कार्यपालिका शक्ति का राष्ट्रपति में निहित होना\n3. प्रत्येक सदन की प्रक्रिया के नियम\n4. संसद का गठन (राष्ट्रपति और दो सदन)",
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3"
+   ],
+   "concept": "अनुच्छेद 79 राष्ट्रपति को संसद का भाग बनाता है, यद्यपि वह किसी सदन में नहीं बैठता; अनुच्छेद 118(4) संयुक्त बैठकों की अध्यक्षता अध्यक्ष को देता है।",
+   "optionNotes": [
+    "अनुच्छेद 108 और 118 को आपस में बदल देता है।",
+    "अनुच्छेद 79 और 108 को आपस में बदल देता है।",
+    "सही: 53 कार्यपालिका शक्ति; 79 संसद राष्ट्रपति और दो सदनों से बनी है; 108 संयुक्त बैठक; 118 प्रक्रिया के नियम।",
+    "अनुच्छेद 53 और 79 को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0087",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Under Article 100(3), the quorum to constitute a meeting of either House of Parliament is:",
+  "options": [
+   "one-sixth of the total number of members",
+   "one-third of the total number of members",
+   "a majority of the members",
+   "one-tenth of the total number of members of the House"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 100(3), 100(4)",
+  "solution": {
+   "concept": "If there is no quorum, the presiding officer must adjourn the House or suspend the sitting until there is (Article 100(4)).",
+   "optionNotes": [
+    "One-sixth is not the quorum.",
+    "One-third is not the quorum.",
+    "A majority is the rule for decisions, not for quorum.",
+    "Correct: one-tenth of the total number of members of the House."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 100(3): 'the quorum to constitute a meeting of either House of Parliament shall be one-tenth of the total number of members of the House'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 100(3) के अन्तर्गत संसद के किसी भी सदन की बैठक के लिए गणपूर्ति कितनी है?",
+   "options": [
+    "कुल सदस्य-संख्या का छठा भाग",
+    "कुल सदस्य-संख्या का एक-तिहाई",
+    "सदस्यों का बहुमत",
+    "सदन की कुल सदस्य-संख्या का दसवाँ भाग"
+   ],
+   "concept": "यदि गणपूर्ति न हो, तो पीठासीन अधिकारी को सदन स्थगित करना या बैठक निलम्बित करनी होती है जब तक गणपूर्ति न हो (अनुच्छेद 100(4))।",
+   "optionNotes": [
+    "छठा भाग गणपूर्ति नहीं है।",
+    "एक-तिहाई गणपूर्ति नहीं है।",
+    "बहुमत निर्णयों का नियम है, गणपूर्ति का नहीं।",
+    "सही: सदन की कुल सदस्य-संख्या का दसवाँ भाग।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0088",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Speaker of the Lok Sabha resigns by writing addressed to:",
+  "options": [
+   "the Deputy Speaker",
+   "the President",
+   "the Prime Minister",
+   "the Chairman of the Rajya Sabha"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 90(b), 94(b)",
+  "solution": {
+   "concept": "The Speaker and Deputy Speaker resign to each other (Article 94(b)). In the Rajya Sabha, the Deputy Chairman resigns to the Chairman (Article 90(b)); the Chairman, being the Vice-President, resigns that office to the President (Article 67(a)).",
+   "optionNotes": [
+    "Correct: Article 94(b).",
+    "The President receives resignations of the Vice-President, ministers and judges, not of the Speaker.",
+    "The Prime Minister has no role in the Speaker's resignation.",
+    "The Rajya Sabha Chairman has no role in Lok Sabha offices."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 94(b): 'if such member is the Speaker, to the Deputy Speaker'; Art. 90(b): Deputy Chairman resigns 'to the Chairman'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "लोक सभा का अध्यक्ष किसे सम्बोधित लिखित पत्र द्वारा त्यागपत्र देता है?",
+   "options": [
+    "उपाध्यक्ष",
+    "राष्ट्रपति",
+    "प्रधानमन्त्री",
+    "राज्य सभा का सभापति"
+   ],
+   "concept": "अध्यक्ष और उपाध्यक्ष एक-दूसरे को त्यागपत्र देते हैं (अनुच्छेद 94(ख))। राज्य सभा में उपसभापति सभापति को त्यागपत्र देता है (अनुच्छेद 90(ख)); सभापति, उपराष्ट्रपति होने के कारण, वह पद राष्ट्रपति को त्यागता है (अनुच्छेद 67(क))।",
+   "optionNotes": [
+    "सही: अनुच्छेद 94(ख)।",
+    "राष्ट्रपति उपराष्ट्रपति, मन्त्रियों और न्यायाधीशों के त्यागपत्र प्राप्त करता है, अध्यक्ष का नहीं।",
+    "अध्यक्ष के त्यागपत्र में प्रधानमन्त्री की कोई भूमिका नहीं है।",
+    "राज्य सभा के सभापति की लोक सभा के पदों में कोई भूमिका नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0089",
+  "subtopic": "parliament-executive",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Article) with List-II (financial provision):\nList-I\nA. Article 114\nB. Article 116\nC. Article 266\nD. Article 267\nList-II\n1. Contingency Fund\n2. Appropriation Bills\n3. Consolidated Funds and public accounts of India and the States\n4. Votes on account, votes of credit and exceptional grants",
+  "options": [
+   "A-3, B-4, C-2, D-1",
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-4, C-1, D-3"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 114, 116, 266, 267",
+  "solution": {
+   "concept": "No money can be withdrawn from the Consolidated Fund except under an appropriation made by law (Article 266(3)); the Contingency Fund is placed at the President's disposal for unforeseen expenditure (Article 267).",
+   "optionNotes": [
+    "Swaps Articles 114 and 266.",
+    "Correct: 114 Appropriation Bills; 116 vote on account; 266 Consolidated Fund and public accounts; 267 Contingency Fund.",
+    "Swaps Articles 114 and 116.",
+    "Swaps Articles 266 and 267."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 114 Appropriation Bills; Art. 116 'Votes on account, votes of credit and exceptional grants'; Art. 266 Consolidated Funds and public accounts; Art. 267 Contingency Fund",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (अनुच्छेद) का सूची-II (वित्तीय उपबन्ध) से मिलान कीजिए:\nसूची-I\nA. अनुच्छेद 114\nB. अनुच्छेद 116\nC. अनुच्छेद 266\nD. अनुच्छेद 267\nसूची-II\n1. आकस्मिकता निधि\n2. विनियोग विधेयक\n3. भारत और राज्यों की संचित निधियाँ और लोक लेखे\n4. लेखानुदान, प्रत्ययानुदान और अपवादानुदान",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "concept": "संचित निधि से कोई धन विधि द्वारा किए गए विनियोग के बिना नहीं निकाला जा सकता (अनुच्छेद 266(3)); आकस्मिकता निधि अप्रत्याशित व्यय के लिए राष्ट्रपति के व्ययनाधीन रखी जाती है (अनुच्छेद 267)।",
+   "optionNotes": [
+    "अनुच्छेद 114 और 266 को आपस में बदल देता है।",
+    "सही: 114 विनियोग विधेयक; 116 लेखानुदान; 266 संचित निधि और लोक लेखे; 267 आकस्मिकता निधि।",
+    "अनुच्छेद 114 और 116 को आपस में बदल देता है।",
+    "अनुच्छेद 266 और 267 को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0090",
+  "subtopic": "parliament-executive",
+  "type": "exception",
+  "difficulty": 3,
+  "question": "Which of the following is NOT expenditure charged on the Consolidated Fund of India?",
+  "options": [
+   "Salaries, allowances and pensions of Supreme Court judges",
+   "Salary, allowances and pension of the Comptroller and Auditor-General",
+   "Salaries and allowances of Union Ministers",
+   "Emoluments and allowances of the President"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 112(3), 113(1)",
+  "solution": {
+   "concept": "Charged expenditure (Article 112(3)) is not put to the vote of the Lok Sabha, though it may be discussed (Article 113(1)).",
+   "optionNotes": [
+    "Article 112(3)(d)(i) charges Supreme Court judges' salaries, allowances and pensions.",
+    "Article 112(3)(e) charges the CAG's salary, allowances and pension.",
+    "Correct: ministers' salaries are voted expenditure; they are not in the charged list of Article 112(3).",
+    "Article 112(3)(a) charges the President's emoluments."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 112(3): charged items are (a) President's emoluments, (d)(i) SC judges' salaries, (e) CAG salary; Ministers' salaries are not listed",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा भारत की संचित निधि पर भारित व्यय नहीं है?",
+   "options": [
+    "उच्चतम न्यायालय के न्यायाधीशों के वेतन, भत्ते और पेंशन",
+    "नियन्त्रक-महालेखापरीक्षक का वेतन, भत्ते और पेंशन",
+    "संघ के मन्त्रियों के वेतन और भत्ते",
+    "राष्ट्रपति की उपलब्धियाँ और भत्ते"
+   ],
+   "concept": "भारित व्यय (अनुच्छेद 112(3)) पर लोक सभा में मतदान नहीं होता, यद्यपि उस पर चर्चा हो सकती है (अनुच्छेद 113(1))।",
+   "optionNotes": [
+    "अनुच्छेद 112(3)(घ)(i) उच्चतम न्यायालय के न्यायाधीशों के वेतन, भत्ते और पेंशन को भारित करता है।",
+    "अनुच्छेद 112(3)(ङ) CAG के वेतन, भत्ते और पेंशन को भारित करता है।",
+    "सही: मन्त्रियों के वेतन मतदेय व्यय हैं; वे अनुच्छेद 112(3) की भारित सूची में नहीं हैं।",
+    "अनुच्छेद 112(3)(क) राष्ट्रपति की उपलब्धियों को भारित करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0091",
+  "subtopic": "parliament-executive",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The President can promulgate an ordinance while the Rajya Sabha is in session, provided the Lok Sabha is not in session.\nReason (R): Article 123 allows ordinances to be promulgated at any time 'except when both Houses of Parliament are in session'.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 123",
+  "solution": {
+   "concept": "An ordinance has the force of an Act but must be laid before both Houses and lapses six weeks after Parliament reassembles unless approved earlier (Article 123(2)).",
+   "optionNotes": [
+    "Correct: since the bar applies only when both Houses sit together, an ordinance is possible when one House is not in session; R explains A.",
+    "R is the exact textual basis of A, so it is the correct explanation.",
+    "R is true: these are the words of Article 123(1).",
+    "A is true: one House being out of session is enough, because a Bill cannot then be passed by both Houses."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 123(1): 'If at any time, except when both Houses of Parliament are in session, the President is satisfied ... he may promulgate such Ordinances'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): राष्ट्रपति राज्य सभा के सत्र में रहते हुए भी अध्यादेश प्रख्यापित कर सकता है, यदि लोक सभा सत्र में न हो।\nकारण (R): अनुच्छेद 123 अध्यादेशों के प्रख्यापन की अनुमति 'उस समय को छोड़कर जब संसद के दोनों सदन सत्र में हों' किसी भी समय देता है।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "अध्यादेश का बल अधिनियम के बराबर होता है परन्तु उसे दोनों सदनों के समक्ष रखना होता है और संसद के पुनः समवेत होने के छह सप्ताह बाद, यदि पहले अनुमोदित न हो, तो वह व्यपगत हो जाता है (अनुच्छेद 123(2))।",
+   "optionNotes": [
+    "सही: चूँकि निषेध केवल तब लागू होता है जब दोनों सदन एक साथ बैठे हों, एक सदन के सत्र में न होने पर अध्यादेश सम्भव है; R, A की व्याख्या करता है।",
+    "R, A का सटीक पाठगत आधार है, अतः यह सही व्याख्या है।",
+    "R सही है: ये अनुच्छेद 123(1) के शब्द हैं।",
+    "A सही है: एक सदन का सत्र में न होना पर्याप्त है, क्योंकि तब विधेयक दोनों सदनों द्वारा पारित नहीं किया जा सकता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0092",
+  "subtopic": "parliament-executive",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Governor of a State:\nI. The Governor is appointed by the President by warrant under his hand and seal.\nII. The Governor holds office during the pleasure of the President.\nIII. A person must have completed 35 years of age to be appointed Governor.\nIV. The Governor must be a resident of the State to which he is appointed.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Arts. 155, 156, 157",
+  "solution": {
+   "concept": "Article 157 sets only two qualifications: citizen of India and 35 years of age. The term is five years, subject to the President's pleasure.",
+   "optionNotes": [
+    "Leaves out III, but Article 157 requires 35 years of age.",
+    "Includes the false IV and leaves out the true I.",
+    "IV is false: there is no residence requirement; by convention an outsider is often appointed.",
+    "Correct: Articles 155, 156(1) and 157 support I, II and III; IV is not a constitutional requirement."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 155: appointed 'by warrant under his hand and seal'; Art. 156(1): 'during the pleasure of the President'; Art. 157: 'has completed the age of thirty-five years'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राज्य के राज्यपाल के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. राज्यपाल की नियुक्ति राष्ट्रपति अपने हस्ताक्षर और मुद्रा सहित अधिपत्र द्वारा करता है।\nII. राज्यपाल राष्ट्रपति के प्रसादपर्यन्त पद धारण करता है।\nIII. राज्यपाल नियुक्त होने के लिए व्यक्ति की आयु 35 वर्ष पूर्ण होनी चाहिए।\nIV. राज्यपाल उस राज्य का निवासी होना चाहिए जहाँ उसकी नियुक्ति हो।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II, III और IV",
+    "I, II, III और IV",
+    "केवल I, II और III"
+   ],
+   "concept": "अनुच्छेद 157 केवल दो अर्हताएँ निर्धारित करता है: भारत का नागरिक होना और 35 वर्ष की आयु। कार्यकाल पाँच वर्ष है, राष्ट्रपति के प्रसाद के अधीन।",
+   "optionNotes": [
+    "III को छोड़ देता है, परन्तु अनुच्छेद 157 में 35 वर्ष की आयु अपेक्षित है।",
+    "गलत IV को सम्मिलित करता है और सही I को छोड़ देता है।",
+    "IV गलत है: निवास की कोई अपेक्षा नहीं है; परम्परा से प्रायः बाहरी व्यक्ति नियुक्त होता है।",
+    "सही: अनुच्छेद 155, 156(1) और 157 I, II और III का समर्थन करते हैं; IV संवैधानिक अपेक्षा नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0093",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The provision allowing the same person to be appointed Governor of two or more States was added by the:",
+  "options": [
+   "7th Amendment Act, 1956",
+   "42nd Amendment Act, 1976",
+   "44th Amendment Act, 1978",
+   "1st Amendment Act, 1951"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 153; Constitution (7th Amendment) Act, 1956",
+  "solution": {
+   "concept": "Article 153: 'There shall be a Governor for each State', with the proviso (7th Amendment, 1956) allowing one person to be Governor of two or more States.",
+   "optionNotes": [
+    "Correct: the 7th Amendment added the proviso to Article 153.",
+    "The 42nd Amendment made many changes, but not this one.",
+    "The 44th Amendment did not deal with this.",
+    "The 1st Amendment dealt with land reforms, the Ninth Schedule and restrictions on free speech."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 153 proviso: 'nothing in this article shall prevent the appointment of the same person as Governor for two or more States' (footnote: added by s. 6 of the Seventh Amendment Act, 1956)",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "एक ही व्यक्ति को दो या अधिक राज्यों का राज्यपाल नियुक्त करने की अनुमति देने वाला उपबन्ध किसने जोड़ा?",
+   "options": [
+    "7वाँ संशोधन अधिनियम, 1956",
+    "42वाँ संशोधन अधिनियम, 1976",
+    "44वाँ संशोधन अधिनियम, 1978",
+    "प्रथम संशोधन अधिनियम, 1951"
+   ],
+   "concept": "अनुच्छेद 153: 'प्रत्येक राज्य के लिए एक राज्यपाल होगा', परन्तुक (7वाँ संशोधन, 1956) के साथ जो एक व्यक्ति को दो या अधिक राज्यों का राज्यपाल होने देता है।",
+   "optionNotes": [
+    "सही: 7वें संशोधन ने अनुच्छेद 153 में परन्तुक जोड़ा।",
+    "42वें संशोधन ने अनेक परिवर्तन किए, परन्तु यह नहीं।",
+    "44वें संशोधन ने इसका सम्बन्ध नहीं रखा।",
+    "प्रथम संशोधन ने भूमि सुधार, नौवीं अनुसूची और वाक्-स्वातन्त्र्य पर निर्बन्धनों से सम्बन्ध रखा।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0094",
+  "subtopic": "parliament-executive",
+  "type": "application",
+  "difficulty": 2,
+  "question": "The Legislative Assembly of a State that has no Legislative Council wants to create one. What is the procedure?",
+  "options": [
+   "The Governor creates the Council by notification on the advice of the State Council of Ministers",
+   "The Assembly passes a resolution by a majority of its total membership and two-thirds of those present and voting; Parliament then provides for it by law",
+   "The Assembly passes a resolution by a simple majority, and the President creates the Council by order",
+   "Parliament passes a Constitution Amendment Bill by special majority, ratified by half the States"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 169",
+  "solution": {
+   "concept": "Creation or abolition of a Legislative Council: special-majority resolution of the Assembly, followed by a law of Parliament passed by simple majority.",
+   "optionNotes": [
+    "The Governor has no power to create or abolish a Council.",
+    "Correct: Article 169(1); such a law is not deemed an amendment under Article 368 (Article 169(3)).",
+    "A special-majority resolution is required, and creation is by a law of Parliament, not a Presidential order.",
+    "Article 169(3) expressly excludes the Article 368 procedure."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 169(1): resolution 'by a majority of the total membership of the Assembly and by a majority of not less than two-thirds of the members of the Assembly present and voting'; 169(3): not an amendment for Art. 368",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जिस राज्य में विधान परिषद नहीं है, उसकी विधान सभा परिषद बनाना चाहती है। प्रक्रिया क्या है?",
+   "options": [
+    "राज्यपाल राज्य की मन्त्रिपरिषद की सलाह पर अधिसूचना द्वारा परिषद बनाता है",
+    "विधान सभा अपनी कुल सदस्यता के बहुमत और उपस्थित तथा मतदान करने वालों के दो-तिहाई से संकल्प पारित करती है; फिर संसद विधि द्वारा इसका उपबन्ध करती है",
+    "विधान सभा साधारण बहुमत से संकल्प पारित करती है और राष्ट्रपति आदेश द्वारा परिषद बनाता है",
+    "संसद विशेष बहुमत से संविधान संशोधन विधेयक पारित करती है, जिसका आधे राज्य अनुसमर्थन करते हैं"
+   ],
+   "concept": "विधान परिषद का सृजन या उत्सादन: विधान सभा का विशेष-बहुमत संकल्प, उसके बाद संसद की साधारण बहुमत से पारित विधि।",
+   "optionNotes": [
+    "राज्यपाल को परिषद बनाने या समाप्त करने की शक्ति नहीं है।",
+    "सही: अनुच्छेद 169(1); ऐसी विधि अनुच्छेद 368 के प्रयोजनों के लिए संशोधन नहीं मानी जाती (अनुच्छेद 169(3))।",
+    "विशेष-बहुमत संकल्प आवश्यक है, और सृजन संसद की विधि से होता है, राष्ट्रपति के आदेश से नहीं।",
+    "अनुच्छेद 169(3) अनुच्छेद 368 की प्रक्रिया को स्पष्ट रूप से अपवर्जित करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0095",
+  "subtopic": "parliament-executive",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the composition of a State Legislative Council under Article 171:\nI. About one-third of the members are elected by members of local authorities such as municipalities and district boards.\nII. One-twelfth are elected by teachers who have taught for at least three years in institutions not lower than secondary school.\nIII. About one-sixth are nominated by the Governor.\nIV. One-third are elected directly by the voters of the State.\nWhich of the statements given above are correct?",
+  "options": [
+   "II and III only",
+   "I, II, III and IV",
+   "I, II and III only",
+   "I, II and IV only"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 171",
+  "solution": {
+   "concept": "Article 171(3): 1/3 by local authorities, 1/12 by graduates of 3 years' standing, 1/12 by teachers, 1/3 by MLAs (from among non-members), the rest (about 1/6) nominated by the Governor for literature, science, art, co-operative movement and social service.",
+   "optionNotes": [
+    "Leaves out the true statement I.",
+    "IV is false, so 'all four' cannot be right.",
+    "Correct: I, II and III restate Article 171(3); IV is false.",
+    "IV is false: the other one-third is elected by members of the Legislative Assembly, not directly by voters."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 171(3): '(a) one-third ... local authorities; (c) one-twelfth ... teachers ... three years ... not lower than secondary school; (d) one-third ... by the members of the Legislative Assembly; (e) the remainder nominated by the Governor'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 171 के अन्तर्गत राज्य विधान परिषद की संरचना के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. लगभग एक-तिहाई सदस्य नगरपालिकाओं और जिला बोर्डों जैसे स्थानीय प्राधिकारियों के सदस्यों द्वारा निर्वाचित होते हैं।\nII. एक-बारहवाँ भाग उन अध्यापकों द्वारा निर्वाचित होता है जिन्होंने माध्यमिक विद्यालय से निम्न स्तर की न होने वाली संस्थाओं में कम से कम तीन वर्ष अध्यापन किया हो।\nIII. लगभग एक-छठा भाग राज्यपाल द्वारा मनोनीत होता है।\nIV. एक-तिहाई राज्य के मतदाताओं द्वारा प्रत्यक्ष रूप से निर्वाचित होते हैं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल II और III",
+    "I, II, III और IV",
+    "केवल I, II और III",
+    "केवल I, II और IV"
+   ],
+   "concept": "अनुच्छेद 171(3): 1/3 स्थानीय प्राधिकारियों द्वारा, 1/12 तीन वर्ष पुराने स्नातकों द्वारा, 1/12 अध्यापकों द्वारा, 1/3 विधायकों द्वारा (गैर-सदस्यों में से), शेष (लगभग 1/6) साहित्य, विज्ञान, कला, सहकारिता आन्दोलन और समाज सेवा के लिए राज्यपाल द्वारा मनोनीत।",
+   "optionNotes": [
+    "सही कथन I को छोड़ देता है।",
+    "IV गलत है, अतः 'चारों' सही नहीं हो सकते।",
+    "सही: I, II और III अनुच्छेद 171(3) को दोहराते हैं; IV गलत है।",
+    "IV गलत है: शेष एक-तिहाई विधान सभा के सदस्यों द्वारा निर्वाचित होता है, मतदाताओं द्वारा प्रत्यक्ष नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0096",
+  "subtopic": "parliament-executive",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about a proclamation of President's Rule under Article 356:\nI. It must be approved by both Houses of Parliament within two months.\nII. Once approved, it remains in force for six months from the date of its issue.\nIII. It can be extended to a maximum of three years with Parliament's approval every six months.\nIV. The resolution approving it must be passed by a special majority in each House.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and IV only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 356(3), (4), (5)",
+  "solution": {
+   "concept": "Continuing President's Rule beyond one year also requires a National Emergency in force and an Election Commission certificate that elections cannot be held (Article 356(5), 44th Amendment).",
+   "optionNotes": [
+    "Leaves out the true II and III and includes the false IV.",
+    "Includes the false IV and leaves out the true I.",
+    "IV is false: approval needs only a simple majority, unlike a National Emergency.",
+    "Correct: I, II and III follow from Article 356(3) and (4); IV is false."
+   ],
+   "trap": "Special majority is needed to approve a National Emergency (Article 352), not President's Rule."
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 356(3): approved by resolutions of both Houses within 'two months'; 356(4): 'cease to operate on the expiration of a period of six months from the date of issue'; extension 'no such Proclamation shall in any case remain in force for more than three years'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 356 के अन्तर्गत राष्ट्रपति शासन की उद्घोषणा के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसका संसद के दोनों सदनों द्वारा दो माह के भीतर अनुमोदन आवश्यक है।\nII. अनुमोदन के बाद यह जारी होने की तिथि से छह माह तक प्रवृत्त रहती है।\nIII. संसद के प्रत्येक छह माह पर अनुमोदन से इसे अधिकतम तीन वर्ष तक बढ़ाया जा सकता है।\nIV. इसका अनुमोदन करने वाला संकल्प प्रत्येक सदन में विशेष बहुमत से पारित होना चाहिए।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और IV",
+    "केवल II, III और IV",
+    "I, II, III और IV",
+    "केवल I, II और III"
+   ],
+   "concept": "राष्ट्रपति शासन को एक वर्ष से आगे जारी रखने के लिए राष्ट्रीय आपात का प्रवृत्त होना और निर्वाचन आयोग का यह प्रमाण-पत्र भी आवश्यक है कि चुनाव नहीं कराए जा सकते (अनुच्छेद 356(5), 44वाँ संशोधन)।",
+   "optionNotes": [
+    "सही II और III को छोड़ देता है और गलत IV को सम्मिलित करता है।",
+    "गलत IV को सम्मिलित करता है और सही I को छोड़ देता है।",
+    "IV गलत है: अनुमोदन के लिए केवल साधारण बहुमत चाहिए, राष्ट्रीय आपात के विपरीत।",
+    "सही: I, II और III अनुच्छेद 356(3) और (4) से निकलते हैं; IV गलत है।"
+   ],
+   "trap": "विशेष बहुमत राष्ट्रीय आपात (अनुच्छेद 352) के अनुमोदन के लिए चाहिए, राष्ट्रपति शासन के लिए नहीं।"
+  }
+ },
+ {
+  "id": "GS-PB-0097",
+  "subtopic": "parliament-executive",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following in chronological order:\nA. Proclamation of National Emergency on the ground of 'internal disturbance'\nB. First proclamation of National Emergency, during the Chinese aggression\nC. The 44th Amendment replacing 'internal disturbance' with 'armed rebellion' in Article 352\nD. Proclamation of National Emergency during the war with Pakistan",
+  "options": [
+   "B, D, A, C",
+   "B, A, D, C",
+   "D, B, A, C",
+   "B, D, C, A"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 352; Constitution (44th Amendment) Act, 1978",
+  "solution": {
+   "concept": "National Emergency has been proclaimed three times: 1962, 1971 and 1975. The 44th Amendment (1978) tightened Article 352, requiring the Cabinet's written advice and approval by special majority within one month.",
+   "optionNotes": [
+    "Correct: October 1962 (China) → December 1971 (Pakistan) → June 1975 (internal disturbance) → 1978 (44th Amendment).",
+    "The internal-disturbance emergency (1975) came after the 1971 war emergency.",
+    "The 1962 emergency was the first; the 1971 one came later.",
+    "The 44th Amendment (1978) came after, and partly in response to, the 1975 emergency."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित को कालक्रमानुसार व्यवस्थित कीजिए:\nA. 'आन्तरिक अशान्ति' के आधार पर राष्ट्रीय आपात की उद्घोषणा\nB. चीनी आक्रमण के दौरान राष्ट्रीय आपात की प्रथम उद्घोषणा\nC. 44वाँ संशोधन, जिसने अनुच्छेद 352 में 'आन्तरिक अशान्ति' के स्थान पर 'सशस्त्र विद्रोह' रखा\nD. पाकिस्तान के साथ युद्ध के दौरान राष्ट्रीय आपात की उद्घोषणा",
+   "options": [
+    "B, D, A, C",
+    "B, A, D, C",
+    "D, B, A, C",
+    "B, D, C, A"
+   ],
+   "concept": "राष्ट्रीय आपात की उद्घोषणा तीन बार हुई है: 1962, 1971 और 1975। 44वें संशोधन (1978) ने अनुच्छेद 352 को कड़ा किया, जिसमें मन्त्रिमण्डल की लिखित सलाह और एक माह के भीतर विशेष बहुमत से अनुमोदन अपेक्षित है।",
+   "optionNotes": [
+    "सही: अक्टूबर 1962 (चीन) → दिसम्बर 1971 (पाकिस्तान) → जून 1975 (आन्तरिक अशान्ति) → 1978 (44वाँ संशोधन)।",
+    "आन्तरिक अशान्ति वाला आपात (1975) 1971 के युद्ध वाले आपात के बाद आया।",
+    "1962 का आपात पहला था; 1971 वाला बाद में आया।",
+    "44वाँ संशोधन (1978) बाद में आया, और अंशतः 1975 के आपात की प्रतिक्रिया में।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0098",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Which type of emergency has never been proclaimed in India so far?",
+  "options": [
+   "National Emergency on the ground of war",
+   "Financial Emergency under Article 360",
+   "National Emergency under Article 352",
+   "President's Rule under Article 356"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Arts. 352, 356, 360",
+  "solution": {
+   "concept": "A Financial Emergency allows the Centre to direct States on financial matters and to reduce salaries, including those of Supreme Court and High Court judges.",
+   "optionNotes": [
+    "War emergencies were proclaimed in 1962 and 1971.",
+    "Correct: Article 360 has never been used.",
+    "National Emergency was proclaimed in 1962, 1971 and 1975.",
+    "President's Rule has been imposed many times, first in Punjab in 1951."
+   ]
+  },
+  "hi": {
+   "question": "भारत में अब तक किस प्रकार का आपात कभी उद्घोषित नहीं हुआ?",
+   "options": [
+    "युद्ध के आधार पर राष्ट्रीय आपात",
+    "अनुच्छेद 360 के अन्तर्गत वित्तीय आपात",
+    "अनुच्छेद 352 के अन्तर्गत राष्ट्रीय आपात",
+    "अनुच्छेद 356 के अन्तर्गत राष्ट्रपति शासन"
+   ],
+   "concept": "वित्तीय आपात केन्द्र को वित्तीय मामलों में राज्यों को निदेश देने और वेतन, जिनमें उच्चतम और उच्च न्यायालयों के न्यायाधीशों के वेतन भी हैं, घटाने की अनुमति देता है।",
+   "optionNotes": [
+    "युद्ध के आपात 1962 और 1971 में उद्घोषित हुए।",
+    "सही: अनुच्छेद 360 का कभी प्रयोग नहीं हुआ।",
+    "राष्ट्रीय आपात 1962, 1971 और 1975 में उद्घोषित हुआ।",
+    "राष्ट्रपति शासन अनेक बार लगाया गया है, पहली बार 1951 में पंजाब में।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0099",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The President returns an ordinary (non-Money) Bill for reconsideration; Parliament passes it again, with or without amendments, and the President must then give assent. This power of the President is called:",
+  "options": [
+   "pocket veto",
+   "qualified veto",
+   "suspensive veto",
+   "absolute veto"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 111",
+  "solution": {
+   "concept": "The Indian President has absolute, suspensive and pocket vetoes over ordinary Bills, but no veto over Constitution Amendment Bills (24th Amendment), and he cannot return a Money Bill for reconsideration.",
+   "optionNotes": [
+    "Pocket veto means keeping the Bill pending without any decision, since no time limit is fixed for the President.",
+    "Qualified veto can be overridden only by a higher majority (as in the USA); the Indian President has no such veto.",
+    "Correct: the veto only delays the Bill and can be overridden by an ordinary majority (Article 111 proviso).",
+    "Absolute veto means withholding assent altogether, ending the Bill."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 111 proviso: President may 'return the Bill if it is not a Money Bill ... if the Bill is passed again ... the President shall not withhold assent therefrom'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राष्ट्रपति किसी साधारण (धन-भिन्न) विधेयक को पुनर्विचार के लिए लौटाता है; संसद उसे संशोधन सहित या रहित पुनः पारित करती है और राष्ट्रपति को तब अनुमति देनी ही होती है। राष्ट्रपति की इस शक्ति को क्या कहते हैं?",
+   "options": [
+    "जेबी वीटो",
+    "सीमित वीटो",
+    "निलम्बनकारी वीटो",
+    "आत्यन्तिक वीटो"
+   ],
+   "concept": "भारतीय राष्ट्रपति के पास साधारण विधेयकों पर आत्यन्तिक, निलम्बनकारी और जेबी वीटो हैं, परन्तु संविधान संशोधन विधेयकों पर (24वाँ संशोधन) कोई वीटो नहीं है, और वह धन विधेयक पुनर्विचार के लिए नहीं लौटा सकता।",
+   "optionNotes": [
+    "जेबी वीटो का अर्थ है विधेयक को बिना निर्णय लम्बित रखना, क्योंकि राष्ट्रपति के लिए कोई समय-सीमा निर्धारित नहीं है।",
+    "सीमित वीटो केवल उच्चतर बहुमत से पलटा जा सकता है (जैसे अमेरिका में); भारतीय राष्ट्रपति के पास ऐसा वीटो नहीं है।",
+    "सही: वीटो केवल विधेयक में विलम्ब करता है और साधारण बहुमत से पलटा जा सकता है (अनुच्छेद 111 का परन्तुक)।",
+    "आत्यन्तिक वीटो का अर्थ है अनुमति पूर्णतः रोक लेना, जिससे विधेयक समाप्त हो जाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0100",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Which parliamentary device is an Indian innovation that is NOT mentioned in the Rules of Procedure?",
+  "options": [
+   "Question Hour",
+   "Adjournment motion",
+   "No-confidence motion",
+   "Zero Hour"
+  ],
+  "answer": 3,
+  "source": "Rules of Procedure and Conduct of Business in Lok Sabha; NCERT Class 11 Political Science, Indian Constitution at Work, Ch 5",
+  "solution": {
+   "concept": "Zero Hour usually starts at 12 noon; members raise urgent matters without prior notice under the Rules.",
+   "optionNotes": [
+    "Question Hour is regulated by the Rules of Procedure.",
+    "The adjournment motion is provided for in the Rules.",
+    "The no-confidence motion is provided for in the Lok Sabha Rules (Rule 198).",
+    "Correct: Zero Hour, the time right after Question Hour, grew up as a practice from the early 1960s and is not in the Rules."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT describes Zero Hour as a parliamentary instrument but does not say it is an Indian innovation outside the Rules of Procedure.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कौन-सी संसदीय युक्ति भारतीय नवाचार है जिसका प्रक्रिया नियमों में उल्लेख नहीं है?",
+   "options": [
+    "प्रश्नकाल",
+    "स्थगन प्रस्ताव",
+    "अविश्वास प्रस्ताव",
+    "शून्यकाल"
+   ],
+   "concept": "शून्यकाल प्रायः दोपहर 12 बजे आरम्भ होता है; सदस्य नियमों के अन्तर्गत पूर्व सूचना के बिना अविलम्ब मामले उठाते हैं।",
+   "optionNotes": [
+    "प्रश्नकाल प्रक्रिया नियमों द्वारा विनियमित है।",
+    "स्थगन प्रस्ताव नियमों में उपबन्धित है।",
+    "अविश्वास प्रस्ताव लोक सभा के नियमों (नियम 198) में उपबन्धित है।",
+    "सही: शून्यकाल, प्रश्नकाल के ठीक बाद का समय, 1960 के दशक के आरम्भ से परम्परा के रूप में विकसित हुआ और नियमों में नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0101",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Which of the following is a special power of the Rajya Sabha alone?",
+  "options": [
+   "Authorising Parliament to make laws on a State List subject in the national interest, by a resolution under Article 249",
+   "Introducing a Money Bill",
+   "Passing a motion of no-confidence in the Council of Ministers",
+   "Approving a proclamation of National Emergency without the Lok Sabha"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 249, 312",
+  "solution": {
+   "concept": "Rajya Sabha's exclusive powers: Article 249 (State List subjects in national interest) and Article 312 (creating new All-India Services); both need a two-thirds resolution.",
+   "optionNotes": [
+    "Correct: Article 249 needs a Rajya Sabha resolution supported by two-thirds of members present and voting.",
+    "Money Bills can be introduced only in the Lok Sabha (Article 109).",
+    "A no-confidence motion lies only in the Lok Sabha.",
+    "Emergency proclamations need approval of both Houses (with a special case for a dissolved Lok Sabha)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 249(1): 'if the Council of States has declared by resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest'; Art. 312 same device",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी केवल राज्य सभा की विशेष शक्ति है?",
+   "options": [
+    "अनुच्छेद 249 के अन्तर्गत संकल्प द्वारा राष्ट्रीय हित में संसद को राज्य सूची के विषय पर विधि बनाने के लिए प्राधिकृत करना",
+    "धन विधेयक प्रस्तुत करना",
+    "मन्त्रिपरिषद में अविश्वास प्रस्ताव पारित करना",
+    "लोक सभा के बिना राष्ट्रीय आपात की उद्घोषणा का अनुमोदन करना"
+   ],
+   "concept": "राज्य सभा की अनन्य शक्तियाँ: अनुच्छेद 249 (राष्ट्रीय हित में राज्य सूची के विषय) और अनुच्छेद 312 (नई अखिल भारतीय सेवाओं का सृजन); दोनों के लिए दो-तिहाई संकल्प चाहिए।",
+   "optionNotes": [
+    "सही: अनुच्छेद 249 के लिए राज्य सभा का संकल्प, उपस्थित और मतदान करने वाले दो-तिहाई सदस्यों द्वारा समर्थित, चाहिए।",
+    "धन विधेयक केवल लोक सभा में प्रस्तुत किए जा सकते हैं (अनुच्छेद 109)।",
+    "अविश्वास प्रस्ताव केवल लोक सभा में लाया जा सकता है।",
+    "आपात की उद्घोषणाओं के लिए दोनों सदनों का अनुमोदन चाहिए (भंग लोक सभा के लिए विशेष स्थिति के साथ)।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0102",
+  "subtopic": "parliament-executive",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Under Article 55(3), the election of the President is held in accordance with:",
+  "options": [
+   "a simple majority by open ballot",
+   "proportional representation by means of the single transferable vote, by secret ballot",
+   "the first-past-the-post system",
+   "proportional representation by the party-list system"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 55",
+  "solution": {
+   "concept": "Each vote is weighted (MLA votes by State population, MP votes equal to the total MLA votes divided by elected MPs) to keep uniformity among States and parity between States and the Union.",
+   "optionNotes": [
+    "The ballot is secret, and a quota (not a simple majority) must be reached.",
+    "Correct: Article 55(3).",
+    "First-past-the-post is used for Lok Sabha and Assembly elections.",
+    "India does not use a party-list system for any constitutional office."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 55(3): 'election of the President shall be held in accordance with the system of proportional representation by means of the single transferable vote and the voting at such election shall be by secret ballot'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 55(3) के अन्तर्गत राष्ट्रपति का निर्वाचन किसके अनुसार होता है?",
+   "options": [
+    "खुले मतदान द्वारा साधारण बहुमत",
+    "एकल संक्रमणीय मत द्वारा आनुपातिक प्रतिनिधित्व की पद्धति, गुप्त मतदान से",
+    "सर्वाधिक मत पाने वाले की जीत वाली प्रणाली",
+    "दल-सूची प्रणाली द्वारा आनुपातिक प्रतिनिधित्व"
+   ],
+   "concept": "प्रत्येक मत का भार होता है (विधायकों के मत राज्य की जनसंख्या से, सांसदों के मत कुल विधायक-मतों को निर्वाचित सांसदों की संख्या से भाग देकर) ताकि राज्यों में एकरूपता और राज्यों तथा संघ के बीच समतुल्यता बनी रहे।",
+   "optionNotes": [
+    "मतदान गुप्त होता है, और साधारण बहुमत नहीं बल्कि कोटा प्राप्त करना होता है।",
+    "सही: अनुच्छेद 55(3)।",
+    "सर्वाधिक मत वाली प्रणाली लोक सभा और विधान सभा चुनावों में प्रयुक्त होती है।",
+    "भारत किसी संवैधानिक पद के लिए दल-सूची प्रणाली प्रयोग नहीं करता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0103",
+  "subtopic": "parliament-executive",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The President of India may resign from office by writing addressed to:",
+  "options": [
+   "the Speaker of the Lok Sabha",
+   "the Prime Minister",
+   "the Vice-President",
+   "the Chief Justice of India"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Art. 56",
+  "solution": {
+   "concept": "Under Article 56(2) the Vice-President must forthwith communicate the President's resignation to the Speaker of the Lok Sabha.",
+   "optionNotes": [
+    "The Speaker is not the addressee; the Vice-President must inform the Speaker of the resignation.",
+    "The Prime Minister is not the addressee.",
+    "Correct: Article 56(1)(a).",
+    "The CJI administers the oath but does not receive the resignation."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 56(1)(a): 'the President may, by writing under his hand addressed to the Vice-President, resign his office'; Art. 56(2): Vice-President communicates it to the Speaker",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "भारत का राष्ट्रपति किसे सम्बोधित लिखित पत्र द्वारा पद से त्यागपत्र दे सकता है?",
+   "options": [
+    "लोक सभा का अध्यक्ष",
+    "प्रधानमन्त्री",
+    "उपराष्ट्रपति",
+    "भारत का मुख्य न्यायमूर्ति"
+   ],
+   "concept": "अनुच्छेद 56(2) के अन्तर्गत उपराष्ट्रपति राष्ट्रपति के त्यागपत्र की सूचना तुरन्त लोक सभा के अध्यक्ष को देगा।",
+   "optionNotes": [
+    "अध्यक्ष सम्बोधित व्यक्ति नहीं है; उपराष्ट्रपति को त्यागपत्र की सूचना अध्यक्ष को देनी होती है।",
+    "प्रधानमन्त्री सम्बोधित व्यक्ति नहीं है।",
+    "सही: अनुच्छेद 56(1)(क)।",
+    "मुख्य न्यायमूर्ति शपथ दिलाता है परन्तु त्यागपत्र प्राप्त नहीं करता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0104",
+  "subtopic": "constitutional-bodies",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about the Election Commission under Article 324:\nI. The Chief Election Commissioner can be removed only in like manner and on like grounds as a judge of the Supreme Court.\nII. Any other Election Commissioner can be removed only on the recommendation of the Chief Election Commissioner.\nIII. The conditions of service of the Chief Election Commissioner cannot be varied to his disadvantage after his appointment.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 324(5)",
+  "solution": {
+   "concept": "Article 324(5) protects the CEC like a Supreme Court judge; other Election Commissioners have a lesser safeguard (removal only on the CEC's recommendation).",
+   "optionNotes": [
+    "Leaves out III, which is also in Article 324(5).",
+    "Leaves out I, the main safeguard of the CEC's independence.",
+    "Leaves out II, which is the protection given to the other Election Commissioners.",
+    "Correct: all three are in the provisos to Article 324(5)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 324(5) provisos: CEC 'shall not be removed ... except in like manner and on the like grounds as a Judge of the Supreme Court'; 'conditions of service ... shall not be varied to his disadvantage'; other ECs 'on the recommendation of the CEC'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अनुच्छेद 324 के अन्तर्गत निर्वाचन आयोग के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. मुख्य निर्वाचन आयुक्त को केवल उसी रीति से और उन्हीं आधारों पर हटाया जा सकता है जिनसे उच्चतम न्यायालय के न्यायाधीश को।\nII. कोई अन्य निर्वाचन आयुक्त केवल मुख्य निर्वाचन आयुक्त की सिफ़ारिश पर ही हटाया जा सकता है।\nIII. मुख्य निर्वाचन आयुक्त की सेवा की शर्तें नियुक्ति के बाद उसके अहित में परिवर्तित नहीं की जा सकतीं।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II और III",
+    "केवल I और III",
+    "I, II और III"
+   ],
+   "concept": "अनुच्छेद 324(5) मुख्य निर्वाचन आयुक्त को उच्चतम न्यायालय के न्यायाधीश की तरह संरक्षण देता है; अन्य निर्वाचन आयुक्तों को कम रक्षोपाय है (केवल मुख्य निर्वाचन आयुक्त की सिफ़ारिश पर हटाया जाना)।",
+   "optionNotes": [
+    "III को छोड़ देता है, जो अनुच्छेद 324(5) में भी है।",
+    "I को छोड़ देता है, जो मुख्य निर्वाचन आयुक्त की स्वतन्त्रता का मुख्य रक्षोपाय है।",
+    "II को छोड़ देता है, जो अन्य निर्वाचन आयुक्तों को दिया गया संरक्षण है।",
+    "सही: तीनों अनुच्छेद 324(5) के परन्तुकों में हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0105",
+  "subtopic": "constitutional-bodies",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Comptroller and Auditor-General of India holds office for:",
+  "options": [
+   "six years or until the age of 65, whichever is earlier",
+   "five years or until the age of 65, whichever is earlier",
+   "six years or until the age of 62, whichever is earlier",
+   "as long as the President pleases"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Art. 148; CAG (Duties, Powers and Conditions of Service) Act, 1971, s. 4",
+  "solution": {
+   "concept": "Article 148 creates the office; Parliament fixes salary and service conditions by law, which cannot be varied to the CAG's disadvantage after appointment.",
+   "optionNotes": [
+    "Correct: fixed by the CAG (Duties, Powers and Conditions of Service) Act, 1971 under Article 148(3).",
+    "The term is six years, not five.",
+    "The age limit is 65, not 62 (62 is for State PSC members and High Court judges).",
+    "The CAG does not hold office during the President's pleasure; removal is like a Supreme Court judge."
+   ]
+  },
+  "hi": {
+   "question": "भारत का नियन्त्रक-महालेखापरीक्षक कितने समय तक पद धारण करता है?",
+   "options": [
+    "छह वर्ष या 65 वर्ष की आयु तक, जो भी पहले हो",
+    "पाँच वर्ष या 65 वर्ष की आयु तक, जो भी पहले हो",
+    "छह वर्ष या 62 वर्ष की आयु तक, जो भी पहले हो",
+    "जब तक राष्ट्रपति को प्रिय हो"
+   ],
+   "concept": "अनुच्छेद 148 इस पद का सृजन करता है; संसद विधि द्वारा वेतन और सेवा-शर्तें निर्धारित करती है, जो नियुक्ति के बाद CAG के अहित में परिवर्तित नहीं की जा सकतीं।",
+   "optionNotes": [
+    "सही: अनुच्छेद 148(3) के अन्तर्गत CAG (कर्तव्य, शक्तियाँ और सेवा की शर्तें) अधिनियम, 1971 द्वारा निर्धारित।",
+    "कार्यकाल छह वर्ष है, पाँच नहीं।",
+    "आयु-सीमा 65 है, 62 नहीं (62 राज्य लोक सेवा आयोग के सदस्यों और उच्च न्यायालय के न्यायाधीशों के लिए है)।",
+    "CAG राष्ट्रपति के प्रसादपर्यन्त पद धारण नहीं करता; उसका हटाया जाना उच्चतम न्यायालय के न्यायाधीश की तरह है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0106",
+  "subtopic": "constitutional-bodies",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT a constitutional safeguard of the independence of the Comptroller and Auditor-General?",
+  "options": [
+   "The administrative expenses of his office are charged on the Consolidated Fund of India",
+   "He is appointed on the recommendation of a committee that includes the Leader of the Opposition",
+   "He can be removed only in like manner and on like grounds as a judge of the Supreme Court",
+   "He is not eligible for further office under the Government of India or of any State after he ceases to hold office"
+  ],
+  "answer": 1,
+  "source": "Constitution of India, Art. 148",
+  "solution": {
+   "concept": "Article 148 safeguards: removal like a Supreme Court judge, service conditions protected, no further government office, and expenses charged on the Consolidated Fund.",
+   "optionNotes": [
+    "This is Article 148(6).",
+    "Correct: the CAG is appointed by the President by warrant under his hand and seal; the Constitution provides no selection committee.",
+    "This is Article 148(1).",
+    "This is Article 148(4)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 148(1): CAG 'shall only be removed ... in like manner and on the like grounds as a Judge of the Supreme Court'; 148(4): not 'eligible for further office'; 148(6): administrative expenses 'charged upon the Consolidated Fund'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा नियन्त्रक-महालेखापरीक्षक की स्वतन्त्रता का संवैधानिक रक्षोपाय नहीं है?",
+   "options": [
+    "उसके कार्यालय के प्रशासनिक व्यय भारत की संचित निधि पर भारित हैं",
+    "उसकी नियुक्ति ऐसी समिति की सिफ़ारिश पर होती है जिसमें विपक्ष का नेता सम्मिलित होता है",
+    "उसे केवल उसी रीति से और उन्हीं आधारों पर हटाया जा सकता है जिनसे उच्चतम न्यायालय के न्यायाधीश को",
+    "पद छोड़ने के बाद वह भारत सरकार या किसी राज्य सरकार के अधीन किसी अन्य पद के लिए पात्र नहीं है"
+   ],
+   "concept": "अनुच्छेद 148 के रक्षोपाय: उच्चतम न्यायालय के न्यायाधीश की तरह हटाया जाना, सेवा-शर्तों का संरक्षण, कोई अन्य सरकारी पद नहीं, और व्यय संचित निधि पर भारित।",
+   "optionNotes": [
+    "यह अनुच्छेद 148(6) है।",
+    "सही: CAG की नियुक्ति राष्ट्रपति अपने हस्ताक्षर और मुद्रा सहित अधिपत्र द्वारा करता है; संविधान कोई चयन समिति नहीं देता।",
+    "यह अनुच्छेद 148(1) है।",
+    "यह अनुच्छेद 148(4) है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0107",
+  "subtopic": "constitutional-bodies",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Members of the Union Public Service Commission hold office for six years or until 65 years of age. Members of a State Public Service Commission hold office for six years or until the age of:",
+  "options": [
+   "65 years",
+   "58 years",
+   "62 years",
+   "60 years"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 316(2), 317",
+  "solution": {
+   "concept": "Members of both the UPSC and State PSCs are appointed for six years; the age cap is 65 (UPSC) and 62 (State PSC/Joint PSC). They can be removed by the President only (Article 317).",
+   "optionNotes": [
+    "65 is the limit for the UPSC, not a State PSC.",
+    "58 is not the limit in Article 316(2).",
+    "Correct: Article 316(2) — 62 years for a State or Joint Commission.",
+    "60 is not the limit in Article 316(2)."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 316(2): 'six years ... or until he attains, in the case of the Union Commission, the age of sixty-five years, and in the case of a State Commission or a Joint Commission, the age of sixty-two years'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संघ लोक सेवा आयोग के सदस्य छह वर्ष या 65 वर्ष की आयु तक पद धारण करते हैं। राज्य लोक सेवा आयोग के सदस्य छह वर्ष या किस आयु तक पद धारण करते हैं?",
+   "options": [
+    "65 वर्ष",
+    "58 वर्ष",
+    "62 वर्ष",
+    "60 वर्ष"
+   ],
+   "concept": "UPSC और राज्य लोक सेवा आयोगों दोनों के सदस्य छह वर्ष के लिए नियुक्त होते हैं; आयु-सीमा 65 (UPSC) और 62 (राज्य/संयुक्त लोक सेवा आयोग) है। उन्हें केवल राष्ट्रपति हटा सकता है (अनुच्छेद 317)।",
+   "optionNotes": [
+    "65 UPSC की सीमा है, राज्य लोक सेवा आयोग की नहीं।",
+    "58 अनुच्छेद 316(2) की सीमा नहीं है।",
+    "सही: अनुच्छेद 316(2) — राज्य या संयुक्त आयोग के लिए 62 वर्ष।",
+    "60 अनुच्छेद 316(2) की सीमा नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0108",
+  "subtopic": "constitutional-bodies",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Union Public Service Commission presents an annual report on its work to:",
+  "options": [
+   "Parliament directly",
+   "the Prime Minister",
+   "the Union Home Minister",
+   "the President"
+  ],
+  "answer": 3,
+  "source": "Constitution of India, Art. 323",
+  "solution": {
+   "concept": "Similarly, a State PSC reports to the Governor, who lays it before the State Legislature (Article 323(2)).",
+   "optionNotes": [
+    "The report reaches Parliament through the President, not directly.",
+    "The Prime Minister is not the addressee under Article 323.",
+    "The Home Minister is not the addressee under Article 323.",
+    "Correct: Article 323(1); the President lays it before each House with a memorandum on cases where the advice was not accepted."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 323(1): 'present annually to the President a report as to the work done by the Commission'; 323(2): State Commission reports to the Governor",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "संघ लोक सेवा आयोग अपने कार्य की वार्षिक रिपोर्ट किसे प्रस्तुत करता है?",
+   "options": [
+    "सीधे संसद को",
+    "प्रधानमन्त्री को",
+    "संघ गृह मन्त्री को",
+    "राष्ट्रपति को"
+   ],
+   "concept": "इसी प्रकार राज्य लोक सेवा आयोग राज्यपाल को प्रतिवेदन देता है, जो उसे राज्य विधान-मण्डल के समक्ष रखता है (अनुच्छेद 323(2))।",
+   "optionNotes": [
+    "रिपोर्ट संसद तक राष्ट्रपति के माध्यम से पहुँचती है, सीधे नहीं।",
+    "अनुच्छेद 323 के अन्तर्गत प्रधानमन्त्री सम्बोधित व्यक्ति नहीं है।",
+    "अनुच्छेद 323 के अन्तर्गत गृह मन्त्री सम्बोधित व्यक्ति नहीं है।",
+    "सही: अनुच्छेद 323(1); राष्ट्रपति उसे प्रत्येक सदन के समक्ष, उन मामलों पर ज्ञापन सहित जहाँ सलाह स्वीकार नहीं की गई, रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0109",
+  "subtopic": "constitutional-bodies",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): The Attorney General for India has the right to speak in, and take part in the proceedings of, either House of Parliament, but cannot vote.\nReason (R): The Attorney General is a member of the Union Cabinet.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "source": "Constitution of India, Arts. 76, 88",
+  "solution": {
+   "concept": "The Attorney General (Article 76) is appointed by the President, must be qualified to be a Supreme Court judge, holds office during the President's pleasure, and is the government's chief legal adviser — not a minister.",
+   "optionNotes": [
+    "R is false, so it cannot explain A.",
+    "R is false, so 'both true' is wrong.",
+    "Correct: A is Article 88; R is false — the Attorney General is not a member of the Cabinet or of the Council of Ministers.",
+    "A is true: Article 88 gives this right to the Attorney General."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 88: 'Every Minister and the Attorney-General of India shall have the right to speak in, and otherwise to take part in the proceedings of, either House ... but shall not ... be entitled to vote'; Art. 76: appointed by the President",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): भारत के महान्यायवादी को संसद के किसी भी सदन में बोलने और कार्यवाही में भाग लेने का अधिकार है, परन्तु वह मतदान नहीं कर सकता।\nकारण (R): महान्यायवादी संघ मन्त्रिमण्डल का सदस्य है।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "महान्यायवादी (अनुच्छेद 76) की नियुक्ति राष्ट्रपति करता है, वह उच्चतम न्यायालय का न्यायाधीश बनने की अर्हता वाला होना चाहिए, राष्ट्रपति के प्रसादपर्यन्त पद धारण करता है, और सरकार का मुख्य विधिक सलाहकार है — मन्त्री नहीं।",
+   "optionNotes": [
+    "R गलत है, अतः यह A की व्याख्या नहीं कर सकता।",
+    "R गलत है, अतः 'दोनों सही' गलत है।",
+    "सही: A अनुच्छेद 88 है; R गलत है — महान्यायवादी मन्त्रिमण्डल या मन्त्रिपरिषद का सदस्य नहीं है।",
+    "A सही है: अनुच्छेद 88 महान्यायवादी को यह अधिकार देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-PB-0110",
+  "subtopic": "constitutional-bodies",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Advocate General of a State is appointed under:",
+  "options": [
+   "Article 165, by the Governor",
+   "Article 76, by the President",
+   "Article 165, by the Chief Justice of the High Court",
+   "Article 217, by the President"
+  ],
+  "answer": 0,
+  "source": "Constitution of India, Arts. 76, 165, 177",
+  "solution": {
+   "concept": "The Advocate General must be qualified to be a High Court judge and holds office during the Governor's pleasure; he can speak in the State Legislature but cannot vote (Article 177).",
+   "optionNotes": [
+    "Correct: Article 165(1).",
+    "Article 76 is the Attorney General for India, appointed by the President.",
+    "The Governor, not the Chief Justice, appoints the Advocate General.",
+    "Article 217 is about appointment of High Court judges."
+   ]
+  },
+  "constitutionCheck": {
+   "status": "verified",
+   "quote": "Art. 165(1): 'The Governor of each State shall appoint a person who is qualified to be appointed a Judge of a High Court to be Advocate-General for the State.'",
+   "text": "Constitution of India as on 1 April 2019 (legislative.gov.in)",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "राज्य के महाधिवक्ता की नियुक्ति किसके अन्तर्गत होती है?",
+   "options": [
+    "अनुच्छेद 165, राज्यपाल द्वारा",
+    "अनुच्छेद 76, राष्ट्रपति द्वारा",
+    "अनुच्छेद 165, उच्च न्यायालय के मुख्य न्यायमूर्ति द्वारा",
+    "अनुच्छेद 217, राष्ट्रपति द्वारा"
+   ],
+   "concept": "महाधिवक्ता उच्च न्यायालय का न्यायाधीश बनने की अर्हता वाला होना चाहिए और राज्यपाल के प्रसादपर्यन्त पद धारण करता है; वह राज्य विधान-मण्डल में बोल सकता है परन्तु मतदान नहीं कर सकता (अनुच्छेद 177)।",
+   "optionNotes": [
+    "सही: अनुच्छेद 165(1)।",
+    "अनुच्छेद 76 भारत के महान्यायवादी का है, जिसे राष्ट्रपति नियुक्त करता है।",
+    "महाधिवक्ता की नियुक्ति राज्यपाल करता है, मुख्य न्यायमूर्ति नहीं।",
+    "अनुच्छेद 217 उच्च न्यायालय के न्यायाधीशों की नियुक्ति के बारे में है।"
+   ]
+  }
+ }
+]

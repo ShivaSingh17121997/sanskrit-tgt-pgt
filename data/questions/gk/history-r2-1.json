@@ -1,0 +1,1791 @@
+[
+ {
+  "id": "GS-HB-0001",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "At which Harappan site has a ploughed field been found, with furrows cut at right angles to each other, suggesting two crops grown together?",
+  "options": [
+   "Kalibangan",
+   "Lothal",
+   "Mohenjodaro",
+   "Chanhudaro"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Bricks, Beads and Bones'",
+  "solution": {
+   "concept": "Archaeologists found a ploughed field at Kalibangan (Rajasthan) with two sets of furrows at right angles, which indicates that two different crops were grown together.",
+   "optionNotes": [
+    "Correct: the criss-cross ploughed field is the best-known find from Kalibangan.",
+    "Lothal (Gujarat) is famous for its dockyard and bead-making, not a ploughed field.",
+    "Mohenjodaro is known for the Great Bath and its planned Lower Town.",
+    "Chanhudaro was a small settlement devoted almost entirely to craft production (beads, shell-cutting)."
+   ],
+   "trap": "Do not confuse the ploughed FIELD (Kalibangan) with terracotta plough MODELS (Cholistan, Banawali)."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs101.txt",
+   "quote": "ploughed field at Kalibangan (Rajasthan)... The field had two sets of furrows at right angles to each other, suggesting that two different crops",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किस हड़प्पा स्थल से जुता हुआ खेत मिला है, जिसमें कूड़ (हल-रेखाएँ) एक-दूसरे को समकोण पर काटती हैं और जो दो फ़सलों को साथ उगाने का संकेत देती हैं?",
+   "options": [
+    "कालीबंगा",
+    "लोथल",
+    "मोहनजोदड़ो",
+    "चन्हूदड़ो"
+   ],
+   "concept": "पुरातत्त्वविदों को कालीबंगा (राजस्थान) में एक जुता हुआ खेत मिला, जिसमें समकोण पर दो प्रकार की कूड़ें थीं; इससे संकेत मिलता है कि दो अलग-अलग फ़सलें साथ उगाई जाती थीं।",
+   "optionNotes": [
+    "सही: आड़ी-तिरछी जुताई वाला खेत कालीबंगा की सबसे प्रसिद्ध खोज है।",
+    "लोथल (गुजरात) अपने गोदीवाड़े और मनका-निर्माण के लिए प्रसिद्ध है, जुते खेत के लिए नहीं।",
+    "मोहनजोदड़ो विशाल स्नानागार और नियोजित निचले नगर के लिए जाना जाता है।",
+    "चन्हूदड़ो एक छोटी बस्ती थी, जो लगभग पूरी तरह शिल्प-उत्पादन (मनके, शंख-कटाई) में लगी थी।"
+   ],
+   "trap": "जुते हुए खेत (कालीबंगा) को मिट्टी के हल के नमूनों (चोलिस्तान, बनावली) से न मिलाएँ।"
+  }
+ },
+ {
+  "id": "GS-HB-0002",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Great Bath, a large rectangular tank set in a courtyard with corridors on all four sides, was found at:",
+  "options": [
+   "Harappa",
+   "Dholavira",
+   "Mohenjodaro",
+   "Banawali"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Bricks, Beads and Bones'",
+  "solution": {
+   "concept": "The Great Bath is in the Citadel of Mohenjodaro. Its floor was made watertight with bricks set in gypsum mortar; scholars think it was used for a special ritual bath.",
+   "optionNotes": [
+    "Harappa, the first site to be excavated, is not where the Great Bath was found.",
+    "Dholavira is known for its water reservoirs and three-part city plan, not the Great Bath.",
+    "Correct: the Great Bath stands on the Citadel mound of Mohenjodaro.",
+    "Banawali (Haryana) is known for a terracotta model of a plough."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs101.txt",
+   "quote": "The Great Bath was a large rectangular tank in a courtyard surrounded by a corridor on all four sides.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "विशाल स्नानागार, जो चारों ओर गलियारों वाले आँगन में स्थित एक बड़ा आयताकार कुण्ड है, कहाँ से मिला?",
+   "options": [
+    "हड़प्पा",
+    "धौलावीरा",
+    "मोहनजोदड़ो",
+    "बनावली"
+   ],
+   "concept": "विशाल स्नानागार मोहनजोदड़ो के दुर्ग (सिटाडेल) में है। इसका फ़र्श जिप्सम के गारे में जमाई गई ईंटों से जलरोधी बनाया गया था; विद्वानों के अनुसार इसका उपयोग किसी विशेष अनुष्ठानिक स्नान के लिए होता था।",
+   "optionNotes": [
+    "हड़प्पा, जिसकी सबसे पहले खुदाई हुई, वह स्थल नहीं है जहाँ विशाल स्नानागार मिला।",
+    "धौलावीरा अपने जलाशयों और तीन भागों वाली नगर-योजना के लिए जाना जाता है, विशाल स्नानागार के लिए नहीं।",
+    "सही: विशाल स्नानागार मोहनजोदड़ो के दुर्ग-टीले पर स्थित है।",
+    "बनावली (हरियाणा) हल के मिट्टी के नमूने के लिए जाना जाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0003",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which Harappan city, located on Khadir island in the Rann of Kachchh, is noted for its elaborate water-storage reservoirs and a city divided into three parts?",
+  "options": [
+   "Dholavira",
+   "Lothal",
+   "Rakhigarhi",
+   "Kalibangan"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Bricks, Beads and Bones'",
+  "solution": {
+   "concept": "Dholavira (Kachchh, Gujarat) had a castle/citadel, a middle town and a lower town, and a remarkable system of reservoirs to store water in a dry region. It was inscribed as a World Heritage Site in 2021.",
+   "optionNotes": [
+    "Correct: Dholavira's reservoirs and three-part plan make it unique among Harappan cities.",
+    "Lothal is also in Gujarat but is known for its dockyard, not a three-part plan with large reservoirs.",
+    "Rakhigarhi is a large Harappan site in Haryana, not in Kachchh.",
+    "Kalibangan is in Rajasthan, on the Ghaggar, and is known for its ploughed field and fire altars."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs101.txt",
+   "quote": "water reservoirs found in Dholavira (Gujarat) may have been used to store water for agriculture",
+   "note": "Dholavira reservoirs are stated; Khadir island and the three-part city plan are not in the downloaded text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कच्छ के रण में खदिर द्वीप पर स्थित कौन-सा हड़प्पा नगर अपने विस्तृत जल-संचयन जलाशयों और तीन भागों में विभाजित नगर के लिए प्रसिद्ध है?",
+   "options": [
+    "धौलावीरा",
+    "लोथल",
+    "राखीगढ़ी",
+    "कालीबंगा"
+   ],
+   "concept": "धौलावीरा (कच्छ, गुजरात) में एक दुर्ग, एक मध्य नगर और एक निचला नगर था, तथा शुष्क क्षेत्र में जल संग्रह करने की उल्लेखनीय जलाशय-व्यवस्था थी। इसे 2021 में विश्व धरोहर स्थल घोषित किया गया।",
+   "optionNotes": [
+    "सही: धौलावीरा के जलाशय और तीन भागों वाली योजना इसे हड़प्पा नगरों में अद्वितीय बनाती है।",
+    "लोथल भी गुजरात में है, परन्तु अपने गोदीवाड़े के लिए जाना जाता है, बड़े जलाशयों वाली तीन भागीय योजना के लिए नहीं।",
+    "राखीगढ़ी हरियाणा का एक बड़ा हड़प्पा स्थल है, कच्छ में नहीं।",
+    "कालीबंगा राजस्थान में घग्घर के तट पर है और अपने जुते खेत तथा अग्निवेदियों के लिए जाना जाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0004",
+  "subtopic": "ancient-india",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Which of the following statements about the Harappan script is correct?",
+  "options": [
+   "It was alphabetic, with about 26 signs",
+   "It remains undeciphered and was probably written from right to left",
+   "It was deciphered by James Prinsep in the 1830s",
+   "Its inscriptions are typically long texts of several hundred signs"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Bricks, Beads and Bones'",
+  "solution": {
+   "concept": "The Harappan script is still undeciphered. It had about 375–400 signs (too many for an alphabet), most inscriptions are very short, and the spacing of signs suggests it was written from right to left.",
+   "optionNotes": [
+    "With roughly 375–400 signs it cannot be alphabetic; an alphabet has a few dozen letters.",
+    "Correct: undeciphered, and the cramped spacing on the left of seals suggests right-to-left writing.",
+    "Prinsep deciphered Brahmi (Ashokan inscriptions), not the Harappan script.",
+    "Harappan inscriptions are short; the longest has about 26 signs."
+   ],
+   "trap": "'About 26' is the length of the LONGEST inscription, not the number of signs."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs101.txt",
+   "quote": "the script was written from right to left as some",
+   "note": "Text also says the script 'remains undeciphered'; Prinsep deciphered Asokan Brahmi (Ch 2), not Harappan.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "हड़प्पा लिपि के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+   "options": [
+    "यह लगभग 26 चिह्नों वाली वर्णमालात्मक लिपि थी",
+    "यह अभी तक अपठित है और सम्भवतः दाएँ से बाएँ लिखी जाती थी",
+    "इसे 1830 के दशक में जेम्स प्रिन्सेप ने पढ़ा था",
+    "इसके अभिलेख प्रायः कई सौ चिह्नों के लम्बे पाठ होते हैं"
+   ],
+   "concept": "हड़प्पा लिपि अभी भी अपठित है। इसमें लगभग 375–400 चिह्न थे (वर्णमाला के लिए बहुत अधिक), अधिकांश अभिलेख बहुत छोटे हैं, और चिह्नों की दूरी से लगता है कि यह दाएँ से बाएँ लिखी जाती थी।",
+   "optionNotes": [
+    "लगभग 375–400 चिह्नों के कारण यह वर्णमालात्मक नहीं हो सकती; वर्णमाला में कुछ दर्जन अक्षर होते हैं।",
+    "सही: यह अपठित है, और मुहरों के बाईं ओर की सघन दूरी दाएँ-से-बाएँ लेखन का संकेत देती है।",
+    "प्रिन्सेप ने ब्राह्मी (अशोक के अभिलेख) को पढ़ा था, हड़प्पा लिपि को नहीं।",
+    "हड़प्पा के अभिलेख छोटे हैं; सबसे लम्बे में लगभग 26 चिह्न हैं।"
+   ],
+   "trap": "'लगभग 26' सबसे लम्बे अभिलेख की लम्बाई है, चिह्नों की संख्या नहीं।"
+  }
+ },
+ {
+  "id": "GS-HB-0005",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Most Harappan seals, used to stamp packages of goods, were carved from which stone?",
+  "options": [
+   "Steatite",
+   "Granite",
+   "Lapis lazuli",
+   "Basalt"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Bricks, Beads and Bones'",
+  "solution": {
+   "concept": "The typical Harappan seal is a small square piece of steatite (soft soapstone), carved with an animal motif and a short line of signs.",
+   "optionNotes": [
+    "Correct: steatite is soft enough to carve and was the standard seal material.",
+    "Granite is far too hard for such fine carving and was not used for seals.",
+    "Lapis lazuli was a precious blue stone used for beads, brought from Afghanistan (Shortughai).",
+    "Basalt was not the seal material; it is a hard volcanic rock."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs101.txt",
+   "quote": "Made of a stone called steatite, seals",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वस्तुओं के पैकेटों पर छाप लगाने के लिए प्रयुक्त अधिकांश हड़प्पा मुहरें किस पत्थर से तराशी जाती थीं?",
+   "options": [
+    "सेलखड़ी",
+    "ग्रेनाइट",
+    "लाजवर्द",
+    "बेसाल्ट"
+   ],
+   "concept": "विशिष्ट हड़प्पा मुहर सेलखड़ी (मुलायम साबुन-पत्थर) का एक छोटा वर्गाकार टुकड़ा होती है, जिस पर पशु-आकृति और चिह्नों की एक छोटी पंक्ति उकेरी जाती थी।",
+   "optionNotes": [
+    "सही: सेलखड़ी इतनी मुलायम है कि उसे तराशा जा सकता था और यह मुहरों की मानक सामग्री थी।",
+    "ग्रेनाइट इतनी बारीक नक्काशी के लिए बहुत कठोर है और मुहरों में प्रयुक्त नहीं होता था।",
+    "लाजवर्द एक बहुमूल्य नीला पत्थर था, जिसका उपयोग मनकों में होता था और जो अफ़ग़ानिस्तान (शोर्तुघई) से लाया जाता था।",
+    "बेसाल्ट मुहरों की सामग्री नहीं थी; यह कठोर ज्वालामुखीय चट्टान है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0006",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Mohenjodaro was discovered in 1922 by:",
+  "options": [
+   "Daya Ram Sahni",
+   "John Marshall",
+   "Mortimer Wheeler",
+   "Rakhal Das Banerji"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12, Themes in Indian History Part I, Ch 1 (Bricks, Beads and Bones)",
+  "solution": {
+   "concept": "Daya Ram Sahni found seals at Harappa (1921) and R.D. Banerji found similar seals at Mohenjodaro (1922). John Marshall, Director-General of the ASI, announced a new civilisation in 1924.",
+   "optionNotes": [
+    "Daya Ram Sahni is linked with Harappa (1921), not Mohenjodaro.",
+    "John Marshall announced the discovery of a new civilisation in 1924; he did not discover the site.",
+    "Mortimer Wheeler excavated Harappan sites later, in the 1940s.",
+    "Correct: R.D. Banerji identified the Harappan remains at Mohenjodaro in 1922."
+   ],
+   "trap": "Harappa — Sahni (1921); Mohenjodaro — Banerji (1922)."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT only says Rakhal Das Banerji found similar seals at Mohenjodaro; no 1922 discovery claim (its timeline says excavations begin 1921).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मोहनजोदड़ो की खोज 1922 में किसने की?",
+   "options": [
+    "दयाराम साहनी",
+    "जॉन मार्शल",
+    "मॉर्टिमर व्हीलर",
+    "राखालदास बनर्जी"
+   ],
+   "concept": "दयाराम साहनी को हड़प्पा (1921) में मुहरें मिलीं और आर.डी. बनर्जी को मोहनजोदड़ो (1922) में वैसी ही मुहरें मिलीं। भारतीय पुरातत्त्व सर्वेक्षण के महानिदेशक जॉन मार्शल ने 1924 में एक नई सभ्यता की घोषणा की।",
+   "optionNotes": [
+    "दयाराम साहनी हड़प्पा (1921) से जुड़े हैं, मोहनजोदड़ो से नहीं।",
+    "जॉन मार्शल ने 1924 में एक नई सभ्यता की खोज की घोषणा की; उन्होंने स्थल की खोज नहीं की।",
+    "मॉर्टिमर व्हीलर ने बाद में, 1940 के दशक में, हड़प्पा स्थलों की खुदाई की।",
+    "सही: आर.डी. बनर्जी ने 1922 में मोहनजोदड़ो में हड़प्पाई अवशेषों की पहचान की।"
+   ],
+   "trap": "हड़प्पा — साहनी (1921); मोहनजोदड़ो — बनर्जी (1922)।"
+  }
+ },
+ {
+  "id": "GS-HB-0007",
+  "subtopic": "ancient-india",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following metals was NOT known to the people of the Harappan civilisation?",
+  "options": [
+   "Copper",
+   "Iron",
+   "Bronze",
+   "Gold"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12, Themes in Indian History Part I, Ch 1 (Bricks, Beads and Bones); R.S. Sharma, India's Ancient Past",
+  "solution": {
+   "concept": "The Harappan civilisation was a Bronze Age culture. Copper, bronze, gold and silver were used, but iron was unknown; iron came into use in India much later (around 1000 BCE).",
+   "optionNotes": [
+    "Copper (from Khetri in Rajasthan and Oman) was widely used for tools and vessels.",
+    "Correct: iron was not used by the Harappans.",
+    "Bronze (copper + tin) was used for tools and figures such as the 'dancing girl'.",
+    "Gold was used for jewellery; hoards have been found at Harappan sites."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT names copper, bronze and gold as Harappan metals but never says iron was unknown (its timeline lists early iron later).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी धातु हड़प्पा सभ्यता के लोगों को ज्ञात नहीं थी?",
+   "options": [
+    "ताँबा",
+    "लोहा",
+    "काँसा",
+    "सोना"
+   ],
+   "concept": "हड़प्पा सभ्यता कांस्य युगीन संस्कृति थी। ताँबा, काँसा, सोना और चाँदी का उपयोग होता था, परन्तु लोहा अज्ञात था; भारत में लोहे का प्रयोग बहुत बाद में (लगभग 1000 ई.पू.) शुरू हुआ।",
+   "optionNotes": [
+    "ताँबा (राजस्थान के खेतड़ी और ओमान से) औज़ारों और बर्तनों के लिए व्यापक रूप से प्रयुक्त होता था।",
+    "सही: हड़प्पावासी लोहे का उपयोग नहीं करते थे।",
+    "काँसा (ताँबा + टिन) औज़ारों और 'नर्तकी' जैसी मूर्तियों में प्रयुक्त होता था।",
+    "सोने का उपयोग आभूषणों के लिए होता था; हड़प्पा स्थलों से स्वर्ण-भण्डार मिले हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0008",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Gayatri Mantra, a prayer addressed to Savitri (the Sun), is found in which Veda?",
+  "options": [
+   "Samaveda",
+   "Rigveda",
+   "Yajurveda",
+   "Atharvaveda"
+  ],
+  "answer": 1,
+  "source": "R.S. Sharma, India's Ancient Past; Rigveda 3.62.10",
+  "solution": {
+   "concept": "The Gayatri Mantra is a hymn of the Rigveda (Mandala III, composed by the sage Vishvamitra) addressed to the solar deity Savitri.",
+   "optionNotes": [
+    "The Samaveda reuses Rigvedic verses as melodies, but the mantra originates in the Rigveda.",
+    "Correct: it is Rigveda III.62.10.",
+    "The Yajurveda contains sacrificial formulae; it quotes the mantra but it is not its source.",
+    "The Atharvaveda is a collection of charms and spells."
+   ]
+  },
+  "hi": {
+   "question": "गायत्री मन्त्र, जो सावित्री (सूर्य) को सम्बोधित प्रार्थना है, किस वेद में मिलता है?",
+   "options": [
+    "सामवेद",
+    "ऋग्वेद",
+    "यजुर्वेद",
+    "अथर्ववेद"
+   ],
+   "concept": "गायत्री मन्त्र ऋग्वेद (मण्डल III, ऋषि विश्वामित्र द्वारा रचित) का एक सूक्त है, जो सूर्य देवता सावित्री को सम्बोधित है।",
+   "optionNotes": [
+    "सामवेद ऋग्वेद की ऋचाओं को स्वरों में पुनः प्रयुक्त करता है, परन्तु मन्त्र का मूल ऋग्वेद है।",
+    "सही: यह ऋग्वेद III.62.10 है।",
+    "यजुर्वेद में यज्ञ-सूत्र हैं; यह मन्त्र को उद्धृत करता है, परन्तु उसका स्रोत नहीं है।",
+    "अथर्ववेद मन्त्रों और अभिचारों का संग्रह है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0009",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The motto 'Satyameva Jayate', inscribed below the State Emblem of India, is taken from:",
+  "options": [
+   "Mundaka Upanishad",
+   "Katha Upanishad",
+   "Chandogya Upanishad",
+   "Bhagavad Gita"
+  ],
+  "answer": 0,
+  "source": "National Portal of India (State Emblem); Mundaka Upanishad 3.1.6",
+  "solution": {
+   "concept": "'Satyameva Jayate' (Truth alone triumphs) is from the Mundaka Upanishad, verse 3.1.6, and is written in Devanagari below the Sarnath lion capital in the State Emblem.",
+   "optionNotes": [
+    "Correct: the words come from the Mundaka Upanishad.",
+    "The Katha Upanishad is known for the dialogue of Nachiketa and Yama, not this motto.",
+    "The Chandogya Upanishad contains 'Tat tvam asi', a different famous phrase.",
+    "The Bhagavad Gita is part of the Mahabharata, not an Upanishad, and is not the source."
+   ]
+  },
+  "hi": {
+   "question": "भारत के राज्य-चिह्न के नीचे अंकित आदर्श वाक्य 'सत्यमेव जयते' कहाँ से लिया गया है?",
+   "options": [
+    "मुण्डक उपनिषद",
+    "कठ उपनिषद",
+    "छान्दोग्य उपनिषद",
+    "भगवद्गीता"
+   ],
+   "concept": "'सत्यमेव जयते' (सत्य की ही विजय होती है) मुण्डक उपनिषद, श्लोक 3.1.6 से है, और राज्य-चिह्न में सारनाथ के सिंह-शीर्ष के नीचे देवनागरी में अंकित है।",
+   "optionNotes": [
+    "सही: ये शब्द मुण्डक उपनिषद से लिए गए हैं।",
+    "कठ उपनिषद नचिकेता और यम के संवाद के लिए जाना जाता है, इस आदर्श वाक्य के लिए नहीं।",
+    "छान्दोग्य उपनिषद में 'तत् त्वम् असि' है, जो एक अन्य प्रसिद्ध वाक्य है।",
+    "भगवद्गीता महाभारत का अंश है, उपनिषद नहीं, और यह स्रोत नहीं है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0010",
+  "subtopic": "ancient-india",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Veda) with List-II (main content):\nList-I\nA. Rigveda\nB. Samaveda\nC. Yajurveda\nD. Atharvaveda\nList-II\n1. Melodies for chanting during sacrifices\n2. Hymns in praise of deities\n3. Charms and spells against disease and evil\n4. Sacrificial formulae and ritual procedures",
+  "options": [
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-1, C-4, D-3",
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-3, D-4"
+  ],
+  "answer": 1,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Vedic Age",
+  "solution": {
+   "concept": "Rigveda = hymns; Samaveda = Rigvedic verses set to melody (for the udgatri priest); Yajurveda = sacrificial formulae (adhvaryu priest); Atharvaveda = charms, spells and popular beliefs.",
+   "optionNotes": [
+    "Swaps Sama and Yajur: the Samaveda is the book of melodies, not of sacrificial formulae.",
+    "Correct: Rig–hymns, Sama–melodies, Yajur–rituals, Atharva–charms.",
+    "Swaps Rig and Sama: the Rigveda is the hymn collection; the Samaveda sets those hymns to music.",
+    "Swaps Yajur and Atharva: the spells against disease belong to the Atharvaveda."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (वेद) का सूची-II (मुख्य विषयवस्तु) से मिलान कीजिए:\nसूची-I\nA. ऋग्वेद\nB. सामवेद\nC. यजुर्वेद\nD. अथर्ववेद\nसूची-II\n1. यज्ञों के दौरान गान के लिए स्वर-लहरियाँ\n2. देवताओं की स्तुति में सूक्त\n3. रोग और बुराई के विरुद्ध अभिचार और मन्त्र\n4. यज्ञ-सूत्र और अनुष्ठान-विधियाँ",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "concept": "ऋग्वेद = सूक्त; सामवेद = स्वर-बद्ध ऋग्वैदिक ऋचाएँ (उद्गाता पुरोहित के लिए); यजुर्वेद = यज्ञ-सूत्र (अध्वर्यु पुरोहित); अथर्ववेद = अभिचार, मन्त्र और लोक-विश्वास।",
+   "optionNotes": [
+    "साम और यजुः को आपस में बदल देता है: सामवेद स्वर-लहरियों की पुस्तक है, यज्ञ-सूत्रों की नहीं।",
+    "सही: ऋक्–सूक्त, साम–स्वर, यजुः–अनुष्ठान, अथर्व–अभिचार।",
+    "ऋक् और साम को आपस में बदल देता है: ऋग्वेद सूक्तों का संग्रह है; सामवेद उन्हीं सूक्तों को संगीत में ढालता है।",
+    "यजुः और अथर्व को आपस में बदल देता है: रोग-निवारक मन्त्र अथर्ववेद के हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0011",
+  "subtopic": "ancient-india",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (Rigvedic name of the river) with List-II (modern name):\nList-I\nA. Parushni\nB. Vitasta\nC. Asikni\nD. Shutudri\nList-II\n1. Chenab\n2. Ravi\n3. Sutlej\n4. Jhelum",
+  "options": [
+   "A-1, B-4, C-2, D-3",
+   "A-2, B-3, C-1, D-4",
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-1, D-3"
+  ],
+  "answer": 2,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Rig Vedic Age",
+  "solution": {
+   "concept": "Rigvedic names of the Punjab rivers: Vitasta = Jhelum, Asikni = Chenab, Parushni = Ravi, Vipas = Beas, Shutudri = Sutlej. The Battle of Ten Kings was fought on the Parushni.",
+   "optionNotes": [
+    "Swaps Ravi and Chenab: the Asikni is the Chenab, the Parushni is the Ravi.",
+    "Swaps Jhelum and Sutlej: Vitasta is the Jhelum, Shutudri is the Sutlej.",
+    "Correct: Parushni–Ravi, Vitasta–Jhelum, Asikni–Chenab, Shutudri–Sutlej.",
+    "Swaps Ravi and Jhelum: the Vitasta (not the Parushni) is the Jhelum."
+   ],
+   "trap": "Remember the west-to-east order Vitasta, Asikni, Parushni, Vipas, Shutudri = Jhelum, Chenab, Ravi, Beas, Sutlej."
+  },
+  "hi": {
+   "question": "सूची-I (नदी का ऋग्वैदिक नाम) का सूची-II (आधुनिक नाम) से मिलान कीजिए:\nसूची-I\nA. परुष्णी\nB. वितस्ता\nC. अस्किनी\nD. शुतुद्रि\nसूची-II\n1. चिनाब\n2. रावी\n3. सतलुज\n4. झेलम",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3"
+   ],
+   "concept": "पंजाब की नदियों के ऋग्वैदिक नाम: वितस्ता = झेलम, अस्किनी = चिनाब, परुष्णी = रावी, विपाशा = ब्यास, शुतुद्रि = सतलुज। दशराज्ञ युद्ध परुष्णी के तट पर लड़ा गया था।",
+   "optionNotes": [
+    "रावी और चिनाब को आपस में बदल देता है: अस्किनी चिनाब है, परुष्णी रावी है।",
+    "झेलम और सतलुज को आपस में बदल देता है: वितस्ता झेलम है, शुतुद्रि सतलुज है।",
+    "सही: परुष्णी–रावी, वितस्ता–झेलम, अस्किनी–चिनाब, शुतुद्रि–सतलुज।",
+    "रावी और झेलम को आपस में बदल देता है: वितस्ता (परुष्णी नहीं) झेलम है।"
+   ],
+   "trap": "पश्चिम से पूर्व का क्रम याद रखें: वितस्ता, अस्किनी, परुष्णी, विपाशा, शुतुद्रि = झेलम, चिनाब, रावी, ब्यास, सतलुज।"
+  }
+ },
+ {
+  "id": "GS-HB-0012",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Dasarajna ('Battle of Ten Kings') described in the Rigveda was won by:",
+  "options": [
+   "Divodasa, who fought Shambara",
+   "Janamejaya, the Kuru king",
+   "Purukutsa of the Purus",
+   "Sudas, chief of the Bharatas"
+  ],
+  "answer": 3,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Rig Vedic Age",
+  "solution": {
+   "concept": "The seventh Mandala of the Rigveda describes how Sudas of the Bharata clan, advised by Vasishtha, defeated a confederacy of ten chiefs (including the Purus) on the banks of the Parushni (Ravi).",
+   "optionNotes": [
+    "Divodasa, an ancestor of Sudas, is known for defeating Shambara, not for the Dasarajna.",
+    "Janamejaya is a later Vedic Kuru king of the Brahmanas and the Mahabharata tradition.",
+    "The Purus were on the losing side of the confederacy, not the victors.",
+    "Correct: Sudas of the Bharatas won the Battle of Ten Kings."
+   ],
+   "trap": "The Bharatas won — and the name 'Bharata' later became a name for the country."
+  },
+  "hi": {
+   "question": "ऋग्वेद में वर्णित दाशराज्ञ ('दस राजाओं का युद्ध') किसने जीता?",
+   "options": [
+    "दिवोदास, जिसने शम्बर से युद्ध किया",
+    "जनमेजय, कुरु राजा",
+    "पुरु वंश का पुरुकुत्स",
+    "सुदास, भरतों का मुखिया"
+   ],
+   "concept": "ऋग्वेद का सातवाँ मण्डल बताता है कि वसिष्ठ की सलाह पर भरत कुल के सुदास ने परुष्णी (रावी) के तट पर दस मुखियाओं (जिनमें पुरु भी थे) के संघ को पराजित किया।",
+   "optionNotes": [
+    "दिवोदास, सुदास के पूर्वज, शम्बर को हराने के लिए जाने जाते हैं, दाशराज्ञ के लिए नहीं।",
+    "जनमेजय ब्राह्मण ग्रन्थों और महाभारत परम्परा के परवर्ती वैदिक कुरु राजा हैं।",
+    "पुरु संघ के पराजित पक्ष में थे, विजेताओं में नहीं।",
+    "सही: भरतों के सुदास ने दस राजाओं का युद्ध जीता।"
+   ],
+   "trap": "भरत विजयी हुए — और 'भारत' नाम आगे चलकर देश का नाम बना।"
+  }
+ },
+ {
+  "id": "GS-HB-0013",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "The Purusha Sukta, which gives the earliest account of the origin of the four varnas, is found in which Mandala of the Rigveda?",
+  "options": [
+   "First",
+   "Third",
+   "Seventh",
+   "Tenth"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12, Themes in Indian History Part I, Ch 3 (Kinship, Caste and Class); R.S. Sharma, India's Ancient Past",
+  "solution": {
+   "concept": "The Purusha Sukta (Rigveda X.90) describes the four varnas emerging from the body of the primeval Purusha. The tenth Mandala is one of the later additions to the Rigveda.",
+   "optionNotes": [
+    "The first Mandala is a later collection of hymns by many families; it does not contain the Purusha Sukta.",
+    "The third Mandala contains the Gayatri Mantra, not the Purusha Sukta.",
+    "The seventh Mandala (Vasishtha family) describes the Battle of Ten Kings.",
+    "Correct: Purusha Sukta = Rigveda Mandala X, hymn 90."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT cites the Purusha sukta as a Rigveda hymn (Kinship, Caste and Class) but does not name the Tenth Mandala.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पुरुष सूक्त, जो चार वर्णों की उत्पत्ति का सबसे प्राचीन वर्णन देता है, ऋग्वेद के किस मण्डल में है?",
+   "options": [
+    "प्रथम",
+    "तृतीय",
+    "सप्तम",
+    "दशम"
+   ],
+   "concept": "पुरुष सूक्त (ऋग्वेद X.90) आदि पुरुष के शरीर से चार वर्णों के उद्भव का वर्णन करता है। दशम मण्डल ऋग्वेद के परवर्ती जोड़ों में से एक है।",
+   "optionNotes": [
+    "प्रथम मण्डल अनेक कुलों के सूक्तों का परवर्ती संग्रह है; उसमें पुरुष सूक्त नहीं है।",
+    "तृतीय मण्डल में गायत्री मन्त्र है, पुरुष सूक्त नहीं।",
+    "सप्तम मण्डल (वसिष्ठ कुल) में दस राजाओं के युद्ध का वर्णन है।",
+    "सही: पुरुष सूक्त = ऋग्वेद मण्डल X, सूक्त 90।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0014",
+  "subtopic": "ancient-india",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "The largest number of hymns in the Rigveda are addressed to:",
+  "options": [
+   "Agni",
+   "Indra",
+   "Varuna",
+   "Soma"
+  ],
+  "answer": 1,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Rig Vedic Age",
+  "solution": {
+   "concept": "Indra, the warlord and rain god (Purandara, 'breaker of forts'), has about 250 hymns, the most in the Rigveda. Agni comes second with about 200.",
+   "optionNotes": [
+    "Agni is second (about 200 hymns), as the god of fire and messenger between gods and people.",
+    "Correct: about 250 hymns are devoted to Indra.",
+    "Varuna, upholder of the cosmic order (rita), has far fewer hymns.",
+    "The whole ninth Mandala is for Soma, but that is still fewer hymns than Indra's."
+   ],
+   "trap": "Agni is the most important intermediary, but Indra has the most hymns."
+  },
+  "hi": {
+   "question": "ऋग्वेद में सबसे अधिक सूक्त किसे सम्बोधित हैं?",
+   "options": [
+    "अग्नि",
+    "इन्द्र",
+    "वरुण",
+    "सोम"
+   ],
+   "concept": "योद्धा और वर्षा के देवता इन्द्र (पुरन्दर, 'दुर्गों को तोड़ने वाला') के लगभग 250 सूक्त हैं, जो ऋग्वेद में सर्वाधिक हैं। अग्नि लगभग 200 सूक्तों के साथ दूसरे स्थान पर है।",
+   "optionNotes": [
+    "अग्नि दूसरे स्थान पर है (लगभग 200 सूक्त), जो अग्नि-देवता और देवताओं तथा मनुष्यों के बीच दूत हैं।",
+    "सही: लगभग 250 सूक्त इन्द्र को समर्पित हैं।",
+    "वरुण, जो ऋत (विश्व-व्यवस्था) के धारक हैं, के सूक्त बहुत कम हैं।",
+    "पूरा नवम मण्डल सोम के लिए है, परन्तु वह भी इन्द्र के सूक्तों से कम है।"
+   ],
+   "trap": "अग्नि सबसे महत्त्वपूर्ण मध्यस्थ हैं, परन्तु सबसे अधिक सूक्त इन्द्र के हैं।"
+  }
+ },
+ {
+  "id": "GS-HB-0015",
+  "subtopic": "ancient-india",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following in chronological order:\nI. Kalinga war\nII. Alexander's invasion of north-western India\nIII. Beginning of the Saka era\nIV. Beginning of the Gupta era",
+  "options": [
+   "II, I, III, IV",
+   "I, II, III, IV",
+   "II, I, IV, III",
+   "II, III, I, IV"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "Alexander's invasion: 327–326 BCE. Kalinga war: c. 261 BCE (eight years after Ashoka's consecration). Saka era: 78 CE. Gupta era: 319–320 CE.",
+   "optionNotes": [
+    "Correct: 326 BCE → c. 261 BCE → 78 CE → 320 CE.",
+    "Puts the Kalinga war before Alexander, but Ashoka's reign came about 60 years after Alexander.",
+    "Reverses the two eras: the Saka era (78 CE) is earlier than the Gupta era (319–320 CE).",
+    "Puts the Saka era before the Kalinga war, mixing BCE and CE dates."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs1/lehs102.txt",
+   "quote": "c. 327-325 BCE Invasion of Alexander of Macedon ... c. 272/268-231 BCE Reign of Asoka ... c. 320 CE Beginning of Gupta rule",
+   "note": "Timeline gives Alexander < Kalinga/Asoka < Gupta; Saka era is not named (only 'c. 78 CE? Accession of Kanishka').",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित को कालक्रमानुसार व्यवस्थित कीजिए:\nI. कलिंग युद्ध\nII. सिकन्दर का उत्तर-पश्चिमी भारत पर आक्रमण\nIII. शक संवत का आरम्भ\nIV. गुप्त संवत का आरम्भ",
+   "options": [
+    "II, I, III, IV",
+    "I, II, III, IV",
+    "II, I, IV, III",
+    "II, III, I, IV"
+   ],
+   "concept": "सिकन्दर का आक्रमण: 327–326 ई.पू.। कलिंग युद्ध: लगभग 261 ई.पू. (अशोक के राज्याभिषेक के आठ वर्ष बाद)। शक संवत: 78 ई.। गुप्त संवत: 319–320 ई.।",
+   "optionNotes": [
+    "सही: 326 ई.पू. → लगभग 261 ई.पू. → 78 ई. → 320 ई.।",
+    "कलिंग युद्ध को सिकन्दर से पहले रखता है, परन्तु अशोक का शासन सिकन्दर के लगभग 60 वर्ष बाद आया।",
+    "दोनों संवतों का क्रम उलट देता है: शक संवत (78 ई.) गुप्त संवत (319–320 ई.) से पहले का है।",
+    "शक संवत को कलिंग युद्ध से पहले रखता है, जिससे ई.पू. और ई. तिथियाँ गड्ड-मड्ड हो जाती हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0016",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "'Indica', an account of India under Chandragupta Maurya, was written by:",
+  "options": [
+   "Megasthenes",
+   "Deimachus",
+   "Faxian",
+   "Kautilya"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "Megasthenes was the ambassador of Seleucus Nicator at the court of Chandragupta Maurya. His 'Indica' is lost but survives in quotations by later Greek writers.",
+   "optionNotes": [
+    "Correct: Megasthenes wrote the Indica.",
+    "Deimachus was the Seleucid envoy to Bindusara, not the author of the Indica.",
+    "Faxian was a Chinese Buddhist pilgrim of the Gupta period (Chandragupta II).",
+    "Kautilya is the author of the Arthashastra, a Sanskrit treatise on statecraft."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs102.txt",
+   "quote": "such as the account of Megasthenes (a Greek",
+   "note": "Megasthenes' account described Mauryan administration; the title 'Indica' is not used in the extract.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "'इण्डिका', जो चन्द्रगुप्त मौर्य के काल के भारत का वृत्तान्त है, किसने लिखी?",
+   "options": [
+    "मेगस्थनीज़",
+    "डाइमेकस",
+    "फाह्यान",
+    "कौटिल्य"
+   ],
+   "concept": "मेगस्थनीज़ चन्द्रगुप्त मौर्य के दरबार में सेल्यूकस निकेटर का राजदूत था। उसकी 'इण्डिका' लुप्त हो चुकी है, परन्तु परवर्ती यूनानी लेखकों के उद्धरणों में सुरक्षित है।",
+   "optionNotes": [
+    "सही: मेगस्थनीज़ ने इण्डिका लिखी।",
+    "डाइमेकस बिन्दुसार के पास सेल्यूकी दूत था, इण्डिका का लेखक नहीं।",
+    "फाह्यान गुप्त काल (चन्द्रगुप्त द्वितीय) का चीनी बौद्ध यात्री था।",
+    "कौटिल्य अर्थशास्त्र के लेखक हैं, जो राजनीति पर संस्कृत ग्रन्थ है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0017",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "According to Megasthenes, military activity in the Mauryan empire was coordinated by a committee with how many subcommittees?",
+  "options": [
+   "Four",
+   "Six",
+   "Five",
+   "Eight"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "Megasthenes describes a committee with six subcommittees: navy; transport and provisions; foot-soldiers; horses; chariots; elephants.",
+   "optionNotes": [
+    "Four would cover only the four traditional arms (chaturanga) and omits navy and transport.",
+    "Correct: six subcommittees (navy, transport, infantry, cavalry, chariots, elephants).",
+    "Five is not the number given by Megasthenes.",
+    "Eight is wrong; perhaps confused with the 'ashtapradhan' (eight ministers) of Shivaji."
+   ],
+   "trap": "Megasthenes also describes six boards of five members each for the city of Pataliputra — 'six' is the number to remember."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs102.txt",
+   "quote": "Megasthenes mentions a committee with six subcommittees for coordinating military activity.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मेगस्थनीज़ के अनुसार, मौर्य साम्राज्य में सैन्य गतिविधियों का समन्वय कितनी उप-समितियों वाली समिति द्वारा होता था?",
+   "options": [
+    "चार",
+    "छह",
+    "पाँच",
+    "आठ"
+   ],
+   "concept": "मेगस्थनीज़ छह उप-समितियों वाली समिति का वर्णन करता है: नौसेना; परिवहन और रसद; पैदल सेना; अश्व; रथ; हाथी।",
+   "optionNotes": [
+    "चार केवल चार पारम्परिक अंगों (चतुरंग) को दर्शाता है और नौसेना तथा परिवहन को छोड़ देता है।",
+    "सही: छह उप-समितियाँ (नौसेना, परिवहन, पैदल, घुड़सवार, रथ, हाथी)।",
+    "पाँच वह संख्या नहीं है जो मेगस्थनीज़ ने दी है।",
+    "आठ गलत है; सम्भवतः शिवाजी के 'अष्टप्रधान' (आठ मन्त्री) से भ्रम हुआ है।"
+   ],
+   "trap": "मेगस्थनीज़ पाटलिपुत्र नगर के लिए पाँच-पाँच सदस्यों वाले छह बोर्डों का भी वर्णन करता है — 'छह' ही याद रखने योग्य संख्या है।"
+  }
+ },
+ {
+  "id": "GS-HB-0018",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Who deciphered the Brahmi script of Ashoka's inscriptions in the 1830s?",
+  "options": [
+   "Alexander Cunningham",
+   "James Prinsep",
+   "William Jones",
+   "Max Müller"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "James Prinsep, an officer of the East India Company mint, deciphered Brahmi and Kharosthi in 1838, which revealed that most inscriptions referred to a king called 'Piyadassi'.",
+   "optionNotes": [
+    "Cunningham was the first Director-General of the Archaeological Survey of India (1861).",
+    "Correct: James Prinsep deciphered Brahmi and Kharosthi (1838).",
+    "William Jones founded the Asiatic Society of Bengal (1784).",
+    "Max Müller edited the Rigveda and the 'Sacred Books of the East'."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs102.txt",
+   "quote": "1838 Decipherment of Asokan Brahmi by James Prinsep",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1830 के दशक में अशोक के अभिलेखों की ब्राह्मी लिपि को किसने पढ़ा?",
+   "options": [
+    "अलेक्ज़ेंडर कनिंघम",
+    "जेम्स प्रिन्सेप",
+    "विलियम जोन्स",
+    "मैक्स मूलर"
+   ],
+   "concept": "ईस्ट इण्डिया कम्पनी की टकसाल के अधिकारी जेम्स प्रिन्सेप ने 1838 में ब्राह्मी और खरोष्ठी को पढ़ा, जिससे पता चला कि अधिकांश अभिलेख 'पियदस्सी' नामक राजा के हैं।",
+   "optionNotes": [
+    "कनिंघम भारतीय पुरातत्त्व सर्वेक्षण के प्रथम महानिदेशक (1861) थे।",
+    "सही: जेम्स प्रिन्सेप ने ब्राह्मी और खरोष्ठी को पढ़ा (1838)।",
+    "विलियम जोन्स ने एशियाटिक सोसाइटी ऑफ़ बंगाल की स्थापना (1784) की।",
+    "मैक्स मूलर ने ऋग्वेद और 'सेक्रेड बुक्स ऑफ़ द ईस्ट' का सम्पादन किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0019",
+  "subtopic": "ancient-india",
+  "type": "statement",
+  "difficulty": 3,
+  "question": "Consider the following statements about Ashoka:\nI. The name 'Asoka' itself appears in the Maski minor rock edict.\nII. Major Rock Edict XIII records the king's remorse after the Kalinga war.\nIII. The dhamma-mahamattas were first appointed by Chandragupta Maurya.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "I and II only",
+   "II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "Most edicts call the king 'Devanampiya Piyadasi'; the Maski edict (and a few others such as Gujarra) give the name Asoka. Rock Edict XIII describes the Kalinga war. Ashoka himself appointed the dhamma-mahamattas (Rock Edict V).",
+   "optionNotes": [
+    "Correct: I and II are true; III is false because Ashoka created the post of dhamma-mahamatta.",
+    "Leaves out I, but the Maski edict does name the king as Asoka.",
+    "III is false: dhamma-mahamattas were Ashoka's officials, not Chandragupta's.",
+    "III is false, so all three cannot be correct."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lehs1/lehs102.txt",
+   "quote": "Special officers, known as the dhamma mahamatta, were appointed to spread the message of dhamma.",
+   "note": "Placed under Asoka (so III is false); Kalinga conquest and the king's anguish edict are present; Maski not named but some inscriptions 'referred to the king as Asoka'.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अशोक के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. 'असोक' नाम स्वयं मास्की लघु शिलालेख में आता है।\nII. वृहद शिलालेख XIII में कलिंग युद्ध के बाद राजा के पश्चात्ताप का उल्लेख है।\nIII. धम्म-महामात्रों की नियुक्ति सर्वप्रथम चन्द्रगुप्त मौर्य ने की थी।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "अधिकांश अभिलेख राजा को 'देवानांपिय पियदसि' कहते हैं; मास्की अभिलेख (और गुजर्रा जैसे कुछ अन्य) में असोक नाम मिलता है। शिलालेख XIII कलिंग युद्ध का वर्णन करता है। धम्म-महामात्रों की नियुक्ति अशोक ने स्वयं की (शिलालेख V)।",
+   "optionNotes": [
+    "सही: I और II सही हैं; III गलत है क्योंकि धम्म-महामात्र का पद अशोक ने बनाया।",
+    "I को छोड़ देता है, परन्तु मास्की अभिलेख राजा का नाम असोक देता है।",
+    "III गलत है: धम्म-महामात्र अशोक के अधिकारी थे, चन्द्रगुप्त के नहीं।",
+    "III गलत है, अतः तीनों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0020",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "Ashoka's Rummindei pillar inscription records that the village of Lumbini, the birthplace of the Buddha, was:",
+  "options": [
+   "made the capital of a new province of the empire",
+   "chosen as the venue of the Third Buddhist Council",
+   "required to pay a special tax to maintain the stupa",
+   "exempted from the bali tax and made to pay only an eighth share of the produce"
+  ],
+  "answer": 3,
+  "source": "R.S. Sharma, India's Ancient Past; Rummindei Pillar Inscription of Ashoka",
+  "solution": {
+   "concept": "Ashoka visited Lumbini in the 20th year of his reign. The Rummindei inscription says the village was freed from bali and was to pay only one-eighth (athabhagiya) of the produce.",
+   "optionNotes": [
+    "No provincial capital was created at Lumbini; provincial centres included Taxila and Ujjayini.",
+    "The Third Buddhist Council was held at Pataliputra, not Lumbini.",
+    "The inscription records a reduction in tax, not a new one.",
+    "Correct: a tax concession is the main content of the inscription."
+   ]
+  },
+  "hi": {
+   "question": "अशोक के रुम्मिनदेई स्तम्भ-अभिलेख में बुद्ध की जन्मस्थली लुम्बिनी गाँव के बारे में क्या दर्ज है?",
+   "options": [
+    "उसे साम्राज्य के एक नए प्रान्त की राजधानी बनाया गया",
+    "उसे तृतीय बौद्ध संगीति का स्थल चुना गया",
+    "उसे स्तूप के रखरखाव के लिए विशेष कर देना था",
+    "उसे बलि कर से मुक्त किया गया और केवल उपज का आठवाँ भाग देना था"
+   ],
+   "concept": "अशोक ने अपने शासन के 20वें वर्ष में लुम्बिनी की यात्रा की। रुम्मिनदेई अभिलेख कहता है कि गाँव को बलि से मुक्त किया गया और उसे उपज का केवल आठवाँ भाग (अठभागिय) देना था।",
+   "optionNotes": [
+    "लुम्बिनी में कोई प्रान्तीय राजधानी नहीं बनाई गई; प्रान्तीय केन्द्रों में तक्षशिला और उज्जयिनी थे।",
+    "तृतीय बौद्ध संगीति पाटलिपुत्र में हुई थी, लुम्बिनी में नहीं।",
+    "अभिलेख कर में कमी का उल्लेख करता है, नए कर का नहीं।",
+    "सही: कर-रियायत ही अभिलेख की मुख्य विषयवस्तु है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0021",
+  "subtopic": "ancient-india",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): The Allahabad pillar, which carries Samudragupta's prashasti, also bears edicts of Ashoka.\nReason (R): The Allahabad pillar inscription of Samudragupta was composed by his court poet Harishena.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12, Themes in Indian History Part I, Ch 2 (Kings, Farmers and Towns); R.S. Sharma, India's Ancient Past",
+  "solution": {
+   "concept": "The Allahabad (Prayaga) pillar is an Ashokan pillar on which Samudragupta's prashasti was engraved several centuries later. The prashasti was composed by Harishena. Both facts are true, but the second does not explain the first.",
+   "optionNotes": [
+    "R does not explain why an Ashokan pillar carries a Gupta inscription; the authorship of the prashasti is a separate fact.",
+    "Correct: both are true; A is about reuse of an Ashokan pillar, R is about who wrote the prashasti.",
+    "R is true: Harishena, a poet and minister of Samudragupta, composed the prashasti.",
+    "A is true: the pillar bears Ashoka's edicts as well as the Gupta prashasti (and a later Jahangir inscription)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Allahabad pillar/Harishena's prashasti is in NCERT (R supported), but nothing says the pillar also bears Ashoka's edicts.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): इलाहाबाद स्तम्भ, जिस पर समुद्रगुप्त की प्रशस्ति अंकित है, पर अशोक के अभिलेख भी हैं।\nकारण (R): समुद्रगुप्त के इलाहाबाद स्तम्भ-अभिलेख की रचना उसके दरबारी कवि हरिषेण ने की थी।",
+   "options": [
+    "दोनों A और R सही हैं तथा R, A की सही व्याख्या है",
+    "दोनों A और R सही हैं, परन्तु R, A की सही व्याख्या नहीं है",
+    "A सही है, परन्तु R गलत है",
+    "A गलत है, परन्तु R सही है"
+   ],
+   "concept": "इलाहाबाद (प्रयाग) स्तम्भ अशोक का स्तम्भ है, जिस पर कई शताब्दियों बाद समुद्रगुप्त की प्रशस्ति उत्कीर्ण की गई। प्रशस्ति की रचना हरिषेण ने की थी। दोनों तथ्य सही हैं, परन्तु दूसरा पहले की व्याख्या नहीं करता।",
+   "optionNotes": [
+    "R यह नहीं बताता कि अशोक के स्तम्भ पर गुप्त अभिलेख क्यों है; प्रशस्ति की रचना किसने की, यह एक अलग तथ्य है।",
+    "सही: दोनों सही हैं; A अशोक के स्तम्भ के पुनः उपयोग के बारे में है, R यह बताता है कि प्रशस्ति किसने लिखी।",
+    "R सही है: समुद्रगुप्त के कवि और मन्त्री हरिषेण ने प्रशस्ति की रचना की।",
+    "A सही है: स्तम्भ पर अशोक के अभिलेख तथा गुप्त प्रशस्ति (और परवर्ती जहाँगीर का अभिलेख) भी हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0022",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Chinese pilgrim Faxian (Fa-Hien) visited India during the reign of:",
+  "options": [
+   "Samudragupta",
+   "Harshavardhana",
+   "Chandragupta II",
+   "Kanishka"
+  ],
+  "answer": 2,
+  "source": "R.S. Sharma, India's Ancient Past; NCERT Class 12, Themes in Indian History Part I, Ch 2 (Kings, Farmers and Towns)",
+  "solution": {
+   "concept": "Faxian travelled in India in the early 5th century CE, in the reign of Chandragupta II (Vikramaditya), and described the land as peaceful.",
+   "optionNotes": [
+    "Samudragupta ruled before Faxian's visit.",
+    "Xuanzang (Hiuen Tsang), not Faxian, visited during Harsha's reign in the 7th century.",
+    "Correct: Faxian came during Chandragupta II's reign.",
+    "Kanishka was a Kushana ruler of the early centuries CE, long before Faxian."
+   ],
+   "trap": "Faxian — Chandragupta II; Xuanzang — Harsha."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Fa Xian appears only generically (Thinkers, Beliefs and Buildings) as a Chinese pilgrim; no reign is stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "चीनी तीर्थयात्री फाह्यान ने किसके शासनकाल में भारत की यात्रा की?",
+   "options": [
+    "समुद्रगुप्त",
+    "हर्षवर्धन",
+    "चन्द्रगुप्त द्वितीय",
+    "कनिष्क"
+   ],
+   "concept": "फाह्यान ने पाँचवीं शताब्दी ई. के आरम्भ में, चन्द्रगुप्त द्वितीय (विक्रमादित्य) के शासनकाल में भारत की यात्रा की और देश को शान्तिपूर्ण बताया।",
+   "optionNotes": [
+    "समुद्रगुप्त ने फाह्यान की यात्रा से पहले शासन किया।",
+    "ह्वेनसांग, फाह्यान नहीं, सातवीं शताब्दी में हर्ष के शासनकाल में आया था।",
+    "सही: फाह्यान चन्द्रगुप्त द्वितीय के शासनकाल में आया।",
+    "कनिष्क ई. की आरम्भिक शताब्दियों का कुषाण शासक था, फाह्यान से बहुत पहले।"
+   ],
+   "trap": "फाह्यान — चन्द्रगुप्त द्वितीय; ह्वेनसांग — हर्ष।"
+  }
+ },
+ {
+  "id": "GS-HB-0023",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which Gupta ruler is credited, in the Bhitari pillar inscription, with checking the invasion of the Hunas?",
+  "options": [
+   "Kumaragupta I",
+   "Skandagupta",
+   "Chandragupta II",
+   "Samudragupta"
+  ],
+  "answer": 1,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Age of the Guptas",
+  "solution": {
+   "concept": "Skandagupta (c. 455–467 CE) repelled the first Huna attacks; the Bhitari pillar inscription (Ghazipur, UP) records his victory.",
+   "optionNotes": [
+    "Kumaragupta I was Skandagupta's father; the Huna threat peaked after him.",
+    "Correct: Skandagupta defeated the Hunas.",
+    "Chandragupta II is known for defeating the Shakas of western India.",
+    "Samudragupta's campaigns (Allahabad prashasti) were against Indian kings; the Hunas came later."
+   ]
+  },
+  "hi": {
+   "question": "भितरी स्तम्भ-अभिलेख में हूणों के आक्रमण को रोकने का श्रेय किस गुप्त शासक को दिया गया है?",
+   "options": [
+    "कुमारगुप्त प्रथम",
+    "स्कन्दगुप्त",
+    "चन्द्रगुप्त द्वितीय",
+    "समुद्रगुप्त"
+   ],
+   "concept": "स्कन्दगुप्त (लगभग 455–467 ई.) ने हूणों के प्रथम आक्रमणों को विफल किया; भितरी स्तम्भ-अभिलेख (गाज़ीपुर, उ.प्र.) उसकी विजय को दर्ज करता है।",
+   "optionNotes": [
+    "कुमारगुप्त प्रथम स्कन्दगुप्त के पिता थे; हूण-संकट उनके बाद चरम पर पहुँचा।",
+    "सही: स्कन्दगुप्त ने हूणों को पराजित किया।",
+    "चन्द्रगुप्त द्वितीय पश्चिम भारत के शकों को हराने के लिए जाने जाते हैं।",
+    "समुद्रगुप्त के अभियान (इलाहाबाद प्रशस्ति) भारतीय राजाओं के विरुद्ध थे; हूण बाद में आए।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0024",
+  "subtopic": "ancient-india",
+  "type": "chronology",
+  "difficulty": 2,
+  "question": "Arrange the following Gupta rulers in the order of their reigns:\nI. Skandagupta\nII. Samudragupta\nIII. Kumaragupta I\nIV. Chandragupta II",
+  "options": [
+   "II, III, IV, I",
+   "IV, II, III, I",
+   "II, IV, III, I",
+   "II, IV, I, III"
+  ],
+  "answer": 2,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Age of the Guptas",
+  "solution": {
+   "concept": "Chandragupta I → Samudragupta → Chandragupta II → Kumaragupta I → Skandagupta.",
+   "optionNotes": [
+    "Places Kumaragupta I before his father Chandragupta II.",
+    "Places Chandragupta II before his father Samudragupta.",
+    "Correct: Samudragupta, Chandragupta II, Kumaragupta I, Skandagupta.",
+    "Places Skandagupta before his father Kumaragupta I."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित गुप्त शासकों को उनके शासनकाल के क्रम में व्यवस्थित कीजिए:\nI. स्कन्दगुप्त\nII. समुद्रगुप्त\nIII. कुमारगुप्त प्रथम\nIV. चन्द्रगुप्त द्वितीय",
+   "options": [
+    "II, III, IV, I",
+    "IV, II, III, I",
+    "II, IV, III, I",
+    "II, IV, I, III"
+   ],
+   "concept": "चन्द्रगुप्त प्रथम → समुद्रगुप्त → चन्द्रगुप्त द्वितीय → कुमारगुप्त प्रथम → स्कन्दगुप्त।",
+   "optionNotes": [
+    "कुमारगुप्त प्रथम को उनके पिता चन्द्रगुप्त द्वितीय से पहले रखता है।",
+    "चन्द्रगुप्त द्वितीय को उनके पिता समुद्रगुप्त से पहले रखता है।",
+    "सही: समुद्रगुप्त, चन्द्रगुप्त द्वितीय, कुमारगुप्त प्रथम, स्कन्दगुप्त।",
+    "स्कन्दगुप्त को उनके पिता कुमारगुप्त प्रथम से पहले रखता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0025",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which Gupta ruler issued gold coins showing himself seated and playing the veena?",
+  "options": [
+   "Chandragupta I",
+   "Chandragupta II",
+   "Kumaragupta I",
+   "Samudragupta"
+  ],
+  "answer": 3,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on the Age of the Guptas",
+  "solution": {
+   "concept": "Samudragupta's 'lyrist' type gold coins show him playing the veena, matching the prashasti's praise of his skill in music and poetry.",
+   "optionNotes": [
+    "Chandragupta I's well-known coin type shows him with queen Kumaradevi.",
+    "Chandragupta II issued 'lion-slayer' and archer types, not the lyrist type.",
+    "Kumaragupta I is known for the peacock (Kartikeya) type.",
+    "Correct: the lyrist (veena) coins belong to Samudragupta."
+   ]
+  },
+  "hi": {
+   "question": "किस गुप्त शासक ने ऐसे स्वर्ण सिक्के जारी किए जिनमें वह स्वयं बैठकर वीणा बजाते दिखाया गया है?",
+   "options": [
+    "चन्द्रगुप्त प्रथम",
+    "चन्द्रगुप्त द्वितीय",
+    "कुमारगुप्त प्रथम",
+    "समुद्रगुप्त"
+   ],
+   "concept": "समुद्रगुप्त के 'वीणावादक' प्रकार के स्वर्ण सिक्कों में उन्हें वीणा बजाते दिखाया गया है, जो प्रशस्ति में संगीत और काव्य में उनकी निपुणता की प्रशंसा से मेल खाता है।",
+   "optionNotes": [
+    "चन्द्रगुप्त प्रथम का प्रसिद्ध सिक्का-प्रकार उन्हें रानी कुमारदेवी के साथ दर्शाता है।",
+    "चन्द्रगुप्त द्वितीय ने 'सिंह-हन्ता' और धनुर्धर प्रकार जारी किए, वीणावादक प्रकार नहीं।",
+    "कुमारगुप्त प्रथम मयूर (कार्तिकेय) प्रकार के लिए जाने जाते हैं।",
+    "सही: वीणावादक सिक्के समुद्रगुप्त के हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0026",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "Who is regarded in Jaina tradition as the first Tirthankara?",
+  "options": [
+   "Rishabhanatha",
+   "Parshvanatha",
+   "Neminatha",
+   "Vardhamana Mahavira"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12, Themes in Indian History Part I, Ch 4 (Thinkers, Beliefs and Buildings); NCERT Class 6, Our Pasts I",
+  "solution": {
+   "concept": "Jaina tradition counts 24 Tirthankaras ('those who guide people across the river of existence'), beginning with Rishabhanatha (Adinatha).",
+   "optionNotes": [
+    "Correct: Rishabhanatha (Adinatha) is the first Tirthankara.",
+    "Parshvanatha is the 23rd Tirthankara.",
+    "Neminatha is the 22nd Tirthankara.",
+    "Mahavira is the 24th and last Tirthankara."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Mahavira and tirthankaras are mentioned but Rishabhanatha as the first is not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जैन परम्परा में प्रथम तीर्थंकर किसे माना जाता है?",
+   "options": [
+    "ऋषभनाथ",
+    "पार्श्वनाथ",
+    "नेमिनाथ",
+    "वर्धमान महावीर"
+   ],
+   "concept": "जैन परम्परा 24 तीर्थंकरों ('जो लोगों को संसार-सरिता से पार कराते हैं') को मानती है, जिनमें पहले ऋषभनाथ (आदिनाथ) हैं।",
+   "optionNotes": [
+    "सही: ऋषभनाथ (आदिनाथ) प्रथम तीर्थंकर हैं।",
+    "पार्श्वनाथ 23वें तीर्थंकर हैं।",
+    "नेमिनाथ 22वें तीर्थंकर हैं।",
+    "महावीर 24वें और अन्तिम तीर्थंकर हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0027",
+  "subtopic": "ancient-india",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT one of the 'three jewels' (triratna) of Jainism?",
+  "options": [
+   "Right faith",
+   "Right knowledge",
+   "Right speech",
+   "Right conduct"
+  ],
+  "answer": 2,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on Jainism and Buddhism",
+  "solution": {
+   "concept": "The triratna of Jainism are right faith (samyak darshana), right knowledge (samyak jnana) and right conduct (samyak charitra).",
+   "optionNotes": [
+    "Right faith is one of the three jewels.",
+    "Right knowledge is one of the three jewels.",
+    "Correct: right speech belongs to the Buddhist Eightfold Path, not the Jaina triratna.",
+    "Right conduct is one of the three jewels."
+   ],
+   "trap": "Buddhism also has 'three jewels' (Buddha, Dhamma, Sangha) — a different list."
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा जैन धर्म के 'त्रिरत्न' में सम्मिलित नहीं है?",
+   "options": [
+    "सम्यक् श्रद्धा",
+    "सम्यक् ज्ञान",
+    "सम्यक् वाक्",
+    "सम्यक् आचरण"
+   ],
+   "concept": "जैन धर्म के त्रिरत्न हैं सम्यक् दर्शन (श्रद्धा), सम्यक् ज्ञान और सम्यक् चारित्र (आचरण)।",
+   "optionNotes": [
+    "सम्यक् श्रद्धा तीन रत्नों में से एक है।",
+    "सम्यक् ज्ञान तीन रत्नों में से एक है।",
+    "सही: सम्यक् वाक् बौद्ध अष्टांगिक मार्ग का अंग है, जैन त्रिरत्न का नहीं।",
+    "सम्यक् आचरण तीन रत्नों में से एक है।"
+   ],
+   "trap": "बौद्ध धर्म में भी 'त्रिरत्न' (बुद्ध, धम्म, संघ) हैं — वह एक भिन्न सूची है।"
+  }
+ },
+ {
+  "id": "GS-HB-0028",
+  "subtopic": "ancient-india",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Tipitaka (Tripitaka):\nI. The Vinaya Pitaka contains rules for monks and nuns of the sangha.\nII. The Sutta Pitaka contains the teachings of the Buddha.\nIII. The Abhidhamma Pitaka deals with philosophical matters.\nIV. The Tipitaka was originally compiled in Sanskrit.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Thinkers, Beliefs and Buildings'",
+  "solution": {
+   "concept": "The Tipitaka ('three baskets') has the Vinaya (monastic rules), Sutta (teachings) and Abhidhamma (philosophy). The canon was compiled in Pali.",
+   "optionNotes": [
+    "Leaves out III, but the Abhidhamma Pitaka does deal with philosophy.",
+    "Includes IV and drops I; the Vinaya does contain the rules of the sangha and the canon is in Pali.",
+    "Correct: I, II and III describe the three baskets; IV is false because the canon is in Pali.",
+    "IV is false, so all four cannot be correct."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs104.txt",
+   "quote": "The Vinaya Pitaka included rules and regulations for those who joined the sangha or monastic order; the Buddha's teachings were included in the Sutta Pitaka",
+   "note": "Also says Abhidhamma dealt with philosophical matters and the oldest texts are in Pali, so IV is false.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "त्रिपिटक (तिपिटक) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. विनय पिटक में संघ के भिक्षुओं और भिक्षुणियों के लिए नियम हैं।\nII. सुत्त पिटक में बुद्ध की शिक्षाएँ हैं।\nIII. अभिधम्म पिटक दार्शनिक विषयों से सम्बन्धित है।\nIV. तिपिटक का मूल संकलन संस्कृत में हुआ था।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल II, III और IV",
+    "केवल I, II और III",
+    "I, II, III और IV"
+   ],
+   "concept": "तिपिटक ('तीन पिटारे') में विनय (मठीय नियम), सुत्त (शिक्षाएँ) और अभिधम्म (दर्शन) हैं। यह धर्मग्रन्थ पालि में संकलित हुआ।",
+   "optionNotes": [
+    "III को छोड़ देता है, परन्तु अभिधम्म पिटक दर्शन से ही सम्बन्धित है।",
+    "IV को सम्मिलित करता है और I को छोड़ देता है; विनय में संघ के नियम हैं और ग्रन्थ पालि में है।",
+    "सही: I, II और III तीनों पिटारों का वर्णन करते हैं; IV गलत है क्योंकि ग्रन्थ पालि में है।",
+    "IV गलत है, अतः चारों सही नहीं हो सकते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0029",
+  "subtopic": "ancient-india",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (Mahajanapada) with List-II (capital):\nList-I\nA. Avanti\nB. Anga\nC. Gandhara\nD. Vajji\nList-II\n1. Champa\n2. Vaishali\n3. Ujjayini\n4. Taxila",
+  "options": [
+   "A-3, B-2, C-4, D-1",
+   "A-4, B-1, C-3, D-2",
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-4, D-2"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Kings, Farmers and Towns'",
+  "solution": {
+   "concept": "Avanti — Ujjayini; Anga — Champa; Gandhara — Taxila (Takshashila); Vajji (a gana-sangha) — Vaishali.",
+   "optionNotes": [
+    "Swaps Champa and Vaishali: Vaishali was the Vajji capital, Champa was Anga's.",
+    "Swaps Ujjayini and Taxila: Taxila was in Gandhara in the north-west.",
+    "Swaps Ujjayini and Champa: Champa was in Anga (eastern Bihar).",
+    "Correct: Avanti–Ujjayini, Anga–Champa, Gandhara–Taxila, Vajji–Vaishali."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs102.txt",
+   "quote": "Each mahajanapada had a capital city",
+   "note": "The sketch map labels AVANTI-Ujjayini, VAJJI-Vaishali, ANGA-Champa, GANDHARA-Taxila.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (महाजनपद) का सूची-II (राजधानी) से मिलान कीजिए:\nसूची-I\nA. अवन्ति\nB. अंग\nC. गान्धार\nD. वज्जि\nसूची-II\n1. चम्पा\n2. वैशाली\n3. उज्जयिनी\n4. तक्षशिला",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-4, B-1, C-3, D-2",
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "concept": "अवन्ति — उज्जयिनी; अंग — चम्पा; गान्धार — तक्षशिला; वज्जि (गण-संघ) — वैशाली।",
+   "optionNotes": [
+    "चम्पा और वैशाली को आपस में बदल देता है: वैशाली वज्जि की राजधानी थी, चम्पा अंग की।",
+    "उज्जयिनी और तक्षशिला को आपस में बदल देता है: तक्षशिला उत्तर-पश्चिम में गान्धार में थी।",
+    "उज्जयिनी और चम्पा को आपस में बदल देता है: चम्पा अंग (पूर्वी बिहार) में थी।",
+    "सही: अवन्ति–उज्जयिनी, अंग–चम्पा, गान्धार–तक्षशिला, वज्जि–वैशाली।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0030",
+  "subtopic": "ancient-india",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Vardhamana Mahavira attained nirvana (passed away) at:",
+  "options": [
+   "Kushinagar",
+   "Kundagrama",
+   "Shravanabelagola",
+   "Pavapuri"
+  ],
+  "answer": 3,
+  "source": "R.S. Sharma, India's Ancient Past, Ch on Jainism and Buddhism",
+  "solution": {
+   "concept": "Mahavira was born at Kundagrama near Vaishali and passed away at Pava (Pavapuri) in Bihar, at the age of 72 according to tradition.",
+   "optionNotes": [
+    "Kushinagar is where the Buddha attained mahaparinirvana.",
+    "Kundagrama, near Vaishali, is Mahavira's birthplace.",
+    "Shravanabelagola (Karnataka) is linked with Bhadrabahu and Chandragupta Maurya in Jaina tradition.",
+    "Correct: Pavapuri (Nalanda district, Bihar) is the place of Mahavira's nirvana."
+   ],
+   "trap": "Buddha — Kushinagar; Mahavira — Pavapuri."
+  },
+  "hi": {
+   "question": "वर्धमान महावीर को निर्वाण (देहावसान) कहाँ प्राप्त हुआ?",
+   "options": [
+    "कुशीनगर",
+    "कुण्डग्राम",
+    "श्रवणबेलगोला",
+    "पावापुरी"
+   ],
+   "concept": "महावीर का जन्म वैशाली के निकट कुण्डग्राम में हुआ और परम्परा के अनुसार 72 वर्ष की आयु में बिहार के पावा (पावापुरी) में उनका देहावसान हुआ।",
+   "optionNotes": [
+    "कुशीनगर वह स्थान है जहाँ बुद्ध को महापरिनिर्वाण प्राप्त हुआ।",
+    "वैशाली के निकट कुण्डग्राम महावीर की जन्मस्थली है।",
+    "श्रवणबेलगोला (कर्नाटक) जैन परम्परा में भद्रबाहु और चन्द्रगुप्त मौर्य से जुड़ा है।",
+    "सही: पावापुरी (नालन्दा जिला, बिहार) महावीर के निर्वाण का स्थान है।"
+   ],
+   "trap": "बुद्ध — कुशीनगर; महावीर — पावापुरी।"
+  }
+ },
+ {
+  "id": "GS-HB-0031",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 3,
+  "question": "In the 19th century, money for the preservation of the Sanchi stupa was provided by the rulers of which state?",
+  "options": [
+   "Gwalior",
+   "Hyderabad",
+   "Bhopal",
+   "Mysore"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Thinkers, Beliefs and Buildings'",
+  "solution": {
+   "concept": "Shahjehan Begum and her successor Sultan Jehan Begum, rulers of Bhopal, funded the preservation of Sanchi; John Marshall dedicated his volumes on Sanchi to Sultan Jehan.",
+   "optionNotes": [
+    "Gwalior (the Scindias) was not the patron of Sanchi's preservation.",
+    "The Nizam of Hyderabad was not involved; Sanchi is in Madhya Pradesh, near Bhopal.",
+    "Correct: the Begums of Bhopal funded the preservation of Sanchi.",
+    "Mysore had no role at Sanchi."
+   ],
+   "trap": "The French and the British both wanted to take Sanchi's gateways abroad; the Begums helped keep it in place."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs104.txt",
+   "quote": "The rulers of Bhopal, Shahjehan Begum and her successor Sultan Jehan Begum, provided money for the preservation of the ancient site.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "19वीं शताब्दी में साँची स्तूप के संरक्षण के लिए धन किस राज्य के शासकों ने दिया?",
+   "options": [
+    "ग्वालियर",
+    "हैदराबाद",
+    "भोपाल",
+    "मैसूर"
+   ],
+   "concept": "भोपाल की शासक शाहजहाँ बेगम और उनकी उत्तराधिकारी सुल्तान जहाँ बेगम ने साँची के संरक्षण के लिए धन दिया; जॉन मार्शल ने साँची पर अपने खण्ड सुल्तान जहाँ को समर्पित किए।",
+   "optionNotes": [
+    "ग्वालियर (सिन्धिया) साँची के संरक्षण के संरक्षक नहीं थे।",
+    "हैदराबाद के निज़ाम का इससे कोई सम्बन्ध नहीं था; साँची मध्य प्रदेश में भोपाल के निकट है।",
+    "सही: भोपाल की बेगमों ने साँची के संरक्षण के लिए धन दिया।",
+    "मैसूर की साँची में कोई भूमिका नहीं थी।"
+   ],
+   "trap": "फ़्रांसीसी और ब्रिटिश दोनों साँची के तोरणों को विदेश ले जाना चाहते थे; बेगमों ने उन्हें अपनी जगह बनाए रखने में मदद की।"
+  }
+ },
+ {
+  "id": "GS-HB-0032",
+  "subtopic": "art-culture",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Sculptures of the Mathura school of the Kushana period were mainly carved in:",
+  "options": [
+   "grey-blue schist",
+   "white marble",
+   "black basalt",
+   "spotted red sandstone"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11, An Introduction to Indian Art Part I, Ch 'Post-Mauryan Trends in Indian Art and Architecture'",
+  "solution": {
+   "concept": "Mathura images used the local spotted red sandstone and show an indigenous style; Gandhara images used grey-blue schist and show Greco-Roman influence.",
+   "optionNotes": [
+    "Grey-blue schist is the stone of the Gandhara school.",
+    "White marble was not the Mathura medium.",
+    "Black basalt was not the Mathura medium.",
+    "Correct: Mathura's sculptors used the local spotted red sandstone."
+   ],
+   "trap": "Gandhara = schist + Hellenistic features; Mathura = red sandstone + Indian features."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Class 11 An Introduction to Indian Art I is downloaded only as prehistoric and Indus chapters; Mathura sculpture not covered.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कुषाण काल की मथुरा शैली की मूर्तियाँ मुख्यतः किस पत्थर में गढ़ी गई थीं?",
+   "options": [
+    "धूसर-नीला शिस्ट",
+    "श्वेत संगमरमर",
+    "काला बेसाल्ट",
+    "चित्तीदार लाल बलुआ पत्थर"
+   ],
+   "concept": "मथुरा की मूर्तियों में स्थानीय चित्तीदार लाल बलुआ पत्थर का प्रयोग हुआ और वे स्वदेशी शैली दर्शाती हैं; गान्धार की मूर्तियों में धूसर-नीले शिस्ट का प्रयोग हुआ और वे यूनानी-रोमन प्रभाव दर्शाती हैं।",
+   "optionNotes": [
+    "धूसर-नीला शिस्ट गान्धार शैली का पत्थर है।",
+    "श्वेत संगमरमर मथुरा का माध्यम नहीं था।",
+    "काला बेसाल्ट मथुरा का माध्यम नहीं था।",
+    "सही: मथुरा के मूर्तिकारों ने स्थानीय चित्तीदार लाल बलुआ पत्थर का प्रयोग किया।"
+   ],
+   "trap": "गान्धार = शिस्ट + यूनानी विशेषताएँ; मथुरा = लाल बलुआ पत्थर + भारतीय विशेषताएँ।"
+  }
+ },
+ {
+  "id": "GS-HB-0033",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The paintings in the Ajanta caves mainly depict:",
+  "options": [
+   "Scenes from the Mahabharata",
+   "Mughal court life",
+   "Jataka stories and the life of the Buddha",
+   "Jaina Kalpasutra scenes"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Themes in Indian History I, Ch 'Thinkers, Beliefs and Buildings'",
+  "solution": {
+   "concept": "Ajanta (Maharashtra) is a group of Buddhist rock-cut caves; its murals show Jataka tales (stories of the Buddha's previous births) and events of the Buddha's life.",
+   "optionNotes": [
+    "Mahabharata scenes are not the theme of the Ajanta murals.",
+    "Mughal court scenes belong to Mughal miniature painting, many centuries later.",
+    "Correct: Ajanta's murals are Buddhist and narrate the Jatakas.",
+    "Kalpasutra paintings are Jaina manuscript illustrations from western India."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lehs1/lehs104.txt",
+   "quote": "The paintings at Ajanta depict stories from the Jatakas.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अजन्ता की गुफाओं के चित्र मुख्यतः क्या दर्शाते हैं?",
+   "options": [
+    "महाभारत के दृश्य",
+    "मुग़ल दरबारी जीवन",
+    "जातक कथाएँ और बुद्ध का जीवन",
+    "जैन कल्पसूत्र के दृश्य"
+   ],
+   "concept": "अजन्ता (महाराष्ट्र) बौद्ध शैलकृत गुफाओं का समूह है; इसके भित्तिचित्र जातक कथाओं (बुद्ध के पूर्व जन्मों की कहानियों) और बुद्ध के जीवन की घटनाओं को दर्शाते हैं।",
+   "optionNotes": [
+    "महाभारत के दृश्य अजन्ता के भित्तिचित्रों का विषय नहीं हैं।",
+    "मुग़ल दरबार के दृश्य मुग़ल लघुचित्रकला के हैं, जो कई शताब्दियाँ बाद की है।",
+    "सही: अजन्ता के भित्तिचित्र बौद्ध हैं और जातक कथाओं का वर्णन करते हैं।",
+    "कल्पसूत्र चित्र पश्चिम भारत के जैन पाण्डुलिपि-चित्र हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0034",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Sun temple at Konark was built in the 13th century by:",
+  "options": [
+   "Rajaraja I of the Chola dynasty",
+   "Vidyadhara of the Chandela dynasty",
+   "Bhoja of the Paramara dynasty",
+   "Narasimhadeva I of the Eastern Ganga dynasty"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 11, An Introduction to Indian Art Part I, Ch 'Temple Architecture and Sculpture'; UNESCO World Heritage List (Sun Temple, Konark)",
+  "solution": {
+   "concept": "Konark (Odisha), conceived as a giant chariot of the Sun god with 24 wheels, was built around 1250 CE by Narasimhadeva I of the Eastern Gangas.",
+   "optionNotes": [
+    "Rajaraja I built the Brihadeshwara temple at Thanjavur.",
+    "Vidyadhara is associated with the Kandariya Mahadeva temple at Khajuraho.",
+    "Bhoja is linked with the Bhojeshwar temple and the city of Dhar, not Konark.",
+    "Correct: Narasimhadeva I (Eastern Ganga) built Konark."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Konark not in any downloaded NCERT text; Class 11 Art temple chapter not available.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कोणार्क का सूर्य मन्दिर 13वीं शताब्दी में किसने बनवाया?",
+   "options": [
+    "चोल वंश के राजराज प्रथम",
+    "चन्देल वंश के विद्याधर",
+    "परमार वंश के भोज",
+    "पूर्वी गंग वंश के नरसिंहदेव प्रथम"
+   ],
+   "concept": "कोणार्क (ओडिशा), जिसकी कल्पना सूर्य देव के 24 पहियों वाले विशाल रथ के रूप में की गई, लगभग 1250 ई. में पूर्वी गंग वंश के नरसिंहदेव प्रथम ने बनवाया।",
+   "optionNotes": [
+    "राजराज प्रथम ने तंजावुर का बृहदीश्वर मन्दिर बनवाया।",
+    "विद्याधर खजुराहो के कन्दरिया महादेव मन्दिर से जुड़े हैं।",
+    "भोज भोजेश्वर मन्दिर और धार नगर से जुड़े हैं, कोणार्क से नहीं।",
+    "सही: नरसिंहदेव प्रथम (पूर्वी गंग) ने कोणार्क बनवाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0035",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The temples of Khajuraho were built mainly by which dynasty?",
+  "options": [
+   "Chandela",
+   "Pratihara",
+   "Paramara",
+   "Solanki"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 11, An Introduction to Indian Art Part I, Ch 'Temple Architecture and Sculpture'; UNESCO World Heritage List (Khajuraho Group of Monuments)",
+  "solution": {
+   "concept": "The Khajuraho temples (Madhya Pradesh), in the Nagara style, were built by the Chandela rulers between about 950 and 1050 CE.",
+   "optionNotes": [
+    "Correct: the Chandelas built Khajuraho.",
+    "The Pratiharas ruled from Kannauj and are not the builders of Khajuraho.",
+    "The Paramaras ruled Malwa from Dhar.",
+    "The Solankis of Gujarat built the Sun temple at Modhera."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Khajuraho/Chandelas not in any downloaded NCERT text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "खजुराहो के मन्दिर मुख्यतः किस राजवंश ने बनवाए?",
+   "options": [
+    "चन्देल",
+    "प्रतिहार",
+    "परमार",
+    "सोलंकी"
+   ],
+   "concept": "खजुराहो के मन्दिर (मध्य प्रदेश), नागर शैली में, लगभग 950 से 1050 ई. के बीच चन्देल शासकों ने बनवाए।",
+   "optionNotes": [
+    "सही: चन्देलों ने खजुराहो बनवाया।",
+    "प्रतिहारों ने कन्नौज से शासन किया और वे खजुराहो के निर्माता नहीं हैं।",
+    "परमारों ने धार से मालवा पर शासन किया।",
+    "गुजरात के सोलंकियों ने मोढेरा का सूर्य मन्दिर बनवाया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0036",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Shore Temple at Mamallapuram was built under which dynasty?",
+  "options": [
+   "Chola",
+   "Pallava",
+   "Chalukya of Badami",
+   "Pandya"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11, An Introduction to Indian Art Part I, Ch 'Temple Architecture and Sculpture'; UNESCO World Heritage List (Group of Monuments at Mahabalipuram)",
+  "solution": {
+   "concept": "Mamallapuram's monuments — the rathas, the Descent of the Ganga relief and the structural Shore Temple (time of Narasimhavarman II Rajasimha) — are Pallava works.",
+   "optionNotes": [
+    "The Cholas built Thanjavur and Gangaikondacholapuram.",
+    "Correct: the Shore Temple is a Pallava structural temple.",
+    "The Badami Chalukyas built at Aihole, Badami and Pattadakal.",
+    "The Pandyas ruled from Madurai."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Shore Temple/Mamallapuram not in any downloaded NCERT text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "मामल्लपुरम का तटीय मन्दिर (शोर मन्दिर) किस राजवंश के अधीन बना?",
+   "options": [
+    "चोल",
+    "पल्लव",
+    "बादामी के चालुक्य",
+    "पाण्ड्य"
+   ],
+   "concept": "मामल्लपुरम के स्मारक — रथ, गंगावतरण उत्कीर्णन और संरचनात्मक तटीय मन्दिर (नरसिंहवर्मन द्वितीय राजसिंह के समय) — पल्लव कृतियाँ हैं।",
+   "optionNotes": [
+    "चोलों ने तंजावुर और गंगैकोण्डचोलपुरम बनवाए।",
+    "सही: तटीय मन्दिर पल्लवों का संरचनात्मक मन्दिर है।",
+    "बादामी के चालुक्यों ने ऐहोल, बादामी और पट्टदकल में निर्माण किया।",
+    "पाण्ड्यों ने मदुरै से शासन किया।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0037",
+  "subtopic": "art-culture",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (work) with List-II (author):\nList-I\nA. Gita Govinda\nB. Rajatarangini\nC. Mrichchhakatika\nD. Harshacharita\nList-II\n1. Kalhana\n2. Shudraka\n3. Banabhatta\n4. Jayadeva",
+  "options": [
+   "A-4, B-2, C-1, D-3",
+   "A-3, B-1, C-2, D-4",
+   "A-4, B-1, C-2, D-3",
+   "A-4, B-1, C-3, D-2"
+  ],
+  "answer": 2,
+  "source": "R.S. Sharma, India's Ancient Past; NCERT Class 7, Our Pasts II",
+  "solution": {
+   "concept": "Gita Govinda — Jayadeva (12th c.); Rajatarangini (history of Kashmir) — Kalhana (12th c.); Mrichchhakatika (play) — Shudraka; Harshacharita (biography of Harsha) — Banabhatta.",
+   "optionNotes": [
+    "Swaps Kalhana and Shudraka: Kalhana wrote the chronicle of Kashmir.",
+    "Swaps Jayadeva and Banabhatta: Banabhatta was Harsha's court poet.",
+    "Correct: Jayadeva, Kalhana, Shudraka, Banabhatta.",
+    "Swaps Shudraka and Banabhatta: the Mrichchhakatika is Shudraka's play."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Gita Govinda, Rajatarangini, Mrichchhakatika, Harshacharita not found; cited Class 7 Our Pasts II is unavailable.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (रचना) का सूची-II (रचनाकार) से मिलान कीजिए:\nसूची-I\nA. गीत गोविन्द\nB. राजतरंगिणी\nC. मृच्छकटिक\nD. हर्षचरित\nसूची-II\n1. कल्हण\n2. शूद्रक\n3. बाणभट्ट\n4. जयदेव",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "concept": "गीत गोविन्द — जयदेव (12वीं शताब्दी); राजतरंगिणी (कश्मीर का इतिहास) — कल्हण (12वीं शताब्दी); मृच्छकटिक (नाटक) — शूद्रक; हर्षचरित (हर्ष की जीवनी) — बाणभट्ट।",
+   "optionNotes": [
+    "कल्हण और शूद्रक को आपस में बदल देता है: कल्हण ने कश्मीर का इतिवृत्त लिखा।",
+    "जयदेव और बाणभट्ट को आपस में बदल देता है: बाणभट्ट हर्ष के दरबारी कवि थे।",
+    "सही: जयदेव, कल्हण, शूद्रक, बाणभट्ट।",
+    "शूद्रक और बाणभट्ट को आपस में बदल देता है: मृच्छकटिक शूद्रक का नाटक है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0038",
+  "subtopic": "art-culture",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (musician) with List-II (instrument):\nList-I\nA. Bismillah Khan\nB. Hariprasad Chaurasia\nC. Shivkumar Sharma\nD. Zakir Hussain\nList-II\n1. Shehnai\n2. Tabla\n3. Santoor\n4. Bansuri (flute)",
+  "options": [
+   "A-1, B-4, C-3, D-2",
+   "A-1, B-3, C-4, D-2",
+   "A-2, B-4, C-3, D-1",
+   "A-1, B-4, C-2, D-3"
+  ],
+  "answer": 0,
+  "source": "Sangeet Natak Akademi awardee records; Government of India Padma award citations",
+  "solution": {
+   "concept": "Bismillah Khan — shehnai; Hariprasad Chaurasia — bansuri; Shivkumar Sharma — santoor; Zakir Hussain — tabla.",
+   "optionNotes": [
+    "Correct: shehnai, bansuri, santoor, tabla.",
+    "Swaps flute and santoor between Chaurasia and Sharma.",
+    "Swaps shehnai and tabla between Bismillah Khan and Zakir Hussain.",
+    "Swaps santoor and tabla between Sharma and Zakir Hussain."
+   ]
+  },
+  "hi": {
+   "question": "सूची-I (संगीतकार) का सूची-II (वाद्य) से मिलान कीजिए:\nसूची-I\nA. बिस्मिल्लाह ख़ाँ\nB. हरिप्रसाद चौरसिया\nC. शिवकुमार शर्मा\nD. ज़ाकिर हुसैन\nसूची-II\n1. शहनाई\n2. तबला\n3. सन्तूर\n4. बाँसुरी",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "concept": "बिस्मिल्लाह ख़ाँ — शहनाई; हरिप्रसाद चौरसिया — बाँसुरी; शिवकुमार शर्मा — सन्तूर; ज़ाकिर हुसैन — तबला।",
+   "optionNotes": [
+    "सही: शहनाई, बाँसुरी, सन्तूर, तबला।",
+    "चौरसिया और शर्मा के बीच बाँसुरी और सन्तूर को आपस में बदल देता है।",
+    "बिस्मिल्लाह ख़ाँ और ज़ाकिर हुसैन के बीच शहनाई और तबला को आपस में बदल देता है।",
+    "शर्मा और ज़ाकिर हुसैन के बीच सन्तूर और तबला को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0039",
+  "subtopic": "art-culture",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The Natyashastra, the classical treatise on drama, dance and music, is attributed to:",
+  "options": [
+   "Kalidasa",
+   "Panini",
+   "Bharata Muni",
+   "Patanjali"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11, An Introduction to Indian Art Part I; Sangeet Natak Akademi (classical dance overview)",
+  "solution": {
+   "concept": "Bharata's Natyashastra is the foundational text for Indian performing arts; it sets out rasa theory and the basis of classical dance and music.",
+   "optionNotes": [
+    "Kalidasa wrote plays (Abhijnana Shakuntalam) and poems, not the Natyashastra.",
+    "Panini wrote the Ashtadhyayi, a Sanskrit grammar.",
+    "Correct: the Natyashastra is attributed to Bharata Muni.",
+    "Patanjali wrote the Yoga Sutras and the Mahabhashya."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Natyashastra/Bharata not found in downloaded texts.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "नाट्यशास्त्र, जो नाटक, नृत्य और संगीत पर शास्त्रीय ग्रन्थ है, किसके नाम से जाना जाता है?",
+   "options": [
+    "कालिदास",
+    "पाणिनि",
+    "भरत मुनि",
+    "पतंजलि"
+   ],
+   "concept": "भरत का नाट्यशास्त्र भारतीय प्रदर्शनकारी कलाओं का आधारभूत ग्रन्थ है; यह रस-सिद्धान्त और शास्त्रीय नृत्य तथा संगीत के आधार को प्रस्तुत करता है।",
+   "optionNotes": [
+    "कालिदास ने नाटक (अभिज्ञान शाकुन्तलम्) और काव्य लिखे, नाट्यशास्त्र नहीं।",
+    "पाणिनि ने अष्टाध्यायी लिखी, जो संस्कृत व्याकरण है।",
+    "सही: नाट्यशास्त्र भरत मुनि को माना जाता है।",
+    "पतंजलि ने योगसूत्र और महाभाष्य लिखे।"
+   ]
+  }
+ },
+ {
+  "id": "GS-HB-0040",
+  "subtopic": "art-culture",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "In Dravida-style temple architecture, the pyramidal tower built directly over the garbhagriha (sanctum) is called the:",
+  "options": [
+   "gopuram",
+   "vimana",
+   "shikhara",
+   "mandapa"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11, An Introduction to Indian Art Part I, Ch 'Temple Architecture and Sculpture'",
+  "solution": {
+   "concept": "In Dravida temples the tower over the sanctum is the vimana, rising in stepped storeys. The gopurams are the gateway towers of the enclosure wall, which in later temples grew taller than the vimana.",
+   "optionNotes": [
+    "Gopurams are gateway towers in the enclosure wall, not over the sanctum.",
+    "Correct: the vimana stands over the garbhagriha.",
+    "Shikhara is the term for the curvilinear tower in the Nagara (north Indian) style.",
+    "A mandapa is a pillared hall in front of the sanctum."
+   ],
+   "trap": "At Madurai and Srirangam the gopurams dwarf the vimana — but the vimana is still the sanctum tower."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "NCERT mentions gopuram (Thanjavur) and shikhara, but not 'vimana'.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "द्रविड़ शैली की मन्दिर वास्तुकला में गर्भगृह के ठीक ऊपर बना पिरामिडनुमा शिखर क्या कहलाता है?",
+   "options": [
+    "गोपुरम",
+    "विमान",
+    "शिखर",
+    "मण्डप"
+   ],
+   "concept": "द्रविड़ मन्दिरों में गर्भगृह के ऊपर का शिखर विमान कहलाता है, जो सीढ़ीदार मंज़िलों में ऊपर उठता है। गोपुरम परकोटे की दीवार के प्रवेश-द्वार के शिखर हैं, जो परवर्ती मन्दिरों में विमान से ऊँचे हो गए।",
+   "optionNotes": [
+    "गोपुरम परकोटे के प्रवेश-द्वार के शिखर हैं, गर्भगृह के ऊपर के नहीं।",
+    "सही: विमान गर्भगृह के ऊपर स्थित होता है।",
+    "शिखर नागर (उत्तर भारतीय) शैली के वक्ररेखीय शिखर के लिए प्रयुक्त शब्द है।",
+    "मण्डप गर्भगृह के सामने का स्तम्भयुक्त कक्ष है।"
+   ],
+   "trap": "मदुरै और श्रीरंगम में गोपुरम विमान को बौना कर देते हैं — फिर भी गर्भगृह का शिखर विमान ही है।"
+  }
+ }
+]

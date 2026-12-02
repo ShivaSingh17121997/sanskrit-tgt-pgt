@@ -1,0 +1,634 @@
+{
+ "exam": "UP TGT संस्कृत (UPESSC 2026, विषय कोड 02)",
+ "examId": "tgt",
+ "subjects": [
+  {
+   "id": "sanskrit",
+   "name": "संस्कृत",
+   "tierTargets": {
+    "H": 50,
+    "M": 30,
+    "L": 15
+   },
+   "units": [
+    {
+     "id": "tgt-k",
+     "name": "खण्ड-क: गद्य, पद्य एवं नाटक",
+     "topics": [
+      {
+       "id": "kadambari-shukanasa",
+       "name": "कादम्बरी (शुकनासोपदेश)",
+       "subtopics": [
+        {
+         "id": "kadambari-shukanasa",
+         "name": "कादम्बरी — शुकनासोपदेश",
+         "tier": "H",
+         "desc": "बाणभट्ट, शुकनास का चन्द्रापीड को उपदेश (यौवन, लक्ष्मी, राजसेवकों के दोष): सूक्तियाँ, शब्दार्थ, उपमाएँ, प्रसंग, व्याकरणात्मक टिप्पणी, पात्र।"
+        }
+       ]
+      },
+      {
+       "id": "shivarajavijaya-1",
+       "name": "शिवराजविजयम् (प्रथम निःश्वास)",
+       "subtopics": [
+        {
+         "id": "shivarajavijaya-1",
+         "name": "शिवराजविजयम् — प्रथम निःश्वास",
+         "tier": "H",
+         "desc": "अम्बिकादत्त व्यास, शिवराजविजय (आधुनिक ऐतिहासिक गद्यकाव्य, शिवाजी), प्रथम निःश्वास: प्रथम निःश्वास की घटनाएँ, पात्र, वर्णन, शब्दार्थ, सूक्तियाँ। पात्रों के नाम केवल तभी पूछें जब पूर्ण निश्चय हो।"
+        }
+       ]
+      },
+      {
+       "id": "kirata-1",
+       "name": "किरातार्जुनीयम् (प्रथम सर्ग)",
+       "subtopics": [
+        {
+         "id": "kirata-1",
+         "name": "किरातार्जुनीयम् — प्रथम सर्ग",
+         "tier": "H",
+         "desc": "भारवि, किरातार्जुनीयम् सर्ग 1 (वनेचर का युधिष्ठिर को दुर्योधन का वृत्तान्त, द्रौपदी का उद्बोधन): शब्दार्थ, सूक्तियाँ, वक्ता, प्रसंग, पदों की व्याकरणात्मक टिप्पणी, छन्द (वंशस्थ), रस (वीर), चरित्र।"
+        }
+       ]
+      },
+      {
+       "id": "raghuvamsha-2",
+       "name": "रघुवंशम् (द्वितीय सर्ग)",
+       "subtopics": [
+        {
+         "id": "raghuvamsha-2",
+         "name": "रघुवंशम् — द्वितीय सर्ग",
+         "tier": "H",
+         "desc": "कालिदास, रघुवंश सर्ग 2: दिलीप की नन्दिनी-सेवा, सिंह-प्रसंग (कुम्भोदर, शिव का किङ्कर), दिलीप का आत्मसमर्पण, वरदान: श्लोक-स्रोत, वक्ता, शब्दार्थ, सूक्तियाँ, छन्द, व्याकरण।"
+        }
+       ]
+      },
+      {
+       "id": "hitopadesha",
+       "name": "हितोपदेश (सम्पूर्ण)",
+       "subtopics": [
+        {
+         "id": "hitopadesha",
+         "name": "हितोपदेश",
+         "tier": "H",
+         "desc": "नारायण पण्डित, हितोपदेश: चार भाग (मित्रलाभ, सुहृद्भेद, विग्रह, सन्धि), कथाएँ और पात्र, नीति-श्लोक/सूक्तियाँ, आश्रयदाता धवलचन्द्र, पञ्चतन्त्र से सम्बन्ध।"
+        }
+       ]
+      },
+      {
+       "id": "shakuntalam-4",
+       "name": "अभिज्ञानशाकुन्तलम् (चतुर्थ अङ्क)",
+       "subtopics": [
+        {
+         "id": "shakuntalam-4",
+         "name": "अभिज्ञानशाकुन्तलम् — चतुर्थ अङ्क",
+         "tier": "H",
+         "desc": "कालिदास, शाकुन्तल अङ्क 4 (दुर्वासा-शाप, कण्व का आगमन, शकुन्तला-विदाई, कण्व-सन्देश): श्लोक/सूक्ति-स्रोत, वक्ता (कस्येयमुक्तिः), शब्दार्थ, प्रसंग, पात्र (प्रियंवदा, अनसूया, शार्ङ्गरव, शारद्वत, गौतमी), प्राकृत-पात्र, व्याकरण।"
+        }
+       ]
+      },
+      {
+       "id": "uttararama-3",
+       "name": "उत्तररामचरितम् (तृतीय अङ्क)",
+       "subtopics": [
+        {
+         "id": "uttararama-3",
+         "name": "उत्तररामचरितम् — तृतीय अङ्क (छाया-अङ्क)",
+         "tier": "H",
+         "desc": "भवभूति, उत्तररामचरित अङ्क 3: तमसा-मुरला संवाद, छाया-सीता, वासन्ती, राम का पञ्चवटी-आगमन; 'एको रसः करुण एव', सूक्तियाँ, वक्ता, शब्दार्थ, प्रसंग।"
+        }
+       ]
+      },
+      {
+       "id": "kavi-parichay",
+       "name": "ग्रन्थकार एवं ग्रन्थ परिचय",
+       "subtopics": [
+        {
+         "id": "bana-parichay",
+         "name": "बाणभट्ट — परिचय",
+         "tier": "M",
+         "desc": "बाणभट्ट: काल (7वीं शती), आश्रयदाता हर्षवर्धन, कृतियाँ (कादम्बरी, हर्षचरित, चण्डीशतक), शैली (पाञ्चाली), 'बाणोच्छिष्टं जगत्सर्वम्', कादम्बरी के पूर्वभाग/उत्तरभाग (भूषणभट्ट), कथा बनाम आख्यायिका।"
+        },
+        {
+         "id": "ambikadatta-parichay",
+         "name": "अम्बिकादत्त व्यास — परिचय",
+         "tier": "L",
+         "desc": "अम्बिकादत्त व्यास (1858–1900): शिवराजविजय (गद्य, 12 निःश्वास, 3 विराम), 'घटिकाशतक' उपाधि/शतावधानी, अन्य कृतियाँ।"
+        },
+        {
+         "id": "bharavi-parichay",
+         "name": "भारवि — परिचय",
+         "tier": "M",
+         "desc": "भारवि: काल, 'भारवेरर्थगौरवम्', किरातार्जुनीयम् (18 सर्ग, महाभारत-वनपर्व आधार, प्रत्येक सर्ग के अन्त में 'लक्ष्मी' शब्द — लक्ष्म्यङ्क), बृहत्त्रयी में स्थान।"
+        },
+        {
+         "id": "kalidasa-parichay",
+         "name": "कालिदास — परिचय एवं कृतियाँ",
+         "tier": "M",
+         "desc": "कालिदास: काल-विवाद, सात कृतियाँ (रघुवंश, कुमारसम्भव, मेघदूत, ऋतुसंहार, अभिज्ञानशाकुन्तल, विक्रमोर्वशीय, मालविकाग्निमित्र), 'उपमा कालिदासस्य', लघुत्रयी, वैदर्भी रीति।"
+        },
+        {
+         "id": "narayana-parichay",
+         "name": "नारायण पण्डित — परिचय",
+         "tier": "L",
+         "desc": "नारायण पण्डित: हितोपदेश के रचयिता, धवलचन्द्र आश्रयदाता, उद्देश्य (राजकुमारों को नीति-शिक्षा)।"
+        },
+        {
+         "id": "bhavabhuti-parichay",
+         "name": "भवभूति — परिचय",
+         "tier": "M",
+         "desc": "भवभूति: काल (8वीं शती), आश्रयदाता यशोवर्मा, कृतियाँ (महावीरचरित, मालतीमाधव, उत्तररामचरित), करुण रस, 'उत्तरे रामचरिते भवभूतिर्विशिष्यते', श्रीकण्ठ उपाधि।"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tgt-kh",
+     "name": "खण्ड-ख: काव्यशास्त्र (साहित्यदर्पण)",
+     "topics": [
+      {
+       "id": "sahityadarpana-1",
+       "name": "साहित्यदर्पण (प्रथम परिच्छेद)",
+       "subtopics": [
+        {
+         "id": "sahityadarpana-1",
+         "name": "साहित्यदर्पण — प्रथम परिच्छेद",
+         "tier": "H",
+         "desc": "विश्वनाथ, साहित्यदर्पण परिच्छेद 1: काव्य-प्रयोजन (चतुर्वर्गफलप्राप्ति), 'वाक्यं रसात्मकं काव्यम्', अन्य आचार्यों के काव्य-लक्षणों का खण्डन (मम्मट 'तददोषौ…', ध्वनिकार, वामन 'रीतिरात्मा', कुन्तक), दोष-गुण-अलंकार-रीति का स्थान।"
+        },
+        {
+         "id": "vishwanatha-parichay",
+         "name": "विश्वनाथ एवं साहित्यदर्पण परिचय",
+         "tier": "L",
+         "desc": "विश्वनाथ कविराज (14वीं शती, उत्कल): साहित्यदर्पण के 10 परिच्छेद और उनके विषय, अन्य रचनाएँ।"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tgt-g",
+     "name": "खण्ड-ग: संस्कृत व्याकरण",
+     "topics": [
+      {
+       "id": "sandhi",
+       "name": "सन्धि",
+       "subtopics": [
+        {
+         "id": "sandhi-swara",
+         "name": "स्वर (अच्) सन्धि",
+         "tier": "H",
+         "desc": "दीर्घ, गुण, वृद्धि, यण्, अयादि, पूर्वरूप, पररूप, प्रकृतिभाव: सन्धि करना, विच्छेद, सन्धि का नाम, उदाहरण-पहचान (जैसे 'गुणसन्धेरुदाहरणम्')।"
+        },
+        {
+         "id": "sandhi-vyanjana",
+         "name": "व्यञ्जन (हल्) सन्धि",
+         "tier": "M",
+         "desc": "श्चुत्व, ष्टुत्व, जश्त्व, चर्त्व, अनुनासिक, परसवर्ण, अनुस्वार, छत्व, तुक्, णत्व (जैसे पितृ+नाम = पितॄणाम्): सन्धि करना/विच्छेद/नाम।"
+        },
+        {
+         "id": "sandhi-visarga",
+         "name": "विसर्ग सन्धि",
+         "tier": "M",
+         "desc": "सत्व, रुत्व, उत्व, विसर्ग-लोप, रेफ-लोप और दीर्घ: सन्धि करना/विच्छेद/नाम।"
+        }
+       ]
+      },
+      {
+       "id": "samasa",
+       "name": "समास",
+       "subtopics": [
+        {
+         "id": "samasa-identify",
+         "name": "समास की पहचान",
+         "tier": "H",
+         "desc": "समस्त पद देखकर समास का नाम (अव्ययीभाव, तत्पुरुष के भेद, कर्मधारय, द्विगु, बहुव्रीहि, द्वन्द्व)।"
+        },
+        {
+         "id": "samasa-vigraha",
+         "name": "समास-विग्रह एवं समस्त-पद निर्माण",
+         "tier": "M",
+         "desc": "विग्रह-वाक्य से समस्त पद बनाना और समस्त पद का विग्रह।"
+        }
+       ]
+      },
+      {
+       "id": "karaka",
+       "name": "कारक",
+       "subtopics": [
+        {
+         "id": "karaka-vibhakti",
+         "name": "कारक एवं विभक्ति",
+         "tier": "H",
+         "desc": "छह कारक और उनकी विभक्तियाँ, कर्ता/कर्म/करण/सम्प्रदान/अपादान/अधिकरण की पहचान, वाक्य में विभक्ति-प्रयोग, अनभिहिते, कर्तृकरणयोस्तृतीया आदि का प्रयोग-स्तर।"
+        },
+        {
+         "id": "upapada-vibhakti",
+         "name": "उपपद विभक्ति",
+         "tier": "M",
+         "desc": "सह, विना, नमः, स्वस्ति, अलम्, रुच्यर्थ, क्रुध्-द्रुह्, भी-त्रा, अभितः/परितः, प्रति, अन्तरा, ऋते, दूर/अन्तिक आदि के साथ विभक्ति।"
+        }
+       ]
+      },
+      {
+       "id": "pratyahara",
+       "name": "प्रत्याहार",
+       "subtopics": [
+        {
+         "id": "pratyahara",
+         "name": "माहेश्वर सूत्र एवं प्रत्याहार",
+         "tier": "M",
+         "desc": "14 माहेश्वर सूत्र, इत्-संज्ञक वर्ण, प्रत्याहार में आने वाले वर्ण (अच्, हल्, अक्, इक्, यण्, झल्, जश् आदि), प्रत्याहार-संख्या।"
+        }
+       ]
+      },
+      {
+       "id": "shabdarupa",
+       "name": "शब्दरूप",
+       "subtopics": [
+        {
+         "id": "shabdarupa-a",
+         "name": "अकारान्त शब्दरूप",
+         "tier": "H",
+         "desc": "राम (पुं.), फल (नपुं.), रमा (आकारान्त स्त्री.) के सब विभक्ति-वचन रूप।"
+        },
+        {
+         "id": "shabdarupa-i-u",
+         "name": "इकारान्त एवं उकारान्त शब्दरूप",
+         "tier": "H",
+         "desc": "कवि, हरि, मति, वारि, गुरु, साधु, धेनु, मधु के रूप (जैसे 'कविभ्याम्', 'वारिणोः')।"
+        },
+        {
+         "id": "shabdarupa-ri",
+         "name": "ऋकारान्त शब्दरूप",
+         "tier": "M",
+         "desc": "पितृ, मातृ, दातृ, भ्रातृ, स्वसृ, कर्तृ के रूप।"
+        },
+        {
+         "id": "sarvanama-rupa",
+         "name": "सर्वनाम रूप",
+         "tier": "H",
+         "desc": "सर्व, यत्, किम्, युष्मद्, इदम्, अस्मद् के तीनों लिङ्गों में रूप, वैकल्पिक रूप (नौ, वाम्, ते, मे)।"
+        }
+       ]
+      },
+      {
+       "id": "dhaturupa",
+       "name": "धातुरूप एवं लकार",
+       "subtopics": [
+        {
+         "id": "dhaturupa",
+         "name": "धातुरूप (भू, गम्, पठ्, पा, लभ्, हन्, दुह्, दा, भी, दिव्, जनि, तुद्, रुध्, प्रच्छ्, ब्रू, चुर्)",
+         "tier": "H",
+         "desc": "इन 16 धातुओं के लट्, लोट्, लृट्, लङ्, विधिलिङ् में रूप: रूप बनाना, 'रूपं नास्ति', पुरुष-वचन पहचानना।"
+        },
+        {
+         "id": "lakara-identify",
+         "name": "लकार एवं पद-पहचान",
+         "tier": "M",
+         "desc": "दिया गया रूप किस धातु, लकार, पुरुष, वचन का है; परस्मैपद/आत्मनेपद (लभ्, जनि आत्मनेपदी)।"
+        }
+       ]
+      },
+      {
+       "id": "sankhya",
+       "name": "संख्या",
+       "subtopics": [
+        {
+         "id": "sankhya",
+         "name": "संख्यावाचक शब्द (1–100)",
+         "tier": "M",
+         "desc": "एक से सौ तक की संख्याओं के संस्कृत शब्द (ऊनविंशतिः, नवनवतिः, एकोनाशीतिः), एक-चतुर् के लिङ्ग-रूप।"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tgt-gh",
+     "name": "खण्ड-घ: सुभाषित, वाच्य, अशुद्धि एवं शिक्षण",
+     "topics": [
+      {
+       "id": "subhashita",
+       "name": "सुभाषित एवं सूक्तियाँ",
+       "subtopics": [
+        {
+         "id": "subhashita",
+         "name": "प्रसिद्ध सुभाषित एवं सूक्तियाँ",
+         "tier": "H",
+         "desc": "प्रसिद्ध संस्कृत सूक्तियों का स्रोत-ग्रन्थ और अर्थ (जैसे 'सत्यमेव जयते' – मुण्डकोपनिषद्)। केवल सुनिश्चित स्रोत।"
+        }
+       ]
+      },
+      {
+       "id": "vachya-ashuddhi",
+       "name": "वाच्य-परिवर्तन एवं अशुद्धि-परिमार्जन",
+       "subtopics": [
+        {
+         "id": "vachya-parivartan",
+         "name": "वाच्य-परिवर्तन",
+         "tier": "M",
+         "desc": "कर्तृवाच्य, कर्मवाच्य, भाववाच्य: परिवर्तन, कर्ता की तृतीया, यक्-रूप (पठ्यते, गम्यते), क्त-प्रयोग।"
+        },
+        {
+         "id": "ashuddhi",
+         "name": "अशुद्धि-परिमार्जन",
+         "tier": "M",
+         "desc": "वाक्य में अशुद्ध पद पहचानना/शुद्ध वाक्य चुनना: लिङ्ग, वचन, विभक्ति, पुरुष, लकार, वर्तनी की अशुद्धियाँ।"
+        }
+       ]
+      },
+      {
+       "id": "shikshan",
+       "name": "संस्कृत शिक्षण-विधियाँ",
+       "subtopics": [
+        {
+         "id": "shikshan-vidhi",
+         "name": "संस्कृत शिक्षण की विधियाँ",
+         "tier": "M",
+         "desc": "व्याकरण शिक्षण (आगमन, निगमन, पाठ्यपुस्तक, भण्डारकर विधि), अनुवाद विधि, पद्य शिक्षण (खण्डान्वय, दण्डान्वय, व्याख्या), पाठशाला/परम्परागत विधि, प्रत्यक्ष विधि, सस्वर वाचन।"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gk",
+   "name": "सामान्य ज्ञान",
+   "tierTargets": {
+    "H": 36,
+    "M": 16,
+    "L": 8
+   },
+   "units": [
+    {
+     "id": "history",
+     "name": "Indian History & Culture",
+     "topics": [
+      {
+       "id": "ancient-medieval",
+       "name": "Ancient & Medieval India",
+       "subtopics": [
+        {
+         "id": "ancient-india",
+         "name": "Indus valley, Vedic age, Mauryas, Guptas, Buddhism and Jainism",
+         "tier": "H"
+        },
+        {
+         "id": "medieval-india",
+         "name": "Delhi Sultanate, Vijayanagara, Mughals, Bhakti and Sufi",
+         "tier": "H"
+        },
+        {
+         "id": "art-culture",
+         "name": "Indian art, architecture, literature, dance and music",
+         "tier": "M"
+        }
+       ]
+      },
+      {
+       "id": "modern-national",
+       "name": "Modern India & National Movement",
+       "subtopics": [
+        {
+         "id": "modern-colonial",
+         "name": "European arrival, British expansion, 1857 revolt, reform movements",
+         "tier": "M"
+        },
+        {
+         "id": "national-movement",
+         "name": "Indian National Movement (1885–1947)",
+         "tier": "H"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "geography",
+     "name": "Geography",
+     "topics": [
+      {
+       "id": "india-geography",
+       "name": "Physical Geography of India",
+       "subtopics": [
+        {
+         "id": "physical-india",
+         "name": "Location, physiography, mountains, plateaus",
+         "tier": "H"
+        },
+        {
+         "id": "rivers-climate-soils",
+         "name": "Rivers, climate, monsoon, soils, vegetation",
+         "tier": "H"
+        }
+       ]
+      },
+      {
+       "id": "economic-world-geography",
+       "name": "Economic & World Geography",
+       "subtopics": [
+        {
+         "id": "economic-geography",
+         "name": "Agriculture, minerals, industries, transport, population of India",
+         "tier": "M"
+        },
+        {
+         "id": "world-geography",
+         "name": "Earth, continents, oceans, atmosphere",
+         "tier": "M"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "polity",
+     "name": "Indian Polity & Constitution",
+     "topics": [
+      {
+       "id": "constitution-rights",
+       "name": "Constitution & Rights",
+       "subtopics": [
+        {
+         "id": "constitution-making",
+         "name": "Making of the Constitution, Preamble, features, schedules, amendments",
+         "tier": "H"
+        },
+        {
+         "id": "rights-dpsp-duties",
+         "name": "Fundamental Rights, Directive Principles, Fundamental Duties",
+         "tier": "H"
+        }
+       ]
+      },
+      {
+       "id": "government-institutions",
+       "name": "Government & Institutions",
+       "subtopics": [
+        {
+         "id": "parliament-executive",
+         "name": "President, PM, Council of Ministers, Parliament, Governor, state legislature",
+         "tier": "H"
+        },
+        {
+         "id": "judiciary",
+         "name": "Supreme Court and High Courts",
+         "tier": "M"
+        },
+        {
+         "id": "local-government",
+         "name": "Panchayati Raj and urban local bodies",
+         "tier": "H"
+        },
+        {
+         "id": "constitutional-bodies",
+         "name": "Election Commission, CAG, UPSC, Finance Commission and others",
+         "tier": "M"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "economy",
+     "name": "Indian Economy",
+     "topics": [
+      {
+       "id": "economy-core",
+       "name": "Indian Economy",
+       "subtopics": [
+        {
+         "id": "planning",
+         "name": "Economic planning, Five Year Plans, NITI Aayog",
+         "tier": "M"
+        },
+        {
+         "id": "national-income",
+         "name": "National income, GDP, inflation",
+         "tier": "M"
+        },
+        {
+         "id": "banking-reforms",
+         "name": "Banking, RBI, economic reforms of 1991, taxation",
+         "tier": "M"
+        },
+        {
+         "id": "sustainable-development",
+         "name": "Sustainable development, poverty, schemes",
+         "tier": "M"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "general-science",
+     "name": "General Science & Technology",
+     "topics": [
+      {
+       "id": "life-science",
+       "name": "Biology & Health",
+       "subtopics": [
+        {
+         "id": "human-body",
+         "name": "Human body systems",
+         "tier": "H"
+        },
+        {
+         "id": "health-disease",
+         "name": "Nutrition, vitamins, diseases",
+         "tier": "M"
+        },
+        {
+         "id": "plants-ecology",
+         "name": "Plants, ecology and environment",
+         "tier": "M"
+        }
+       ]
+      },
+      {
+       "id": "sci-tech",
+       "name": "Science & Technology",
+       "subtopics": [
+        {
+         "id": "everyday-science",
+         "name": "Everyday physics and chemistry",
+         "tier": "M"
+        },
+        {
+         "id": "space-tech",
+         "name": "Space, defence, IT and inventions",
+         "tier": "M"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "up-gk",
+     "name": "Uttar Pradesh GK",
+     "topics": [
+      {
+       "id": "up-history-culture",
+       "name": "UP History & Culture",
+       "subtopics": [
+        {
+         "id": "up-history",
+         "name": "History of Uttar Pradesh",
+         "tier": "H"
+        },
+        {
+         "id": "up-culture",
+         "name": "Culture, festivals, fairs, crafts, dance, literature of UP",
+         "tier": "H"
+        }
+       ]
+      },
+      {
+       "id": "up-geo-economy",
+       "name": "UP Geography, Economy & Administration",
+       "subtopics": [
+        {
+         "id": "up-geography",
+         "name": "Geography of UP: rivers, regions, soils, minerals, parks",
+         "tier": "H"
+        },
+        {
+         "id": "up-economy-schemes",
+         "name": "Agriculture, industry, demographics and schemes of UP",
+         "tier": "M"
+        },
+        {
+         "id": "up-administration",
+         "name": "Administration and polity of UP",
+         "tier": "M"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "current-affairs",
+     "name": "Current Affairs",
+     "topics": [
+      {
+       "id": "current-affairs-core",
+       "name": "Current Affairs",
+       "subtopics": [
+        {
+         "id": "current-affairs",
+         "name": "National and international events (dated)",
+         "tier": "M"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

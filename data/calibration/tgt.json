@@ -1,0 +1,17 @@
+{
+ "generatedFrom": [
+  "UP TGT 2021 संस्कृत (TG-03 Series C), the 95 questions inside the 2026 TGT syllabus"
+ ],
+ "questions": 92,
+ "units": {
+  "sanskrit": {
+   "tgt-g": 0.457,
+   "tgt-k": 0.522,
+   "tgt-gh": 0.022,
+   "tgt-kh": 0
+  }
+ },
+ "difficulty": {
+  "note": "real paper ≈ 4% hard (difficulty 3), set by caps.hard in gen-core PAPERS"
+ }
+}

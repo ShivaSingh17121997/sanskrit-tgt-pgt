@@ -1,0 +1,11 @@
+const gc=[2,0,3,1,1,3,0,2,3,2,1,0,0,1,2,3,2,3,0,1, 1,1,3,0,2,3,2,1,0,0,1,2, 3,0,2,3,2,1,0,0,1,2,3,2,3,0,1,2,0,3,1,1,2,1,0,0,1,2,3,2,3,0,1,2, 3,1,1,3,0,2,3,2,1,0,0,1, 1,2,3,2,3,0,1,2,0,3,1,1];
+const kc=[2,0,3,1,1,3,0,2,0,2,1,3,1,2,0,3,1,0,3,2, 2,0,3,1,0,2,3,1,2,0,1,3,0,2,2,0,3,1,1,2, 0,3,1,0,2,3,1,0,3,2,1,0,2,3,1,0,2,3,2,0, 3,1,1,3,0,2,0,2,1,3,3,1,2,0,1,3,0,2];
+console.log(gc.length,kc.length);
+const low={"GC-0025":"vak/vach both give vakshyati; only Bru offered","GC-0052":"tadarthya vs sampradana both plausible","GC-0058":"krudh+sampradana (putraya); locative distractor","GC-0064":"dura/antika yoga: 5th/6th (also 3rd); option wording loose","GC-0041":"adhi+vas takes accusative; locative also common","KC-0054":"unsure of Visvanatha's exact example","KC-0031":"khanda-anvaya vs dandanvaya terminology","KC-0017":"canto 2 mostly upajati","KC-0025":"10th parichheda = alankara (recalled)","KC-0049":"sitasharkara vs katukaushadha","KC-0075":"Panchatantra vs Hitopadesha-style source","KC-0013":"vidyadhara recalled"};
+const flawed={"GC-0041":1,"GC-0064":1};
+const out={};
+const add=(p,a)=>a.forEach((v,i)=>{const id=`SKT-${p}-${String(i+1).padStart(4,'0')}`;const k=`${p}-${String(i+1).padStart(4,'0')}`;const o={answer:v,confidence:low[k]?'low':'high'};if(low[k])o.note=low[k];out[id]=o;});
+add('GC',gc);add('KC',kc);
+require('fs').writeFileSync('answers.json',JSON.stringify(out,null,1));
+const ids=JSON.parse(require('fs').readFileSync('stripped.json','utf8')).map(x=>x.id);
+console.log(ids.length,ids.filter(i=>!out[i]),Object.values(out).filter(o=>o.confidence=='low').length);

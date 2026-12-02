@@ -1,0 +1,1657 @@
+[
+ {
+  "id": "GS-SC-0034",
+  "subtopic": "health-disease",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "A child weaned early is fed a diet with enough calories, mostly from carbohydrate, but very little protein. The child develops swollen limbs and a swollen belly (oedema) with thin skin and discoloured hair. The condition is:",
+  "options": [
+   "Marasmus",
+   "Kwashiorkor",
+   "Rickets",
+   "Pellagra"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Biology, 'Digestion and Absorption' (protein-energy malnutrition), pre-2023 edition; WHO, malnutrition",
+  "solution": {
+   "concept": "Kwashiorkor is protein deficiency without calorie deficiency; oedema is its hallmark. Marasmus is a combined deficiency of protein and calories, giving extreme wasting without oedema.",
+   "optionNotes": [
+    "Marasmus comes from shortage of both protein and calories and shows wasting, not oedema.",
+    "Correct: protein deficiency with adequate calories gives kwashiorkor.",
+    "Rickets is due to vitamin D deficiency and affects bones.",
+    "Pellagra is due to niacin (vitamin B₃) deficiency (dermatitis, diarrhoea, dementia)."
+   ],
+   "trap": "Swelling (oedema) points to kwashiorkor; a 'skin and bones' child points to marasmus."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Kwashiorkor/marasmus not found in any downloaded NCERT text.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "जल्दी दूध छुड़ाए गए एक बच्चे को पर्याप्त कैलोरी वाला आहार दिया जाता है, जो मुख्यतः कार्बोहाइड्रेट से मिलता है, पर प्रोटीन बहुत कम है। बच्चे के हाथ-पैर और पेट सूज जाते हैं (शोफ), त्वचा पतली और बाल रंगहीन हो जाते हैं। यह स्थिति है:",
+   "options": [
+    "मैरास्मस",
+    "क्वाशिओरकर",
+    "रिकेट्स",
+    "पेलाग्रा"
+   ],
+   "concept": "क्वाशिओरकर कैलोरी की कमी के बिना प्रोटीन की कमी है; शोफ इसकी पहचान है। मैरास्मस प्रोटीन और कैलोरी दोनों की संयुक्त कमी है, जिसमें शोफ के बिना अत्यधिक दुर्बलता होती है।",
+   "optionNotes": [
+    "मैरास्मस प्रोटीन और कैलोरी दोनों की कमी से होता है और उसमें दुर्बलता दिखती है, शोफ नहीं।",
+    "सही: पर्याप्त कैलोरी के साथ प्रोटीन की कमी से क्वाशिओरकर होता है।",
+    "रिकेट्स विटामिन D की कमी से होता है और अस्थियों को प्रभावित करता है।",
+    "पेलाग्रा नियासिन (विटामिन B₃) की कमी से होता है (त्वचाशोथ, दस्त, मनोभ्रंश)।"
+   ],
+   "trap": "सूजन (शोफ) क्वाशिओरकर की ओर संकेत करती है; ‘हड्डी-चमड़ी’ वाला बच्चा मैरास्मस की ओर।"
+  }
+ },
+ {
+  "id": "GS-SC-0035",
+  "subtopic": "health-disease",
+  "type": "match",
+  "difficulty": 3,
+  "question": "Match List-I (disease) with List-II (cause):\nList-I\nA. Minamata disease\nB. Itai-itai disease\nC. Blue baby syndrome\nD. Fluorosis\nList-II\n1. Excess fluoride in drinking water\n2. Mercury\n3. Excess nitrate in drinking water\n4. Cadmium",
+  "options": [
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-4, C-1, D-3",
+   "A-2, B-4, C-3, D-1",
+   "A-3, B-4, C-2, D-1"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 11 Chemistry, 'Environmental Chemistry' (pre-2023 edition); WHO fact sheets on mercury, cadmium, nitrate and fluoride in drinking water",
+  "solution": {
+   "concept": "Minamata (Japan, 1950s): methylmercury in fish. Itai-itai (Japan): cadmium poisoning, painful brittle bones. Blue baby syndrome (methaemoglobinaemia): nitrate in water reduces the blood's oxygen-carrying capacity in infants. Fluorosis: excess fluoride mottles teeth and damages bones.",
+   "optionNotes": [
+    "Swaps mercury and cadmium: Minamata is mercury, itai-itai is cadmium.",
+    "Swaps nitrate and fluoride: blue baby syndrome is caused by nitrate.",
+    "Correct: A-2, B-4, C-3, D-1.",
+    "Blue baby syndrome is not mercury poisoning, and Minamata is not caused by nitrate."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Minamata, Itai-itai, blue baby, fluorosis causes not found; mercury appears only in the biomagnification context (lebo1/lebo116.txt).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (रोग) का सूची-II (कारण) से मिलान कीजिए:\nसूची-I\nA. मिनामाटा रोग\nB. इताई-इताई रोग\nC. ब्लू बेबी सिंड्रोम\nD. फ्लोरोसिस\nसूची-II\n1. पेयजल में अतिरिक्त फ्लोराइड\n2. पारा\n3. पेयजल में अतिरिक्त नाइट्रेट\n4. कैडमियम",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "concept": "मिनामाटा (जापान, 1950 का दशक): मछली में मेथिलमर्करी। इताई-इताई (जापान): कैडमियम विषाक्तता, पीड़ादायक भंगुर अस्थियाँ। ब्लू बेबी सिंड्रोम (मेथेमोग्लोबिनीमिया): जल में नाइट्रेट शिशुओं में रक्त की ऑक्सीजन-वहन क्षमता घटा देता है। फ्लोरोसिस: अतिरिक्त फ्लोराइड दाँतों पर धब्बे डालता और अस्थियों को हानि पहुँचाता है।",
+   "optionNotes": [
+    "पारा और कैडमियम को आपस में बदल देता है: मिनामाटा पारे से है, इताई-इताई कैडमियम से।",
+    "नाइट्रेट और फ्लोराइड को आपस में बदल देता है: ब्लू बेबी सिंड्रोम नाइट्रेट से होता है।",
+    "सही: A-2, B-4, C-3, D-1।",
+    "ब्लू बेबी सिंड्रोम पारे की विषाक्तता नहीं है, और मिनामाटा नाइट्रेट से नहीं होता।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0036",
+  "subtopic": "health-disease",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "Which vitamin contains the metal cobalt, and is the one whose deficiency causes pernicious anaemia?",
+  "options": [
+   "Vitamin B₁₂ (cobalamin)",
+   "Vitamin B₂ (riboflavin)",
+   "Vitamin B₉ (folic acid)",
+   "Vitamin K"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Chemistry, 'Biomolecules' (vitamins and deficiency diseases)",
+  "solution": {
+   "concept": "Vitamin B₁₂ (cobalamin) has a cobalt ion at the centre of its ring structure. Its deficiency, often from poor absorption, causes pernicious anaemia.",
+   "optionNotes": [
+    "Correct: cobalamin contains cobalt; deficiency causes pernicious anaemia.",
+    "Riboflavin deficiency causes cracked lips and mouth sores (cheilosis); it has no cobalt.",
+    "Folic acid deficiency causes megaloblastic anaemia but folic acid contains no metal.",
+    "Vitamin K is needed for blood clotting; it contains no cobalt."
+   ],
+   "trap": "Both B₉ and B₁₂ deficiency cause large-cell anaemia, but only B₁₂ contains cobalt."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Only a passing mention of vitamin B12 in lebo1/lebo108.txt; cobalt content and pernicious anaemia not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "किस विटामिन में धातु कोबाल्ट होती है, और जिसकी कमी से पर्निशियस रक्ताल्पता होती है?",
+   "options": [
+    "विटामिन B₁₂ (कोबालामिन)",
+    "विटामिन B₂ (राइबोफ्लेविन)",
+    "विटामिन B₉ (फोलिक अम्ल)",
+    "विटामिन K"
+   ],
+   "concept": "विटामिन B₁₂ (कोबालामिन) की वलय संरचना के केंद्र में कोबाल्ट आयन होता है। इसकी कमी, प्रायः खराब अवशोषण से, पर्निशियस रक्ताल्पता करती है।",
+   "optionNotes": [
+    "सही: कोबालामिन में कोबाल्ट होता है; कमी से पर्निशियस रक्ताल्पता होती है।",
+    "राइबोफ्लेविन की कमी से होंठ फटते हैं और मुँह में छाले होते हैं (चीलोसिस); उसमें कोबाल्ट नहीं होता।",
+    "फोलिक अम्ल की कमी से मेगालोब्लास्टिक रक्ताल्पता होती है, पर फोलिक अम्ल में कोई धातु नहीं होती।",
+    "विटामिन K रक्त स्कंदन के लिए आवश्यक है; उसमें कोबाल्ट नहीं होता।"
+   ],
+   "trap": "B₉ और B₁₂ दोनों की कमी से बड़ी कोशिका वाली रक्ताल्पता होती है, पर कोबाल्ट केवल B₁₂ में होता है।"
+  }
+ },
+ {
+  "id": "GS-SC-0037",
+  "subtopic": "health-disease",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about dengue:\nI. Dengue is caused by a virus.\nII. It is spread mainly by the bite of an infected Aedes mosquito, which bites chiefly during the daytime.\nIII. Antibiotics are the standard cure for dengue.\nWhich of the statements given above are correct?",
+  "options": [
+   "I only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 1,
+  "source": "WHO fact sheet: Dengue and severe dengue; National Center for Vector Borne Diseases Control (NCVBDC), India",
+  "solution": {
+   "concept": "Dengue is a viral disease spread by Aedes aegypti (and Aedes albopictus) mosquitoes, which bite in the daytime and breed in clean stored water. There is no specific antiviral cure; treatment is supportive (fluids, paracetamol, monitoring platelets).",
+   "optionNotes": [
+    "Leaves out statement II, which is also true.",
+    "Correct: I and II are true; III is false.",
+    "III is false: antibiotics act on bacteria, not on the dengue virus.",
+    "III is false, so all three cannot be correct."
+   ],
+   "trap": "Malaria's Anopheles bites at night; dengue's Aedes bites by day."
+  },
+  "hi": {
+   "question": "डेंगू के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. डेंगू एक विषाणु (वायरस) से होता है।\nII. यह मुख्यतः संक्रमित एडीज़ मच्छर के काटने से फैलता है, जो मुख्यतः दिन के समय काटता है।\nIII. डेंगू का मानक उपचार प्रतिजैविक (एंटीबायोटिक) हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I",
+    "केवल I और II",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "डेंगू एक विषाणुजनित रोग है जो एडीज़ एजिप्टी (और एडीज़ एल्बोपिक्टस) मच्छरों से फैलता है, जो दिन में काटते हैं और स्वच्छ संचित जल में पनपते हैं। कोई विशिष्ट विषाणुरोधी उपचार नहीं है; उपचार सहायक है (तरल पदार्थ, पैरासिटामोल, प्लेटलेट की निगरानी)।",
+   "optionNotes": [
+    "कथन II छोड़ देता है, जो भी सत्य है।",
+    "सही: I और II सत्य हैं; III असत्य है।",
+    "III असत्य है: प्रतिजैविक जीवाणुओं पर कार्य करते हैं, डेंगू विषाणु पर नहीं।",
+    "III असत्य है, इसलिए तीनों सही नहीं हो सकते।"
+   ],
+   "trap": "मलेरिया का एनोफिलीज़ रात में काटता है; डेंगू का एडीज़ दिन में।"
+  }
+ },
+ {
+  "id": "GS-SC-0038",
+  "subtopic": "health-disease",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "HIV, the virus that causes AIDS, weakens the immune system mainly by destroying:",
+  "options": [
+   "red blood cells",
+   "platelets",
+   "B-lymphocytes that make antibodies",
+   "helper T-lymphocytes"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Biology, Human Health and Disease",
+  "solution": {
+   "concept": "HIV enters macrophages and multiplies there, then attacks helper T-lymphocytes (CD4 cells). As their number falls, immunity collapses and the person suffers opportunistic infections.",
+   "optionNotes": [
+    "HIV does not infect red blood cells.",
+    "Platelets are not the primary target of HIV.",
+    "B-cells are weakened indirectly because they need helper T-cell signals, but they are not the cells HIV destroys.",
+    "Correct: HIV destroys helper T-lymphocytes."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo107.txt",
+   "quote": "HIV enters into helper T-lymphocytes (TH), replicates ... progressive decrease in the number of helper T-lymphocytes",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "HIV, वह विषाणु जो AIDS का कारण है, मुख्यतः किसे नष्ट करके प्रतिरक्षा तंत्र को कमज़ोर करता है?",
+   "options": [
+    "लाल रक्त कोशिकाओं को",
+    "प्लेटलेट्स को",
+    "प्रतिरक्षी बनाने वाली B-लिम्फोसाइट को",
+    "सहायक T-लिम्फोसाइट को"
+   ],
+   "concept": "HIV मैक्रोफेज में प्रवेश कर वहाँ गुणन करता है, फिर सहायक T-लिम्फोसाइट (CD4 कोशिकाओं) पर आक्रमण करता है। इनकी संख्या घटने पर प्रतिरक्षा ध्वस्त हो जाती है और व्यक्ति अवसरवादी संक्रमणों से ग्रस्त होता है।",
+   "optionNotes": [
+    "HIV लाल रक्त कोशिकाओं को संक्रमित नहीं करता।",
+    "प्लेटलेट्स HIV का प्राथमिक लक्ष्य नहीं हैं।",
+    "B-कोशिकाएँ अप्रत्यक्ष रूप से कमज़ोर होती हैं क्योंकि उन्हें सहायक T-कोशिकाओं के संकेत चाहिए, पर HIV उन्हें नष्ट नहीं करता।",
+    "सही: HIV सहायक T-लिम्फोसाइट को नष्ट करता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0039",
+  "subtopic": "health-disease",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "The World Health Organization certified India, as part of its South-East Asia Region, polio-free in:",
+  "options": [
+   "2014",
+   "2011",
+   "2005",
+   "2018"
+  ],
+  "answer": 0,
+  "source": "WHO South-East Asia Regional Office: polio-free certification (27 March 2014); Ministry of Health and Family Welfare, Pulse Polio programme",
+  "solution": {
+   "concept": "India's last case of wild poliovirus was reported in January 2011 (Howrah, West Bengal). After three years with no case, WHO certified the South-East Asia Region, including India, polio-free on 27 March 2014.",
+   "optionNotes": [
+    "Correct: certification came in March 2014.",
+    "2011 is the year of the last wild polio case, not the certification.",
+    "In 2005 India still reported wild polio cases.",
+    "2018 is too late; certification was in 2014."
+   ],
+   "trap": "Last case (2011) and certification (2014) are often confused."
+  },
+  "hi": {
+   "question": "विश्व स्वास्थ्य संगठन ने भारत को, अपने दक्षिण-पूर्व एशिया क्षेत्र के भाग के रूप में, किस वर्ष पोलियो-मुक्त प्रमाणित किया?",
+   "options": [
+    "2014",
+    "2011",
+    "2005",
+    "2018"
+   ],
+   "concept": "भारत में जंगली पोलियो विषाणु का अंतिम मामला जनवरी 2011 में (हावड़ा, पश्चिम बंगाल) दर्ज हुआ। तीन वर्ष तक कोई मामला न आने पर WHO ने 27 मार्च 2014 को भारत सहित दक्षिण-पूर्व एशिया क्षेत्र को पोलियो-मुक्त प्रमाणित किया।",
+   "optionNotes": [
+    "सही: प्रमाणन मार्च 2014 में हुआ।",
+    "2011 जंगली पोलियो के अंतिम मामले का वर्ष है, प्रमाणन का नहीं।",
+    "2005 में भारत में जंगली पोलियो के मामले अब भी आ रहे थे।",
+    "2018 बहुत देर है; प्रमाणन 2014 में हुआ था।"
+   ],
+   "trap": "अंतिम मामला (2011) और प्रमाणन (2014) प्रायः आपस में गड्डमड्ड हो जाते हैं।"
+  }
+ },
+ {
+  "id": "GS-SC-0040",
+  "subtopic": "health-disease",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (discovery) with List-II (scientist):\nList-I\nA. Penicillin\nB. Smallpox vaccination\nC. Rabies vaccine\nD. Injectable (inactivated) polio vaccine\nList-II\n1. Jonas Salk\n2. Louis Pasteur\n3. Alexander Fleming\n4. Edward Jenner",
+  "options": [
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-3, B-2, C-4, D-1",
+   "A-3, B-4, C-2, D-1"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 8 Science, 'Microorganisms: Friend and Foe'; NCERT Class 12 Biology, 'Human Health and Disease'",
+  "solution": {
+   "concept": "Fleming discovered penicillin (1928). Jenner introduced smallpox vaccination using cowpox (1796). Pasteur developed the rabies vaccine (1885). Salk developed the inactivated (injectable) polio vaccine (1950s); Sabin later developed the oral vaccine.",
+   "optionNotes": [
+    "Swaps Fleming and Jenner.",
+    "Swaps Pasteur and Salk: Pasteur made the rabies vaccine.",
+    "Swaps Pasteur and Jenner: smallpox vaccination was Jenner's work.",
+    "Correct: A-3, B-4, C-2, D-1."
+   ],
+   "trap": "Salk = injectable polio vaccine; Sabin = oral polio vaccine."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Fleming (penicillin) and Jenner (smallpox) are in hesc1/hesc102.txt, but Pasteur rabies vaccine and Salk polio vaccine are not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (खोज) का सूची-II (वैज्ञानिक) से मिलान कीजिए:\nसूची-I\nA. पेनिसिलिन\nB. चेचक का टीकाकरण\nC. रेबीज़ का टीका\nD. सूई द्वारा दिया जाने वाला (निष्क्रिय) पोलियो टीका\nसूची-II\n1. जोनास साल्क\n2. लुई पाश्चर\n3. अलेक्ज़ेंडर फ्लेमिंग\n4. एडवर्ड जेनर",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "concept": "फ्लेमिंग ने पेनिसिलिन की खोज की (1928)। जेनर ने गोशीतला (काउपॉक्स) से चेचक का टीकाकरण आरंभ किया (1796)। पाश्चर ने रेबीज़ का टीका विकसित किया (1885)। साल्क ने निष्क्रिय (सूई वाला) पोलियो टीका विकसित किया (1950 का दशक); सेबिन ने बाद में मौखिक टीका बनाया।",
+   "optionNotes": [
+    "फ्लेमिंग और जेनर को आपस में बदल देता है।",
+    "पाश्चर और साल्क को आपस में बदल देता है: रेबीज़ का टीका पाश्चर ने बनाया।",
+    "पाश्चर और जेनर को आपस में बदल देता है: चेचक का टीकाकरण जेनर का कार्य था।",
+    "सही: A-3, B-4, C-2, D-1।"
+   ],
+   "trap": "साल्क = सूई वाला पोलियो टीका; सेबिन = मौखिक पोलियो टीका।"
+  }
+ },
+ {
+  "id": "GS-SC-0041",
+  "subtopic": "health-disease",
+  "type": "assertion-reason",
+  "difficulty": 1,
+  "question": "Assertion (A): Antibiotics are not effective against the common cold.\nReason (R): The common cold is caused by viruses, which lack the bacterial structures and pathways that antibiotics act on.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Science, Microorganisms: Friend and Foe",
+  "solution": {
+   "concept": "Antibiotics block bacterial processes such as cell-wall synthesis or bacterial protein synthesis. Viruses have no cell wall and use the host cell's machinery, so antibiotics cannot stop them. The common cold is caused by rhinoviruses.",
+   "optionNotes": [
+    "Correct: the viral cause is exactly why antibiotics do not work.",
+    "R is the direct explanation of A.",
+    "R is true: the common cold is viral.",
+    "A is true: antibiotics do not cure colds; misuse adds to antibiotic resistance."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hesc1/hesc102.txt",
+   "quote": "antibiotics are not effective against cold and flu as these are caused by viruses",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): प्रतिजैविक सामान्य सर्दी-ज़ुकाम पर प्रभावी नहीं होते।\nकारण (R): सामान्य सर्दी-ज़ुकाम विषाणुओं से होता है, जिनमें वे जीवाणु-संरचनाएँ और पथ नहीं होते जिन पर प्रतिजैविक कार्य करते हैं।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "प्रतिजैविक जीवाणु की प्रक्रियाओं, जैसे कोशिका-भित्ति संश्लेषण या जीवाणु प्रोटीन संश्लेषण, को रोकते हैं। विषाणुओं में कोशिका-भित्ति नहीं होती और वे परपोषी कोशिका के तंत्र का उपयोग करते हैं, इसलिए प्रतिजैविक उन्हें नहीं रोक सकते। सामान्य सर्दी-ज़ुकाम राइनोविषाणुओं से होता है।",
+   "optionNotes": [
+    "सही: विषाणु कारण होना ही वह कारण है कि प्रतिजैविक काम नहीं करते।",
+    "R, A की सीधी व्याख्या है।",
+    "R सत्य है: सामान्य सर्दी-ज़ुकाम विषाणुजनित है।",
+    "A सत्य है: प्रतिजैविक सर्दी-ज़ुकाम ठीक नहीं करते; दुरुपयोग प्रतिजैविक प्रतिरोध बढ़ाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0042",
+  "subtopic": "health-disease",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following diseases is NOT spread by mosquitoes?",
+  "options": [
+   "Chikungunya",
+   "Filariasis",
+   "Kala-azar",
+   "Japanese encephalitis"
+  ],
+  "answer": 2,
+  "source": "National Center for Vector Borne Diseases Control (NCVBDC), Ministry of Health and Family Welfare",
+  "solution": {
+   "concept": "Kala-azar (visceral leishmaniasis), caused by the protozoan Leishmania donovani, is spread by the sandfly (Phlebotomus). The others are mosquito-borne.",
+   "optionNotes": [
+    "Chikungunya is spread by Aedes mosquitoes.",
+    "Lymphatic filariasis (elephantiasis) is spread by Culex mosquitoes.",
+    "Correct: kala-azar is spread by the sandfly.",
+    "Japanese encephalitis is spread mainly by Culex mosquitoes."
+   ]
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा रोग मच्छरों द्वारा नहीं फैलता?",
+   "options": [
+    "चिकनगुनिया",
+    "फाइलेरिया (फीलपाँव)",
+    "कालाजार",
+    "जापानी मस्तिष्क ज्वर"
+   ],
+   "concept": "कालाजार (आंतरांग लीशमैनियेसिस), जो प्रोटोज़ोआ लीशमैनिया डोनोवानी से होता है, बालू मक्खी (फ्लेबोटोमस) से फैलता है। शेष मच्छरजनित हैं।",
+   "optionNotes": [
+    "चिकनगुनिया एडीज़ मच्छरों से फैलता है।",
+    "लसीका फाइलेरिया (फीलपाँव) क्यूलेक्स मच्छरों से फैलता है।",
+    "सही: कालाजार बालू मक्खी से फैलता है।",
+    "जापानी मस्तिष्क ज्वर मुख्यतः क्यूलेक्स मच्छरों से फैलता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0043",
+  "subtopic": "health-disease",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "Anti-snake venom (antiserum) injected after a snake bite gives immediate protection. This is an example of:",
+  "options": [
+   "active immunity, because the body makes its own antibodies",
+   "innate immunity, provided by barriers such as skin",
+   "passive immunity, because ready-made antibodies are supplied",
+   "vaccination with a weakened pathogen"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Biology, Human Health and Disease",
+  "solution": {
+   "concept": "Antivenom contains pre-formed antibodies (raised in horses) against the venom. Giving ready-made antibodies is passive immunity: quick but short-lived. Active immunity develops slowly as the body makes its own antibodies, as after vaccination.",
+   "optionNotes": [
+    "In active immunity the host makes its own antibodies, which takes time; here the antibodies are supplied.",
+    "Innate immunity is non-specific and present from birth; it is not given by injection.",
+    "Correct: ready-made antibodies give passive immunity.",
+    "Antivenom is not a vaccine; it contains antibodies, not a weakened pathogen."
+   ],
+   "trap": "Vaccine = antigen (active immunity); antiserum = antibody (passive immunity)."
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lebo1/lebo107.txt",
+   "quote": "When ready-made antibodies are directly given to protect the body against foreign agents, it is called passive immunity.",
+   "note": "Snake-venom example itself not given.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "साँप के काटने के बाद लगाया गया सर्प-विष-प्रतिरोधी सीरम (एंटीसीरम) तत्काल सुरक्षा देता है। यह किसका उदाहरण है?",
+   "options": [
+    "सक्रिय प्रतिरक्षा, क्योंकि शरीर अपने प्रतिरक्षी बनाता है",
+    "सहज प्रतिरक्षा, जो त्वचा जैसे अवरोधों द्वारा मिलती है",
+    "निष्क्रिय प्रतिरक्षा, क्योंकि बने-बनाए प्रतिरक्षी दिए जाते हैं",
+    "क्षीण रोगाणु से टीकाकरण"
+   ],
+   "concept": "एंटीवेनम में विष के विरुद्ध पूर्व-निर्मित प्रतिरक्षी होते हैं (घोड़ों में तैयार किए गए)। बने-बनाए प्रतिरक्षी देना निष्क्रिय प्रतिरक्षा है: त्वरित पर अल्पकालिक। सक्रिय प्रतिरक्षा धीरे-धीरे विकसित होती है क्योंकि शरीर स्वयं प्रतिरक्षी बनाता है, जैसे टीकाकरण के बाद।",
+   "optionNotes": [
+    "सक्रिय प्रतिरक्षा में परपोषी अपने प्रतिरक्षी बनाता है, जिसमें समय लगता है; यहाँ प्रतिरक्षी बाहर से दिए जाते हैं।",
+    "सहज प्रतिरक्षा अविशिष्ट होती है और जन्म से होती है; यह सूई द्वारा नहीं दी जाती।",
+    "सही: बने-बनाए प्रतिरक्षी निष्क्रिय प्रतिरक्षा देते हैं।",
+    "एंटीवेनम टीका नहीं है; उसमें प्रतिरक्षी होते हैं, क्षीण रोगाणु नहीं।"
+   ],
+   "trap": "टीका = प्रतिजन (सक्रिय प्रतिरक्षा); एंटीसीरम = प्रतिरक्षी (निष्क्रिय प्रतिरक्षा)।"
+  }
+ },
+ {
+  "id": "GS-SC-0044",
+  "subtopic": "plants-ecology",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "Root nodules of leguminous plants such as gram and pea contain bacteria that fix atmospheric nitrogen. These bacteria belong to the genus:",
+  "options": [
+   "Lactobacillus",
+   "Azolla",
+   "Penicillium",
+   "Rhizobium"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Biology, Microbes in Human Welfare",
+  "solution": {
+   "concept": "Rhizobium lives symbiotically in legume root nodules and converts atmospheric N₂ into ammonia using the enzyme nitrogenase, enriching the soil with nitrogen.",
+   "optionNotes": [
+    "Lactobacillus turns milk into curd; it does not fix nitrogen in root nodules.",
+    "Azolla is a water fern that harbours the cyanobacterium Anabaena; it is not a bacterium in legume nodules.",
+    "Penicillium is a fungus that yields penicillin.",
+    "Correct: Rhizobium forms nodules on legume roots."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo108.txt",
+   "quote": "nodules on the roots of leguminous plants formed by the symbiotic association of Rhizobium. These bacteria fix atmospheric nitrogen",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "चना और मटर जैसे दलहनी पौधों की मूल ग्रंथिकाओं में ऐसे जीवाणु होते हैं जो वायुमंडलीय नाइट्रोजन का स्थिरीकरण करते हैं। ये जीवाणु किस वंश के हैं?",
+   "options": [
+    "लैक्टोबैसिलस",
+    "एज़ोला",
+    "पेनिसिलियम",
+    "राइज़ोबियम"
+   ],
+   "concept": "राइज़ोबियम दलहनों की मूल ग्रंथिकाओं में सहजीवी रूप में रहता है और नाइट्रोजिनेज़ एंज़ाइम की सहायता से वायुमंडलीय N₂ को अमोनिया में बदलता है, जिससे मृदा नाइट्रोजन से समृद्ध होती है।",
+   "optionNotes": [
+    "लैक्टोबैसिलस दूध को दही में बदलता है; वह मूल ग्रंथिकाओं में नाइट्रोजन स्थिरीकरण नहीं करता।",
+    "एज़ोला एक जलीय फर्न है जिसमें सायनोबैक्टीरिया एनाबीना रहता है; यह दलहन-ग्रंथिकाओं का जीवाणु नहीं है।",
+    "पेनिसिलियम एक कवक है जिससे पेनिसिलिन मिलता है।",
+    "सही: राइज़ोबियम दलहनों की जड़ों पर ग्रंथिकाएँ बनाता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0045",
+  "subtopic": "plants-ecology",
+  "type": "exception",
+  "difficulty": 2,
+  "question": "Which of the following is NOT a biodiversity hotspot that covers part of India?",
+  "options": [
+   "Himalaya",
+   "Eastern Ghats",
+   "Indo-Burma",
+   "Western Ghats and Sri Lanka"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Biology, Ch 'Biodiversity and Conservation'; Conservation International hotspots list",
+  "solution": {
+   "concept": "NCERT (Class 12 Biology, 'Biodiversity and Conservation') lists 34 biodiversity hotspots in the world, three of which cover India: the Western Ghats and Sri Lanka, Indo-Burma, and the Himalaya. The Eastern Ghats are not a hotspot.",
+   "optionNotes": [
+    "The Himalaya is one of the three hotspots covering India (NCERT).",
+    "Correct: the Eastern Ghats are not a biodiversity hotspot; the hotspot on the peninsula is the Western Ghats (with Sri Lanka).",
+    "Indo-Burma, covering north-east India, is a hotspot (NCERT).",
+    "The Western Ghats and Sri Lanka form a hotspot (NCERT)."
+   ],
+   "trap": "Western Ghats, not Eastern Ghats. Note: NCERT gives 34 hotspots with 3 in India; Conservation International's current list has 36 and also counts Sundaland (India's Nicobar Islands), making 4. Exams that follow NCERT use 34 / 3."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo113.txt",
+   "quote": "Three of these hotspots – Western Ghats and Sri Lanka, Indo-Burma and Himalaya – cover our country's exceptionally high biodiversity regions.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सा भारत के किसी भाग को आच्छादित करने वाला जैव-विविधता हॉटस्पॉट नहीं है?",
+   "options": [
+    "हिमालय",
+    "पूर्वी घाट",
+    "इंडो-बर्मा",
+    "पश्चिमी घाट और श्रीलंका"
+   ],
+   "concept": "NCERT (कक्षा 12 जीव विज्ञान, ‘जैव विविधता एवं संरक्षण’) विश्व में 34 जैव-विविधता हॉटस्पॉट सूचीबद्ध करती है, जिनमें से तीन भारत को आच्छादित करते हैं: पश्चिमी घाट और श्रीलंका, इंडो-बर्मा, और हिमालय। पूर्वी घाट हॉटस्पॉट नहीं है।",
+   "optionNotes": [
+    "हिमालय भारत को आच्छादित करने वाले तीन हॉटस्पॉटों में से एक है (NCERT)।",
+    "सही: पूर्वी घाट जैव-विविधता हॉटस्पॉट नहीं है; प्रायद्वीप पर हॉटस्पॉट पश्चिमी घाट (श्रीलंका सहित) है।",
+    "उत्तर-पूर्व भारत को आच्छादित करने वाला इंडो-बर्मा एक हॉटस्पॉट है (NCERT)।",
+    "पश्चिमी घाट और श्रीलंका मिलकर एक हॉटस्पॉट बनाते हैं (NCERT)।"
+   ],
+   "trap": "पश्चिमी घाट, पूर्वी घाट नहीं। ध्यान दें: NCERT 34 हॉटस्पॉट देती है जिनमें 3 भारत में हैं; कंज़र्वेशन इंटरनेशनल की वर्तमान सूची में 36 हैं और वह सुंडालैंड (भारत के निकोबार द्वीप) को भी गिनती है, यानी 4। NCERT का अनुसरण करने वाली परीक्षाएँ 34 / 3 मानती हैं।"
+  }
+ },
+ {
+  "id": "GS-SC-0046",
+  "subtopic": "plants-ecology",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (international convention) with List-II (subject):\nList-I\nA. CITES\nB. Basel Convention\nC. Ramsar Convention\nD. Stockholm Convention (2001)\nList-II\n1. Persistent organic pollutants\n2. Wetlands of international importance\n3. International trade in endangered species of wild animals and plants\n4. Transboundary movement of hazardous wastes",
+  "options": [
+   "A-3, B-4, C-2, D-1",
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-1, D-2",
+   "A-2, B-4, C-3, D-1"
+  ],
+  "answer": 0,
+  "source": "Texts of CITES (1973), Basel Convention (1989), Ramsar Convention (1971) and Stockholm Convention on POPs (2001)",
+  "solution": {
+   "concept": "CITES regulates trade in endangered species. The Basel Convention controls cross-border movement and disposal of hazardous waste. The Ramsar Convention conserves wetlands. The Stockholm Convention eliminates or restricts persistent organic pollutants such as DDT and PCBs.",
+   "optionNotes": [
+    "Correct: A-3, B-4, C-2, D-1.",
+    "Swaps CITES and Basel.",
+    "Swaps Ramsar and Stockholm: Ramsar is about wetlands.",
+    "Swaps CITES and Ramsar."
+   ],
+   "trap": "The 2001 Stockholm Convention (POPs) is different from the 1972 Stockholm Conference on the Human Environment."
+  },
+  "hi": {
+   "question": "सूची-I (अंतर्राष्ट्रीय अभिसमय) का सूची-II (विषय) से मिलान कीजिए:\nसूची-I\nA. CITES\nB. बेसल अभिसमय\nC. रामसर अभिसमय\nD. स्टॉकहोम अभिसमय (2001)\nसूची-II\n1. सतत कार्बनिक प्रदूषक\n2. अंतर्राष्ट्रीय महत्त्व की आर्द्रभूमियाँ\n3. वन्य जीवों और वनस्पतियों की संकटग्रस्त प्रजातियों का अंतर्राष्ट्रीय व्यापार\n4. खतरनाक अपशिष्टों का सीमापारीय संचलन",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "concept": "CITES संकटग्रस्त प्रजातियों के व्यापार को विनियमित करता है। बेसल अभिसमय खतरनाक अपशिष्ट के सीमापारीय संचलन और निपटान को नियंत्रित करता है। रामसर अभिसमय आर्द्रभूमियों का संरक्षण करता है। स्टॉकहोम अभिसमय DDT और PCB जैसे सतत कार्बनिक प्रदूषकों को समाप्त या सीमित करता है।",
+   "optionNotes": [
+    "सही: A-3, B-4, C-2, D-1।",
+    "CITES और बेसल को आपस में बदल देता है।",
+    "रामसर और स्टॉकहोम को आपस में बदल देता है: रामसर आर्द्रभूमियों के बारे में है।",
+    "CITES और रामसर को आपस में बदल देता है।"
+   ],
+   "trap": "2001 का स्टॉकहोम अभिसमय (POPs) 1972 के मानव पर्यावरण पर स्टॉकहोम सम्मेलन से भिन्न है।"
+  }
+ },
+ {
+  "id": "GS-SC-0047",
+  "subtopic": "plants-ecology",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about the Paris Agreement on climate change:\nI. It was adopted at COP21 of the UNFCCC in 2015.\nII. It aims to keep global warming well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C.\nIII. It sets legally binding emission-reduction targets only for developed countries.\nWhich of the statements given above are correct?",
+  "options": [
+   "I only",
+   "II and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answer": 2,
+  "source": "Paris Agreement (2015), Article 2; UNFCCC",
+  "solution": {
+   "concept": "The Paris Agreement (COP21, December 2015) sets the 'well below 2 °C, pursue 1.5 °C' goal. Every party sets its own Nationally Determined Contribution (NDC). Binding targets for developed countries only were a feature of the Kyoto Protocol (1997).",
+   "optionNotes": [
+    "Leaves out statement II, which is also true.",
+    "III is false, and I (true) is left out.",
+    "Correct: I and II are true; III describes the Kyoto Protocol.",
+    "III is false, so all three cannot be correct."
+   ],
+   "trap": "Kyoto: top-down binding targets for developed countries. Paris: bottom-up NDCs from all countries."
+  },
+  "hi": {
+   "question": "जलवायु परिवर्तन पर पेरिस समझौते के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसे 2015 में UNFCCC के COP21 में अपनाया गया था।\nII. इसका उद्देश्य वैश्विक तापन को पूर्व-औद्योगिक स्तर से 2 °C से काफ़ी नीचे रखना और उसे 1.5 °C तक सीमित करने के प्रयास करना है।\nIII. यह केवल विकसित देशों के लिए विधिक रूप से बाध्यकारी उत्सर्जन-कटौती लक्ष्य निर्धारित करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I",
+    "केवल II और III",
+    "केवल I और II",
+    "I, II और III"
+   ],
+   "concept": "पेरिस समझौता (COP21, दिसंबर 2015) ‘2 °C से काफ़ी नीचे, 1.5 °C के प्रयास’ का लक्ष्य निर्धारित करता है। प्रत्येक पक्षकार अपना राष्ट्रीय स्तर पर निर्धारित योगदान (NDC) तय करता है। केवल विकसित देशों के लिए बाध्यकारी लक्ष्य क्योटो प्रोटोकॉल (1997) की विशेषता थे।",
+   "optionNotes": [
+    "कथन II छोड़ देता है, जो भी सत्य है।",
+    "III असत्य है, और I (सत्य) छूट गया है।",
+    "सही: I और II सत्य हैं; III क्योटो प्रोटोकॉल का वर्णन है।",
+    "III असत्य है, इसलिए तीनों सही नहीं हो सकते।"
+   ],
+   "trap": "क्योटो: विकसित देशों के लिए ऊपर से थोपे गए बाध्यकारी लक्ष्य। पेरिस: सभी देशों के नीचे से आए NDC।"
+  }
+ },
+ {
+  "id": "GS-SC-0048",
+  "subtopic": "plants-ecology",
+  "type": "exception",
+  "difficulty": 1,
+  "question": "Which of the following is NOT a greenhouse gas?",
+  "options": [
+   "Methane",
+   "Nitrous oxide",
+   "Nitrogen",
+   "Water vapour"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Biology, Environmental Issues",
+  "solution": {
+   "concept": "Greenhouse gases absorb outgoing infrared radiation. CO₂, CH₄, N₂O, water vapour and CFCs do this. N₂, the main gas of the air, is a symmetric two-atom molecule and does not absorb infrared.",
+   "optionNotes": [
+    "Methane is a strong greenhouse gas (from paddy fields, livestock, landfills).",
+    "Nitrous oxide is a greenhouse gas (from fertilisers).",
+    "Correct: N₂ does not absorb infrared radiation.",
+    "Water vapour is the most abundant natural greenhouse gas."
+   ],
+   "trap": "Nitrogen (N₂) and nitrous oxide (N₂O) sound alike; only N₂O is a greenhouse gas."
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "lebo1/lebo116.txt",
+   "quote": "Enhanced greenhouse effect is mainly due to increased emission of carbon dioxide, methane, nitrous oxide and CFCs.",
+   "note": "Nitrogen not listed; water vapour not mentioned.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "निम्नलिखित में से कौन-सी हरितगृह गैस नहीं है?",
+   "options": [
+    "मेथेन",
+    "नाइट्रस ऑक्साइड",
+    "नाइट्रोजन",
+    "जलवाष्प"
+   ],
+   "concept": "हरितगृह गैसें बाहर जाने वाले अवरक्त विकिरण को अवशोषित करती हैं। CO₂, CH₄, N₂O, जलवाष्प और CFC ऐसा करती हैं। N₂, वायु की मुख्य गैस, एक सममित द्विपरमाणुक अणु है और अवरक्त को अवशोषित नहीं करती।",
+   "optionNotes": [
+    "मेथेन एक प्रबल हरितगृह गैस है (धान के खेत, पशुधन, भराव क्षेत्र से)।",
+    "नाइट्रस ऑक्साइड एक हरितगृह गैस है (उर्वरकों से)।",
+    "सही: N₂ अवरक्त विकिरण को अवशोषित नहीं करती।",
+    "जलवाष्प सबसे प्रचुर प्राकृतिक हरितगृह गैस है।"
+   ],
+   "trap": "नाइट्रोजन (N₂) और नाइट्रस ऑक्साइड (N₂O) सुनने में मिलते-जुलते हैं; केवल N₂O हरितगृह गैस है।"
+  }
+ },
+ {
+  "id": "GS-SC-0049",
+  "subtopic": "plants-ecology",
+  "type": "assertion-reason",
+  "difficulty": 3,
+  "question": "Assertion (A): The pyramid of energy of an ecosystem is always upright, although pyramids of number or biomass can be inverted.\nReason (R): At every transfer between trophic levels a large part of the energy is lost as heat, so each higher level receives less energy than the one below it.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 12 Biology, Ecosystem",
+  "solution": {
+   "concept": "Energy flow is one-way and some energy is lost as heat at every step, so energy at each trophic level is always less than at the level below. Hence the energy pyramid can never be inverted. A pyramid of numbers (one tree, many insects) or of biomass in the sea (small phytoplankton biomass, larger fish biomass) can be inverted.",
+   "optionNotes": [
+    "Correct: the steady loss of energy as heat is exactly why the energy pyramid is upright.",
+    "R directly explains why the pyramid of energy cannot invert.",
+    "R is true: energy is lost as heat at each trophic transfer.",
+    "A is true: only number and biomass pyramids can be inverted."
+   ],
+   "trap": "Pyramid of biomass in the sea is inverted; pyramid of energy never is."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo112.txt",
+   "quote": "Pyramid of energy is always upright, can never be inverted, because ... some energy is always lost as heat at each step.",
+   "note": "Inverted pyramid of biomass also shown.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): किसी पारितंत्र का ऊर्जा पिरामिड सदैव सीधा होता है, जबकि संख्या या जैव-मात्रा के पिरामिड उलटे हो सकते हैं।\nकारण (R): पोषण स्तरों के बीच प्रत्येक स्थानांतरण में ऊर्जा का एक बड़ा भाग ऊष्मा के रूप में नष्ट हो जाता है, इसलिए प्रत्येक ऊपरी स्तर को अपने नीचे वाले से कम ऊर्जा मिलती है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "ऊर्जा प्रवाह एकदिशीय है और प्रत्येक चरण पर कुछ ऊर्जा ऊष्मा के रूप में नष्ट होती है, इसलिए प्रत्येक पोषण स्तर पर ऊर्जा सदैव नीचे के स्तर से कम होती है। अतः ऊर्जा पिरामिड कभी उलटा नहीं हो सकता। संख्या का पिरामिड (एक वृक्ष, अनेक कीट) या समुद्र में जैव-मात्रा का पिरामिड (छोटी फाइटोप्लैंक्टन जैव-मात्रा, बड़ी मछली जैव-मात्रा) उलटा हो सकता है।",
+   "optionNotes": [
+    "सही: ऊष्मा के रूप में ऊर्जा की निरंतर हानि ही कारण है कि ऊर्जा पिरामिड सीधा होता है।",
+    "R सीधे समझाता है कि ऊर्जा पिरामिड क्यों उलटा नहीं हो सकता।",
+    "R सत्य है: प्रत्येक पोषण स्थानांतरण में ऊर्जा ऊष्मा के रूप में नष्ट होती है।",
+    "A सत्य है: केवल संख्या और जैव-मात्रा के पिरामिड उलटे हो सकते हैं।"
+   ],
+   "trap": "समुद्र में जैव-मात्रा का पिरामिड उलटा होता है; ऊर्जा का पिरामिड कभी नहीं।"
+  }
+ },
+ {
+  "id": "GS-SC-0050",
+  "subtopic": "plants-ecology",
+  "type": "application",
+  "difficulty": 2,
+  "question": "DDT sprayed on crops washed into a lake. Its concentration was lowest in the water, higher in the zooplankton and fish, and highest in fish-eating birds. This phenomenon is called:",
+  "options": [
+   "Eutrophication",
+   "Biomagnification",
+   "Bioremediation",
+   "Ecological succession"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 12 Biology, Environmental Issues",
+  "solution": {
+   "concept": "Non-biodegradable, fat-soluble chemicals such as DDT are not excreted, so they build up in tissues and their concentration increases at each successive trophic level. High DDT in birds thins their eggshells.",
+   "optionNotes": [
+    "Eutrophication is nutrient enrichment of water leading to algal blooms.",
+    "Correct: concentration rising up the food chain is biomagnification.",
+    "Bioremediation is the use of organisms to clean up pollutants, the opposite process.",
+    "Succession is the gradual change of communities in an area over time."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo116.txt",
+   "quote": "cannot be metabolised or excreted, and is thus passed on to the next higher trophic level. This phenomenon is well-known for mercury and DDT.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "फसलों पर छिड़का गया DDT बहकर एक झील में पहुँच गया। उसकी सांद्रता जल में सबसे कम, ज़ूप्लैंक्टन और मछलियों में अधिक, और मछली खाने वाले पक्षियों में सबसे अधिक थी। इस परिघटना को क्या कहते हैं?",
+   "options": [
+    "सुपोषण (यूट्रोफिकेशन)",
+    "जैव-आवर्धन (बायोमैग्निफिकेशन)",
+    "जैव-उपचार (बायोरेमेडिएशन)",
+    "पारिस्थितिक अनुक्रमण"
+   ],
+   "concept": "DDT जैसे अजैव-निम्नीकरणीय, वसा-विलेय रसायन उत्सर्जित नहीं होते, इसलिए ऊतकों में जमा होते जाते हैं और प्रत्येक आगामी पोषण स्तर पर उनकी सांद्रता बढ़ती जाती है। पक्षियों में अधिक DDT उनके अंडों के कवच को पतला कर देता है।",
+   "optionNotes": [
+    "सुपोषण जल में पोषक तत्त्वों की अधिकता है जिससे शैवाल प्रस्फुटन होता है।",
+    "सही: खाद्य शृंखला में ऊपर जाते हुए सांद्रता का बढ़ना जैव-आवर्धन है।",
+    "जैव-उपचार प्रदूषकों की सफ़ाई के लिए जीवों का उपयोग है, विपरीत प्रक्रिया।",
+    "अनुक्रमण किसी क्षेत्र में समय के साथ समुदायों का क्रमिक परिवर्तन है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0051",
+  "subtopic": "plants-ecology",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Run-off rich in nitrates and phosphates from fertilised fields causes an algal bloom in a lake, and some weeks later many fish die. The fish die mainly because:",
+  "options": [
+   "the nitrates and phosphates are directly poisonous to fish",
+   "the algae release carbon monoxide into the water",
+   "the water becomes too cold for fish",
+   "decomposers breaking down the dead algae use up the dissolved oxygen"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 12 Biology, Environmental Issues",
+  "solution": {
+   "concept": "In eutrophication, excess nutrients cause algal blooms. When the algae die, bacteria decompose them using large amounts of dissolved oxygen (high BOD), so fish suffocate.",
+   "optionNotes": [
+    "At these levels the nutrients are not the direct killer; they act by feeding the algae.",
+    "Algae do not release carbon monoxide.",
+    "Temperature is not the cause; oxygen depletion is.",
+    "Correct: oxygen is used up as the dead algae decompose."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo116.txt",
+   "quote": "They overstimulate the growth of algae ... robbing the water of dissolved oxygen vital to other aquatic life.",
+   "note": "Decomposers/BOD link is implied via BOD discussion.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "उर्वरित खेतों से नाइट्रेट और फॉस्फेट से भरपूर अपवाह झील में शैवाल प्रस्फुटन उत्पन्न करता है, और कुछ सप्ताह बाद अनेक मछलियाँ मर जाती हैं। मछलियाँ मुख्यतः क्यों मरती हैं?",
+   "options": [
+    "नाइट्रेट और फॉस्फेट मछलियों के लिए सीधे विषैले होते हैं",
+    "शैवाल जल में कार्बन मोनोऑक्साइड छोड़ते हैं",
+    "जल मछलियों के लिए बहुत ठंडा हो जाता है",
+    "मृत शैवाल का अपघटन करने वाले अपघटक विलेय ऑक्सीजन को समाप्त कर देते हैं"
+   ],
+   "concept": "सुपोषण में अतिरिक्त पोषक तत्त्व शैवाल प्रस्फुटन उत्पन्न करते हैं। जब शैवाल मरते हैं, तब जीवाणु उन्हें अपघटित करने में बड़ी मात्रा में विलेय ऑक्सीजन का उपयोग करते हैं (उच्च BOD), जिससे मछलियों का दम घुट जाता है।",
+   "optionNotes": [
+    "इस स्तर पर पोषक तत्त्व सीधे हत्यारे नहीं हैं; वे शैवाल को पोषण देकर कार्य करते हैं।",
+    "शैवाल कार्बन मोनोऑक्साइड नहीं छोड़ते।",
+    "कारण तापमान नहीं, ऑक्सीजन की कमी है।",
+    "सही: मृत शैवाल के अपघटन में ऑक्सीजन समाप्त हो जाती है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0052",
+  "subtopic": "plants-ecology",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (plant hormone) with List-II (an effect it is best known for):\nList-I\nA. Auxin\nB. Gibberellin\nC. Abscisic acid\nD. Ethylene\nList-II\n1. Bolting (sudden stem elongation) in rosette plants such as cabbage\n2. Ripening of fruits\n3. Apical dominance and rooting of stem cuttings\n4. Closure of stomata under water stress",
+  "options": [
+   "A-1, B-3, C-4, D-2",
+   "A-3, B-1, C-4, D-2",
+   "A-3, B-1, C-2, D-4",
+   "A-4, B-1, C-3, D-2"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 11 Biology, Plant Growth and Development",
+  "solution": {
+   "concept": "Auxins cause apical dominance and help stem cuttings root. Gibberellins cause stem elongation and bolting. Abscisic acid is the 'stress hormone' that closes stomata and promotes dormancy. Ethylene, a gas, ripens fruits.",
+   "optionNotes": [
+    "Swaps auxin and gibberellin.",
+    "Correct: A-3, B-1, C-4, D-2.",
+    "Swaps abscisic acid and ethylene: ethylene ripens fruit, ABA closes stomata.",
+    "Swaps auxin and abscisic acid."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "kebo1/kebo113.txt",
+   "quote": "ABA stimulates the closure of stomata",
+   "note": "Gibberellins promote bolting, ethylene fruit ripening, auxins apical dominance/rooting of cuttings, all stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (पादप हार्मोन) का सूची-II (वह प्रभाव जिसके लिए वह सबसे अधिक जाना जाता है) से मिलान कीजिए:\nसूची-I\nA. ऑक्सिन\nB. जिबरेलिन\nC. एब्सिसिक अम्ल\nD. एथिलीन\nसूची-II\n1. गोभी जैसे रोज़ेट पौधों में बोल्टिंग (तने का अचानक लंबा होना)\n2. फलों का पकना\n3. शीर्षस्थ प्रभाविता और तने की कलमों में जड़ें निकलना\n4. जल-तनाव में रंध्रों का बंद होना",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "concept": "ऑक्सिन शीर्षस्थ प्रभाविता उत्पन्न करते हैं और तने की कलमों में जड़ें निकालने में सहायक हैं। जिबरेलिन तने की लंबाई और बोल्टिंग कराते हैं। एब्सिसिक अम्ल ‘तनाव हार्मोन’ है जो रंध्र बंद करता है और सुप्तावस्था बढ़ाता है। एथिलीन, एक गैस, फलों को पकाती है।",
+   "optionNotes": [
+    "ऑक्सिन और जिबरेलिन को आपस में बदल देता है।",
+    "सही: A-3, B-1, C-4, D-2।",
+    "एब्सिसिक अम्ल और एथिलीन को आपस में बदल देता है: एथिलीन फल पकाती है, ABA रंध्र बंद करता है।",
+    "ऑक्सिन और एब्सिसिक अम्ल को आपस में बदल देता है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0053",
+  "subtopic": "plants-ecology",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "In flowering plants, food made in the leaves is carried to other parts of the plant by:",
+  "options": [
+   "phloem",
+   "xylem",
+   "stomata",
+   "root hairs"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 10 Science, Life Processes (transportation in plants)",
+  "solution": {
+   "concept": "Phloem translocates the products of photosynthesis (mainly sucrose) from leaves to other parts, in both directions. Xylem carries water and minerals upward from the roots.",
+   "optionNotes": [
+    "Correct: phloem carries food (translocation).",
+    "Xylem carries water and dissolved minerals, not food.",
+    "Stomata are pores for gas exchange and transpiration.",
+    "Root hairs absorb water and minerals from the soil."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc105.txt",
+   "quote": "phloem transports products of photosynthesis from the leaf",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पुष्पीय पादपों में पत्तियों में बना भोजन पादप के अन्य भागों तक किसके द्वारा पहुँचाया जाता है?",
+   "options": [
+    "फ्लोएम",
+    "जाइलम",
+    "रंध्र",
+    "मूल रोम"
+   ],
+   "concept": "फ्लोएम प्रकाश-संश्लेषण के उत्पादों (मुख्यतः सुक्रोज़) को पत्तियों से अन्य भागों तक दोनों दिशाओं में स्थानांतरित करता है। जाइलम जल और खनिजों को जड़ों से ऊपर की ओर ले जाता है।",
+   "optionNotes": [
+    "सही: फ्लोएम भोजन का परिवहन (स्थानांतरण) करता है।",
+    "जाइलम जल और घुले खनिज ले जाता है, भोजन नहीं।",
+    "रंध्र गैस विनिमय और वाष्पोत्सर्जन के छिद्र हैं।",
+    "मूल रोम मृदा से जल और खनिज अवशोषित करते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0054",
+  "subtopic": "plants-ecology",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "In primary succession on bare rock, the pioneer organisms that colonise first are usually:",
+  "options": [
+   "grasses",
+   "shrubs",
+   "lichens",
+   "ferns"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Biology, Ecosystem (Ecological succession)",
+  "solution": {
+   "concept": "Lichens secrete acids that slowly break down rock and start soil formation. Mosses follow, then herbs and grasses, shrubs, and finally a climax forest.",
+   "optionNotes": [
+    "Grasses need some soil, so they come later.",
+    "Shrubs need deeper soil and come still later.",
+    "Correct: lichens are the pioneers on bare rock.",
+    "Ferns need moist soil; they are not the first colonisers of bare rock."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo114.txt",
+   "quote": "primary succession on rocks these are usually lichens",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "नंगी चट्टान पर प्राथमिक अनुक्रमण में, सबसे पहले बसने वाले अग्रगामी जीव सामान्यतः कौन होते हैं?",
+   "options": [
+    "घासें",
+    "झाड़ियाँ",
+    "लाइकेन",
+    "फर्न"
+   ],
+   "concept": "लाइकेन अम्ल स्रावित करते हैं जो चट्टान को धीरे-धीरे तोड़कर मृदा निर्माण आरंभ करते हैं। फिर मॉस आते हैं, उसके बाद शाक और घासें, झाड़ियाँ, और अंत में चरम वन।",
+   "optionNotes": [
+    "घासों को कुछ मृदा चाहिए, इसलिए वे बाद में आती हैं।",
+    "झाड़ियों को गहरी मृदा चाहिए और वे और भी बाद में आती हैं।",
+    "सही: नंगी चट्टान पर लाइकेन अग्रगामी होते हैं।",
+    "फर्न को नम मृदा चाहिए; वे नंगी चट्टान के प्रथम उपनिवेशक नहीं हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0055",
+  "subtopic": "plants-ecology",
+  "type": "factual",
+  "difficulty": 1,
+  "question": "The Chipko movement of 1973, in which villagers hugged trees to stop them being felled, began in the Garhwal Himalaya in the present-day state of:",
+  "options": [
+   "Himachal Pradesh",
+   "Karnataka",
+   "Sikkim",
+   "Uttarakhand"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 Science, Management of Natural Resources",
+  "solution": {
+   "concept": "Chipko began in 1973 in Chamoli district of the Garhwal Himalaya, then in Uttar Pradesh and now in Uttarakhand. Leaders and participants included Chandi Prasad Bhatt, Sunderlal Bahuguna and Gaura Devi.",
+   "optionNotes": [
+    "Himachal Pradesh was not where Chipko began.",
+    "Karnataka saw the related Appiko movement (1983), inspired by Chipko.",
+    "Sikkim was not the site of the Chipko movement.",
+    "Correct: Chamoli district, now in Uttarakhand (then part of Uttar Pradesh)."
+   ],
+   "trap": "In 1973 the area was in Uttar Pradesh; today it is Uttarakhand."
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "jesc1/jesc116.txt",
+   "quote": "The movement originated from an incident in a remote village called Reni in Garhwal, high-up in the Himalayas during the early 1970s.",
+   "note": "State name Uttarakhand and year 1973 not stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "1973 का चिपको आंदोलन, जिसमें ग्रामीणों ने पेड़ों को कटने से बचाने के लिए उनसे लिपटकर रक्षा की, गढ़वाल हिमालय में वर्तमान किस राज्य में शुरू हुआ?",
+   "options": [
+    "हिमाचल प्रदेश",
+    "कर्नाटक",
+    "सिक्किम",
+    "उत्तराखण्ड"
+   ],
+   "concept": "चिपको 1973 में गढ़वाल हिमालय के चमोली जिले में शुरू हुआ, जो तब उत्तर प्रदेश में था और अब उत्तराखण्ड में है। नेताओं और भागीदारों में चंडी प्रसाद भट्ट, सुंदरलाल बहुगुणा और गौरा देवी शामिल थे।",
+   "optionNotes": [
+    "चिपको हिमाचल प्रदेश में शुरू नहीं हुआ था।",
+    "कर्नाटक में संबंधित अप्पिको आंदोलन (1983) हुआ, जो चिपको से प्रेरित था।",
+    "सिक्किम चिपको आंदोलन का स्थल नहीं था।",
+    "सही: चमोली जिला, अब उत्तराखण्ड में (तब उत्तर प्रदेश का भाग)।"
+   ],
+   "trap": "1973 में यह क्षेत्र उत्तर प्रदेश में था; आज यह उत्तराखण्ड है।"
+  }
+ },
+ {
+  "id": "GS-SC-0056",
+  "subtopic": "plants-ecology",
+  "type": "chronology",
+  "difficulty": 3,
+  "question": "Arrange the following Indian environmental laws in the chronological order of their enactment:\n1. Environment (Protection) Act\n2. Wild Life (Protection) Act\n3. Biological Diversity Act\n4. Water (Prevention and Control of Pollution) Act",
+  "options": [
+   "2, 4, 1, 3",
+   "4, 2, 1, 3",
+   "2, 1, 4, 3",
+   "2, 4, 3, 1"
+  ],
+  "answer": 0,
+  "source": "India Code: Wild Life (Protection) Act 1972; Water (Prevention and Control of Pollution) Act 1974; Environment (Protection) Act 1986; Biological Diversity Act 2002",
+  "solution": {
+   "concept": "Wild Life (Protection) Act 1972 → Water Act 1974 → Environment (Protection) Act 1986 (after the Bhopal gas tragedy) → Biological Diversity Act 2002.",
+   "steps": [
+    "1972: Wild Life (Protection) Act",
+    "1974: Water Act",
+    "1986: Environment (Protection) Act",
+    "2002: Biological Diversity Act"
+   ],
+   "optionNotes": [
+    "Correct: 1972, 1974, 1986, 2002.",
+    "The Water Act (1974) came two years after the Wild Life Act (1972).",
+    "The Environment (Protection) Act (1986) came after the Water Act (1974).",
+    "The Biological Diversity Act (2002) is the latest of the four."
+   ]
+  },
+  "hi": {
+   "question": "भारत के निम्नलिखित पर्यावरणीय कानूनों को उनके अधिनियमन के कालक्रम में व्यवस्थित कीजिए:\n1. पर्यावरण (संरक्षण) अधिनियम\n2. वन्य जीव (संरक्षण) अधिनियम\n3. जैव विविधता अधिनियम\n4. जल (प्रदूषण निवारण और नियंत्रण) अधिनियम",
+   "options": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "concept": "वन्य जीव (संरक्षण) अधिनियम 1972 → जल अधिनियम 1974 → पर्यावरण (संरक्षण) अधिनियम 1986 (भोपाल गैस त्रासदी के बाद) → जैव विविधता अधिनियम 2002।",
+   "optionNotes": [
+    "सही: 1972, 1974, 1986, 2002।",
+    "जल अधिनियम (1974) वन्य जीव अधिनियम (1972) के दो वर्ष बाद आया।",
+    "पर्यावरण (संरक्षण) अधिनियम (1986) जल अधिनियम (1974) के बाद आया।",
+    "जैव विविधता अधिनियम (2002) चारों में सबसे नया है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0057",
+  "subtopic": "everyday-science",
+  "type": "factual",
+  "difficulty": 2,
+  "question": "LPG has almost no smell of its own. To make leaks noticeable, a small amount of a strong-smelling compound is added to it. This compound is:",
+  "options": [
+   "hydrogen sulphide",
+   "ethyl mercaptan (ethanethiol)",
+   "ammonia",
+   "methyl isocyanate"
+  ],
+  "answer": 1,
+  "source": "Oil marketing companies' LPG safety guidance (odorisation of LPG with ethyl mercaptan)",
+  "solution": {
+   "concept": "LPG (mainly butane and propane) is odourless. A sulphur compound, ethyl mercaptan (C₂H₅SH), is added in tiny amounts so that leaks can be smelt.",
+   "optionNotes": [
+    "H₂S smells of rotten eggs but is toxic and is not the odorant added to LPG.",
+    "Correct: ethyl mercaptan is added as the odorant.",
+    "Ammonia has a pungent smell but is not added to LPG.",
+    "Methyl isocyanate is the poisonous gas of the Bhopal disaster, not an odorant."
+   ]
+  },
+  "hi": {
+   "question": "LPG में स्वयं की कोई गंध लगभग नहीं होती। रिसाव को पहचानने योग्य बनाने के लिए उसमें एक तेज़ गंध वाला यौगिक थोड़ी मात्रा में मिलाया जाता है। यह यौगिक है:",
+   "options": [
+    "हाइड्रोजन सल्फाइड",
+    "एथिल मर्कैप्टन (एथेनथायोल)",
+    "अमोनिया",
+    "मेथिल आइसोसायनेट"
+   ],
+   "concept": "LPG (मुख्यतः ब्यूटेन और प्रोपेन) गंधहीन होती है। एक सल्फर यौगिक, एथिल मर्कैप्टन (C₂H₅SH), बहुत कम मात्रा में मिलाया जाता है ताकि रिसाव सूँघा जा सके।",
+   "optionNotes": [
+    "H₂S की गंध सड़े अंडों जैसी होती है, पर वह विषैली है और LPG में मिलाया जाने वाला गंधक नहीं है।",
+    "सही: एथिल मर्कैप्टन गंधक के रूप में मिलाया जाता है।",
+    "अमोनिया की गंध तीखी होती है, पर वह LPG में नहीं मिलाई जाती।",
+    "मेथिल आइसोसायनेट भोपाल त्रासदी की विषैली गैस है, गंधक नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0058",
+  "subtopic": "everyday-science",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "The main constituent of CNG (compressed natural gas) used as a vehicle fuel is:",
+  "options": [
+   "butane",
+   "propane",
+   "methane",
+   "ethane"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 10 Science, Carbon and its Compounds",
+  "solution": {
+   "concept": "Natural gas is mostly methane (CH₄). Compressed to high pressure it is CNG, a cleaner fuel than petrol or diesel.",
+   "optionNotes": [
+    "Butane is a main component of LPG, not CNG.",
+    "Propane is the other main LPG component.",
+    "Correct: CNG is mainly methane.",
+    "Ethane is present only in small amounts in natural gas."
+   ],
+   "trap": "LPG = butane and propane; CNG = methane."
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc104.txt",
+   "quote": "Methane ... is a major component of bio-gas and Compressed Natural Gas (CNG).",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "वाहन ईंधन के रूप में प्रयुक्त CNG (संपीडित प्राकृतिक गैस) का मुख्य घटक है:",
+   "options": [
+    "ब्यूटेन",
+    "प्रोपेन",
+    "मेथेन",
+    "एथेन"
+   ],
+   "concept": "प्राकृतिक गैस मुख्यतः मेथेन (CH₄) होती है। उच्च दाब पर संपीडित होने पर वह CNG कहलाती है, जो पेट्रोल या डीज़ल से स्वच्छ ईंधन है।",
+   "optionNotes": [
+    "ब्यूटेन LPG का मुख्य घटक है, CNG का नहीं।",
+    "प्रोपेन LPG का दूसरा मुख्य घटक है।",
+    "सही: CNG मुख्यतः मेथेन है।",
+    "एथेन प्राकृतिक गैस में केवल थोड़ी मात्रा में होती है।"
+   ],
+   "trap": "LPG = ब्यूटेन और प्रोपेन; CNG = मेथेन।"
+  }
+ },
+ {
+  "id": "GS-SC-0059",
+  "subtopic": "everyday-science",
+  "type": "match",
+  "difficulty": 2,
+  "question": "Match List-I (household use) with List-II (chemical):\nList-I\nA. Non-stick coating on cookware\nB. Nail-polish remover\nC. Vinegar\nD. Antifreeze in car radiators\nList-II\n1. Acetone\n2. Acetic acid (dilute)\n3. Ethylene glycol\n4. Polytetrafluoroethylene (Teflon)",
+  "options": [
+   "A-1, B-4, C-2, D-3",
+   "A-4, B-1, C-3, D-2",
+   "A-4, B-2, C-1, D-3",
+   "A-4, B-1, C-2, D-3"
+  ],
+  "answer": 3,
+  "source": "NCERT Class 10 Science, 'Carbon and its Compounds' (ethanoic acid); NCERT Class 12 Chemistry, 'Polymers' (Teflon, pre-2023 edition)",
+  "solution": {
+   "concept": "Teflon (PTFE) is the non-stick coating. Acetone dissolves nail polish. Vinegar is about 5–8% acetic acid in water. Ethylene glycol lowers the freezing point of radiator water.",
+   "optionNotes": [
+    "Swaps Teflon and acetone.",
+    "Swaps vinegar and antifreeze: vinegar is acetic acid.",
+    "Swaps nail-polish remover and vinegar.",
+    "Correct: A-4, B-1, C-2, D-3."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Teflon non-stick (hesc1/hesc103.txt) and vinegar as acetic acid (jesc1/jesc102.txt) found, but acetone nail-polish remover and ethylene glycol antifreeze not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सूची-I (घरेलू उपयोग) का सूची-II (रसायन) से मिलान कीजिए:\nसूची-I\nA. बर्तनों पर नॉन-स्टिक परत\nB. नेल-पॉलिश रिमूवर\nC. सिरका\nD. कार के रेडिएटर में प्रतिहिम (एंटीफ्रीज़)\nसूची-II\n1. ऐसीटोन\n2. ऐसीटिक अम्ल (तनु)\n3. एथिलीन ग्लाइकॉल\n4. पॉलीटेट्राफ्लोरोएथिलीन (टेफ्लॉन)",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "concept": "टेफ्लॉन (PTFE) नॉन-स्टिक परत है। ऐसीटोन नेल पॉलिश को घोलता है। सिरका जल में लगभग 5–8% ऐसीटिक अम्ल होता है। एथिलीन ग्लाइकॉल रेडिएटर के जल का हिमांक घटाता है।",
+   "optionNotes": [
+    "टेफ्लॉन और ऐसीटोन को आपस में बदल देता है।",
+    "सिरका और एंटीफ्रीज़ को आपस में बदल देता है: सिरका ऐसीटिक अम्ल है।",
+    "नेल-पॉलिश रिमूवर और सिरके को आपस में बदल देता है।",
+    "सही: A-4, B-1, C-2, D-3।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0060",
+  "subtopic": "everyday-science",
+  "type": "assertion-reason",
+  "difficulty": 2,
+  "question": "Assertion (A): Water should not be used to put out a fire of burning petrol or oil.\nReason (R): Oil is lighter than water and does not mix with it, so it floats on the water and goes on burning, and the fire may spread.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Science, Combustion and Flame",
+  "solution": {
+   "concept": "Oil and petrol fires are put out by cutting off air, e.g. with CO₂ or foam extinguishers or sand. Water sinks below the oil, so the burning oil floats on top and spreads.",
+   "optionNotes": [
+    "Correct: floating, immiscible oil is exactly why water fails on oil fires.",
+    "R is the direct reason for A.",
+    "R is true: oil is less dense than water and immiscible with it.",
+    "A is true: water is unsuitable for oil fires (and for electrical fires)."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hesc1/hesc104.txt",
+   "quote": "Water is also not suitable for fires involving oil and petrol. Do you recall that water is heavier than oil? So, it sinks below the oil, and oil keeps burning on the top.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अभिकथन (A): जलते हुए पेट्रोल या तेल की आग बुझाने के लिए जल का उपयोग नहीं करना चाहिए।\nकारण (R): तेल जल से हल्का होता है और उसमें मिश्रित नहीं होता, इसलिए वह जल पर तैरता रहता है और जलता रहता है, और आग फैल सकती है।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "concept": "तेल और पेट्रोल की आग वायु की आपूर्ति काटकर बुझाई जाती है, जैसे CO₂ या फोम अग्निशामक या रेत से। जल तेल के नीचे बैठ जाता है, इसलिए जलता तेल ऊपर तैरता और फैलता है।",
+   "optionNotes": [
+    "सही: तैरता, अमिश्रणीय तेल ही कारण है कि जल तेल की आग पर विफल रहता है।",
+    "R, A का सीधा कारण है।",
+    "R सत्य है: तेल जल से कम घनत्व वाला और उसमें अमिश्रणीय है।",
+    "A सत्य है: तेल की आग (और विद्युत आग) के लिए जल अनुपयुक्त है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0061",
+  "subtopic": "everyday-science",
+  "type": "application",
+  "difficulty": 1,
+  "question": "Warm milk sets into curd when a little curd is added to it, because bacteria such as Lactobacillus:",
+  "options": [
+   "convert milk fat into glycerol",
+   "produce carbon dioxide that thickens the milk",
+   "convert lactose into lactic acid, which makes the milk proteins coagulate",
+   "add vitamin D to the milk"
+  ],
+  "answer": 2,
+  "source": "NCERT Class 12 Biology, Microbes in Human Welfare",
+  "solution": {
+   "concept": "Lactic acid bacteria (LAB) ferment lactose to lactic acid. The acid coagulates and partly digests milk proteins (casein), forming curd, and also adds vitamin B₁₂.",
+   "optionNotes": [
+    "Fat breakdown is not what sets curd.",
+    "CO₂ production is the yeast's role in bread, not the cause of curd setting.",
+    "Correct: lactic acid made from lactose coagulates the milk proteins.",
+    "LAB improve vitamin B₁₂, not vitamin D, and vitamins do not set curd."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "lebo1/lebo108.txt",
+   "quote": "LAB produce acids that coagulate and partially digest the milk proteins ... converting milk to curd",
+   "note": "Lactose-to-lactic-acid wording is paraphrase (lactic acid bacteria).",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "थोड़ा दही मिलाने पर गुनगुना दूध दही बन जाता है, क्योंकि लैक्टोबैसिलस जैसे जीवाणु:",
+   "options": [
+    "दूध की वसा को ग्लिसरॉल में बदलते हैं",
+    "कार्बन डाइऑक्साइड बनाते हैं जो दूध को गाढ़ा करती है",
+    "लैक्टोज़ को लैक्टिक अम्ल में बदलते हैं, जिससे दूध के प्रोटीन जम जाते हैं",
+    "दूध में विटामिन D मिलाते हैं"
+   ],
+   "concept": "लैक्टिक अम्ल जीवाणु (LAB) लैक्टोज़ का किण्वन करके लैक्टिक अम्ल बनाते हैं। अम्ल दूध के प्रोटीनों (केसीन) को जमाता और आंशिक रूप से पचाता है, जिससे दही बनता है, और विटामिन B₁₂ भी जुड़ता है।",
+   "optionNotes": [
+    "वसा का विघटन दही जमाने का कारण नहीं है।",
+    "CO₂ का उत्पादन ब्रेड में यीस्ट की भूमिका है, दही जमने का कारण नहीं।",
+    "सही: लैक्टोज़ से बना लैक्टिक अम्ल दूध के प्रोटीनों को जमा देता है।",
+    "LAB विटामिन B₁₂ बढ़ाते हैं, विटामिन D नहीं, और विटामिन दही नहीं जमाते।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0062",
+  "subtopic": "everyday-science",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Pasteurisation of milk, which kills harmful microbes without boiling, involves:",
+  "options": [
+   "boiling the milk at 100 °C for 30 minutes",
+   "heating it to about 70 °C for 15–30 seconds and then chilling it quickly",
+   "freezing it at −18 °C and storing it frozen",
+   "adding sodium benzoate as a preservative"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 8 Science, Microorganisms: Friend and Foe",
+  "solution": {
+   "concept": "In pasteurisation, named after Louis Pasteur, milk is heated to about 70 °C for 15–30 seconds and then suddenly chilled. This kills most harmful microbes while keeping the taste and most nutrients.",
+   "optionNotes": [
+    "Boiling for a long time is not pasteurisation; pasteurisation stays below boiling.",
+    "Correct: brief heating to about 70 °C followed by quick chilling.",
+    "Freezing slows microbes but does not kill them, and it is not pasteurisation.",
+    "Sodium benzoate is a chemical preservative used in juices and jams, not in pasteurisation."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "hesc1/hesc102.txt",
+   "quote": "The milk is heated to about 70C for 15 to 30 seconds and then suddenly chilled and stored.",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "दूध का पाश्चुरीकरण, जो बिना उबाले हानिकारक सूक्ष्मजीवों को मारता है, में क्या किया जाता है?",
+   "options": [
+    "दूध को 100 °C पर 30 मिनट उबालना",
+    "उसे लगभग 70 °C तक 15–30 सेकंड गर्म करके तुरंत ठंडा करना",
+    "उसे −18 °C पर जमाकर जमा हुआ रखना",
+    "परिरक्षक के रूप में सोडियम बेंज़ोएट मिलाना"
+   ],
+   "concept": "पाश्चुरीकरण में, जिसका नाम लुई पाश्चर के नाम पर है, दूध को लगभग 70 °C पर 15–30 सेकंड गर्म करके अचानक ठंडा कर दिया जाता है। इससे अधिकांश हानिकारक सूक्ष्मजीव मर जाते हैं और स्वाद तथा अधिकांश पोषक तत्त्व बने रहते हैं।",
+   "optionNotes": [
+    "लंबे समय तक उबालना पाश्चुरीकरण नहीं है; पाश्चुरीकरण क्वथनांक से नीचे रहता है।",
+    "सही: लगभग 70 °C तक थोड़ी देर गर्म करना और फिर शीघ्र ठंडा करना।",
+    "जमाने से सूक्ष्मजीवों की गति धीमी होती है, वे मरते नहीं, और यह पाश्चुरीकरण नहीं है।",
+    "सोडियम बेंज़ोएट रासायनिक परिरक्षक है जो रस और जैम में प्रयुक्त होता है, पाश्चुरीकरण में नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0063",
+  "subtopic": "everyday-science",
+  "type": "concept",
+  "difficulty": 2,
+  "question": "Pickles and jams keep for a long time without spoiling, because a high concentration of salt or sugar:",
+  "options": [
+   "draws water out of microbial cells by osmosis, so microbes cannot grow",
+   "raises the boiling point so microbes cannot survive",
+   "forms an airtight coating on the food",
+   "works as an antibiotic that kills viruses"
+  ],
+  "answer": 0,
+  "source": "NCERT Class 8 Science, Microorganisms: Friend and Foe",
+  "solution": {
+   "concept": "A strong salt or sugar solution is hypertonic. Water leaves microbial cells by osmosis (plasmolysis), so bacteria and fungi cannot grow. Sugar also reduces the moisture available to microbes.",
+   "optionNotes": [
+    "Correct: osmotic loss of water stops microbial growth.",
+    "Boiling-point elevation is not the reason pickles and jams resist spoilage.",
+    "Salt and sugar do not form an airtight coating.",
+    "Salt and sugar are not antibiotics, and spoilage is mainly by bacteria and fungi, not viruses."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-partial",
+   "file": "hesc1/hesc102.txt",
+   "quote": "Sugar reduces the moisture content which inhibits the growth of bacteria which spoil food.",
+   "note": "Osmosis not named; salt/sugar preservation by removing moisture stated.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "अचार और जैम बिना खराब हुए लंबे समय तक रखे जा सकते हैं, क्योंकि नमक या चीनी की उच्च सांद्रता:",
+   "options": [
+    "परासरण द्वारा सूक्ष्मजीवी कोशिकाओं से जल खींच लेती है, जिससे सूक्ष्मजीव वृद्धि नहीं कर पाते",
+    "क्वथनांक बढ़ा देती है जिससे सूक्ष्मजीव जीवित नहीं रह पाते",
+    "भोजन पर वायुरोधी परत बना देती है",
+    "प्रतिजैविक की तरह कार्य करके विषाणुओं को मार देती है"
+   ],
+   "concept": "नमक या चीनी का प्रबल विलयन अतिपरासरी होता है। परासरण द्वारा सूक्ष्मजीवी कोशिकाओं से जल बाहर निकल जाता है (जीवद्रव्यकुंचन), इसलिए जीवाणु और कवक वृद्धि नहीं कर पाते। चीनी सूक्ष्मजीवों को उपलब्ध नमी भी घटाती है।",
+   "optionNotes": [
+    "सही: परासरण द्वारा जल की हानि सूक्ष्मजीवों की वृद्धि रोकती है।",
+    "क्वथनांक का बढ़ना अचार और जैम के खराब न होने का कारण नहीं है।",
+    "नमक और चीनी वायुरोधी परत नहीं बनाते।",
+    "नमक और चीनी प्रतिजैविक नहीं हैं, और खराबी मुख्यतः जीवाणुओं और कवकों से होती है, विषाणुओं से नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0064",
+  "subtopic": "everyday-science",
+  "type": "concept",
+  "difficulty": 1,
+  "question": "A solar cell converts sunlight directly into electricity. The most common material used to make solar cells is:",
+  "options": [
+   "copper",
+   "silicon",
+   "aluminium",
+   "lead"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Science, Sources of Energy",
+  "solution": {
+   "concept": "Solar cells use the photovoltaic effect in semiconductors. Crystalline silicon is by far the most widely used material.",
+   "optionNotes": [
+    "Copper is a conductor used in wiring, not a semiconductor for converting light.",
+    "Correct: silicon is the standard solar-cell semiconductor.",
+    "Aluminium is used in frames and contacts, not as the light-absorbing layer.",
+    "Lead is used in lead-acid storage batteries, not in solar cells."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-verified",
+   "file": "jesc1/jesc114.txt",
+   "quote": "Silicon, which is used for making solar cells, is abundant in nature",
+   "note": null,
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "सौर सेल सूर्य के प्रकाश को सीधे विद्युत में बदलता है। सौर सेल बनाने में प्रयुक्त सबसे सामान्य पदार्थ है:",
+   "options": [
+    "ताँबा",
+    "सिलिकॉन",
+    "ऐलुमिनियम",
+    "सीसा"
+   ],
+   "concept": "सौर सेल अर्धचालकों में प्रकाश-वोल्टीय प्रभाव का उपयोग करते हैं। क्रिस्टलीय सिलिकॉन अब तक सबसे अधिक प्रयुक्त पदार्थ है।",
+   "optionNotes": [
+    "ताँबा तारों में प्रयुक्त चालक है, प्रकाश को परिवर्तित करने वाला अर्धचालक नहीं।",
+    "सही: सिलिकॉन मानक सौर-सेल अर्धचालक है।",
+    "ऐलुमिनियम फ्रेम और संपर्कों में प्रयुक्त होता है, प्रकाश-अवशोषी परत के रूप में नहीं।",
+    "सीसा लेड-ऐसिड संचायक बैटरियों में प्रयुक्त होता है, सौर सेलों में नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0065",
+  "subtopic": "everyday-science",
+  "type": "application",
+  "difficulty": 3,
+  "question": "Ionisation-type smoke detectors used in homes contain a tiny amount of a radioactive alpha-emitter that ionises the air in a small chamber. This isotope is:",
+  "options": [
+   "Cobalt-60",
+   "Iodine-131",
+   "Americium-241",
+   "Uranium-235"
+  ],
+  "answer": 2,
+  "source": "US Nuclear Regulatory Commission and World Nuclear Association: radioisotopes in smoke detectors",
+  "solution": {
+   "concept": "Americium-241 emits alpha particles that ionise air, so a small current flows. Smoke particles attach to the ions and reduce the current, which sets off the alarm.",
+   "optionNotes": [
+    "Cobalt-60 is a gamma source used in radiotherapy and sterilisation.",
+    "Iodine-131 is used to diagnose and treat thyroid disease.",
+    "Correct: americium-241 is used in ionisation smoke detectors.",
+    "Uranium-235 is a nuclear reactor fuel."
+   ]
+  },
+  "hi": {
+   "question": "घरों में प्रयुक्त आयनन-प्रकार के धूम्र संसूचकों में एक रेडियोधर्मी ऐल्फ़ा-उत्सर्जक की अत्यल्प मात्रा होती है जो एक छोटे कक्ष में वायु को आयनित करती है। यह समस्थानिक है:",
+   "options": [
+    "कोबाल्ट-60",
+    "आयोडीन-131",
+    "अमेरिशियम-241",
+    "यूरेनियम-235"
+   ],
+   "concept": "अमेरिशियम-241 ऐल्फ़ा कण उत्सर्जित करता है जो वायु को आयनित करते हैं, जिससे एक छोटी धारा बहती है। धूम्र कण आयनों से जुड़ जाते हैं और धारा घटा देते हैं, जिससे अलार्म बजता है।",
+   "optionNotes": [
+    "कोबाल्ट-60 गामा स्रोत है जो विकिरण-चिकित्सा और निर्जर्मीकरण में प्रयुक्त होता है।",
+    "आयोडीन-131 थायरॉइड रोग के निदान और उपचार में प्रयुक्त होता है।",
+    "सही: अमेरिशियम-241 आयनन धूम्र संसूचकों में प्रयुक्त होता है।",
+    "यूरेनियम-235 नाभिकीय रिएक्टर का ईंधन है।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0066",
+  "subtopic": "everyday-science",
+  "type": "statement",
+  "difficulty": 2,
+  "question": "Consider the following statements about treating drinking water:\nI. Alum is added to make suspended impurities clump together and settle (coagulation).\nII. Chlorine or bleaching powder is added to kill disease-causing germs.\nIII. Boiling removes permanent hardness of water.\nWhich of the statements given above are correct?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": 0,
+  "source": "CPHEEO Manual on Water Supply and Treatment (coagulation, chlorination); NCERT Class 11 Chemistry, 'Hydrogen' (hardness of water)",
+  "solution": {
+   "concept": "Alum coagulates fine suspended particles so they settle. Chlorination disinfects water. Boiling removes only temporary hardness (calcium and magnesium bicarbonates); permanent hardness (chlorides and sulphates) needs washing soda, ion exchange or similar treatment.",
+   "optionNotes": [
+    "Correct: I and II are true; III is false.",
+    "III is false, and II (true) is left out.",
+    "III is false, and I (true) is left out.",
+    "III is false: boiling cannot remove permanent hardness."
+   ],
+   "trap": "Boiling removes temporary hardness only."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Chlorination with chlorine tablets/bleaching powder is in hesc1/hesc118.txt; alum coagulation and boiling vs permanent hardness are not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "पेयजल के उपचार के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. फिटकरी मिलाई जाती है ताकि निलंबित अशुद्धियाँ आपस में जुड़कर नीचे बैठ जाएँ (स्कंदन)।\nII. रोगकारक जीवाणुओं को मारने के लिए क्लोरीन या विरंजक चूर्ण मिलाया जाता है।\nIII. उबालने से जल की स्थायी कठोरता दूर हो जाती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "options": [
+    "केवल I और II",
+    "केवल I और III",
+    "केवल II और III",
+    "I, II और III"
+   ],
+   "concept": "फिटकरी महीन निलंबित कणों को स्कंदित करती है ताकि वे बैठ जाएँ। क्लोरीनीकरण जल का विसंक्रमण करता है। उबालने से केवल अस्थायी कठोरता (कैल्सियम और मैग्नीशियम बाइकार्बोनेट) दूर होती है; स्थायी कठोरता (क्लोराइड और सल्फेट) के लिए धावन सोडा, आयन-विनिमय या ऐसे अन्य उपचार चाहिए।",
+   "optionNotes": [
+    "सही: I और II सत्य हैं; III असत्य है।",
+    "III असत्य है, और II (सत्य) छूट गया है।",
+    "III असत्य है, और I (सत्य) छूट गया है।",
+    "III असत्य है: उबालने से स्थायी कठोरता दूर नहीं होती।"
+   ],
+   "trap": "उबालने से केवल अस्थायी कठोरता दूर होती है।"
+  }
+ },
+ {
+  "id": "GS-SC-0067",
+  "subtopic": "everyday-science",
+  "type": "application",
+  "difficulty": 2,
+  "question": "A microwave oven heats food mainly because the microwaves:",
+  "options": [
+   "make the food slightly radioactive",
+   "heat the oven's metal walls, which then heat the food by conduction",
+   "ionise the molecules of the food",
+   "make water molecules in the food rotate rapidly, and this motion becomes heat"
+  ],
+  "answer": 3,
+  "source": "WHO: Electromagnetic fields, microwave ovens; NCERT Class 12 Physics, 'Electromagnetic Waves' (microwaves)",
+  "solution": {
+   "concept": "Microwaves (about 2.45 GHz in ovens) make polar water molecules rotate back and forth as they try to follow the oscillating electric field. This molecular motion is shared as heat through the food.",
+   "optionNotes": [
+    "Microwaves are non-ionising and do not make food radioactive.",
+    "The metal walls reflect microwaves; they are not the main source of heat.",
+    "Microwave photons have far too little energy to ionise molecules.",
+    "Correct: water molecules absorb the energy and heat the food."
+   ]
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Microwave ovens are mentioned (hesc1/hesc103.txt) but not how they heat food.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "माइक्रोवेव ओवन भोजन को मुख्यतः इसलिए गर्म करता है क्योंकि माइक्रोवेव:",
+   "options": [
+    "भोजन को थोड़ा रेडियोधर्मी बना देती हैं",
+    "ओवन की धातु की दीवारों को गर्म करती हैं, जो फिर चालन द्वारा भोजन को गर्म करती हैं",
+    "भोजन के अणुओं को आयनित करती हैं",
+    "भोजन में उपस्थित जल अणुओं को तेज़ी से घुमाती हैं, और यह गति ऊष्मा बन जाती है"
+   ],
+   "concept": "माइक्रोवेव (ओवन में लगभग 2.45 GHz) ध्रुवीय जल अणुओं को आगे-पीछे घुमाती हैं क्योंकि वे दोलन करते विद्युत क्षेत्र का अनुसरण करने का प्रयास करते हैं। यह आणविक गति भोजन में ऊष्मा के रूप में बँट जाती है।",
+   "optionNotes": [
+    "माइक्रोवेव अनायनकारी हैं और भोजन को रेडियोधर्मी नहीं बनातीं।",
+    "धातु की दीवारें माइक्रोवेव को परावर्तित करती हैं; वे ऊष्मा का मुख्य स्रोत नहीं हैं।",
+    "माइक्रोवेव फोटॉनों में अणुओं को आयनित करने की ऊर्जा बहुत कम होती है।",
+    "सही: जल अणु ऊर्जा अवशोषित कर भोजन को गर्म करते हैं।"
+   ]
+  }
+ },
+ {
+  "id": "GS-SC-0068",
+  "subtopic": "everyday-science",
+  "type": "concept",
+  "difficulty": 3,
+  "question": "A galvanised iron bucket does not rust even where its zinc coating has been scratched. This is because:",
+  "options": [
+   "zinc is less reactive than iron and forms a water-repelling layer",
+   "zinc is more reactive than iron, so zinc corrodes first and protects the exposed iron (sacrificial protection)",
+   "zinc and iron form an alloy that cannot be oxidised",
+   "iron becomes completely inert when it touches zinc"
+  ],
+  "answer": 1,
+  "source": "NCERT Class 10 Science, 'Metals and Non-metals' (prevention of corrosion); NCERT Class 12 Chemistry, 'Electrochemistry' (corrosion)",
+  "solution": {
+   "concept": "Zinc is above iron in the reactivity series. Where both are exposed, zinc is oxidised in preference to iron, acting as a sacrificial anode. So galvanising protects iron even after a scratch, unlike a coat of paint or tin.",
+   "optionNotes": [
+    "Zinc is MORE reactive than iron; that is why it protects iron.",
+    "Correct: zinc corrodes in place of iron (sacrificial protection).",
+    "Galvanising is a surface coating; it does not form a corrosion-proof alloy.",
+    "Iron is not made inert; it stays protected only while zinc remains to corrode instead."
+   ],
+   "trap": "Scratched tin plating makes iron rust faster (tin is less reactive); scratched zinc still protects."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "hesc1/hesc111.txt says a zinc coating protects iron from rusting, but sacrificial protection/reactivity is not explained; Class 10 Metals chapter not downloaded.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "गैल्वेनाइज़्ड लोहे की बाल्टी पर जिंक की परत खरोंच जाने पर भी जंग नहीं लगता। इसका कारण है:",
+   "options": [
+    "जिंक लोहे से कम अभिक्रियाशील है और जल-विकर्षी परत बनाता है",
+    "जिंक लोहे से अधिक अभिक्रियाशील है, इसलिए जिंक पहले संक्षारित होता है और खुले लोहे की रक्षा करता है (बलिदानी सुरक्षा)",
+    "जिंक और लोहा मिश्रातु बनाते हैं जिसका ऑक्सीकरण नहीं हो सकता",
+    "जिंक के संपर्क में आने पर लोहा पूरी तरह निष्क्रिय हो जाता है"
+   ],
+   "concept": "अभिक्रियाशीलता श्रेणी में जिंक लोहे से ऊपर है। जहाँ दोनों खुले होते हैं, वहाँ जिंक का ऑक्सीकरण लोहे से पहले होता है और वह बलिदानी एनोड की तरह कार्य करता है। इसलिए गैल्वेनीकरण खरोंच के बाद भी लोहे की रक्षा करता है, पेंट या टिन की परत के विपरीत।",
+   "optionNotes": [
+    "जिंक लोहे से अधिक अभिक्रियाशील है; इसी कारण वह लोहे की रक्षा करता है।",
+    "सही: जिंक लोहे के स्थान पर संक्षारित होता है (बलिदानी सुरक्षा)।",
+    "गैल्वेनीकरण एक पृष्ठीय परत है; वह संक्षारण-रोधी मिश्रातु नहीं बनाता।",
+    "लोहा निष्क्रिय नहीं होता; वह तभी तक सुरक्षित रहता है जब तक जिंक उसके स्थान पर संक्षारित होने के लिए बचा रहता है।"
+   ],
+   "trap": "खरोंची टिन परत लोहे में जंग तेज़ कर देती है (टिन कम अभिक्रियाशील है); खरोंचा जिंक फिर भी रक्षा करता है।"
+  }
+ },
+ {
+  "id": "GS-SC-0069",
+  "subtopic": "everyday-science",
+  "type": "application",
+  "difficulty": 2,
+  "question": "Calcium carbide, whose use for ripening fruit is banned in India, ripens fruit because it reacts with moisture to release:",
+  "options": [
+   "acetylene (ethyne)",
+   "ethylene (ethene)",
+   "methane",
+   "carbon dioxide"
+  ],
+  "answer": 0,
+  "source": "FSSAI: Food Safety and Standards (Prohibition and Restrictions on Sales) Regulations, 2011 (ban on carbide-ripened fruit); NCERT Class 11 Chemistry, 'Hydrocarbons'",
+  "solution": {
+   "concept": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂. Acetylene acts like the natural ripening hormone ethylene. Industrial carbide carries arsenic and phosphorus impurities, which is one reason it is banned.",
+   "optionNotes": [
+    "Correct: carbide gives acetylene, which mimics ethylene.",
+    "Ethylene is the natural plant ripening hormone (and the approved ripening agent), but carbide does not release it.",
+    "Methane is given by aluminium carbide with water, not calcium carbide.",
+    "CO₂ is not produced and does not ripen fruit."
+   ],
+   "trap": "Ethylene ripens fruit naturally; calcium carbide works by releasing acetylene, which imitates it."
+  },
+  "sourceCheck": {
+   "status": "ncert-not-found",
+   "note": "Calcium carbide and acetylene ripening not found.",
+   "at": "2026-11-24"
+  },
+  "hi": {
+   "question": "कैल्सियम कार्बाइड, जिसका फल पकाने में उपयोग भारत में प्रतिबंधित है, फल इसलिए पकाता है क्योंकि वह नमी से अभिक्रिया करके मुक्त करता है:",
+   "options": [
+    "ऐसीटिलीन (एथाइन)",
+    "एथिलीन (एथीन)",
+    "मेथेन",
+    "कार्बन डाइऑक्साइड"
+   ],
+   "concept": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂। ऐसीटिलीन प्राकृतिक पकाने वाले हार्मोन एथिलीन की तरह कार्य करती है। औद्योगिक कार्बाइड में आर्सेनिक और फॉस्फोरस की अशुद्धियाँ होती हैं, जो प्रतिबंध का एक कारण है।",
+   "optionNotes": [
+    "सही: कार्बाइड ऐसीटिलीन देता है, जो एथिलीन की नकल करती है।",
+    "एथिलीन पादपों का प्राकृतिक पकाने वाला हार्मोन (और अनुमोदित पकाने वाला कारक) है, पर कार्बाइड उसे मुक्त नहीं करता।",
+    "मेथेन ऐलुमिनियम कार्बाइड के जल से अभिक्रिया करने पर मिलती है, कैल्सियम कार्बाइड से नहीं।",
+    "CO₂ नहीं बनती और वह फल नहीं पकाती।"
+   ],
+   "trap": "एथिलीन फल को प्राकृतिक रूप से पकाती है; कैल्सियम कार्बाइड ऐसीटिलीन मुक्त करके कार्य करता है, जो उसकी नकल करती है।"
+  }
+ }
+]
