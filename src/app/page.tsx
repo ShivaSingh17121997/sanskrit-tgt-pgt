@@ -17,8 +17,8 @@ export default function Home() {
     <div className="space-y-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="card p-6 sm:p-8">
-        <p className="text-sm font-semibold text-primary">meri pyari kuchhu k liye divya meri jaan UPESSC 2026 · प्रशिक्षित स्नातक (TGT) एवं प्रवक्ता (PGT) संस्कृत</p>
-        <h1 className="mt-2 text-3xl font-bold sm:text-4xl">Divya singh meri jaan  UP TGT / PGT संस्कृत मॉक टेस्ट 2026</h1>
+        <p className="text-sm font-semibold text-primary">UPESSC 2026 · प्रशिक्षित स्नातक (TGT) एवं प्रवक्ता (PGT) संस्कृत</p>
+        <h1 className="mt-2 text-3xl font-bold sm:text-4xl">UP TGT / PGT संस्कृत मॉक टेस्ट 2026</h1>
         <p className="mt-3 max-w-2xl text-muted">
           आधिकारिक 2026 पाठ्यक्रम पर बने मुफ़्त मॉक टेस्ट। प्रश्न संस्कृत में (असली प्रश्नपत्र की तरह), हल हिन्दी में। निर्धारित ग्रन्थों के ग्रन्थवार टेस्ट, व्याकरण के रूप-अभ्यास, और TGT
           2021 का असली प्रश्नपत्र आधिकारिक उत्तरमाला के साथ। कोई लॉग-इन नहीं; आपके परिणाम आपके ब्राउज़र में ही रहते हैं।
